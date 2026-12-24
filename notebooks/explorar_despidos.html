@@ -7518,7 +7518,7 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h1 id="Explorar-los-despidos-de-2026-con-Python-y-SQL">Explorar los despidos de 2026 con Python y SQL<a class="anchor-link" href="#Explorar-los-despidos-de-2026-con-Python-y-SQL">¶</a></h1><p><strong>Por Nicolás Gómez · trabajoremoto.cl</strong></p>
 <p>Una exploración reproducible de anuncios de despidos: qué razones ofrecen las fuentes, cómo se combinan y qué información falta. Incluye código, gráficos y consulta de evidencia. No modifica los datos de origen ni necesita otro artículo para interpretarse.</p>
-<p><strong>Datos:</strong> una colección curada a partir de Layoffs.fyi y fuentes adicionales. La base conserva 235 registros; esta exploración utiliza los 228 anuncios de enero-junio de 2026. Se excluyen cinco medidas históricas o de período y dos entradas de julio. No es un censo de todos los despidos.</p>
+<p><strong>Datos:</strong> una colección curada a partir de Layoffs.fyi y fuentes adicionales. La edición partió de 235 registros; esta exploración utiliza los 228 anuncios de enero-junio de 2026. Se excluyen cinco medidas históricas o de período y dos entradas de julio. No es un censo de todos los despidos. La base creció después con el resto del año, disponible en <a href="despidos_2026.ipynb">despidos_2026.ipynb</a>.</p>
 <p><strong>Recorrido:</strong> cargar y comprobar → entender las tablas → contar razones → cruzar IA con otras razones → abrir evidencia → explorar funciones y datos faltantes.</p>
 <p>La unidad es el <strong>anuncio</strong>, no una persona ni una empresa. Una razón atribuida no es una causa demostrada. La cobertura general se concilió el 17 de septiembre de 2026; las clasificaciones se revisaron por consistencia el 28 de septiembre y la comparación usa un snapshot del tracker IA de ese día. Ejecutar el notebook no actualiza las fuentes externas.</p>
 <p>Ejecuta <strong>Run All</strong> con un kernel Python que tenga <code>pandas</code> y <code>matplotlib</code>. SQLite forma parte de Python. Se necesitan la exportación normalizada y los archivos de la carpeta <code>data</code> que acompañan al notebook: las comprobaciones contrastan resultados calculados con pandas y SQL.</p>
@@ -7562,7 +7562,7 @@ a.anchor-link {
 <span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">"display.max_colwidth"</span><span class="p">,</span> <span class="mi">110</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">rcParams</span><span class="o">.</span><span class="n">update</span><span class="p">({</span><span class="s2">"figure.figsize"</span><span class="p">:</span> <span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">5</span><span class="p">),</span> <span class="s2">"axes.spines.top"</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span>
                      <span class="s2">"axes.spines.right"</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span> <span class="s2">"font.size"</span><span class="p">:</span> <span class="mi">11</span><span class="p">})</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Cobertura externa:"</span><span class="p">,</span> <span class="n">manifest</span><span class="p">[</span><span class="s2">"coverage_snapshot"</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Cobertura de esta edición:"</span><span class="p">,</span> <span class="n">manifest</span><span class="p">[</span><span class="s2">"h1_edition_coverage_snapshot"</span><span class="p">])</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Última revisión de registros:"</span><span class="p">,</span> <span class="n">manifest</span><span class="p">[</span><span class="s2">"latest_record_review"</span><span class="p">])</span>
 <span class="kn">from</span> <span class="nn">matplotlib</span> <span class="kn">import</span> <span class="n">font_manager</span>
 <span class="n">font_dir</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="n">p</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="p">[</span><span class="n">DATA</span><span class="o">.</span><span class="n">parent</span><span class="o">/</span><span class="s2">"fonts"</span><span class="p">,</span> <span class="n">DATA</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">parent</span><span class="o">/</span><span class="s2">"notebooks/data/fonts"</span><span class="p">]</span> <span class="k">if</span> <span class="n">p</span><span class="o">.</span><span class="n">exists</span><span class="p">())</span>
@@ -7581,8 +7581,8 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Cobertura externa: 2026-09-17
-Última revisión de registros: 2026-09-29
+<pre>Cobertura de esta edición: 2026-09-17
+Última revisión de registros: 2026-12-23
 </pre>
 </div>
 </div>
@@ -7662,7 +7662,7 @@ a.anchor-link {
 <tbody>
 <tr>
 <th>Registros internos</th>
-<td>235</td>
+<td>491</td>
 </tr>
 <tr>
 <th>Anuncios de enero-junio</th>
@@ -8204,7 +8204,7 @@ a.anchor-link {
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">presence</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">reasons</span><span class="o">.</span><span class="n">record_id</span><span class="p">,</span> <span class="n">reasons</span><span class="o">.</span><span class="n">cause_code</span><span class="p">)</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span>
     <span class="n">announcements</span><span class="o">.</span><span class="n">record_id</span><span class="p">,</span> <span class="n">fill_value</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">bool</span><span class="p">)</span>
 <span class="n">ai_codes</span> <span class="o">=</span> <span class="n">causes</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">causes</span><span class="o">.</span><span class="n">is_ai</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="mi">1</span><span class="p">),</span> <span class="s2">"cause_code"</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
-<span class="n">other_codes</span> <span class="o">=</span> <span class="n">causes</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">causes</span><span class="o">.</span><span class="n">is_ai</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="mi">0</span><span class="p">),</span> <span class="s2">"cause_code"</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="n">other_codes</span> <span class="o">=</span> <span class="p">[</span><span class="n">c</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">causes</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">causes</span><span class="o">.</span><span class="n">is_ai</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="mi">0</span><span class="p">),</span> <span class="s2">"cause_code"</span><span class="p">]</span> <span class="k">if</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">presence</span><span class="p">]</span>
 <span class="n">has_ai</span> <span class="o">=</span> <span class="n">presence</span><span class="p">[</span><span class="n">ai_codes</span><span class="p">]</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="n">has_other</span> <span class="o">=</span> <span class="n">presence</span><span class="p">[</span><span class="n">other_codes</span><span class="p">]</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="n">groups</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span>
@@ -9220,11 +9220,11 @@ Anuncios con IA sin función identificada: 80
 </tr>
 <tr>
 <th>laid_off</th>
-<td>82</td>
+<td>81</td>
 </tr>
 <tr>
 <th>workforce_fraction</th>
-<td>105</td>
+<td>104</td>
 </tr>
 <tr>
 <th>raised_millions</th>
@@ -10381,6 +10381,15 @@ La ronda de marzo incluye ahora inversión hacia IA atribuida a cobertura period
 <td>not_new_announcement</td>
 <td>Annual net workforce decrease, not a new June layoff round. Filing acknowledges AI-related reductions with...</td>
 </tr>
+<tr>
+<th>2</th>
+<td>layoff-2026-351</td>
+<td>2026-09-14</td>
+<td>announcement</td>
+<td>0</td>
+<td>outside_2026_h1</td>
+<td>Payroll reduction to help pay for a debt-funded AI data-center buildout is the best-supported driver, from...</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -10446,6 +10455,39 @@ La ronda de marzo incluye ahora inversión hacia IA atribuida a cobertura period
 <td>src_dbdeb87f8ab81105ca4b</td>
 <td>full</td>
 <td>https://www.investing.com/news/stock-market-news/oracle-plans-thousands-of-job-cuts-as-data-center-costs-rise-bloomberg-news-reports-4544997</td>
+</tr>
+<tr>
+<th>582</th>
+<td>layoff-2026-351</td>
+<td>ai_investment_reallocation</td>
+<td>press_reported</td>
+<td>event</td>
+<td>Business Insider reports Oracle planned this round to reduce payroll while borrowing billions to fund AI infrastructure.</td>
+<td>src_407fb5cdad751c82777b</td>
+<td>partial</td>
+<td>https://www.businessinsider.com/oracle-begins-new-round-of-layoffs-2026-9</td>
+</tr>
+<tr>
+<th>583</th>
+<td>layoff-2026-351</td>
+<td>cost_cutting</td>
+<td>press_reported</td>
+<td>event</td>
+<td>The same reporting says the aim of the planned round was to reduce payroll.</td>
+<td>src_407fb5cdad751c82777b</td>
+<td>partial</td>
+<td>https://www.businessinsider.com/oracle-begins-new-round-of-layoffs-2026-9</td>
+</tr>
+<tr>
+<th>584</th>
+<td>layoff-2026-351</td>
+<td>organizational_realignment</td>
+<td>company_stated</td>
+<td>event</td>
+<td>Oracle's termination email says roles were eliminated as part of a broader organizational change.</td>
+<td>src_407fb5cdad751c82777b</td>
+<td>partial</td>
+<td>https://www.businessinsider.com/oracle-begins-new-round-of-layoffs-2026-9</td>
 </tr>
 </tbody>
 </table>
@@ -10515,6 +10557,42 @@ La ronda de marzo incluye ahora inversión hacia IA atribuida a cobertura period
 <td>Annual filing acknowledges AI-related reductions and AI integration in the broader efficiency plan. It does not allocate the net workforce change or March cuts to AI.</td>
 <td>src_a74c98c112d8219e917c</td>
 <td>https://www.cnbc.com/2026/06/23/oracle-ai-job-cuts-layoffs-21000.html</td>
+</tr>
+<tr>
+<th>269</th>
+<td>layoff-2026-351_context_0</td>
+<td>layoff-2026-351</td>
+<td>annual_filing_ai</td>
+<td>Oracle's annual filing said AI deployment had already reduced its workforce and could lead to further cuts; not specific to this round.</td>
+<td>src_26111aa5b36dad7ac9b9</td>
+<td>https://www.computing.co.uk/news/2026/ai/oracle-plans-more-job-cuts-as-ai-bill-rises</td>
+</tr>
+<tr>
+<th>270</th>
+<td>layoff-2026-351_context_1</td>
+<td>layoff-2026-351</td>
+<td>restructuring_reserve</td>
+<td>Days earlier Oracle added $700m to its restructuring reserve (about $2.8bn total).</td>
+<td>src_6b037759e6091c5e21a1</td>
+<td>https://thenextweb.com/news/oracle-told-staff-on-monday-that-monday-was-their-last-working-day</td>
+</tr>
+<tr>
+<th>271</th>
+<td>layoff-2026-351_context_2</td>
+<td>layoff-2026-351</td>
+<td>capex</td>
+<td>Q1 capex $28.5bn vs $8.5bn a year earlier; FY2027 forecast $90-95bn.</td>
+<td>src_407fb5cdad751c82777b</td>
+<td>https://www.businessinsider.com/oracle-begins-new-round-of-layoffs-2026-9</td>
+</tr>
+<tr>
+<th>272</th>
+<td>layoff-2026-351_context_3</td>
+<td>layoff-2026-351</td>
+<td>prior_reduction</td>
+<td>Headcount fell by 21,000 (13%) in the fiscal year to May 31.</td>
+<td>src_407fb5cdad751c82777b</td>
+<td>https://www.businessinsider.com/oracle-begins-new-round-of-layoffs-2026-9</td>
 </tr>
 </tbody>
 </table>
@@ -11146,8 +11224,72 @@ Name: count, dtype: int64</pre>
 <td>reported_subset</td>
 <td>src_3d54d761b791dbb9abc9</td>
 </tr>
+<tr>
+<th>2</th>
+<td>layoff-2026-236</td>
+<td>layoff-2026-448</td>
+<td>later separate 2026 round (about 320, November); not to be merged</td>
+<td>src_1adec71a3817a1fe711b</td>
+</tr>
+<tr>
+<th>3</th>
+<td>layoff-2026-237</td>
+<td>layoff-2026-465</td>
+<td>later separate ~17% reduction (December 2026)</td>
+<td>src_f67709bb5b40cef0237c</td>
+</tr>
+<tr>
+<th>4</th>
+<td>layoff-2026-247</td>
+<td>layoff-2026-417</td>
+<td>later_separate_round_same_merger</td>
+<td>src_1e2807b79b21945a1678</td>
+</tr>
+<tr>
+<th>...</th>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<th>85</th>
+<td>layoff-2026-466</td>
+<td>layoff-2026-369</td>
+<td>earlier separate October voluntary separation (about 270)</td>
+<td>src_392c94e19eca870751ca</td>
+</tr>
+<tr>
+<th>86</th>
+<td>layoff-2026-468</td>
+<td>layoff-2026-013</td>
+<td>Separate January 2026 round (~500, 15%).</td>
+<td>src_2c890d93828a38836d31</td>
+</tr>
+<tr>
+<th>87</th>
+<td>layoff-2026-470</td>
+<td>layoff-2026-025</td>
+<td>revision_of_same_plan_do_not_add</td>
+<td>src_36171da3c2e2b8cdbf13</td>
+</tr>
+<tr>
+<th>88</th>
+<td>layoff-2026-475</td>
+<td>layoff-2026-266</td>
+<td>193 July layoffs included in the 350+ total.</td>
+<td>src_8d8e5c41dbb2c14c9307</td>
+</tr>
+<tr>
+<th>89</th>
+<td>layoff-2026-478</td>
+<td>layoff-2026-023</td>
+<td>Separate January 2026 round (~110, 5%).</td>
+<td>src_3413bd0fd5ef5c9b8d47</td>
+</tr>
 </tbody>
 </table>
+<p>90 rows × 4 columns</p>
 </div>
 </div>
 </div>

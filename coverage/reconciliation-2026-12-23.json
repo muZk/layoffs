@@ -1,0 +1,3561 @@
+{
+  "retrieved": "2026-12-23",
+  "url": "https://layoffs-fyi.onrender.com/api/year/2026",
+  "note": "Industry, stage, country and AI label come from the public Layoffs.fyi Airtable view.",
+  "events": [
+    {
+      "tracker": {
+        "company": "Enphase Energy",
+        "date": "2026-01-23",
+        "laid_off": 160,
+        "pct": 0.06,
+        "source_url": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-236"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "FiscalNote",
+        "date": "2026-03-06",
+        "laid_off": 110,
+        "pct": 0.25,
+        "source_url": "https://hoodline.com/2026/03/fiscalnote-axes-110-jobs-in-d-c-as-ai-shakeup-hits-home/",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-237"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Confluent",
+        "date": "2026-03-20",
+        "laid_off": 800,
+        "pct": 0.2,
+        "source_url": "https://saasocalypse.com/analysis/ibm-confluent-acquisition-real-time-ai-layoffs",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-238"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Balancer Labs",
+        "date": "2026-03-24",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.coindesk.com/tech/2026/03/24/balancer-labs-will-shut-down-as-corporate-entity-became-a-liability-after-usd110-million-exploit",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-239"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Pump.fun",
+        "date": "2026-08-01",
+        "laid_off": 40,
+        "pct": null,
+        "source_url": "https://www.kucoin.com/news/flash/pump-fun-employees-allegedly-laid-off-before-token-vesting-team-unlocks-102m-in-pump-tokens",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-240"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Redwood Materials",
+        "date": "2026-09-20",
+        "laid_off": 135,
+        "pct": 0.1,
+        "source_url": "https://techcrunch.com/2026/04/21/redwood-materials-lays-off-10-in-restructuring-to-chase-energy-storage-business/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-241"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Harrison.ai",
+        "date": "2026-09-07",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.abc.net.au/news/2026-09-08/harrison-ai-lays-off-australian-staff-after-32m-investment/107110480",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-242"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "TikTok",
+        "date": "2026-07-01",
+        "laid_off": 300,
+        "pct": null,
+        "source_url": "https://startupfortune.com/tiktok-confirms-layoffs-in-singapore-and-three-other-cities-in-one-day/",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "TikTok's automated systems had reached the point where they were handling 85% of all content removals for guideline violations, directly undermining the operational case for maintaining large distributed human moderation teams across regional hubs. As AI took over the bulk of content review work, Trust and Safety roles focused on queue management, quality checking, and local content review were eliminated in favor of a smaller number of more specialized positions."
+      },
+      "record_ids": [
+        "layoff-2026-243"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Tokopedia",
+        "date": "2026-07-01",
+        "laid_off": null,
+        "pct": 0.9,
+        "source_url": "https://www.techinasia.com/tiktok-confirms-layoffs-in-indonesia",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-244"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "CorroHealth",
+        "date": "2026-07-03",
+        "laid_off": 800,
+        "pct": null,
+        "source_url": "https://www.onmanorama.com/news/kerala/2026/07/03/kerala-job-cuts-protest.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-245"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Amazon",
+        "date": "2026-07-06",
+        "laid_off": 57,
+        "pct": null,
+        "source_url": "https://www.geekwire.com/2026/filing-shows-amazon-cut-57-tech-jobs-in-washington-state-in-recent-weeks/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-246"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Coursera",
+        "date": "2026-07-06",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.reuters.com/sustainability/coursera-cut-jobs-post-udemy-merger-restructuring-2026-07-06/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-247"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Hotmart",
+        "date": "2026-07-06",
+        "laid_off": null,
+        "pct": 0.1,
+        "source_url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/07/06/hotmart-faz-layoff-e-demite-cerca-de-10percent-dos-funcionarios-em-reestruturacao.ghtml",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-248"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Yield Guild Games",
+        "date": "2026-07-06",
+        "laid_off": 35,
+        "pct": null,
+        "source_url": "https://cointelegraph.com/news/yield-guild-games-cuts-35-staff-shuts-game-publisher-to-focus-on-ai",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-249"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Billion Hearts",
+        "date": "2026-07-07",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://inc42.com/buzz/koo-cofounder-mayank-bidawatka-shuts-new-startup-picsee/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-250"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Darrow",
+        "date": "2026-07-07",
+        "laid_off": 60,
+        "pct": 0.33,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/hy7svt97ge",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-251"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Mews",
+        "date": "2026-07-07",
+        "laid_off": 200,
+        "pct": 0.15,
+        "source_url": "https://skift.com/2026/07/07/mews-layoffs-restructuring-ai/",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "Mews's founder Richard Valtr directly attributed the cuts to AI, stating that the technology had made the affected roles redundant as part of the company's deepest restructuring since the pandemic."
+      },
+      "record_ids": [
+        "layoff-2026-252"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "PokerStars",
+        "date": "2026-07-07",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://sbcamericas.com/2026/07/07/pokerstars-layoffs-fanduel-restructure/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-253"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "MyHeritage",
+        "date": "2026-07-08",
+        "laid_off": 75,
+        "pct": 0.15,
+        "source_url": "https://en.globes.co.il/en/article-myheritage-to-lay-off-15-of-workforce-1001548761",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-254"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "OpenText",
+        "date": "2026-07-08",
+        "laid_off": 400,
+        "pct": 0.02,
+        "source_url": "https://betakit.com/opentext-lays-off-two-percent-of-its-workforce/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-255"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "GoKwik",
+        "date": "2026-07-11",
+        "laid_off": 100,
+        "pct": null,
+        "source_url": "https://inc42.com/buzz/exclusive-gokwik-lays-off-around-120-employees-amid-ai-push/",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "The layoffs were carried out as part of a restructuring exercise aimed at accelerating the adoption of artificial intelligence across GoKwik's operations, impacting employees across departments including customer onboarding."
+      },
+      "record_ids": [
+        "layoff-2026-256"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Alarum",
+        "date": "2026-07-12",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/4gnx3zo23",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-257"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Gigbanc",
+        "date": "2026-07-13",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://africabusinesscommunities.com/tech-24/nigerian-fintech-startup-gigbanc-winds-down-operations/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-258"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Redis",
+        "date": "2026-07-13",
+        "laid_off": 200,
+        "pct": null,
+        "source_url": "https://redis.io/blog/ceo-rowan-trollopes-organizational-announcement-to-redis-employees/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-259"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Rapid7",
+        "date": "2026-07-14",
+        "laid_off": 21,
+        "pct": 0.01,
+        "source_url": "https://www.bostonglobe.com/2026/07/14/business/rapid7-layoffs-snyk-cybersecurity-jobs/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-260"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Sprout Social",
+        "date": "2026-07-15",
+        "laid_off": 260,
+        "pct": 0.2,
+        "source_url": "https://www.marketwatch.com/story/sprout-social-to-cut-20-of-workforce-as-ai-fueled-tech-layoffs-continue-7e2b1b17",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "Sprout Social's CEO Ryan Barretto stated that software companies now need to operate and invest differently, signaling a strategic shift driven by AI's transformation of the industry. The company restructured to focus on AI-powered social intelligence, redirecting resources away from roles made redundant by AI-driven automation."
+      },
+      "record_ids": [
+        "layoff-2026-261"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Polygon",
+        "date": "2026-07-16",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.thestreet.com/crypto/markets/polygon-cuts-jobs-for-second-time-this-year-in-a-bold-pivot",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-262"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Samsung",
+        "date": "2026-07-19",
+        "laid_off": 100,
+        "pct": null,
+        "source_url": "https://www.cnbc.com/2026/07/19/samsung-cuts-us-jobs-offers-relocations-ahead-of-hq-move-reuters.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-263"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Samsung",
+        "date": "2026-07-19",
+        "laid_off": 739,
+        "pct": null,
+        "source_url": "https://www.cnbc.com/2026/07/19/samsung-cuts-us-jobs-offers-relocations-ahead-of-hq-move-reuters.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-264"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Intel",
+        "date": "2026-07-20",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.oregonlive.com/silicon-forest/2026/07/intel-plans-fresh-layoffs-this-time-in-its-data-center-group.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-265"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Magic Leap",
+        "date": "2026-07-20",
+        "laid_off": 193,
+        "pct": null,
+        "source_url": "https://roadtovr.com/magic-leap-lay-off-2026-waveguide-pivot/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-266"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Movement Labs",
+        "date": "2026-07-21",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.coindesk.com/policy/2026/07/21/movement-labs-files-for-chapter-11-months-after-token-scandal-and-strategic-overhaul",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-267"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "WSC",
+        "date": "2026-07-21",
+        "laid_off": 70,
+        "pct": 0.1,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/skknlch4zl",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-268"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Amazon",
+        "date": "2026-07-22",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.reuters.com/business/world-at-work/amazon-cuts-jobs-its-artificial-general-intelligence-group-2026-07-22/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-269"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Amazon",
+        "date": "2026-07-22",
+        "laid_off": 1110,
+        "pct": null,
+        "source_url": "https://www.msn.com/en-us/money/companies/amazon-to-renovate-two-florida-warehouses-for-400m-cut-1-100-jobs/ar-AA28s48O",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-270"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Monday.com",
+        "date": "2026-07-22",
+        "laid_off": 630,
+        "pct": 0.2,
+        "source_url": "https://techcrunch.com/2026/07/22/monday-com-lays-off-hundreds-to-focuses-on-ai/",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "The cuts were made to redirect investment toward Monday.com's AI Work Platform, abandoning the traditional seat-based software model in favor of AI agents that automate tasks and make decisions without human input. The company stated the restructuring was designed to \"support a leaner, more focused operating model\" as it refocused resources around AI projects."
+      },
+      "record_ids": [
+        "layoff-2026-271"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Uber",
+        "date": "2026-07-22",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.bloomberg.com/news/articles/2026-07-22/uber-cuts-10-of-customer-service-jobs-citing-embrace-of-ai",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "Uber cut its customer service workforce as part of what the company described as an \"embrace\" of AI, directly citing artificial intelligence as the reason for the job cuts and framing the reductions as part of a broader effort to achieve AI-based efficiencies across its operations."
+      },
+      "record_ids": [
+        "layoff-2026-272"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "BitMEX",
+        "date": "2026-07-23",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.cnbc.com/2026/07/23/cryptocurrency-exchange-bitmex-shut-down.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-273"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Patreon",
+        "date": "2026-07-23",
+        "laid_off": 93,
+        "pct": 0.2,
+        "source_url": "https://techcrunch.com/2026/07/23/patreon-lays-off-off-20-of-its-workforce/",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "Patreon's CEO Jack Conte cited AI's transformative impact on the tech industry and workplace dynamics as a key driver of the restructuring, framing it as an AI-driven reorganization that included flattening management layers and shifting toward an AI-first strategy."
+      },
+      "record_ids": [
+        "layoff-2026-274"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Dutch",
+        "date": "2026-07-26",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://startupfortune.com/hims-cofounder-joe-spector-replaced-dutchs-marketing-team-with-ai-and-cut-acquisition-costs-20/",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "Dutch's cofounder Joe Spector explicitly replaced the entire marketing team with AI-driven tooling that handled A/B testing, brand-lift studies, search strategy, and content production at scale, cutting customer acquisition costs 20% in four months while multiplying content output tenfold at a fraction of the cost of human headcount."
+      },
+      "record_ids": [
+        "layoff-2026-275"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Nothing",
+        "date": "2026-07-26",
+        "laid_off": 100,
+        "pct": 0.12,
+        "source_url": "https://sifted.eu/articles/nothing-to-cut-around-100-jobs-in-cost-cutting-push-reports-say",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-276"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Papaya Gaming",
+        "date": "2026-07-26",
+        "laid_off": 30,
+        "pct": 0.07,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/hyrsiu7hfg",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "Papaya Gaming cited the rapid adoption of artificial intelligence tools as a key driver of the restructuring, stating that AI was changing how teams work and enabling greater operational efficiency, which reduced the need for certain roles."
+      },
+      "record_ids": [
+        "layoff-2026-277"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "BitMart",
+        "date": "2026-07-27",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://decrypt.co/374346/bitmart-becomes-latest-crypto-exchange-to-shut-down",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-278"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "BuzzFeed",
+        "date": "2026-07-27",
+        "laid_off": 180,
+        "pct": 0.35,
+        "source_url": "https://www.hollywoodreporter.com/business/business-news/buzzfeed-huffpost-layoffs-1236657384/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-279"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Krutrim",
+        "date": "2026-07-28",
+        "laid_off": 20,
+        "pct": 0.5,
+        "source_url": "https://yourstory.com/2026/07/krutrim-lays-off-nearly-half-workforce",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-280"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Luno",
+        "date": "2026-07-28",
+        "laid_off": null,
+        "pct": 0.2,
+        "source_url": "https://www.bloomberg.com/news/articles/2026-07-28/cryptocurrency-exchange-luno-to-cut-20-of-global-staff",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-281"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "ServiceNow",
+        "date": "2026-07-28",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.businessinsider.com/servicenow-cuts-jobs-amid-global-restructuring-and-ai-focus-2026-7",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-282"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "GoLemon",
+        "date": "2026-07-30",
+        "laid_off": 33,
+        "pct": 1,
+        "source_url": "https://nairametrics.com/2026/07/30/nigerian-startup-golemon-shuts-down-33-jobs-affected/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-283"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "ChargePoint",
+        "date": "2026-07-31",
+        "laid_off": 144,
+        "pct": 0.1,
+        "source_url": "https://www.marketwatch.com/story/chargepoint-holdings-to-cut-10-of-workforce-b0dd44f1",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-284"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Chime",
+        "date": "2026-07-31",
+        "laid_off": 150,
+        "pct": 0.1,
+        "source_url": "https://www.bankingdive.com/news/chime-cut-workforce-10-percent-150-employees-ai-smaller-teams-chris-britt/826730/",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "Chime cited a strategic shift toward AI-driven automation as the basis for the cuts, with leadership indicating the company was restructuring operations to reduce headcount in roles that could be handled by AI tools, redirecting investment toward AI-powered product development and efficiency improvements."
+      },
+      "record_ids": [
+        "layoff-2026-285"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Lightspeed Commerce",
+        "date": "2026-07-31",
+        "laid_off": 100,
+        "pct": 0.03,
+        "source_url": "https://betakit.com/lightspeed-narrows-net-loss-beats-revenue-expectations-in-fiscal-q1/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-286"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Reforged Labs",
+        "date": "2026-07-31",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.techinasia.com/ai-ad-startup-reforged-labs-winds-years",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-287"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Sparkgeo",
+        "date": "2026-08-01",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.linkedin.com/posts/willcadell_geospatial-data-infrastructure-activity-7490899357085425664-YHkO",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-288"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "FalconX",
+        "date": "2026-08-03",
+        "laid_off": null,
+        "pct": 0.1,
+        "source_url": "https://cryptobriefing.com/falconx-cuts-workforce-market-downturn/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-289"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "80 Acres Farms",
+        "date": "2026-08-04",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://agfundernews.com/indoor-ag-heavyweight-80-acres-farms-to-cease-operations",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-290"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Nutanix",
+        "date": "2026-08-04",
+        "laid_off": null,
+        "pct": 0.05,
+        "source_url": "https://www.crn.com/news/cloud/2026/nutanix-to-layoff-5-percent-of-global-workforce-here-s-why",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-291"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Zillow",
+        "date": "2026-08-04",
+        "laid_off": 500,
+        "pct": 0.07,
+        "source_url": "https://www.geekwire.com/2026/zillow-cuts-more-than-500-jobs-in-its-largest-layoff-of-the-year/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-292"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "jalebi.io",
+        "date": "2026-08-04",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://jawlah.co/en/61711",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-293"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Etsy",
+        "date": "2026-08-05",
+        "laid_off": 220,
+        "pct": 0.12,
+        "source_url": "https://www.cnbc.com/2026/08/05/etsy-layoffs-q2-earnings.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-294"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Google",
+        "date": "2026-08-05",
+        "laid_off": 52,
+        "pct": null,
+        "source_url": "https://www.geekwire.com/2026/google-to-cut-52-employees-in-washington-state/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-295"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "LegalZoom",
+        "date": "2026-08-05",
+        "laid_off": null,
+        "pct": 0.13,
+        "source_url": "https://finance.yahoo.com/markets/stocks/articles/legalzoom-com-inc-q2-2026-025809440.html",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "LegalZoom cut staff by 15% in its second round of layoffs in under a year, following the installation of a new CEO, as the company restructured its online legal technology platform amid broader industry automation trends driven by AI-powered legal tools increasingly replacing functions previously handled by human staff."
+      },
+      "record_ids": [
+        "layoff-2026-296"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Proof of Play",
+        "date": "2026-08-05",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.blockchaingamer.biz/amp/news/42740/proof-of-play-shuts-down/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-297"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Dinii",
+        "date": "2026-08-06",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://note.com/maochil/n/n82d307fe2264",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-298"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Infineon",
+        "date": "2026-08-06",
+        "laid_off": 98,
+        "pct": null,
+        "source_url": "https://www.abc15.com/news/business/german-semiconductor-firm-shutters-mesa-plant-lays-off-workers",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-299"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "TikTok",
+        "date": "2026-08-06",
+        "laid_off": 250,
+        "pct": null,
+        "source_url": "https://www.nytimes.com/2026/08/05/technology/tiktok-layoffs-nashville.html",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "TikTok shifted content moderation work to AI, eliminating the need for the human moderators based in its Nashville office and driving the closure of that facility. The move raised concerns about whether automated systems could handle trust and safety responsibilities with the same fairness as human reviewers."
+      },
+      "record_ids": [
+        "layoff-2026-300"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Salesforce",
+        "date": "2026-08-07",
+        "laid_off": 133,
+        "pct": null,
+        "source_url": "https://thenextweb.com/news/salesforce-133-layoffs-washington-california-ai-restructuring",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-301"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "VideoAmp",
+        "date": "2026-08-07",
+        "laid_off": 50,
+        "pct": 0.2,
+        "source_url": "https://www.wsj.com/cmo-today/videoamp-cuts-staff-as-ai-agents-take-center-stage-ef6f44d1",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "VideoAmp cited AI as a \"major platform shift\" driving the cuts, as the company accelerated its transition toward artificial intelligence and agentic software development, reshaping its core operating model for ad measurement."
+      },
+      "record_ids": [
+        "layoff-2026-302"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "ClimateAI",
+        "date": "2026-08-08",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://agfundernews.com/climate-resilience-platform-climateai-winds-down-operations",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-303"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "N-able Technologies",
+        "date": "2026-08-10",
+        "laid_off": 120,
+        "pct": 0.06,
+        "source_url": "https://www.marketbeat.com/instant-alerts/n-able-q2-earnings-call-highlights-2026-08-10/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-304"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Rapid7",
+        "date": "2026-08-10",
+        "laid_off": 313,
+        "pct": 0.12,
+        "source_url": "https://www.bizjournals.com/boston/news/2026/08/10/rapid7-layoffs-new-ceo.html",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": "Rapid7's restructuring was driven by a deliberate pivot to an AI-first platform strategy, with the board-approved plan redirecting investment toward core AI-driven cybersecurity capabilities while eliminating roles tied to operations and functions outside that strategic focus."
+      },
+      "record_ids": [
+        "layoff-2026-305"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Validient",
+        "date": "2026-08-10",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.linkedin.com/posts/ieuanleigh_my-first-startup-validient-has-officially-activity-7492505033595432961-ZHdE",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-306"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "LinkedIn",
+        "date": "2026-08-11",
+        "laid_off": 50,
+        "pct": null,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/rjrwxydizg",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-307"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Bitwise",
+        "date": "2026-08-12",
+        "laid_off": 25,
+        "pct": 0.14,
+        "source_url": "https://www.theblock.co/news/business/2026-08-12-bitwise-layoffs-411522",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-308"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Convictional",
+        "date": "2026-08-12",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://betakit.com/convictional-to-shut-down-return-investor-money-after-ai-era-pivot-falls-short/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-309"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Anaconda",
+        "date": "2026-08-13",
+        "laid_off": null,
+        "pct": 0.14,
+        "source_url": "https://www.anaconda.com/blog/open-letter-to-our-community-customers-and-partners",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-310"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Netflix",
+        "date": "2026-08-13",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.polygon.com/netflix-shutting-down-game-studios/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-311"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Pentera",
+        "date": "2026-08-17",
+        "laid_off": 60,
+        "pct": 0.14,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/cri3dnoqo",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-312"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Relay",
+        "date": "2026-08-17",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://techcrunch.com/2026/08/17/ai-automation-startup-relay-shuts-down-staff-joins-googles-chrome-team/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-313"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "BlocPower",
+        "date": "2026-08-19",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.latitudemedia.com/news/scoop-blocpower-is-shutting-down/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-314"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Motive",
+        "date": "2026-08-19",
+        "laid_off": 251,
+        "pct": 0.05,
+        "source_url": "Internal memo",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-315"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Qualtrics",
+        "date": "2026-08-19",
+        "laid_off": 117,
+        "pct": null,
+        "source_url": "https://mynorthwest.com/local/qualtrics-seattle-employees/4272070",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-316"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Tiktok",
+        "date": "2026-08-19",
+        "laid_off": 75,
+        "pct": null,
+        "source_url": "https://www.geekwire.com/2026/tiktok-cuts-75-jobs-in-seattle-area-hitting-e-commerce-teams/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-317"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Vast",
+        "date": "2026-08-19",
+        "laid_off": 46,
+        "pct": 0.04,
+        "source_url": "https://www.businessinsider.com/space-station-startup-vast-cuts-jobs-layoffs-2026-8",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-318"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Apple",
+        "date": "2026-08-21",
+        "laid_off": 200,
+        "pct": null,
+        "source_url": "https://www.bloomberg.com/news/articles/2026-08-21/apple-cuts-jobs-in-siri-vision-pro-immersive-video-and-gaming-teams",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-319"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Wi-Charge",
+        "date": "2026-08-23",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/ry3w7nodgg",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-320"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Laybuy",
+        "date": "2026-08-24",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/bj0s5ikdmx",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-321"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "SanDisk",
+        "date": "2026-08-24",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/bjhjpyfdfl",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-322"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "MonieWorld",
+        "date": "2026-08-26",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://thecondia.com/moniepoint-monieworld-uk-remittance-shutdown/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-323"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "PagerDuty",
+        "date": "2026-08-26",
+        "laid_off": null,
+        "pct": 0.15,
+        "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001568100/ef65be69-91be-46e6-b592-f9f5e7e1feab.pdf",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-324"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Even Healthcare",
+        "date": "2026-08-27",
+        "laid_off": 350,
+        "pct": 0.3,
+        "source_url": "https://entrackr.com/exclusive/exclusive-even-healthcare-lays-off-350-employees-12443475",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-325"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Cubic3",
+        "date": "2026-08-28",
+        "laid_off": 70,
+        "pct": null,
+        "source_url": "https://www.businesspost.ie/tech/softbank-backed-cubic3-to-axe-70-jobs-most-of-them-in-dublin/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-326"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Amazon",
+        "date": "2026-08-31",
+        "laid_off": 121,
+        "pct": null,
+        "source_url": "https://www.geekwire.com/2026/amazon-lays-off-121-workers-across-corporate-and-fulfillment-jobs-in-washington-state/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-327"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Bitsmedia",
+        "date": "2026-08-31",
+        "laid_off": 21,
+        "pct": null,
+        "source_url": "https://www.techinasia.com/gobibacked-bitsmedia-lays-21-employees",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-328"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "PayPal",
+        "date": "2026-08-31",
+        "laid_off": 164,
+        "pct": null,
+        "source_url": "https://www.thejournal.ie/paypal-ireland-layoffs-7147657-Aug2026/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-329"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Satvacart",
+        "date": "2026-08-31",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://inc42.com/buzz/online-grocery-startup-satvacart-shuts-down-after-12-year-run/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-330"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Zomato",
+        "date": "2026-08-31",
+        "laid_off": 250,
+        "pct": null,
+        "source_url": "https://timesofindia.indiatimes.com/technology/tech-news/zomato-layoffs-250-jobs-cut-as-company-shuts-customer-support-centre-in-hyderabad/articleshow/133644813.cms",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-331"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Amazon",
+        "date": "2026-09-01",
+        "laid_off": 148,
+        "pct": null,
+        "source_url": "https://www.sfchronicle.com/tech/article/amazon-synopsys-tech-layoffs-22413103.php",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-332"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Ascent Funding",
+        "date": "2026-09-01",
+        "laid_off": null,
+        "pct": 0.17,
+        "source_url": "https://www.sandiegoville.com/2026/09/san-diego-best-place-to-work-ascent.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-333"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Synopsys",
+        "date": "2026-09-01",
+        "laid_off": 128,
+        "pct": null,
+        "source_url": "https://www.sfchronicle.com/tech/article/amazon-synopsys-tech-layoffs-22413103.php",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-334"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Wonder",
+        "date": "2026-09-01",
+        "laid_off": 150,
+        "pct": 0.07,
+        "source_url": "https://www.nrn.com/restaurant-technology/wonder-lays-off-7-of-staff-in-streamlining-effort",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-335"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Bitvavo",
+        "date": "2026-09-02",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://bitvavo.com/en/news/bitvavo-restructures",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-336"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Bizzabo",
+        "date": "2026-09-02",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/duz577shb",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-337"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "PayPal",
+        "date": "2026-09-02",
+        "laid_off": 220,
+        "pct": null,
+        "source_url": "https://www.reuters.com/world/india/paypal-cuts-220-india-jobs-part-previously-announced-restructuring-plan-source-2026-09-03/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-338"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Uber",
+        "date": "2026-09-02",
+        "laid_off": 3300,
+        "pct": 0.1,
+        "source_url": "https://www.bloomberg.com/news/articles/2026-09-02/uber-to-cut-3-300-jobs-in-company-overhaul-to-reduce-management-layers",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-339"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Hale",
+        "date": "2026-09-03",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://femtechinsider.com/pelvic-pain-startup-hale-announces-closure/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-340"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Orionx",
+        "date": "2026-09-03",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://cryptobriefing.com/orionx-shuts-down-7m-custody-gap/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-341"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "PayPal",
+        "date": "2026-09-03",
+        "laid_off": 251,
+        "pct": null,
+        "source_url": "https://www.sfchronicle.com/tech/article/paypal-san-jose-layoffs-tech-jobs-22416617.php",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-342"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "The Trade Desk",
+        "date": "2026-09-03",
+        "laid_off": 585,
+        "pct": 0.15,
+        "source_url": "https://www.adweek.com/programmatic/the-trade-desk-sheds-15-of-staff-on-heels-of-lackluster-q2-showing/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-343"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Zscaler",
+        "date": "2026-09-03",
+        "laid_off": null,
+        "pct": 0.03,
+        "source_url": "https://www.wsj.com/business/earnings/zscaler-loss-narrows-as-revenue-soars-boosted-by-ai-8dceaf02",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-344"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "PayPal",
+        "date": "2026-09-06",
+        "laid_off": 70,
+        "pct": null,
+        "source_url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-907722",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-345"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Neo Financial",
+        "date": "2026-09-08",
+        "laid_off": 102,
+        "pct": 0.1,
+        "source_url": "https://www.linkedin.com/pulse/important-changes-our-busines-neo-financial-3fdsc",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-346"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Samsung",
+        "date": "2026-09-08",
+        "laid_off": 80,
+        "pct": null,
+        "source_url": "https://timesofindia.indiatimes.com/business/india-business/samsung-india-cuts-80-100-jobs-as-chip-prices-more-than-double-and-smartphone-volumes-fall-11-12-another-round-may-come-after-diwali-up-to-25-of-electronics-sales-and-marketing-staff-at-risk/articleshow/133911104.cms",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-347"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Booksy",
+        "date": "2026-09-10",
+        "laid_off": 200,
+        "pct": 0.2,
+        "source_url": "https://www.linkedin.com/posts/sbatory_today-i-shared-the-difficult-news-with-the-share-7503823245129916416-PA2N/",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-348"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "PhonePe",
+        "date": "2026-09-10",
+        "laid_off": 7,
+        "pct": null,
+        "source_url": "https://timesofindia.indiatimes.com/business/india-business/ipo-bound-phonepe-shuts-us-engineering-office-after-four-years/articleshow/134012160.cms",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-349"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Bitcoin Suisse",
+        "date": "2026-09-11",
+        "laid_off": 60,
+        "pct": 0.5,
+        "source_url": "https://www.reuters.com/business/world-at-work/crypto-firm-bitcoin-suisse-cut-up-half-jobs-switzerland-2026-09-11/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-350"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Oracle",
+        "date": "2026-09-14",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.businessinsider.com/oracle-begins-new-round-of-layoffs-2026-9",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-351"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Twiga",
+        "date": "2026-09-14",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://dealroom.co/news/150659-kenyas-twiga-foods-enters-administration-after-35m-lifeline-fails/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-352"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Pulley",
+        "date": "2026-09-15",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.businessinsider.com/pulley-shuts-down-carta-helps-transition-customers-2026-9",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-353"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Bluevine",
+        "date": "2026-09-17",
+        "laid_off": 80,
+        "pct": null,
+        "source_url": "https://www.ndtv.com/offbeat/team-of-80-indian-employees-laid-off-in-brutal-5-minute-google-meet-call-by-us-firm-12059279",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-354"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Trustly",
+        "date": "2026-09-17",
+        "laid_off": 200,
+        "pct": null,
+        "source_url": "https://tech.eu/2026/09/17/swedish-fintech-trustly-to-cut-around-200-jobs/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-355"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Apple",
+        "date": "2026-09-21",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.bloomberg.com/news/newsletters/2026-09-20/apple-s-home-ai-hub-details-apple-fitness-layoffs-and-iphone-duo-apple-pencil-mu9vv9k0",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-356"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Expedia",
+        "date": "2026-09-22",
+        "laid_off": 58,
+        "pct": null,
+        "source_url": "https://www.geekwire.com/2026/expedia-group-laying-off-58-employees-in-washington-state-in-latest-cuts-at-travel-giant/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-357"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Microsoft",
+        "date": "2026-09-22",
+        "laid_off": 500,
+        "pct": null,
+        "source_url": "https://www.businessinsider.com/microsoft-starts-a-new-round-of-job-cuts-2026-9",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-358"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Intel",
+        "date": "2026-09-23",
+        "laid_off": 52,
+        "pct": null,
+        "source_url": "https://www.kron4.com/news/technology-ai/intel-cuts-dozens-of-bay-area-jobs-in-latest-layoffs/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-359"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Thinkific",
+        "date": "2026-09-23",
+        "laid_off": 96,
+        "pct": null,
+        "source_url": "https://investors.thinkific.com/2026-09-23-Thinkific-Reorganizes-to-Focus-Investments-on-Growth-Opportunities-and-Maximize-Free-Cash-Flow",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-360"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Klaviyo",
+        "date": "2026-09-28",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.bizjournals.com/boston/news/2026/10/01/klaviyo-cuts-roles-in-design-product.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-361"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Workday",
+        "date": "2026-09-29",
+        "laid_off": 525,
+        "pct": 0.025,
+        "source_url": "https://seekingalpha.com/news/4648205-workday-reduces-headcount-by-2_5-percent-mainly-affects-product-and-technology-team",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-362"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Blaize",
+        "date": "2026-09-30",
+        "laid_off": null,
+        "pct": 0.26,
+        "source_url": "https://www.tradingview.com/news/seekingalpha:69c32639c094b:0-blaize-to-cut-26-of-workforce-in-restructuring-push/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-363"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Workday",
+        "date": "2026-10-01",
+        "laid_off": 80,
+        "pct": null,
+        "source_url": "https://www.businesspost.ie/companies/workday-to-cut-irish-jobs-at-dublin-hq/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-364"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Anchorage Digital",
+        "date": "2026-10-02",
+        "laid_off": null,
+        "pct": 0.17,
+        "source_url": "https://cryptobriefing.com/anchorage-digital-lays-off-17-percent-staff/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-365"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Hubspot",
+        "date": "2026-10-06",
+        "laid_off": 660,
+        "pct": 0.07,
+        "source_url": "https://www.hubspot.com/company-news/company-update",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-366"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Amazon",
+        "date": "2026-10-07",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.theinformation.com/briefings/amazon-lays-hundreds-stores-division",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-367"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Hopper",
+        "date": "2026-10-07",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://newsletters.skift.com/p/hopper-layoffs-and-the-booking-factor",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-368"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Flock Safety",
+        "date": "2026-10-08",
+        "laid_off": 270,
+        "pct": 0.18,
+        "source_url": "https://www.reuters.com/business/ai-surveillance-startup-flock-safety-cut-several-hundred-jobs-amid-backlash-2026-10-09/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-369"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "HoneyBook",
+        "date": "2026-10-08",
+        "laid_off": 35,
+        "pct": 0.14,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/syg9pbhizx",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-370"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Airtable",
+        "date": "2026-10-12",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://x.com/fedesimio/status/2109713695165329511",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-371"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "YoLa Fresh",
+        "date": "2026-10-12",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.techinafrica.com/moroccan-agritech-startup-yola-fresh-shuts-down-after-failing-to-secure-funding/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-372"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Character.AI",
+        "date": "2026-10-13",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.cnbc.com/2026/10/13/character-ai-chapter-11-disney-bid.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-373"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Lightspeed Commerce",
+        "date": "2026-10-13",
+        "laid_off": 250,
+        "pct": null,
+        "source_url": "https://www.theglobeandmail.com/business/article-montreal-software-lightspeed-job-cuts/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-374"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "ShipHero",
+        "date": "2026-10-13",
+        "laid_off": 30,
+        "pct": null,
+        "source_url": "https://www.linkedin.com/posts/aaronandml_we-laid-off-or-parted-ways-with-about-30-share-7515916345356517376-H7zG/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-375"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "XM Cyber",
+        "date": "2026-10-13",
+        "laid_off": 250,
+        "pct": 0.62,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/0x146nqil",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-376"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Netflix",
+        "date": "2026-10-14",
+        "laid_off": 1000,
+        "pct": 0.06,
+        "source_url": "https://www.cnbc.com/2026/10/14/netflix-layoffs.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-377"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "TomTom",
+        "date": "2026-10-15",
+        "laid_off": 200,
+        "pct": null,
+        "source_url": "https://www.tomtom.com/newsroom/press-releases/earnings-other/29691/third-quarter-2026-results/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-378"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Headspace",
+        "date": "2026-10-16",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://bhbusiness.com/2026/10/16/headspace-issues-layoffs-following-sword-health-acquisition/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-379"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Carbon Robotics",
+        "date": "2026-10-19",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.geekwire.com/2026/seattle-ag-tech-startup-carbon-robotics-reduces-workforce-citing-economic-conditions/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-380"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Basis Technologies",
+        "date": "2026-10-20",
+        "laid_off": 79,
+        "pct": null,
+        "source_url": "https://www.linkedin.com/posts/shawn-riegsecker_today-basis-laid-off-79-of-our-colleagues-share-7518454575394095104-bOSY/",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-381"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Dialpad",
+        "date": "2026-10-20",
+        "laid_off": 200,
+        "pct": null,
+        "source_url": "Internal memo",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-382"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "PandaDoc",
+        "date": "2026-10-20",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.linkedin.com/posts/siarheibarysiuk_today-is-a-difficult-day-for-pandadoc-weve-share-7518317912701472769-ZhEI/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-383"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Qualcomm",
+        "date": "2026-10-20",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.reuters.com/business/qualcomm-cut-jobs-worldwide-performance-focused-layoffs-internal-memo-shows-2026-10-20/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-384"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Automattic",
+        "date": "2026-10-21",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://techcrunch.com/2026/10/21/automattic-begins-layoffs-following-board-upheaval-and-executive-departures/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-385"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Electronic Arts",
+        "date": "2026-10-21",
+        "laid_off": 400,
+        "pct": 0.03,
+        "source_url": "https://www.bloomberg.com/news/articles/2026-10-21/electronic-arts-to-cut-400-jobs-shut-down-bioware",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-386"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Vermont Information Processing",
+        "date": "2026-10-21",
+        "laid_off": 66,
+        "pct": null,
+        "source_url": "https://www.vermontpublic.org/local-news/2026-10-21/more-than-60-lose-jobs-colchester-software-firm-ai-push",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-387"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "eBay",
+        "date": "2026-10-21",
+        "laid_off": 1100,
+        "pct": 0.09,
+        "source_url": "https://www.reuters.com/business/world-at-work/ebay-lay-off-9-workforce-push-simplify-operations-internal-memo-shows-2026-10-21/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-388"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Loop",
+        "date": "2026-10-22",
+        "laid_off": 63,
+        "pct": null,
+        "source_url": "https://www.linkedin.com/posts/hannah-bravo-545b9123_this-week-we-reorganized-loop-to-move-faster-share-7519092519092080641-mBW2/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-389"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Instacart",
+        "date": "2026-10-26",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.bloomberg.com/news/articles/2026-10-26/instacart-to-wind-down-smart-cart-business-amid-sale-talks",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-390"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "SolarEdge",
+        "date": "2026-10-26",
+        "laid_off": 200,
+        "pct": null,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/q229s4f20",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-391"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Front",
+        "date": "2026-10-27",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.linkedin.com/posts/droconnell_today-is-an-incredibly-painful-day-at-front-share-7520895373083869184-mLEd/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-392"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Amazon",
+        "date": "2026-10-28",
+        "laid_off": 250,
+        "pct": null,
+        "source_url": "https://www.reuters.com/business/world-at-work/amazon-cuts-more-jobs-devices-unit-after-flurry-product-rollouts-2026-10-28/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-393"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Dropbox",
+        "date": "2026-10-28",
+        "laid_off": 200,
+        "pct": 0.09,
+        "source_url": "https://www.businessinsider.com/dropbox-layoffs-job-cuts-ceo-memo-ashraf-alkarmi-2026-10",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-394"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Innodata",
+        "date": "2026-10-29",
+        "laid_off": 550,
+        "pct": null,
+        "source_url": "https://www.ndtv.com/india-news/us-ai-company-innodata-cuts-nearly-550-jobs-in-india-employees-lose-laptop-access-12248583",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-395"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Pipedrive",
+        "date": "2026-10-29",
+        "laid_off": 267,
+        "pct": null,
+        "source_url": "https://news.err.ee/1610180296/estonian-unicorn-pipedrive-announces-major-restructuring-office-closures",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-396"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Ollie",
+        "date": "2026-10-30",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-397"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Atera",
+        "date": "2026-11-02",
+        "laid_off": 30,
+        "pct": 0.1,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/qcdholfjg",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-398"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Netflix",
+        "date": "2026-11-02",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://deadline.com/2026/11/netflix-uk-layoffs-anna-mallett-1000-layoffs-sarandos-1237211138/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-399"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "SUSE",
+        "date": "2026-11-02",
+        "laid_off": 190,
+        "pct": 0.1,
+        "source_url": "https://www.theregister.com/software/2026/11/02/suse-to-cut-one-in-ten-employees-because-of-ai/5306950",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-400"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Squarespace",
+        "date": "2026-11-02",
+        "laid_off": 300,
+        "pct": 0.19,
+        "source_url": "https://www.theverge.com/tech/1024447/squarespace-layoffs-19-percent",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-401"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Xtend",
+        "date": "2026-11-02",
+        "laid_off": null,
+        "pct": 0.1,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/zgne8yr11",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-402"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Angi",
+        "date": "2026-11-03",
+        "laid_off": 300,
+        "pct": null,
+        "source_url": "https://ir.angi.com/node/13486/html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-403"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Canva",
+        "date": "2026-11-03",
+        "laid_off": 1271,
+        "pct": 0.22,
+        "source_url": "https://www.canva.com/newsroom/news/canva-team-update/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-404"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Fiserv",
+        "date": "2026-11-03",
+        "laid_off": 3000,
+        "pct": null,
+        "source_url": "https://www.reuters.com/business/world-at-work/fiserv-cuts-3000-employees-contractor-jobs-under-new-ceo-2026-11-03/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-405"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Nice",
+        "date": "2026-11-03",
+        "laid_off": 500,
+        "pct": 0.05,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/selqjgkso",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-406"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Block",
+        "date": "2026-11-04",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.businessinsider.com/jack-dorsey-block-layoffs-second-round-job-cuts-cash-app-2026-11",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-407"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Circle",
+        "date": "2026-11-04",
+        "laid_off": null,
+        "pct": 0.05,
+        "source_url": "https://www.theblock.co/news/business/2026-11-04-circle-reports-865-million-in-q3-revenue-and-reserve-income-discloses-5-workforce-reduction-432671",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-408"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Explorium",
+        "date": "2026-11-04",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/skvs9uupme",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-409"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Heidi Health",
+        "date": "2026-11-04",
+        "laid_off": 108,
+        "pct": 0.18,
+        "source_url": "https://www.smh.com.au/technology/ai-start-up-heidi-cuts-jobs-weeks-after-raising-475-million-20261105-p61bl8.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-410"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Phunware",
+        "date": "2026-11-04",
+        "laid_off": 8,
+        "pct": 0.26,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526455414/phun-20261104.htm",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-411"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Bria",
+        "date": "2026-11-05",
+        "laid_off": 20,
+        "pct": 0.33,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/5nu7gxmim",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-412"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "SoundHound",
+        "date": "2026-11-05",
+        "laid_off": null,
+        "pct": 0.27,
+        "source_url": "https://cryptobriefing.com/soundhound-ai-cuts-27-percent-workforce/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-413"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Abridge",
+        "date": "2026-11-06",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.modernhealthcare.com/health-tech/mh-abridge-layoffs-realignment-ai/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-414"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "ServiceNow",
+        "date": "2026-11-06",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/s1t03axtg",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-415"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Axonius",
+        "date": "2026-11-09",
+        "laid_off": 66,
+        "pct": 0.22,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/9upwifo24",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-416"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Coursera",
+        "date": "2026-11-09",
+        "laid_off": null,
+        "pct": 0.1,
+        "source_url": "https://ca.investing.com/news/stock-market-news/faa-orders-nationwide-ground-stop-citing-extraordinary-safety-concerns-4957787",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-417"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Tastewise",
+        "date": "2026-11-09",
+        "laid_off": 100,
+        "pct": null,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/lfhxq98e6",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-418"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Tripadvisor",
+        "date": "2026-11-09",
+        "laid_off": 275,
+        "pct": 0.17,
+        "source_url": "https://www.bostonglobe.com/2026/11/09/business/tripadvisor-ceo-departure-matt-goldberg/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-419"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Uber Freight",
+        "date": "2026-11-10",
+        "laid_off": 80,
+        "pct": null,
+        "source_url": "https://www.freightwaves.com/news/uber-freight-cuts-80-jobs-while-hiring-nearly-300-in-growth-push",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-420"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Val Town",
+        "date": "2026-11-10",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://blog.val.town/winding-down",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-421"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Innoviz",
+        "date": "2026-11-11",
+        "laid_off": 80,
+        "pct": 0.2,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/j23ch7kvd",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-422"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Polymarket",
+        "date": "2026-11-11",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.reuters.com/business/polymarket-cuts-jobs-contracts-prediction-market-competition-heats-up-2026-11-11/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-423"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Qualcomm",
+        "date": "2026-11-11",
+        "laid_off": 1500,
+        "pct": null,
+        "source_url": "https://timesofindia.indiatimes.com/business/india-business/qualcomm-layoffs-1500-employees-in-india-amid-restructuring/amp_articleshow/135741996.cms",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-424"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Amdocs",
+        "date": "2026-11-12",
+        "laid_off": 3000,
+        "pct": 0.1,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/dp8busmx8",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-425"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Gainsight",
+        "date": "2026-11-12",
+        "laid_off": 270,
+        "pct": null,
+        "source_url": "https://sg.finance.yahoo.com/news/exclusive-gainsight-cuts-270-jobs-123505342.html",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-426"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Marvell Technology",
+        "date": "2026-11-12",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/dhvpsdrrq",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-427"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "MegaETH",
+        "date": "2026-11-13",
+        "laid_off": null,
+        "pct": 0.2,
+        "source_url": "https://www.theblock.co/news/business/2026-11-13-megaeth-mega-layoffs-20-percent-restructuring-440206",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-428"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "SpaceX",
+        "date": "2026-11-13",
+        "laid_off": 60,
+        "pct": null,
+        "source_url": "https://www.theinformation.com/articles/elon-musks-ai-group-guts-grok-video-generation-team?rc=o3z1tk",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-429"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Zupee",
+        "date": "2026-11-13",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://inc42.com/buzz/why-zupees-ai-pivot-was-a-smokescreen-for-its-shutdown/?login=1",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-430"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Intel",
+        "date": "2026-11-15",
+        "laid_off": 57,
+        "pct": null,
+        "source_url": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-431"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "eToro",
+        "date": "2026-11-15",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/kz5juy6e0",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-432"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Athenahealth",
+        "date": "2026-11-16",
+        "laid_off": null,
+        "pct": 0.04,
+        "source_url": "https://www.bostonglobe.com/2026/11/16/business/athenahealth-layoff-4-percent-bain-capital/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-433"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Cardlytics",
+        "date": "2026-11-16",
+        "laid_off": 30,
+        "pct": 0.15,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1666071/000162828026074161/cdlx-20261116.htm",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-434"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Cellebrite",
+        "date": "2026-11-16",
+        "laid_off": 1200,
+        "pct": null,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/c7953589s",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-435"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "F-Secure",
+        "date": "2026-11-16",
+        "laid_off": 108,
+        "pct": 0.18,
+        "source_url": "https://investors.f-secure.com/en/releases?publicationId=50202938-34b2-46f9-925b-a3ed8cc1ca8a",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-436"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "GoHealth",
+        "date": "2026-11-16",
+        "laid_off": 103,
+        "pct": null,
+        "source_url": "https://hoodline.com/2026/11/gohealth-to-cut-103-chicago-hq-jobs-after-a-6-6-billion-ipo/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-437"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Mem",
+        "date": "2026-11-16",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://get.mem.ai/blog/mem-is-shutting-down",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-438"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Bubble",
+        "date": "2026-11-17",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.linkedin.com/feed/update/urn:li:share:7528533406423613440/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-439"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Intel",
+        "date": "2026-11-17",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.businessinsider.com/intel-layoffs-restructuring-ceo-lip-bu-tan-2026-11",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-440"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Salesforce",
+        "date": "2026-11-17",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.businessinsider.com/salesforce-starts-cutting-more-jobs-internal-messages-show-2026-11",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-441"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Tipalti",
+        "date": "2026-11-18",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/3ou5lg6e7",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-442"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Yelp",
+        "date": "2026-11-18",
+        "laid_off": null,
+        "pct": 0.05,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000077/yelp-20261118.htm",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-443"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Cisco",
+        "date": "2026-11-19",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.sdxcentral.com/news/cisco-lays-off-more-employees/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-444"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Crunchbase",
+        "date": "2026-11-19",
+        "laid_off": 67,
+        "pct": null,
+        "source_url": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-445"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Kuda",
+        "date": "2026-11-19",
+        "laid_off": 40,
+        "pct": 0.07,
+        "source_url": "https://guardian.ng/business-services/rising-costs-push-kuda-to-cut-40-jobs-across-seven-countries/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-446"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Calendly",
+        "date": "2026-11-20",
+        "laid_off": 77,
+        "pct": 0.23,
+        "source_url": "Internal memo",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-447"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Enphase Energy",
+        "date": "2026-11-20",
+        "laid_off": 320,
+        "pct": 0.1,
+        "source_url": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-448"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Google",
+        "date": "2026-11-23",
+        "laid_off": 30,
+        "pct": null,
+        "source_url": "https://x.com/GoogleCloud_IN/status/2124956253495472164",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-449"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Gopuff",
+        "date": "2026-11-23",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://technical.ly/entrepreneurship/gopuff-lays-off-it-and-people-ops-workers/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-450"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Skyscanner",
+        "date": "2026-11-23",
+        "laid_off": 150,
+        "pct": 0.1,
+        "source_url": "https://news.stv.tv/east-central/skyscanner-to-cut-around-150-jobs-as-more-holidaymakers-turn-to-ai-for-inspiration",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-451"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "ECAM",
+        "date": "2026-11-25",
+        "laid_off": 89,
+        "pct": null,
+        "source_url": "https://data.usatoday.com/see-which-companies-announced-mass-layoffs-closings/ecam-technologies-corp/tx-2026-00113/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-452"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "74Software",
+        "date": "2026-11-26",
+        "laid_off": 350,
+        "pct": null,
+        "source_url": "https://www.globenewswire.com/fr/news-release/2026/11/26/3410673/0/fr/74software-annonce-un-projet-de-mesures-d-optimisation-pour-accompagner-la-transformation-de-sbs.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-453"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "SAP",
+        "date": "2026-11-27",
+        "laid_off": 10000,
+        "pct": null,
+        "source_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-454"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Swiggy",
+        "date": "2026-11-27",
+        "laid_off": 340,
+        "pct": null,
+        "source_url": "https://www.moneycontrol.com/news/business/startup/swiggy-s-quick-commerce-arm-instamart-to-let-go-of-340-employees-amid-ai-push-14090143.html",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-455"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Rocket",
+        "date": "2026-11-29",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-456"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Automattic",
+        "date": "2026-11-30",
+        "laid_off": 30,
+        "pct": null,
+        "source_url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-457"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "PortSwigger",
+        "date": "2026-11-30",
+        "laid_off": 45,
+        "pct": 0.25,
+        "source_url": "https://x.com/DafyddStuttard/status/2127797850570432868",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-458"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Teads",
+        "date": "2026-11-30",
+        "laid_off": null,
+        "pct": 0.17,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1454938/000145493826000081/tead-20261130.htm",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-459"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Amazon",
+        "date": "2026-12-01",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-460"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Cisco",
+        "date": "2026-12-01",
+        "laid_off": 182,
+        "pct": null,
+        "source_url": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-461"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "LinkedIn",
+        "date": "2026-12-01",
+        "laid_off": 70,
+        "pct": null,
+        "source_url": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-462"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Proposify",
+        "date": "2026-12-01",
+        "laid_off": 19,
+        "pct": null,
+        "source_url": "https://www.linkedin.com/posts/kyleracki_today-is-a-sad-day-at-proposify-we-said-share-7533284856445886464-uLR3/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-463"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Business Insider",
+        "date": "2026-12-02",
+        "laid_off": null,
+        "pct": 0.25,
+        "source_url": "https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-464"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "FiscalNote",
+        "date": "2026-12-02",
+        "laid_off": null,
+        "pct": 0.17,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/d200007d8k.htm",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-465"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Flock Safety",
+        "date": "2026-12-02",
+        "laid_off": 350,
+        "pct": 0.28,
+        "source_url": "https://www.axios.com/2026/12/02/flock-safety-layoffs",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-466"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Knightscope",
+        "date": "2026-12-02",
+        "laid_off": null,
+        "pct": 0.35,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926133853/kscp-20261130x8k.htm",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-467"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Playtika",
+        "date": "2026-12-02",
+        "laid_off": 375,
+        "pct": 0.15,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/jvh0ft127",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-468"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Spinny",
+        "date": "2026-12-02",
+        "laid_off": 50,
+        "pct": 0.22,
+        "source_url": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-469"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "ASML",
+        "date": "2026-12-03",
+        "laid_off": 441,
+        "pct": null,
+        "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/asml-to-cut-441-jobs-dutch-tech-unit-not-1300-as-was-earlier-announced",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-470"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "TechCrunch",
+        "date": "2026-12-03",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://talkingbiznews.com/media-news/editor-ayer-among-the-techcrunch-layoffs/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-471"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Scale AI",
+        "date": "2026-12-04",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-472"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Vertex",
+        "date": "2026-12-04",
+        "laid_off": 140,
+        "pct": 0.08,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-473"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Anything",
+        "date": "2026-12-06",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-474"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Magic Leap",
+        "date": "2026-12-07",
+        "laid_off": 350,
+        "pct": null,
+        "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-475"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Miro",
+        "date": "2026-12-07",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://miro.com/blog/important-update-miro-team/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-476"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "IBM",
+        "date": "2026-12-08",
+        "laid_off": 230,
+        "pct": null,
+        "source_url": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-477"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Moon Active",
+        "date": "2026-12-09",
+        "laid_off": 200,
+        "pct": 0.1,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-478"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Spotify",
+        "date": "2026-12-09",
+        "laid_off": 400,
+        "pct": 0.05,
+        "source_url": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/",
+        "tracker_ai": "Yes",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-479"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "PushPress",
+        "date": "2026-12-12",
+        "laid_off": 36,
+        "pct": 0.3,
+        "source_url": "https://www.pushpress.com/blog/an-important-update-about-our-team",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-480"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Radial",
+        "date": "2026-12-14",
+        "laid_off": 80,
+        "pct": null,
+        "source_url": "https://bhbusiness.com/2026/12/15/radial-lays-off-dozens-4-months-after-mindful-health-solutions-acquisition/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-481"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Vanta",
+        "date": "2026-12-15",
+        "laid_off": null,
+        "pct": 0.16,
+        "source_url": "https://www.vanta.com/changes-to-vantas-team",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-482"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "PowerSchool",
+        "date": "2026-12-16",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://marketbrief.edweek.org/strategy-operations/powerschools-latest-restructuring-brings-more-layoffs-under-bain-capital/2026/12",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-483"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Sitch",
+        "date": "2026-12-16",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.businessinsider.com/ai-matchmaking-dating-app-sitch-shutting-down-a16z-2026-12",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-484"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Beyond Meat",
+        "date": "2026-12-18",
+        "laid_off": 38,
+        "pct": 0.07,
+        "source_url": "https://agfundernews.com/beyond-meat-founder-ethan-brown-exits-ceo-role-company-cuts-7-of-workforce",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-485"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Flash AI",
+        "date": "2026-12-21",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital/",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-486"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Rail Vision",
+        "date": "2026-12-21",
+        "laid_off": null,
+        "pct": null,
+        "source_url": "https://www.calcalistech.com/ctechnews/article/hjkzdtubqg",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-487"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "UniUni",
+        "date": "2026-12-21",
+        "laid_off": null,
+        "pct": 1,
+        "source_url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
+        "tracker_ai": "No",
+        "tracker_ai_explanation": null
+      },
+      "record_ids": [
+        "layoff-2026-488"
+      ]
+    },
+    {
+      "tracker": {
+        "company": "Microsoft",
+        "date": "2026-07-06",
+        "laid_off": 4800,
+        "pct": 0.02
+      },
+      "record_ids": [
+        "layoff-2026-162",
+        "layoff-2026-163"
+      ]
+    }
+  ]
+}

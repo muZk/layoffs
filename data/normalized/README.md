@@ -1,20 +1,21 @@
 # Datos preparados para análisis
 
-Exportación derivada de `../../2026-categorized.json`. No se edita a mano ni sustituye la fuente curada. Última revisión de evidencia y conciliación de cobertura: **17 de septiembre de 2026**. No es una actualización automática de Layoffs.fyi.
+Exportación derivada de `../../2026-categorized.json`. No se edita a mano ni sustituye la fuente curada. Cobertura del año completo: **23 de diciembre de 2026**. Cobertura de la edición enero-junio: 17 de septiembre. No es una actualización automática de Layoffs.fyi.
 
 [Ejemplo completo en Jupyter](../../notebooks/explorar_despidos.ipynb) · [Leer sus resultados en HTML](../../notebooks/explorar_despidos.html)
 
 ## Empezar
 
-- **`announcements.csv`**: 228 filas, una por anuncio incluido en el informe. Contiene dimensiones, cifras, estado de revisión, número de razones, indicador de IA y número de funciones identificadas. No hay listas ni objetos JSON en las celdas.
+- **`announcements_2026.csv`**, **`announcement_causes_2026.csv`** y **`announcement_functions_2026.csv`**: el año completo, con 459 anuncios y su trimestre en `quarter`.
+- **`announcements.csv`**: 228 filas, una por anuncio de la edición enero-junio. Contiene dimensiones, cifras, estado de revisión, número de razones, indicador de IA y número de funciones identificadas. No hay listas ni objetos JSON en las celdas.
 - **`layoffs.sqlite`**: todas las tablas, tipos, claves, relaciones y vistas, lista para SQL, pandas, R o herramientas BI.
-- **`announcement_causes.csv`**: 304 filas anuncio–razón, con atribución, alcance, resumen y fuente. Unir por `record_id`.
+- **`announcement_causes.csv`**: 343 filas anuncio–razón, con atribución, alcance, resumen y fuente. Unir por `record_id`.
 - **`announcement_functions.csv`**: 122 filas anuncio–función. Unir por `record_id`.
 - **`manifest.json`**: origen, hash de la fuente canónica, alcance, columnas, filas y comprobaciones.
 - **`schema.sql`**: definición ejecutable de las tablas y vistas.
 - **`examples.sql`**: consultas verificadas contra los hallazgos.
 
-La base conserva los 235 registros internos. La vista `announcements` selecciona los mismos 228 del análisis. `excluded_records.csv` explica las siete exclusiones: cinco medidas históricas o de período y dos entradas de julio. Los siete no se mezclan con los anuncios al usar las vistas `announcement_*`.
+La base conserva 491 registros. `excluded_records_2026.csv` lista los 32 que no cuentan en el año, con su motivo y, si corresponde, el anuncio que los contiene (`counted_in`). La vista `announcements` selecciona los mismos 228 del análisis. `excluded_records.csv` explica las siete exclusiones: cinco medidas históricas o de período y dos entradas de julio. Los siete no se mezclan con los anuncios al usar las vistas `announcement_*`.
 
 ```python
 import sqlite3
@@ -37,7 +38,7 @@ announcements = pd.read_csv(
 
 | Tabla | Una fila representa | Clave / relación |
 |---|---|---|
-| `records` | Registro interno; `in_report` indica su inclusión | `record_id` |
+| `records` | Registro interno; `in_report` indica su inclusión en la edición enero-junio e `in_full_year`, en el año completo | `record_id` |
 | `companies` | Etiqueta exacta de empresa, no entidad jurídica deduplicada | `company_id` |
 | `causes` | Categoría de razón, indicador IA y nivel de detalle | `cause_code` |
 | `record_causes` | Razón atribuida a un registro | `record_id`, `cause_code` |
@@ -57,7 +58,7 @@ announcements = pd.read_csv(
 | `locations` | Etiqueta de ubicación de la fuente | `record_id`, `position` |
 | `coverage` | Metadatos de incorporación desde el rastreador | `record_id` |
 
-`announcements`, `announcement_causes`, `announcement_functions` y `excluded_records` son vistas, también exportadas como CSV. `schema.sql` contiene los tipos y las claves de cada columna. Todas las tablas se exportan con cabecera aunque no tengan filas.
+`announcements`, `announcement_causes`, `announcement_functions`, sus versiones `_2026`, `excluded_records` y `excluded_records_2026` son vistas, también exportadas como CSV. `schema.sql` contiene los tipos y las claves de cada columna. Todas las tablas se exportan con cabecera aunque no tengan filas.
 
 ## Convenciones importantes
 

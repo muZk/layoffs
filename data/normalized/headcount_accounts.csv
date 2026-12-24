@@ -1,4 +1,118 @@
 account_id,record_id,value,workforce_fraction,attribution,note,source_id
+layoff-2026-175_headcount_accounts_0,layoff-2026-175,203.0,0.2,company_stated,Company filing language quoted by Tech.eu; earlier press reported about 90 jobs.,src_f2af839d1fe4bcb16d0a
 layoff-2026-181_headcount_accounts_0,layoff-2026-181,100.0,0.7,press_reported,Anonymous sources estimate roughly 100 departures; approximate prior workforce 150.,src_e3ddd1803a49b0050846
 layoff-2026-181_headcount_accounts_1,layoff-2026-181,,0.3,company_stated,CEO disputes reported scale and says remaining workforce exceeds 200.,src_e3ddd1803a49b0050846
 layoff-2026-225_headcount_accounts_0,layoff-2026-225,104.0,,press_reported,Updated body combines April 2 and April 15 notices; original caption says 66; tracker value was 60. Do not assign the combined total to one April 9 event.,src_46c5757bb0ed92d2dd8c
+layoff-2026-238_headcount_accounts_0,layoff-2026-238,800.0,0.2,press_reported,"Unconfirmed by IBM, filings or major news.",src_b6fdd47e11135abe54f2
+layoff-2026-240_headcount_accounts_0,layoff-2026-240,40.0,,worker_reported,"More than 40 across two rounds, per anonymous ex-staff account; Sandmark could not confirm the second wave.",src_cbdbec367676b1c4e499
+layoff-2026-243_headcount_accounts_0,layoff-2026-243,300.0,0.1,press_reported,"About 10% of roughly 3,000 Irish staff (not company-wide); net of new roles per spokesperson.",src_e33a25992b84423952e2
+layoff-2026-244_headcount_accounts_0,layoff-2026-244,200.0,,press_reported,"Staff who accepted compensation packages, relayed by a lawmaker from TikTok management.",src_7eea0f11f0efd1dbcc22
+layoff-2026-244_headcount_accounts_1,layoff-2026-244,,0.9,press_reported,Unconfirmed community claim; disputed.,src_566b14e7d19f0a31e6fc
+layoff-2026-245_headcount_accounts_0,layoff-2026-245,800.0,,worker_reported,Initial employee count,src_00b41463c4ef190d84cf
+layoff-2026-245_headcount_accounts_1,layoff-2026-245,850.0,,press_reported,Number covered by the settlement,src_034d8936956d5ca92318
+layoff-2026-255_headcount_accounts_0,layoff-2026-255,400.0,0.02,press_reported,"Derived by BetaKit from 2% of 20,000+ employees",src_4ec957f6f8030793e076
+layoff-2026-256_headcount_accounts_0,layoff-2026-256,120.0,,press_reported,Inc42 reports 100-120; the headline says around 120. Recorded value 100 is the low end.,src_66232359019b052267c7
+layoff-2026-257_headcount_accounts_0,layoff-2026-257,30.0,,press_reported,About 30 summoned to pre-dismissal hearings,src_40f9540dd08365ab8ae1
+layoff-2026-257_headcount_accounts_1,layoff-2026-257,10.0,,press_reported,About 10 more placed on unpaid leave,src_40f9540dd08365ab8ae1
+layoff-2026-257_headcount_accounts_2,layoff-2026-257,,0.33,company_stated,"Share affected, including unpaid leave",src_96f01a0b51f4598514a8
+layoff-2026-263_headcount_accounts_0,layoff-2026-263,100.0,,press_reported,Single anonymous source for Plano.,src_0194a53ac9d4cfcd6043
+layoff-2026-264_headcount_accounts_0,layoff-2026-264,739.0,,company_stated,Affected roles in Englewood Cliffs including relocation offers (about 62% of the site).,src_0c09336eedbda24f202c
+layoff-2026-264_headcount_accounts_1,layoff-2026-264,739.0,,company_stated,"Roles affected in New Jersey; a majority received relocation offers, so this is not a layoff count.",src_0194a53ac9d4cfcd6043
+layoff-2026-264_headcount_accounts_2,layoff-2026-264,100.0,,worker_reported,"Plano, Texas: one laid-off employee, via Reuters. Not confirmed by Samsung.",src_0194a53ac9d4cfcd6043
+layoff-2026-270_headcount_accounts_0,layoff-2026-270,494.0,,press_reported,Port St. Lucie WARN notice,src_9d8ef37c485419ca9c5d
+layoff-2026-270_headcount_accounts_1,layoff-2026-270,616.0,,press_reported,Homestead WARN notice,src_9d8ef37c485419ca9c5d
+layoff-2026-270_headcount_accounts_2,layoff-2026-270,1110.0,,press_reported,combined two sites,src_10169565ef5c11f18f4b
+layoff-2026-270_headcount_accounts_3,layoff-2026-270,300.0,,press_reported,expected to take severance at Port St. Lucie,src_ff4b979de998844cb3a8
+layoff-2026-270_headcount_accounts_4,layoff-2026-270,1110.0,,company_stated,"Two WARN notices: Homestead 616 and Port St. Lucie 494. More than 200 Port St. Lucie workers transferred, so actual layoffs are lower.",src_ff4b979de998844cb3a8
+layoff-2026-271_headcount_accounts_0,layoff-2026-271,630.0,0.2,company_stated,TechCrunch gives about 630.,src_c7dd43a3f8944fcd73f3
+layoff-2026-271_headcount_accounts_1,layoff-2026-271,620.0,0.2,company_stated,Founders' letter as quoted by CTech and TNW says about 620.,src_59565e2a70ac973f7483
+layoff-2026-280_headcount_accounts_0,layoff-2026-280,20.0,0.5,press_reported,reported range 20-25 of about 40-50 staff,src_05e42e38c68ae6ae973e
+layoff-2026-283_headcount_accounts_0,layoff-2026-283,33.0,1.0,press_reported,From company LinkedIn profile.,src_ddf4f340b266af36891d
+layoff-2026-283_headcount_accounts_1,layoff-2026-283,37.0,,press_reported,PitchBook peak headcount.,src_dd199700a60a91810a38
+layoff-2026-286_headcount_accounts_0,layoff-2026-286,100.0,0.1,press_reported,The Logic says about 10% of the workforce; BetaKit says 3% of the company and 10% of product and tech. 3% kept.,src_ae27b68e699339e47cc3
+layoff-2026-290_headcount_accounts_0,layoff-2026-290,300.0,1.0,press_reported,"FOX19: approximately 300 employees, mostly in the Cincinnati area; WARN notices in several states suggest more.",src_f422d6aeaa20a89239fc
+layoff-2026-298_headcount_accounts_0,layoff-2026-298,35.0,0.2,press_reported,"About 30-40 of about 200, June 2025 (midpoint shown).",src_96b915d9430e7c28eea9
+layoff-2026-302_headcount_accounts_0,layoff-2026-302,50.0,0.2,company_stated,Company confirmed 50 to 60 employees.,src_02ab7cc93022f7e5ee7e
+layoff-2026-305_headcount_accounts_0,layoff-2026-305,314.0,0.12,press_reported,"Approximately 310-314 derived from 12% of 2,613.",src_d13b8a6e15a7bbf75aed
+layoff-2026-309_headcount_accounts_0,layoff-2026-309,14.0,1.0,press_reported,14-person team at shutdown,src_a5ea55bbcecc81b033ff
+layoff-2026-312_headcount_accounts_0,layoff-2026-312,100.0,0.2,press_reported,"Both rounds combined, of about 470.",src_70cff04d4b51f6391a32
+layoff-2026-312_headcount_accounts_1,layoff-2026-312,60.0,0.14,press_reported,Hebrew outlets put pre-cut headcount at about 430 (seen as search summary only; Bizportal blocked).,src_bffeb7e6720c497f204f
+layoff-2026-316_headcount_accounts_0,layoff-2026-316,117.0,,press_reported,"Seattle-headquarters WARN filing only, effective Oct 18; global total undisclosed",src_354d07a6774717bb816e
+layoff-2026-324_headcount_accounts_0,layoff-2026-324,173.0,0.15,reported_inference,"15% of 1,155 employees at Jan 31, 2026; not disclosed",src_18ba077e4474f9c2e20a
+layoff-2026-326_headcount_accounts_0,layoff-2026-326,70.0,,press_reported,"Proposed roles globally, ~52 Dublin",src_b8a88ac24fd79076813a
+layoff-2026-326_headcount_accounts_1,layoff-2026-326,53.0,,press_reported,Business Post Dublin figure per Silicon Republic,src_1317da4fe80229afe0b9
+layoff-2026-329_headcount_accounts_0,layoff-2026-329,33.0,,worker_reported,"business support department, first disclosed",src_8f962014758fe26be937
+layoff-2026-329_headcount_accounts_1,layoff-2026-329,131.0,,worker_reported,further roles across departments,src_8f962014758fe26be937
+layoff-2026-331_headcount_accounts_0,layoff-2026-331,240.0,,press_reported,Inc42 sources,src_43af397cb84cabe66593
+layoff-2026-331_headcount_accounts_1,layoff-2026-331,250.0,,press_reported,Economic Times figure relayed by TOI,src_07d8c4ca84188f9eb9be
+layoff-2026-333_headcount_accounts_0,layoff-2026-333,,0.17,company_stated,Company-confirmed.,src_cce68589a9c005cf3701
+layoff-2026-333_headcount_accounts_1,layoff-2026-333,,0.3,worker_reported,Former employees' claim including overseas staff.,src_cce68589a9c005cf3701
+layoff-2026-335_headcount_accounts_0,layoff-2026-335,110.0,0.07,press_reported,"Later NRN article: 7% at the corporate office, about 110 employees. The first report gave about 150 companywide.",src_8d17f0172323f5c01a04
+layoff-2026-338_headcount_accounts_0,layoff-2026-338,600.0,,press_reported,"Unnamed sources' initial estimate, disputed by PayPal.",src_05f9882a9b4be177bfb0
+layoff-2026-338_headcount_accounts_1,layoff-2026-338,220.0,0.04,company_stated,About 4% of India headcount.,src_6c58f87429b21dd3e748
+layoff-2026-344_headcount_accounts_0,layoff-2026-344,261.0,0.03,reported_inference,"3% of about 8,700 employees; not disclosed",src_281be6647f044050fe3a
+layoff-2026-347_headcount_accounts_0,layoff-2026-347,100.0,,press_reported,Range 80-100; one outlet says over 100.,src_585b73b1778fb14d4444
+layoff-2026-349_headcount_accounts_0,layoff-2026-349,7.0,,press_reported,Sources say seven to eight engineers.,src_7d0deb2e39194334fed9
+layoff-2026-350_headcount_accounts_0,layoff-2026-350,60.0,,company_stated,Up to 60 of 120 Swiss positions; 50% refers to Swiss staff only (about 200 employees group-wide),src_77a874c124468c8db2e6
+layoff-2026-351_headcount_accounts_0,layoff-2026-351,546.0,0.076,press_reported,"One unit only, not the whole round.",src_03fbdbeb6ee05b1db032
+layoff-2026-355_headcount_accounts_0,layoff-2026-355,205.0,0.25,press_reported,Breakit figure,src_d20c00b08cb72f2228a2
+layoff-2026-355_headcount_accounts_1,layoff-2026-355,200.0,0.25,company_stated,"""around 200 roles globally""",src_2f232fa04c647ed728d8
+layoff-2026-358_headcount_accounts_0,layoff-2026-358,268.0,,company_stated,Gaming roles named in the Booty memo.,src_5b5c8cf768da4a7dffec
+layoff-2026-358_headcount_accounts_1,layoff-2026-358,500.0,,press_reported,Business Insider total for the round.,src_5b5c8cf768da4a7dffec
+layoff-2026-358_headcount_accounts_2,layoff-2026-358,268.0,,company_stated,Gaming roles named in the Xbox memo; the roughly 500 total also includes other units.,src_5b5c8cf768da4a7dffec
+layoff-2026-359_headcount_accounts_0,layoff-2026-359,52.0,,press_reported,Press reports of the WARN filing,src_01c03cfb487c8b2b7a8b
+layoff-2026-359_headcount_accounts_1,layoff-2026-359,47.0,,press_reported,WARNTracker figure for the 18 September notice,src_b309f87c796d34285d9f
+layoff-2026-360_headcount_accounts_0,layoff-2026-360,96.0,0.3,company_stated,30% per CEO to BetaKit.,src_99e62f8401ced0308019
+layoff-2026-362_headcount_accounts_0,layoff-2026-362,500.0,0.025,press_reported,"About 500 per Business Insider on 20,896 employees",src_849fb1cace730804d2b4
+layoff-2026-362_headcount_accounts_1,layoff-2026-362,525.0,0.025,press_reported,"Figure in tracker/press, derived from percentage",src_9503f9bd80a63dc8982b
+layoff-2026-363_headcount_accounts_0,layoff-2026-363,,0.6,company_stated,"More than about 60%, cumulative since before Q3 2026; includes the 26% round.",src_9397568441f0b50aae96
+layoff-2026-364_headcount_accounts_0,layoff-2026-364,80.0,,press_reported,Up to 80; understood 70-80,src_888fcac7a33a050be2b9
+layoff-2026-365_headcount_accounts_0,layoff-2026-365,68.0,0.17,reported_inference,Outlet estimate from about 400 employees in February; not a reported count.,src_9f900ac7777f5a86155f
+layoff-2026-367_headcount_accounts_0,layoff-2026-367,,,press_reported,"fewer than 1,000, anonymous source to Reuters",src_5f778613a118f076332d
+layoff-2026-370_headcount_accounts_0,layoff-2026-370,35.0,0.14,press_reported,Reported as 30 to 35 of 255.,src_df49611bbfbbd89f4f7a
+layoff-2026-374_headcount_accounts_0,layoff-2026-374,250.0,,company_stated,Roles affected including vacant roles being closed,src_c52df01c625799451726
+layoff-2026-376_headcount_accounts_0,layoff-2026-376,250.0,0.62,press_reported,250 are Israeli staff; 62% is 250 over about 400 global employees.,src_0b4e9080e989c2f0ce48
+layoff-2026-383_headcount_accounts_0,layoff-2026-383,103.0,0.12,worker_reported,"Former employee and delo.ua figure, unconfirmed; 12% uses a Revelio estimate of 860 staff.",src_ec91101685f362a5381a
+layoff-2026-388_headcount_accounts_0,layoff-2026-388,1000.0,0.09,company_stated,"Spokesperson confirmed roughly 1,000.",src_168a69dc4bdd54cf242a
+layoff-2026-388_headcount_accounts_1,layoff-2026-388,1100.0,0.09,reported_inference,"9% of ~12,300 year-end 2025 headcount.",src_168a69dc4bdd54cf242a
+layoff-2026-392_headcount_accounts_0,layoff-2026-392,53.0,,press_reported,"San Francisco only, per California EDD filing as reported; not the total",src_0ac51246ea6af29ea27c
+layoff-2026-396_headcount_accounts_0,layoff-2026-396,267.0,0.7,press_reported,219 Tallinn + 48 Tartu of 380 in Estonia.,src_cdf493e60d59ef57ae7c
+layoff-2026-396_headcount_accounts_1,layoff-2026-396,236.0,0.62,company_stated,Later collective-redundancy notice to the Estonian unemployment fund (Estonia only).,src_3621bff61d6e1eb10242
+layoff-2026-398_headcount_accounts_0,layoff-2026-398,30.0,0.1,press_reported,Calcalist: ~30 of ~320.,src_8e461d0f03ce99cbd53e
+layoff-2026-398_headcount_accounts_1,layoff-2026-398,45.0,0.1,press_reported,ICE citing Globes: ~45 of ~450.,src_001ca0c01d897b359d64
+layoff-2026-399_headcount_accounts_0,layoff-2026-399,,0.025,press_reported,"About 2%-3% of the London office (several hundred staff), not of the company",src_ae0c023a5a78e82bacdc
+layoff-2026-402_headcount_accounts_0,layoff-2026-402,27.0,0.1,reported_inference,10% of 267 employees,src_59ff4ea7197a54d048aa
+layoff-2026-404_headcount_accounts_0,layoff-2026-404,1271.0,0.22,company_stated,"Affected by layoffs, role changes or relocation; split undisclosed",src_0a8b8ff0321cd3fe73f2
+layoff-2026-405_headcount_accounts_0,layoff-2026-405,3000.0,,company_stated,"Employees and contractors since June; company had over 38,000 employees at end-2025.",src_ea2b308131e2aa399b03
+layoff-2026-418_headcount_accounts_0,layoff-2026-418,100.0,,press_reported,"About 100 is the workforce across countries; the cut is described as ""dozens"".",src_58d9942bc25526679031
+layoff-2026-419_headcount_accounts_0,layoff-2026-419,425.0,,company_stated,"Gross roles removed from the segment, including ~150 transfers",src_e8fa42b9aa41a4c1f263
+layoff-2026-419_headcount_accounts_1,layoff-2026-419,275.0,0.17,press_reported,"Net positions, employees plus contractors",src_26cf507893a4deeaeb32
+layoff-2026-420_headcount_accounts_0,layoff-2026-420,80.0,0.016,press_reported,About 1.6-1.7% of workforce.,src_afc8d3319fd9923b0008
+layoff-2026-422_headcount_accounts_0,layoff-2026-422,80.0,0.2,press_reported,CTech sources; company gave only ~20%,src_2e0293105eaa8cbf0c55
+layoff-2026-424_headcount_accounts_0,layoff-2026-424,1500.0,,press_reported,"About 1,500 of ~18,000 India staff",src_36aeb80a2cdc9dd93a18
+layoff-2026-424_headcount_accounts_1,layoff-2026-424,1000.0,,press_reported,"About 1,000, 5-6% of India staff",src_c495f6fe2e4432a12c2c
+layoff-2026-425_headcount_accounts_0,layoff-2026-425,3000.0,0.1,company_stated,"Positions eliminated in fiscal 2026 (year ended September), close to 10% of staff.",src_ff9a77c293d7aeb51284
+layoff-2026-426_headcount_accounts_0,layoff-2026-426,270.0,,press_reported,Unnamed source via Investing.com.,src_53cb170e48ad454b3db3
+layoff-2026-426_headcount_accounts_1,layoff-2026-426,14.0,,press_reported,California WARN notice (San Francisco only).,src_acd4820582e2479924ce
+layoff-2026-436_headcount_accounts_0,layoff-2026-436,145.0,,company_stated,Maximum announced 1 October.,src_d76b42ed3916e8156008
+layoff-2026-436_headcount_accounts_1,layoff-2026-436,108.0,0.18,company_stated,Final outcome 16 November; plus 21 major role changes.,src_27eebb2e59e3feda3d12
+layoff-2026-437_headcount_accounts_0,layoff-2026-437,103.0,,press_reported,of 111 Chicago HQ full-time employees; not companywide,src_7c34a7a7ac2e16352c7b
+layoff-2026-444_headcount_accounts_0,layoff-2026-444,,0.01,company_stated,Less than 1% of workforce (upper bound),src_841ec396e7b42d7db82d
+layoff-2026-454_headcount_accounts_0,layoff-2026-454,10000.0,0.09,press_reported,"At least 10,000 under consideration (Bloomberg)",src_1bc467080f56e4546ec0
+layoff-2026-457_headcount_accounts_0,layoff-2026-457,30.0,,press_reported,"north of 30 in November, anonymous sources",src_e41beb780ceb73a3e454
+layoff-2026-459_headcount_accounts_0,layoff-2026-459,260.0,0.17,press_reported,"Calcalist estimate from 1,700 staff less the earlier 10%",src_dc5b0eed058824e0e4e8
+layoff-2026-460_headcount_accounts_0,layoff-2026-460,999.0,,press_reported,"Upper bound only: fewer than 1,000, anonymous source.",src_d214207a46cd0d8f7263
+layoff-2026-466_headcount_accounts_0,layoff-2026-466,391.0,0.277,company_stated,WARN notice figure as reported.,src_7da8cadc88db2ce3ab36
+layoff-2026-466_headcount_accounts_1,layoff-2026-466,350.0,0.28,press_reported,Axios and others.,src_392c94e19eca870751ca
+layoff-2026-467_headcount_accounts_0,layoff-2026-467,,0.35,company_stated,more than 35% of corporate headcount,src_b3bf4a4f36387de461a0
+layoff-2026-468_headcount_accounts_0,layoff-2026-468,375.0,0.15,press_reported,Calcalist: about 375.,src_2c890d93828a38836d31
+layoff-2026-468_headcount_accounts_1,layoff-2026-468,400.0,0.15,press_reported,Globes estimates more than 400.,src_942c33e6c5f4143cdaa6
+layoff-2026-469_headcount_accounts_0,layoff-2026-469,50.0,0.22,press_reported,Share of product and tech teams only,src_b53be2b7fbe199f50700
+layoff-2026-470_headcount_accounts_0,layoff-2026-470,441.0,,company_stated,"Revised Dutch figure, about 110 voluntary.",src_dabd20f767641eac29e4
+layoff-2026-470_headcount_accounts_1,layoff-2026-470,1300.0,,company_stated,"Original Dutch figure (1,400 in one outlet).",src_68e688fbe6519962c3d5
+layoff-2026-470_headcount_accounts_2,layoff-2026-470,1700.0,,company_stated,Original global plan.,src_68e688fbe6519962c3d5
+layoff-2026-475_headcount_accounts_0,layoff-2026-475,350.0,,press_reported,More than 350 across Florida and California in 2026 per Bloomberg tally of state filings; 157+ beyond the July 193.,src_571829f0ddc19bef7cd8
+layoff-2026-477_headcount_accounts_0,layoff-2026-477,230.0,,worker_reported,150 Workforce Management + 80 Global Administration,src_5867ca9ca2287960c616
+layoff-2026-477_headcount_accounts_1,layoff-2026-477,200.0,,worker_reported,about 200 per CRHoy,src_2314a7d183a39466a1ea
+layoff-2026-479_headcount_accounts_0,layoff-2026-479,250.0,,company_stated,"Additional proposed 2027 roles, not included in 400",src_936fdfc7ab8d18fa423f
+layoff-2026-481_headcount_accounts_0,layoff-2026-481,80.0,,press_reported,Multiple sources; disputed by spokesperson.,src_ccf1a54a80f49343df22

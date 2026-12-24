@@ -1,4 +1,4 @@
-"""Execute the two published notebooks using only their required inputs."""
+"""Execute the published notebooks using only their required inputs."""
 from pathlib import Path
 import shutil
 import tempfile
@@ -7,7 +7,7 @@ from nbclient import NotebookClient
 from nbconvert import HTMLExporter
 
 ROOT = Path(__file__).resolve().parents[1]
-NOTEBOOKS = ('explorar_despidos', 'exploracion_hallazgos')
+NOTEBOOKS = ('despidos_2026', 'explorar_despidos', 'exploracion_hallazgos')
 INPUTS = (
     'research/hiring/company-history.json',
     'research/hiring/industry-review.json',
