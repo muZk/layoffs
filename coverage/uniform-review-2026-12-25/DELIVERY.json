@@ -1,0 +1,316 @@
+{
+  "status": "complete",
+  "status_note": "Every record went through the full protocol. 'complete' refers to the procedure, not to the evidence: see closure and unresolved.",
+  "data_commit": "ddb35cecac87cc38e59fa0e56f548033da60ec2d",
+  "branch": "add-q2-2026-layoffs-dataset",
+  "pushed": false,
+  "previous_version": {
+    "commit": "36682e9",
+    "json_sha256": "05646b242fc8d110a6831a4889f3d81a7037de39640ce1b726aea8535eb75982",
+    "frozen_copy": "data/editions/v1-2026-12-23"
+  },
+  "protocol_commits": {
+    "protocol_1_1": "142bb02",
+    "protocol_1_2": "1ce0db5",
+    "adjudication_rules": "e2fe46f0dc28868b6b0df87788b87eb72e253912",
+    "complete_blind_coding": "8efa45009691c8b8bb73a7aae49f4d283d09bce1",
+    "adjudication_brief": "f9cdcfa",
+    "unsettled_items_rule": "e3bec85"
+  },
+  "dates": {
+    "tracker_extraction": "2026-12-23",
+    "review": "2026-12-25",
+    "event_cutoff": "2026-12-21"
+  },
+  "records_reviewed": {
+    "total": 491,
+    "by_version_1_date": {
+      "H1": 242,
+      "H2": 249
+    },
+    "by_version_2_date": {
+      "H1": 244,
+      "H2": 247
+    }
+  },
+  "closure_by_half": {
+    "H1": {
+      "complete": 188,
+      "partial": 44,
+      "insufficient": 12
+    },
+    "H2": {
+      "complete": 169,
+      "partial": 69,
+      "insufficient": 9
+    }
+  },
+  "counted": {
+    "year": {
+      "ai": 189,
+      "announcements": 455,
+      "share": 0.4154
+    },
+    "H1": {
+      "ai": 119,
+      "announcements": 233,
+      "share": 0.5107
+    },
+    "H2": {
+      "ai": 70,
+      "announcements": 222,
+      "share": 0.3153
+    },
+    "Q1": {
+      "ai": 42,
+      "announcements": 99,
+      "share": 0.4242
+    },
+    "Q2": {
+      "ai": 77,
+      "announcements": 134,
+      "share": 0.5746
+    },
+    "Q3": {
+      "ai": 36,
+      "announcements": 112,
+      "share": 0.3214
+    },
+    "Q4": {
+      "ai": 34,
+      "announcements": 110,
+      "share": 0.3091
+    }
+  },
+  "unresolved": [
+    {
+      "record_id": "layoff-2026-020",
+      "company": "Roof Stacks",
+      "date": "2026-01-24",
+      "items": [
+        {
+          "item": "reason:unit_closure",
+          "recorded_in": "previous",
+          "why": "The Yenicag article that would support it returns 403; the other readable pages say nothing about closing units."
+        }
+      ]
+    },
+    {
+      "record_id": "layoff-2026-035",
+      "company": "Smartsheet",
+      "date": "2026-02-04",
+      "items": [
+        {
+          "item": "reason:strategic_priorities",
+          "recorded_in": "previous",
+          "why": "The GeekWire article and tag page returned 403; the other links (layoffcheck, Smartsheet news, Blind) do not support or contradict it."
+        }
+      ]
+    },
+    {
+      "record_id": "layoff-2026-037",
+      "company": "Salesforce",
+      "date": "2026-02-09",
+      "items": [
+        {
+          "item": "reason:ai_substitution",
+          "recorded_in": "previous",
+          "why": "The cio.com article with the analyst reading returned 403; other links mention only earlier support reductions."
+        }
+      ]
+    },
+    {
+      "record_id": "layoff-2026-044",
+      "company": "Huawei",
+      "date": "2026-02-15",
+      "items": [
+        {
+          "item": "reason:unit_closure",
+          "recorded_in": "blind",
+          "why": "Calcalist reports cuts inside the cloud division without saying it closes; Globes, cited for the closure, returned 403 as did Bizportal."
+        }
+      ]
+    },
+    {
+      "record_id": "layoff-2026-129",
+      "company": "LSports",
+      "date": "2026-05-06",
+      "items": [
+        {
+          "item": "reason:ai_productivity",
+          "recorded_in": "previous",
+          "why": "The Geektime article and tag page return 403 and the LSports newsroom says nothing about the cut; no search is allowed for reason items."
+        },
+        {
+          "item": "reason:cost_cutting",
+          "recorded_in": "previous",
+          "why": "The Geektime article and tag page return 403 and the LSports newsroom says nothing about the cut; no search is allowed for reason items."
+        }
+      ]
+    },
+    {
+      "record_id": "layoff-2026-135",
+      "company": "Ticketmaster",
+      "date": "2026-05-07",
+      "items": [
+        {
+          "item": "reason:ai_transition",
+          "recorded_in": "previous",
+          "why": "Hoodline and Music Business Worldwide return 403; Pollstar mentions an earlier AI keynote but does not link AI to the cut."
+        }
+      ]
+    },
+    {
+      "record_id": "layoff-2026-147",
+      "company": "Guesty",
+      "date": "2026-05-13",
+      "items": [
+        {
+          "item": "reason:ai_transition",
+          "recorded_in": "previous",
+          "why": "Geektime returns 403; the Guesty newsroom, LinkedIn page, Calcalist pages and TrueUp give no readable statement about this cut."
+        }
+      ]
+    },
+    {
+      "record_id": "layoff-2026-188",
+      "company": "FNZ",
+      "date": "2026-06-16",
+      "items": [
+        {
+          "item": "reason:organizational_realignment",
+          "recorded_in": "blind",
+          "why": "The only source for the June event (Citywire) is blocked by Incapsula; fnz.com/news is 404, Crowdfund Insider 403, and the City AM and Scottish Financial News pages cover a November announcement."
+        }
+      ]
+    },
+    {
+      "record_id": "layoff-2026-336",
+      "company": "Bitvavo",
+      "date": "2026-09-02",
+      "items": [
+        {
+          "item": "reason:operational_efficiency",
+          "recorded_in": "blind",
+          "why": "The company page returned 403; btc-echo (2025) and simplify.jobs carry no text of the announcement."
+        },
+        {
+          "item": "reason:organizational_realignment",
+          "recorded_in": "previous",
+          "why": "The company page returned 403; btc-echo (2025) and simplify.jobs carry no text of the announcement."
+        }
+      ]
+    }
+  ],
+  "rechecks_planned": "January 2027: late December events, SAP, UniUni, Character.AI, eToro.",
+  "files": {
+    "dataset_json": {
+      "path": "2026-categorized.json",
+      "sha256": "e3eddea57e3b683d8f3aa7ff6ddb62d86d7df05e574dbd69ee88601accb28247"
+    },
+    "dataset_csv": {
+      "path": "2026-categorized.csv",
+      "sha256": "5f5ecd09f70ed5b352e35165184a79dfa1b9332155018441eb71faeb7ccb49cb"
+    },
+    "sqlite": {
+      "path": "data/normalized/layoffs.sqlite",
+      "sha256": "c2637071513283d71360c2bdd329de1a961039d09c4bf567c7c2316d792fecc5"
+    },
+    "tables_manifest": {
+      "path": "data/normalized/manifest.json",
+      "sha256": "ba92d6c6094a094a433b8da40fb123bcd4cf01d43250358583c4ef0e0549cf0f"
+    },
+    "report": {
+      "path": "coverage/uniform-review-2026-12-25/REPORT.md",
+      "sha256": "725c7f45fe3c7595a04bba46ae5de5094a161d8d4136f513ce94863dc0811ab6"
+    },
+    "protocol_and_amendments": {
+      "path": "coverage/uniform-review-2026-12-25/PROTOCOL.md",
+      "sha256": "680a44ec3c6a9d986d2d389aa7c28049eac25fc7c922d7d35daae2b2f657ad4d"
+    },
+    "coding_brief": {
+      "path": "coverage/uniform-review-2026-12-25/CODING_BRIEF.md",
+      "sha256": "09a09d1a4a7a6c60140254e7d193665ebe2fb54ec8e5cd0f90df104ccbb70dda"
+    },
+    "adjudication_rules": {
+      "path": "coverage/uniform-review-2026-12-25/ADJUDICATION.md",
+      "sha256": "06aa32ae8fdd36c2295bc1af2d522063a98776b29dc16c2b8bc28374f16b6597"
+    },
+    "adjudication_brief": {
+      "path": "coverage/uniform-review-2026-12-25/ADJUDICATION_BRIEF.md",
+      "sha256": "f086e5ac0813c7b32157a95278145b2342d1c35a64fe4cafe0bb4067e9eed4c6"
+    },
+    "freeze": {
+      "path": "coverage/uniform-review-2026-12-25/FREEZE.json",
+      "sha256": "77388e19f076a58eb6718fc5b607962dae640d6f17155d2c08cad4f6949360c4"
+    },
+    "tracker_snapshot": {
+      "path": "coverage/uniform-review-2026-12-25/tracker-snapshot-2026-12-23.json",
+      "sha256": "00a4bdfbd9437361904e2202943935ab10f45855e20ba1dfe01fe5b0c1c61676"
+    },
+    "blind_coding": {
+      "path": "coverage/uniform-review-2026-12-25/blind/first",
+      "files": 20,
+      "sha256_of_sorted_file_list": "1143c9f331e3f57f14bc0c906ac6001fe0b0840e0827330f1465960560d2c555"
+    },
+    "second_reading": {
+      "path": "coverage/uniform-review-2026-12-25/blind/second",
+      "files": 3,
+      "sha256_of_sorted_file_list": "5dee63995a016db68038bca37c70d28070a0fb7ab36344f1b196d54719e6019d"
+    },
+    "second_sample": {
+      "path": "coverage/uniform-review-2026-12-25/blind/second_sample.json",
+      "sha256": "8103fe753a5153e9be6fcf8a1066134b421fc4da73f563b4a45d436824c83390"
+    },
+    "pilots_set_aside": {
+      "path": "coverage/uniform-review-2026-12-25/blind/pilots-set-aside",
+      "files": 2,
+      "sha256_of_sorted_file_list": "4fff41e5d68bbcd6278822b671afa289649c97296d50d62858bbffd9d91959c7"
+    },
+    "key_to_record_id": {
+      "path": "coverage/uniform-review-2026-12-25/blind/key_to_record_source.json",
+      "sha256": "1ac59ab9caf6009081297892704ba1139127f51fb739a1ed180cd24af6a85867"
+    },
+    "coder_notes": {
+      "path": "coverage/uniform-review-2026-12-25/blind/coder_notes.md",
+      "sha256": "7bdafef713e923009df4653cf80279b54abf3fdf62e11b168fb8b15cea91202e"
+    },
+    "undeclared_searches": {
+      "path": "coverage/uniform-review-2026-12-25/blind/undeclared_searches.json",
+      "sha256": "d35deca638b082ff1a733052e91052b9bbd2e41653fa92a1778a64dc84a09821"
+    },
+    "adjudication": {
+      "path": "coverage/uniform-review-2026-12-25/adjudication",
+      "files": 34,
+      "sha256_of_sorted_file_list": "33f93222ea273be2c87621520bfc7554b964176a3ff8234918a25e68c30ef48c"
+    },
+    "decision_log": {
+      "path": "coverage/uniform-review-2026-12-25/log.json",
+      "sha256": "53bba8aaf1eb87385f41fd501e084329d55a376fc5b0559ad69b8954f323d6fe"
+    },
+    "diff_v1_v2": {
+      "path": "coverage/uniform-review-2026-12-25/audit.json",
+      "sha256": "1c8ac24c57091702983b5d3ced4969b41fe74ff9c7e2a0b1d97f4c9b42fcb23d"
+    },
+    "bridge_json": {
+      "path": "coverage/uniform-review-2026-12-25/bridge_v1_v2.json",
+      "sha256": "9b2220f5467d27ba30e2e42fd748bc5fab7f5f3b5141c2a29dc2ebf3acdac3c8"
+    },
+    "bridge_csv": {
+      "path": "coverage/uniform-review-2026-12-25/bridge_v1_v2.csv",
+      "sha256": "534767551e30d1e1b157726994ec631b9a216db746a45e1eb9491aa393b43df3"
+    },
+    "coverage": {
+      "path": "coverage/uniform-review-2026-12-25/coverage_before_after.csv",
+      "sha256": "e4650fd0d26e7a694b0cd2aeb3f24d827b6b9c3f639b7f5bcf3469a2b85299b1"
+    },
+    "metrics": {
+      "path": "coverage/uniform-review-2026-12-25/metrics.json",
+      "sha256": "2044b28d6e6b548c1dc3a996ce10e81fef0ac339d315ca930d5f64758cb8b621"
+    },
+    "agreement": {
+      "path": "coverage/uniform-review-2026-12-25/agreement.json",
+      "sha256": "6944efb645bcba749bd9a724e7bfea59bfed0253dbe8834d156017b37c1a7ddf"
+    }
+  }
+}
