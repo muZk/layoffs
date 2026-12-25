@@ -2,8 +2,8 @@
  "base_commit": "36682e9",
  "seed_batches": 20261225,
  "seed_second_coding": 72,
- "protocol_sha256": "5b88bcd5b2b658480afdbdd06229f2479a87ee3d69bb6190ecf40cbd944f2dd9",
- "brief_sha256": "dd027b4d0a617763b085355c11386aaf23c33ff1dd90feef4cfbcf24786c028a",
+ "protocol_sha256": "680a44ec3c6a9d986d2d389aa7c28049eac25fc7c922d7d35daae2b2f657ad4d",
+ "brief_sha256": "09a09d1a4a7a6c60140254e7d193665ebe2fb54ec8e5cd0f90df104ccbb70dda",
  "keymap_sha256": "1ac59ab9caf6009081297892704ba1139127f51fb739a1ed180cd24af6a85867",
  "second_coding_list_sha256": "8103fe753a5153e9be6fcf8a1066134b421fc4da73f563b4a45d436824c83390",
  "batches": {
@@ -31,5 +31,12 @@
   "s02": "6b035d76b81a491cdaa9c4db682a86f328a3f21d36696b7e8cc7d6c9063c052e",
   "s03": "48efbfcf68a73d656ab08924171cb81a07b3c7d6c51bf786842e2ed575e7e017"
  },
- "note": "Key map and sample list are published with the results; their hashes are fixed here before coding."
+ "note": "Key map and sample list are published with the results; their hashes are fixed here before coding.",
+ "previous": {
+  "version": "1.1",
+  "commit": "142bb027967c2b56c387bd2781d6024abfbc9f8a",
+  "protocol_sha256": "5b88bcd5b2b658480afdbdd06229f2479a87ee3d69bb6190ecf40cbd944f2dd9",
+  "brief_sha256": "dd027b4d0a617763b085355c11386aaf23c33ff1dd90feef4cfbcf24786c028a"
+ },
+ "version": "1.2"
 }

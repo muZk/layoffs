@@ -15,9 +15,9 @@ Give every event the same effort, also when the first link looks sufficient, and
 "context":[{"kind":snake_case,"summary","source_url"}],
 "denials":[{"target":"code or short name of what is denied","speaker":"company"|"anonymous_source","summary","source_url","quote"}],
 "functions":{"status":identified|unit_only|not_identified,"items":[{"functions":[keys],"summary","attribution","source_url"}],"units":[{"name","summary","source_url"}]},
-"sources":[{"url","type":company|regulatory|press|worker|analyst|aggregator,"published":date|null,"access":full|partial|blocked|dead|irrelevant,"starting_link":bool,"independent":bool}],
+"sources":[{"url","type":company|regulatory|press|worker|analyst|aggregator,"published":date|null (null only if the page, its metadata and URL show no date),"access":full|partial|blocked|dead|irrelevant,"starting_link":bool,"independent":bool}],
 "searches":[{"id":"S1".."S4","query","useful":int}],
-"sought":{"primary_source":found_read|found_blocked|not_found,"independent_source":found_read|found_blocked|not_found,"headcount":found|not_found,"reasons":found|not_found,"denials":found|not_found,"functions":found|not_found},
+"sought":{"primary_source":read|quoted_by_press|blocked|not_found,"independent_source":found_read|found_blocked|not_found,"headcount":found|not_found,"reasons":found|not_found,"denials":found|not_found,"functions":found|not_found},
 "closure":complete|partial|insufficient,"limits":"what could not be checked","note":"2-3 English sentences: what drove the cut according to sources, how well supported"}
 `sources` lists every page tried, including the starting link if it failed. `independent` = not the company and not a copy of its release. `quote` is verbatim, short, from text you actually saw. `summary` says who says what.
 
