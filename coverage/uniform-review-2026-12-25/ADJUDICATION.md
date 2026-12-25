@@ -29,3 +29,6 @@ Extra searches and more than six new pages are kept, logged per record and count
 - Quotes are matched against the text of the page that was read.
 - Declared queries are matched against the queries each coder actually ran.
 - Reasons supported only by search text are counted per half.
+
+## Unsettled items (added 2026-12-25, after the first adjudication batch and before any count of outcomes)
+An item no readable page can settle is not closed with either version. A reason stays out of the final reasons and is listed in the record as unresolved, with both versions, so results can be recomputed with it. A figure or percentage falls back to the tracker's number as `tracker_only`, or to null if there is none. A date falls back to the tracker's date. Functions and denials keep only what both versions share. The same applies to every record.
