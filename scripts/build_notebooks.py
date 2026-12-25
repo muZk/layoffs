@@ -17,6 +17,7 @@ INPUTS = (
 with tempfile.TemporaryDirectory(prefix='layoffs-notebooks-') as tmp:
     work = Path(tmp)
     shutil.copytree(ROOT / 'data/normalized', work / 'data/normalized')
+    shutil.copytree(ROOT / 'data/editions', work / 'data/editions')  # first-half notebooks read the frozen version 1
     shutil.copytree(ROOT / 'notebooks/data/fonts', work / 'notebooks/data/fonts')
     for relative in INPUTS:
         target = work / relative

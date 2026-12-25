@@ -1,0 +1,1255 @@
+[
+ {
+  "key": "K7180",
+  "company": "Pepper Pay",
+  "event": {
+   "event_date": "2026-04-09",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://www.americanbanker.com/news/payments-fintech-pepper-pay-declares-bankruptcy",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://6figr.com/layoffs/pepper-pay",
+   "https://pepperpay.com",
+   "https://www.americanbanker.com/news/payments-fintech-pepper-pay-declares-bankruptcy",
+   "https://www.crowdfundinsider.com/2026/04/271803-miami-fintech-pepper-pay-files-for-chapter-7-bankruptcy-with-3-4m-debt/"
+  ],
+  "items": [
+   {
+    "item": "attribution:financial_distress",
+    "A": {
+     "code": "financial_distress",
+     "summary": "Chapter 7 liquidation and business closure establish insolvency and shutdown.",
+     "attribution": "company_stated",
+     "source_url": "https://www.americanbanker.com/news/payments-fintech-pepper-pay-declares-bankruptcy"
+    },
+    "B": {
+     "code": "financial_distress",
+     "summary": "American Banker reports debts far above assets in the filing.",
+     "attribution": "press_reported",
+     "source_url": "https://www.americanbanker.com/news/payments-fintech-pepper-pay-declares-bankruptcy"
+    }
+   },
+   {
+    "item": "attribution:shutdown",
+    "A": {
+     "code": "shutdown",
+     "summary": "Chapter 7 liquidation and business closure establish insolvency and shutdown.",
+     "attribution": "company_stated",
+     "source_url": "https://www.americanbanker.com/news/payments-fintech-pepper-pay-declares-bankruptcy"
+    },
+    "B": {
+     "code": "shutdown",
+     "summary": "American Banker reports a Chapter 7 liquidation filing.",
+     "attribution": "press_reported",
+     "source_url": "https://www.americanbanker.com/news/payments-fintech-pepper-pay-declares-bankruptcy"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K4764",
+  "company": "Staffbase",
+  "event": {
+   "event_date": "2026-05-08",
+   "country": "Germany",
+   "figure_to_verify": {
+    "laid_off": 176,
+    "pct": 0.22
+   },
+   "starting_link": "https://www.msn.com/de-de/finanzen/top-stories/harter-einschnitt-bei-sachsens-einhorn-staffbase-streicht-jede-f%C3%BCnfte-stelle/ar-AA22HHQv",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://staffbase.com/press/releases",
+   "https://www.msn.com/de-de/finanzen/top-stories/harter-einschnitt-bei-sachsens-einhorn-staffbase-streicht-jede-f%C3%BCnfte-stelle/ar-AA22HHQv",
+   "https://layoffcheck.pages.dev/companies/staffbase",
+   "https://www.interviewpal.com/layoffs/staffbase"
+  ],
+  "items": [
+   {
+    "item": "reason:m_and_a",
+    "A": {
+     "code": "m_and_a",
+     "summary": "Aggregator, relaying press, says operations were restructured following three acquisitions.",
+     "attribution": "press_reported",
+     "source_url": "https://layoffcheck.pages.dev/companies/staffbase"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K8620",
+  "company": "Picnic",
+  "event": {
+   "event_date": "2026-05-26",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://www.bizjournals.com/seattle/news/2026/05/26/picnic-works-cmbg-advisors-abc-baer-inting-bridges.html",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.picnicworks.com",
+   "https://mynorthwest.com/lifestyle/seattle-robot-pizza/4242407",
+   "https://www.nrn.com/restaurant-technology/pizza-robot-company-picnic-shuts-down",
+   "https://newsletter.failory.com/p/the-pizza-robot-graveyard",
+   "https://6figr.com/layoffs/Picnic",
+   "https://www.bizjournals.com/seattle/news/2026/05/26/picnic-works-cmbg-advisors-abc-baer-inting-bridges.html",
+   "https://www.geekwire.com/2026/robot-pizza-startup-runs-out-of-dough-picnic-shuts-down-sells-assets-to-mystery-buyer/"
+  ],
+  "items": [
+   {
+    "item": "reason:market_conditions",
+    "A": {
+     "code": "market_conditions",
+     "summary": "Failory's own reading: too few operators needed the pizza robot every month.",
+     "attribution": "reported_inference",
+     "source_url": "https://newsletter.failory.com/p/the-pizza-robot-graveyard"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "date",
+    "A": "2026-05-11",
+    "B": "2026-05-26"
+   },
+   {
+    "item": "evidence:financial_distress",
+    "question": "support or reject with a readable page",
+    "A": {
+     "code": "financial_distress",
+     "summary": "Search summary of GeekWire: Picnic could not pay its debts and made a general assignment for the benefit of creditors; page itself blocked.",
+     "attribution": "press_reported",
+     "source_url": "https://www.geekwire.com/2026/robot-pizza-startup-runs-out-of-dough-picnic-shuts-down-sells-assets-to-mystery-buyer/"
+    },
+    "B": null
+   }
+  ]
+ },
+ {
+  "key": "K6868",
+  "company": "Darrow",
+  "event": {
+   "event_date": "2026-07-07",
+   "country": "Israel",
+   "figure_to_verify": {
+    "laid_off": 60,
+    "pct": 0.33
+   },
+   "starting_link": "https://www.calcalistech.com/ctechnews/article/hy7svt97ge",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.startupresearcher.com/news/legaltech-startup-darrow-lays-off-60-employees",
+   "https://www.calcalistech.com/ctechnews/article/hy7svt97ge",
+   "https://www.darrow.ai/resources",
+   "https://artificiallawyer.com/2026/07/09/darrow-cuts-roles-as-part-of-strategic-restructure"
+  ],
+  "items": [
+   {
+    "item": "reason:strategic_priorities",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_priorities",
+     "summary": "Company spokesperson says a technical milestone requires rebalancing team capabilities, with expansion into new verticals.",
+     "attribution": "company_stated",
+     "source_url": "https://artificiallawyer.com/2026/07/09/darrow-cuts-roles-as-part-of-strategic-restructure"
+    }
+   },
+   {
+    "item": "reason:ai_transition",
+    "A": {
+     "code": "ai_transition",
+     "summary": "Darrow says advances in technology and its own technical milestones, with new agentic infrastructure as an example, required rebalancing team capabilities.",
+     "attribution": "company_stated",
+     "source_url": "https://artificiallawyer.com/2026/07/09/darrow-cuts-roles-as-part-of-strategic-restructure"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "functions",
+    "A": [
+     "operations"
+    ],
+    "B": [
+     "corporate"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "K2373",
+  "company": "Cloudflare",
+  "event": {
+   "event_date": "2026-05-07",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 1100,
+    "pct": 0.2
+   },
+   "starting_link": "https://blog.cloudflare.com/building-for-the-future/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://blog.cloudflare.com/building-for-the-future/",
+   "https://www.theregister.com/off-prem/2026/05/08/cloudflare-to-fire-1100-staff-whose-jobs-just-arent-ai-enough/5235536"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_productivity",
+    "A": {
+     "code": "ai_productivity",
+     "summary": "CEO said on the earnings call that AI productivity gains mean many support roles are no longer needed.",
+     "attribution": "company_stated",
+     "source_url": "https://www.theregister.com/off-prem/2026/05/08/cloudflare-to-fire-1100-staff-whose-jobs-just-arent-ai-enough/5235536"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "cost_cutting",
+      "speaker": "company",
+      "summary": "Founders and CEO say this is not cost cutting or downsizing.",
+      "source_url": "https://blog.cloudflare.com/building-for-the-future/"
+     },
+     {
+      "target": "performance_cull",
+      "speaker": "company",
+      "summary": "Founders say it is not an assessment of individual performance.",
+      "source_url": "https://blog.cloudflare.com/building-for-the-future/"
+     }
+    ],
+    "B": []
+   }
+  ]
+ },
+ {
+  "key": "K1203",
+  "company": "Pinterest",
+  "event": {
+   "event_date": "2026-01-27",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 700,
+    "pct": 0.15
+   },
+   "starting_link": "https://www.theverge.com/news/868531/pinterest-layoffs-cuts-15-percent-ai-transformation",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://finance.yahoo.com/news/pinterest-cuts-15-jobs-prioritize-125055915.html",
+   "https://www.aol.com/finance/pinterest-ceo-fires-back-workers-193300039.html",
+   "https://www.engadget.com/ai/pinterest-is-conducting-a-massive-round-of-layoffs-to-prioritize-ai-powered-products-and-capabilities-163440004.html",
+   "https://investor.pinterestinc.com/news-and-events/press-releases/default.aspx",
+   "https://www.theverge.com/news/868531/pinterest-layoffs-cuts-15-percent-ai-transformation",
+   "https://techcrunch.com/2026/01/27/pinterest-to-lay-off-15-of-staff-to-redirect-resources-to-ai/"
+  ],
+  "items": [
+   {
+    "item": "pct",
+    "A": null,
+    "B": 0.15
+   },
+   {
+    "item": "laid_off",
+    "A": null,
+    "B": 700
+   },
+   {
+    "item": "reason:organizational_realignment",
+    "A": {
+     "code": "organizational_realignment",
+     "summary": "Filing also cites transforming sales and go-to-market.",
+     "attribution": "company_stated",
+     "source_url": "https://www.theverge.com/news/868531/pinterest-layoffs-cuts-15-percent-ai-transformation"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K2410",
+  "company": "SuperOps",
+  "event": {
+   "event_date": "2026-04-24",
+   "country": "India",
+   "figure_to_verify": {
+    "laid_off": 60,
+    "pct": 0.3
+   },
+   "starting_link": "https://inc42.com/buzz/superops-lays-off-30-staff-in-ai-led-restructuring-push/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://telecomlive.in/web/2026/04/25/ai-pivot-triggers-job-cuts-at-superops-30-workforce-affected-report/",
+   "https://www.newsbytesapp.com/news/business/chennai-startup-superops-lays-off-about-60-to-become-ai-first/tldr",
+   "https://inshorts.com/en/news/superops-sacks-60-employees-amid-ai-first-shift--report-1777046115765",
+   "https://inc42.com/buzz/superops-lays-off-30-staff-in-ai-led-restructuring-push/",
+   "https://letsdatascience.com/news/superops-cuts-30-staff-to-pivot-to-ai-91f180ba",
+   "https://superops.com/blog",
+   "https://www.moneycontrol.com/news/business/startup/superops-lays-off-30-workforce-cuts-60-roles-in-engineering-amid-ai-first-shift-13898590.html"
+  ],
+  "items": [
+   {
+    "item": "reason:operational_efficiency",
+    "A": "not recorded",
+    "B": {
+     "code": "operational_efficiency",
+     "summary": "Restructuring reported as aimed at operational efficiency.",
+     "attribution": "press_reported",
+     "source_url": "https://inc42.com/buzz/superops-lays-off-30-staff-in-ai-led-restructuring-push/"
+    }
+   },
+   {
+    "item": "functions",
+    "A": [],
+    "B": [
+     "engineering"
+    ]
+   },
+   {
+    "item": "reason:strategic_pivot",
+    "A": {
+     "code": "strategic_pivot",
+     "summary": "Reporting describes a changed AI product roadmap and organization, not demonstrated internal productivity gains.",
+     "attribution": "press_reported",
+     "source_url": "https://www.moneycontrol.com/news/business/startup/superops-lays-off-30-workforce-cuts-60-roles-in-engineering-amid-ai-first-shift-13898590.html"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K9276",
+  "company": "Covrzy",
+  "event": {
+   "event_date": "2026-03-31",
+   "country": "India",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://inc42.com/buzz/antler-backed-covrzy-shuts-down-due-to-cash-crunch/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://covrzy.com/",
+   "https://inc42.com/buzz/antler-backed-covrzy-shuts-down-due-to-cash-crunch/",
+   "https://ideaproof.io/failure/covrzy"
+  ],
+  "items": [
+   {
+    "item": "laid_off",
+    "A": null,
+    "B": 13
+   }
+  ]
+ },
+ {
+  "key": "K1339",
+  "company": "Harrison.ai",
+  "event": {
+   "event_date": "2026-09-07",
+   "country": "Australia",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://www.abc.net.au/news/2026-09-08/harrison-ai-lays-off-australian-staff-after-32m-investment/107110480",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.remio.ai/post/harrison-ai-layoffs-put-its-us-teleradiology-push-under-scrutiny",
+   "https://www.abc.net.au/news/2026-09-08/harrison-ai-lays-off-australian-staff-after-32m-investment/107110480",
+   "https://www.forbes.com.au/?p=207709"
+  ],
+  "items": [
+   {
+    "item": "pct",
+    "A": null,
+    "B": 0.15
+   },
+   {
+    "item": "attribution:ai_work_redesign",
+    "A": {
+     "code": "ai_work_redesign",
+     "summary": "ABC says the restructure aimed to make every employee a player-coach of AI agents, per an internal document.",
+     "attribution": "company_stated",
+     "source_url": "https://www.abc.net.au/news/2026-09-08/harrison-ai-lays-off-australian-staff-after-32m-investment/107110480"
+    },
+    "B": {
+     "code": "ai_work_redesign",
+     "summary": "ABC reports a restructure meant to make every employee a player-coach of AI agents, citing an internal document.",
+     "attribution": "press_reported",
+     "source_url": "https://www.abc.net.au/news/2026-09-08/harrison-ai-lays-off-australian-staff-after-32m-investment/107110480"
+    }
+   },
+   {
+    "item": "attribution:strategic_pivot",
+    "A": {
+     "code": "strategic_pivot",
+     "summary": "Investor NRFC says the company is shifting from product development to commercialising its technology globally, changing the skills mix.",
+     "attribution": "press_reported",
+     "source_url": "https://www.abc.net.au/news/2026-09-08/harrison-ai-lays-off-australian-staff-after-32m-investment/107110480"
+    },
+    "B": {
+     "code": "strategic_pivot",
+     "summary": "Founders and the NRFC statement describe a shift from product development to commercial go-to-market.",
+     "attribution": "company_stated",
+     "source_url": "https://www.forbes.com.au/?p=207709"
+    }
+   },
+   {
+    "item": "date",
+    "A": "2026-04-30",
+    "B": "2026-04-15"
+   },
+   {
+    "item": "denials",
+    "A": [],
+    "B": [
+     {
+      "target": "financial_distress",
+      "speaker": "company",
+      "summary": "Founders say the cut was about growth strategy, not cash flow.",
+      "source_url": "https://www.forbes.com.au/?p=207709"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "K2643",
+  "company": "Quora",
+  "event": {
+   "event_date": "2026-04-16",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://quorablog.quora.com/Update?ch=10&oid=246876762&share=572b9cd0&srid=57WTZa&target_type=post",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://laffaz.com/quora-layoffs-poe-adam-dangelo/",
+   "https://quorablog.quora.com/Update?ch=10&oid=246876762&share=572b9cd0&srid=57WTZa&target_type=post"
+  ],
+  "items": [
+   {
+    "item": "functions",
+    "A": [],
+    "B": [
+     "corporate"
+    ]
+   },
+   {
+    "item": "reason:organizational_realignment",
+    "A": {
+     "code": "organizational_realignment",
+     "summary": "The company is reorganising into smaller, more focused teams that keep the two products financially independent.",
+     "attribution": "company_stated",
+     "source_url": "https://laffaz.com/quora-layoffs-poe-adam-dangelo/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K2859",
+  "company": "Meta",
+  "event": {
+   "event_date": "2026-05-20",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 8000,
+    "pct": 0.1
+   },
+   "starting_link": "https://www.cnbc.com/2026/05/20/meta-layoffs-zuckerberg-says-success-isnt-a-given-in-memo.html",
+   "other_events_same_company": [
+    {
+     "key": "K5175",
+     "date": "2026-01-13",
+     "laid_off": 1500
+    },
+    {
+     "key": "K2533",
+     "date": "2026-03-25",
+     "laid_off": 700
+    },
+    {
+     "key": "K6459",
+     "date": "2026-04-02",
+     "laid_off": 200
+    }
+   ]
+  },
+  "links": [
+   "https://about.fb.com/news/",
+   "https://thenextweb.com/news/meta-layoffs-may-2026-ai-restructuring-thousands",
+   "https://fortune.com/2026/05/21/meta-10-percent-workforce-layoffs-ai-tech-success-is-not-a-given-8-thousand-employees-mark-zuckerberg/",
+   "https://thenextweb.com/news/meta-layoffs-8000-ai-restructuring-may-2026",
+   "https://www.cnbc.com/2026/05/20/meta-layoffs-zuckerberg-says-success-isnt-a-given-in-memo.html",
+   "https://www.opb.org/article/2026/04/23/meta-will-lay-off-10percent-of-its-staff/",
+   "https://news.bloomberglaw.com/daily-labor-report/meta-begins-job-cuts-in-efficiency-push-spurred-on-by-ai"
+  ],
+  "items": [
+   {
+    "item": "reason:cost_cutting",
+    "A": {
+     "code": "cost_cutting",
+     "summary": "HR head Gale's memo: run more efficiently and offset other investments.",
+     "attribution": "company_stated",
+     "source_url": "https://thenextweb.com/news/meta-layoffs-8000-ai-restructuring-may-2026"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "date",
+    "A": "2026-04-23",
+    "B": "2026-05-20"
+   },
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "performance_cull",
+      "speaker": "company",
+      "summary": "Memo distinguishes the May round as structural, not performance-based.",
+      "source_url": "https://thenextweb.com/news/meta-layoffs-8000-ai-restructuring-may-2026"
+     }
+    ],
+    "B": []
+   },
+   {
+    "item": "attribution:ai_investment_reallocation",
+    "A": {
+     "code": "ai_investment_reallocation",
+     "summary": "CNBC: April memo said the cuts help offset investments in areas like AI.",
+     "attribution": "company_stated",
+     "source_url": "https://www.cnbc.com/2026/05/20/meta-layoffs-zuckerberg-says-success-isnt-a-given-in-memo.html"
+    },
+    "B": {
+     "code": "ai_investment_reallocation",
+     "summary": "Reported CEO memo connects workforce changes with AI priorities.",
+     "attribution": "press_reported",
+     "source_url": "https://fortune.com/2026/05/21/meta-10-percent-workforce-layoffs-ai-tech-success-is-not-a-given-8-thousand-employees-mark-zuckerberg/"
+    }
+   },
+   {
+    "item": "reason:ai_work_redesign",
+    "A": {
+     "code": "ai_work_redesign",
+     "summary": "TNW: the same restructuring reorganises teams into AI-focused pods.",
+     "attribution": "press_reported",
+     "source_url": "https://thenextweb.com/news/meta-layoffs-8000-ai-restructuring-may-2026"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "functions",
+    "A": [
+     "operations",
+     "people",
+     "sales"
+    ],
+    "B": []
+   }
+  ]
+ },
+ {
+  "key": "K6168",
+  "company": "Parker",
+  "event": {
+   "event_date": "2026-05-09",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://techcrunch.com/2026/05/09/fintech-startup-parker-files-for-bankruptcy/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.getparker.com",
+   "https://www.interviewpal.com/layoffs/parker",
+   "https://techcrunch.com/2026/05/09/fintech-startup-parker-files-for-bankruptcy/"
+  ],
+  "items": [
+   {
+    "item": "attribution:shutdown",
+    "A": {
+     "code": "shutdown",
+     "summary": "Bankruptcy and closure support financial distress and shutdown.",
+     "attribution": "company_stated",
+     "source_url": "https://techcrunch.com/2026/05/09/fintech-startup-parker-files-for-bankruptcy/"
+    },
+    "B": {
+     "code": "shutdown",
+     "summary": "TechCrunch reports the startup filed for bankruptcy and is widely reported to have shut down.",
+     "attribution": "press_reported",
+     "source_url": "https://techcrunch.com/2026/05/09/fintech-startup-parker-files-for-bankruptcy/"
+    }
+   },
+   {
+    "item": "attribution:financial_distress",
+    "A": {
+     "code": "financial_distress",
+     "summary": "Bankruptcy and closure support financial distress and shutdown.",
+     "attribution": "company_stated",
+     "source_url": "https://techcrunch.com/2026/05/09/fintech-startup-parker-files-for-bankruptcy/"
+    },
+    "B": {
+     "code": "financial_distress",
+     "summary": "Consultant Jason Mikula, cited by TechCrunch, says failed acquisition talks led to the abrupt shutdown.",
+     "attribution": "reported_inference",
+     "source_url": "https://techcrunch.com/2026/05/09/fintech-startup-parker-files-for-bankruptcy/"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K5377",
+  "company": "Interview Kickstart",
+  "event": {
+   "event_date": "2026-05-29",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 50,
+    "pct": null
+   },
+   "starting_link": "https://inc42.com/buzz/blume-backed-interview-kickstart-lays-off-nearly-50-employees-amid-ai-automation-push/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://inc42.com/buzz/blume-backed-interview-kickstart-lays-off-nearly-50-employees-amid-ai-automation-push/",
+   "https://www.startupresearcher.com/news/blume-backed-interview-kickstart-lays-off-staff-citing-ai",
+   "https://interviewkickstart.com/newsroom",
+   "https://6figr.com/layoffs/Interview-Kickstart"
+  ],
+  "items": [
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "demand_decline",
+      "speaker": "company",
+      "summary": "Cofounder rejected the claimed enrollment decline.",
+      "source_url": "https://inc42.com/buzz/blume-backed-interview-kickstart-lays-off-nearly-50-employees-amid-ai-automation-push/"
+     },
+     {
+      "target": "strategic_pivot",
+      "speaker": "company",
+      "summary": "Cofounder says the company still focuses on B2C AI learning alongside B2B.",
+      "source_url": "https://inc42.com/buzz/blume-backed-interview-kickstart-lays-off-nearly-50-employees-amid-ai-automation-push/"
+     }
+    ],
+    "B": []
+   },
+   {
+    "item": "reason:strategic_pivot",
+    "A": {
+     "code": "strategic_pivot",
+     "summary": "Sources say the company is shifting focus to B2B.",
+     "attribution": "press_reported",
+     "source_url": "https://inc42.com/buzz/blume-backed-interview-kickstart-lays-off-nearly-50-employees-amid-ai-automation-push/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:ai_transition",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_transition",
+     "summary": "Anonymous sources attribute the restructuring to increased AI automation, without specifying automated tasks. The cofounder disputes enrollment decline and the reported headcount; this is not his confirmation of AI displacement.",
+     "attribution": "press_reported",
+     "source_url": "https://inc42.com/buzz/blume-backed-interview-kickstart-lays-off-nearly-50-employees-amid-ai-automation-push/"
+    }
+   },
+   {
+    "item": "reason:ai_substitution",
+    "A": {
+     "code": "ai_substitution",
+     "summary": "Sources say the primary reason was increased AI automation.",
+     "attribution": "press_reported",
+     "source_url": "https://inc42.com/buzz/blume-backed-interview-kickstart-lays-off-nearly-50-employees-amid-ai-automation-push/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "functions",
+    "A": [
+     "operations",
+     "support"
+    ],
+    "B": []
+   }
+  ]
+ },
+ {
+  "key": "K7578",
+  "company": "Epic Games",
+  "event": {
+   "event_date": "2026-03-24",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 1000,
+    "pct": null
+   },
+   "starting_link": "https://www.epicgames.com/site/en-US/news/todays-layoffs",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.gamesradar.com/games/fortnite/epic-games-lays-off-over-1-000-people-ceo-tim-sweeney-says-im-sorry-were-here-again-and-blames-the-downturn-in-fortnite-engagement/",
+   "https://www.pbs.org/newshour/economy/epic-games-lays-off-more-than-1000-employees-as-fortnite-engagement-slows",
+   "https://news.bloomberglaw.com/daily-labor-report/epic-games-cuts-about-1-000-jobs-amid-fortnite-slump-1",
+   "https://www.epicgames.com/site/en-US/news/todays-layoffs"
+  ],
+  "items": [
+   {
+    "item": "pct",
+    "A": null,
+    "B": 0.2
+   },
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "all_ai",
+      "speaker": "company",
+      "summary": "Company explicitly says the layoffs are unrelated to AI.",
+      "source_url": "https://www.epicgames.com/site/en-US/news/todays-layoffs"
+     }
+    ],
+    "B": [
+     {
+      "target": "AI",
+      "speaker": "company",
+      "summary": "The memo says the layoffs are not related to AI.",
+      "source_url": "https://www.pbs.org/newshour/economy/epic-games-lays-off-more-than-1000-employees-as-fortnite-engagement-slows"
+     }
+    ]
+   },
+   {
+    "item": "reason:market_conditions",
+    "A": "not recorded",
+    "B": {
+     "code": "market_conditions",
+     "summary": "CEO cites the most extreme market conditions since the company's early days.",
+     "attribution": "company_stated",
+     "source_url": "https://www.pbs.org/newshour/economy/epic-games-lays-off-more-than-1000-employees-as-fortnite-engagement-slows"
+    }
+   },
+   {
+    "item": "reason:financial_distress",
+    "A": "not recorded",
+    "B": {
+     "code": "financial_distress",
+     "summary": "CEO says major cuts are needed to keep the company funded.",
+     "attribution": "company_stated",
+     "source_url": "https://news.bloomberglaw.com/daily-labor-report/epic-games-cuts-about-1-000-jobs-amid-fortnite-slump-1"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K6370",
+  "company": "BlocPower",
+  "event": {
+   "event_date": "2026-08-19",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://www.latitudemedia.com/news/scoop-blocpower-is-shutting-down/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.latitudemedia.com/news/scoop-blocpower-is-shutting-down/",
+   "https://www.latitudemedia.com/news/blocpower-faces-restructuring-investors-stand-to-lose/",
+   "https://6figr.com/layoffs/BlocPower",
+   "https://www.blocpower.io/"
+  ],
+  "items": [
+   {
+    "item": "reason:market_conditions",
+    "A": {
+     "code": "market_conditions",
+     "summary": "Latitude links the company's troubles to higher interest rates and electricity prices and to frozen federal electrification funding.",
+     "attribution": "reported_inference",
+     "source_url": "https://www.latitudemedia.com/news/scoop-blocpower-is-shutting-down/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K9729",
+  "company": "Ticketmaster",
+  "event": {
+   "event_date": "2026-05-07",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 350,
+    "pct": 0.08
+   },
+   "starting_link": "https://hoodline.com/2026/05/ticketmaster-axes-350-jobs-as-it-fast-tracks-new-tech/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.musicbusinessworldwide.com/ticketmaster-cuts-around-350-jobs-8-of-global-workforce-in-engineering-product-and-design-restructuring-report/",
+   "https://hoodline.com/2026/05/ticketmaster-axes-350-jobs-as-it-fast-tracks-new-tech/",
+   "https://news.pollstar.com/2026/05/06/ticketmaster-cuts-8-of-staff-350-employees-primarily-in-engineering-product-design/"
+  ],
+  "items": [
+   {
+    "item": "reason:strategic_priorities",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_priorities",
+     "summary": "Global president: stronger prioritization and more energy behind specific initiatives.",
+     "attribution": "company_stated",
+     "source_url": "https://news.pollstar.com/2026/05/06/ticketmaster-cuts-8-of-staff-350-employees-primarily-in-engineering-product-design/"
+    }
+   },
+   {
+    "item": "reason:ai_transition",
+    "A": {
+     "code": "ai_transition",
+     "summary": "Hoodline attributes this restructuring to an AI-oriented strategy. Keep the press attribution alongside the company explanation about priorities and layers; neither proves automated replacement of each role.",
+     "attribution": "press_reported",
+     "source_url": "https://hoodline.com/2026/05/ticketmaster-axes-350-jobs-as-it-fast-tracks-new-tech/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K5659",
+  "company": "PortSwigger",
+  "event": {
+   "event_date": "2026-11-30",
+   "country": "United Kingdom",
+   "figure_to_verify": {
+    "laid_off": 45,
+    "pct": 0.25
+   },
+   "starting_link": "https://x.com/DafyddStuttard/status/2127797850570432868",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://x.com/DafyddStuttard/status/2127797850570432868",
+   "https://www.theregister.com/a/5314179",
+   "https://www.secrss.com/articles/96753",
+   "https://portswigger.net/blog/a-difficult-change-at-portswigger"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_transition",
+    "A": {
+     "code": "ai_transition",
+     "summary": "secrss reports the CEO wrote that AI did not cause the performance gaps but made fixing them more urgent.",
+     "attribution": "company_stated",
+     "source_url": "https://www.secrss.com/articles/96753"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "cost_cutting",
+      "speaker": "company",
+      "summary": "CEO: no cost-saving or headcount target.",
+      "source_url": "https://www.theregister.com/a/5314179"
+     },
+     {
+      "target": "ai_substitution",
+      "speaker": "company",
+      "summary": "CEO: no decision to replace people with AI.",
+      "source_url": "https://www.theregister.com/a/5314179"
+     }
+    ],
+    "B": [
+     {
+      "target": "replacement",
+      "speaker": "company",
+      "summary": "\"we did not decide to replace people with AI\".",
+      "source_url": "https://www.theregister.com/a/5314179"
+     },
+     {
+      "target": "cost_cutting",
+      "speaker": "company",
+      "summary": "\"We did not set a cost-saving or headcount target\".",
+      "source_url": "https://www.theregister.com/a/5314179"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "K1499",
+  "company": "Radial",
+  "event": {
+   "event_date": "2026-12-14",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 80,
+    "pct": null
+   },
+   "starting_link": "https://bhbusiness.com/2026/12/15/radial-lays-off-dozens-4-months-after-mindful-health-solutions-acquisition/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://bhbusiness.com/2026/12/15/radial-lays-off-dozens-4-months-after-mindful-health-solutions-acquisition/",
+   "https://meetradial.com/"
+  ],
+  "items": [
+   {
+    "item": "functions",
+    "A": [
+     "operations",
+     "support"
+    ],
+    "B": [
+     "operations"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "K4969",
+  "company": "Tipalti",
+  "event": {
+   "event_date": "2026-01-15",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 100,
+    "pct": null
+   },
+   "starting_link": "https://en.globes.co.il/en/article-tipalti-laying-off-dozens-of-employees-1001532153",
+   "other_events_same_company": [
+    {
+     "key": "K1945",
+     "date": "2026-11-18",
+     "laid_off": null
+    }
+   ]
+  },
+  "links": [
+   "https://www.calcalist.co.il/article/b1iizpirgx",
+   "https://www.bizportal.co.il/BizTech/news/article/20026338",
+   "https://www.calcalistech.com/ctechnews/article/syrnrsyvgg",
+   "https://www.calcalistech.com/ctechnews/article/3ou5lg6e7",
+   "https://tipalti.com/company/newsroom/",
+   "https://www.geektime.co.il/tipalti-layoffs-jan-2026/",
+   "https://www.calcalistech.com/ctechnews/article/byeqbjoukx",
+   "https://en.globes.co.il/en/article-tipalti-laying-off-dozens-of-employees-1001532153",
+   "https://layoffcheck.pages.dev/companies/tipalti"
+  ],
+  "items": [
+   {
+    "item": "functions",
+    "A": [],
+    "B": [
+     "engineering",
+     "sales"
+    ]
+   },
+   {
+    "item": "reason:strategic_pivot",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_pivot",
+     "summary": "CEO describes shifting toward mid-market customers and changing development priorities; the previous cost-cutting tag lacked support.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/syrnrsyvgg"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K9615",
+  "company": "Luno",
+  "event": {
+   "event_date": "2026-07-28",
+   "country": "United Kingdom",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.2
+   },
+   "starting_link": "https://www.bloomberg.com/news/articles/2026-07-28/cryptocurrency-exchange-luno-to-cut-20-of-global-staff",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://techcentral.co.za/luno-cutting-a-fifth-of-its-workforce-south-africa-not-spared/284237/",
+   "https://cointelegraph.com/news/luno-cuts-staff-crypto-layoffs-july",
+   "https://decrypt.co/374699/crypto-exchange-luno-cuts-global-staff-by-a-fifth-citing-automation",
+   "https://www.luno.com/blog",
+   "https://news.bloomberglaw.com/crypto/cryptocurrency-exchange-luno-to-cut-20-of-global-staff",
+   "https://www.bloomberg.com/news/articles/2026-07-28/cryptocurrency-exchange-luno-to-cut-20-of-global-staff"
+  ],
+  "items": [
+   {
+    "item": "reason:operational_efficiency",
+    "A": {
+     "code": "operational_efficiency",
+     "summary": "CEO says automation tools are changing the resource model, allowing a leaner structure.",
+     "attribution": "company_stated",
+     "source_url": "https://decrypt.co/374699/crypto-exchange-luno-cuts-global-staff-by-a-fifth-citing-automation"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:cost_cutting",
+    "A": "not recorded",
+    "B": {
+     "code": "cost_cutting",
+     "summary": "CEO says Luno will trim costs in line with market conditions.",
+     "attribution": "company_stated",
+     "source_url": "https://news.bloomberglaw.com/crypto/cryptocurrency-exchange-luno-to-cut-20-of-global-staff"
+    }
+   },
+   {
+    "item": "attribution:strategic_pivot",
+    "A": {
+     "code": "strategic_pivot",
+     "summary": "Business is reorganized into three units as Luno moves toward B2B and institutional infrastructure (Decrypt).",
+     "attribution": "press_reported",
+     "source_url": "https://decrypt.co/374699/crypto-exchange-luno-cuts-global-staff-by-a-fifth-citing-automation"
+    },
+    "B": {
+     "code": "strategic_pivot",
+     "summary": "Reorganization scales the business-to-business unit.",
+     "attribution": "company_stated",
+     "source_url": "https://news.bloomberglaw.com/crypto/cryptocurrency-exchange-luno-to-cut-20-of-global-staff"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K7600",
+  "company": "BigID",
+  "event": {
+   "event_date": "2026-05-26",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.2
+   },
+   "starting_link": "https://www.calcalistech.com/ctechnews/article/b1lzc87ezl",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.baguete.com.br/noticias/bigid-troca-funcionarios-por-ia",
+   "https://bigid.com/company/news/",
+   "https://www.bizportal.co.il/BizTech/news/article/20032807",
+   "https://www.calcalistech.com/ctechnews/article/b1lzc87ezl"
+  ],
+  "items": [
+   {
+    "item": "laid_off",
+    "A": 150,
+    "B": null
+   }
+  ]
+ },
+ {
+  "key": "K8429",
+  "company": "Qualcomm",
+  "event": {
+   "event_date": "2026-04-09",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 104,
+    "pct": null
+   },
+   "starting_link": "https://www.sandiegouniontribune.com/2026/04/09/qualcomm-lays-off-dozens-of-senior-positions-in-san-diego/",
+   "other_events_same_company": [
+    {
+     "key": "K9010",
+     "date": "2026-10-20",
+     "laid_off": null
+    },
+    {
+     "key": "K2623",
+     "date": "2026-11-11",
+     "laid_off": 1500
+    }
+   ]
+  },
+  "links": [
+   "https://www.kadoa.com/layoffs/company/qualcomm-incorporated-10350-sorrento-valley-road",
+   "https://www.layofftracker.us/layoffs/company/qualcomm/2026/page/3",
+   "https://fourweekmba.com/ai-qualcomm-filed-for-517-california-layoffs-nearly-5x-april/",
+   "https://www.warntracker.com/company/qualcomm-incorporated-5775-morehouse-drive",
+   "https://www.qualcomm.com/news/releases",
+   "https://www.sandiegouniontribune.com/2026/04/09/qualcomm-lays-off-dozens-of-senior-positions-in-san-diego/",
+   "https://www.arcamax.com/business/businessnews/s-4066311"
+  ],
+  "items": [
+   {
+    "item": "laid_off",
+    "A": null,
+    "B": 66
+   },
+   {
+    "item": "date",
+    "A": "2026-04-09",
+    "B": "2026-04-02"
+   },
+   {
+    "item": "functions",
+    "A": [
+     "engineering",
+     "it_security",
+     "marketing",
+     "support"
+    ],
+    "B": []
+   }
+  ]
+ },
+ {
+  "key": "K5445",
+  "company": "Explorium",
+  "event": {
+   "event_date": "2026-11-04",
+   "country": "Israel",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://www.calcalistech.com/ctechnews/article/skvs9uupme",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.explorium.ai/blog/news-and-updates/farewell-from-explorium-with-gratitude/",
+   "https://www.mako.co.il/nexter-news/Article-d1c4594b3c5a1a1027.htm",
+   "https://il.linkedin.com/in/barakstein",
+   "https://www.calcalistech.com/ctechnews/article/skvs9uupme",
+   "https://www.ice.co.il/finance/news/article/1136329"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_market_disruption",
+    "A": {
+     "code": "ai_market_disruption",
+     "summary": "Press says the founders described efforts to adapt to rapid AI market change that did not suffice.",
+     "attribution": "press_reported",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/skvs9uupme"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K5032",
+  "company": "Rapid7",
+  "event": {
+   "event_date": "2026-08-10",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 313,
+    "pct": 0.12
+   },
+   "starting_link": "https://www.bizjournals.com/boston/news/2026/08/10/rapid7-layoffs-new-ceo.html",
+   "other_events_same_company": [
+    {
+     "key": "K3600",
+     "date": "2026-07-14",
+     "laid_off": 21
+    }
+   ]
+  },
+  "links": [
+   "https://www.bizjournals.com/boston/news/2026/08/10/rapid7-layoffs-new-ceo.html",
+   "https://finviz.com/news/380073/rapid7-announces-second-quarter-2026-financial-results",
+   "https://investors.rapid7.com/news/",
+   "https://www.bankinfosecurity.com/rapid7-lays-off-12-staff-as-new-ceo-reshapes-cyber-firm-a-32526",
+   "https://siliconangle.com/2026/08/10/rapid7-beats-estimates-raises-profit-outlook-cuts-12-staff/",
+   "https://www.bostonglobe.com/2026/08/10/business/rapid7-layoffs/"
+  ],
+  "items": [
+   {
+    "item": "laid_off",
+    "A": 313,
+    "B": 300
+   },
+   {
+    "item": "reason:strategic_pivot",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_pivot",
+     "summary": "CEO says the company is narrowing to detection and response and exposure management and aligning resources to the core platform.",
+     "attribution": "company_stated",
+     "source_url": "https://finviz.com/news/380073/rapid7-announces-second-quarter-2026-financial-results"
+    }
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": {
+     "code": "strategic_priorities",
+     "summary": "The plan aligns resources and investment to the core platform, with focus on detection and response and exposure management.",
+     "attribution": "company_stated",
+     "source_url": "https://www.bankinfosecurity.com/rapid7-lays-off-12-staff-as-new-ceo-reshapes-cyber-firm-a-32526"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:operational_efficiency",
+    "A": "not recorded",
+    "B": {
+     "code": "operational_efficiency",
+     "summary": "CEO says the restructuring drives efficiency and focus.",
+     "attribution": "company_stated",
+     "source_url": "https://www.bankinfosecurity.com/rapid7-lays-off-12-staff-as-new-ceo-reshapes-cyber-firm-a-32526"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K3368",
+  "company": "Wi-Charge",
+  "event": {
+   "event_date": "2026-08-23",
+   "country": "Israel",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://www.calcalistech.com/ctechnews/article/ry3w7nodgg",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://newsletter.failory.com/p/electricity-through-thin-air",
+   "https://www.wi-charge.com",
+   "https://invidis.com/news/2026/08/wireless-power-the-end-of-wi-charge/",
+   "https://www.calcalistech.com/ctechnews/article/ry3w7nodgg",
+   "https://www.bizportal.co.il/BizTech/news/article/20040203"
+  ],
+  "items": [
+   {
+    "item": "reason:demand_decline",
+    "A": {
+     "code": "demand_decline",
+     "summary": "Slow market adoption is given as a cause, following the founder’s account.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/ry3w7nodgg"
+    },
+    "B": "not recorded"
+   }
+  ]
+ }
+]

@@ -1,0 +1,951 @@
+{
+ "definition": "Share of counted announcements with at least one AI reason. Several reasons can apply.",
+ "version_1": {
+  "year": {
+   "ai": 175,
+   "announcements": 459,
+   "share": 0.3813
+  },
+  "H1": {
+   "ai": 110,
+   "announcements": 234,
+   "share": 0.4701
+  },
+  "H2": {
+   "ai": 65,
+   "announcements": 225,
+   "share": 0.2889
+  },
+  "Q1": {
+   "ai": 38,
+   "announcements": 98,
+   "share": 0.3878
+  },
+  "Q2": {
+   "ai": 72,
+   "announcements": 136,
+   "share": 0.5294
+  },
+  "Q3": {
+   "ai": 35,
+   "announcements": 113,
+   "share": 0.3097
+  },
+  "Q4": {
+   "ai": 30,
+   "announcements": 112,
+   "share": 0.2679
+  }
+ },
+ "version_1_without_tracker_labels": {
+  "year": {
+   "ai": 163,
+   "announcements": 459,
+   "share": 0.3551
+  },
+  "H1": {
+   "ai": 99,
+   "announcements": 234,
+   "share": 0.4231
+  },
+  "H2": {
+   "ai": 64,
+   "announcements": 225,
+   "share": 0.2844
+  },
+  "Q1": {
+   "ai": 34,
+   "announcements": 98,
+   "share": 0.3469
+  },
+  "Q2": {
+   "ai": 65,
+   "announcements": 136,
+   "share": 0.4779
+  },
+  "Q3": {
+   "ai": 34,
+   "announcements": 113,
+   "share": 0.3009
+  },
+  "Q4": {
+   "ai": 30,
+   "announcements": 112,
+   "share": 0.2679
+  }
+ },
+ "version_2": {
+  "year": {
+   "ai": 189,
+   "announcements": 455,
+   "share": 0.4154
+  },
+  "H1": {
+   "ai": 119,
+   "announcements": 233,
+   "share": 0.5107
+  },
+  "H2": {
+   "ai": 70,
+   "announcements": 222,
+   "share": 0.3153
+  },
+  "Q1": {
+   "ai": 42,
+   "announcements": 99,
+   "share": 0.4242
+  },
+  "Q2": {
+   "ai": 77,
+   "announcements": 134,
+   "share": 0.5746
+  },
+  "Q3": {
+   "ai": 36,
+   "announcements": 112,
+   "share": 0.3214
+  },
+  "Q4": {
+   "ai": 34,
+   "announcements": 110,
+   "share": 0.3091
+  }
+ },
+ "version_2_without_tracker_only": {
+  "year": {
+   "ai": 175,
+   "announcements": 455,
+   "share": 0.3846
+  },
+  "H1": {
+   "ai": 106,
+   "announcements": 233,
+   "share": 0.4549
+  },
+  "H2": {
+   "ai": 69,
+   "announcements": 222,
+   "share": 0.3108
+  },
+  "Q1": {
+   "ai": 38,
+   "announcements": 99,
+   "share": 0.3838
+  },
+  "Q2": {
+   "ai": 68,
+   "announcements": 134,
+   "share": 0.5075
+  },
+  "Q3": {
+   "ai": 35,
+   "announcements": 112,
+   "share": 0.3125
+  },
+  "Q4": {
+   "ai": 34,
+   "announcements": 110,
+   "share": 0.3091
+  }
+ },
+ "version_2_company_stated": {
+  "year": {
+   "ai": 140,
+   "announcements": 455,
+   "share": 0.3077
+  },
+  "H1": {
+   "ai": 87,
+   "announcements": 233,
+   "share": 0.3734
+  },
+  "H2": {
+   "ai": 53,
+   "announcements": 222,
+   "share": 0.2387
+  },
+  "Q1": {
+   "ai": 30,
+   "announcements": 99,
+   "share": 0.303
+  },
+  "Q2": {
+   "ai": 57,
+   "announcements": 134,
+   "share": 0.4254
+  },
+  "Q3": {
+   "ai": 26,
+   "announcements": 112,
+   "share": 0.2321
+  },
+  "Q4": {
+   "ai": 27,
+   "announcements": 110,
+   "share": 0.2455
+  }
+ },
+ "version_2_ai_substitution": {
+  "year": {
+   "ai": 29,
+   "announcements": 455,
+   "share": 0.0637
+  },
+  "H1": {
+   "ai": 17,
+   "announcements": 233,
+   "share": 0.073
+  },
+  "H2": {
+   "ai": 12,
+   "announcements": 222,
+   "share": 0.0541
+  },
+  "Q1": {
+   "ai": 7,
+   "announcements": 99,
+   "share": 0.0707
+  },
+  "Q2": {
+   "ai": 10,
+   "announcements": 134,
+   "share": 0.0746
+  },
+  "Q3": {
+   "ai": 7,
+   "announcements": 112,
+   "share": 0.0625
+  },
+  "Q4": {
+   "ai": 5,
+   "announcements": 110,
+   "share": 0.0455
+  }
+ },
+ "version_2_evidence_published_within_30_days": {
+  "year": {
+   "ai": 152,
+   "announcements": 455,
+   "share": 0.3341
+  },
+  "H1": {
+   "ai": 94,
+   "announcements": 233,
+   "share": 0.4034
+  },
+  "H2": {
+   "ai": 58,
+   "announcements": 222,
+   "share": 0.2613
+  },
+  "Q1": {
+   "ai": 31,
+   "announcements": 99,
+   "share": 0.3131
+  },
+  "Q2": {
+   "ai": 63,
+   "announcements": 134,
+   "share": 0.4701
+  },
+  "Q3": {
+   "ai": 28,
+   "announcements": 112,
+   "share": 0.25
+  },
+  "Q4": {
+   "ai": 30,
+   "announcements": 110,
+   "share": 0.2727
+  }
+ },
+ "version_2_without_reasons_decided_by_accumulated_links": {
+  "year": {
+   "ai": 166,
+   "announcements": 455,
+   "share": 0.3648
+  },
+  "H1": {
+   "ai": 102,
+   "announcements": 233,
+   "share": 0.4378
+  },
+  "H2": {
+   "ai": 64,
+   "announcements": 222,
+   "share": 0.2883
+  },
+  "Q1": {
+   "ai": 35,
+   "announcements": 99,
+   "share": 0.3535
+  },
+  "Q2": {
+   "ai": 67,
+   "announcements": 134,
+   "share": 0.5
+  },
+  "Q3": {
+   "ai": 31,
+   "announcements": 112,
+   "share": 0.2768
+  },
+  "Q4": {
+   "ai": 33,
+   "announcements": 110,
+   "share": 0.3
+  }
+ },
+ "version_2_complete_closure_only": {
+  "year": {
+   "ai": 153,
+   "announcements": 336,
+   "share": 0.4554
+  },
+  "H1": {
+   "ai": 98,
+   "announcements": 181,
+   "share": 0.5414
+  },
+  "H2": {
+   "ai": 55,
+   "announcements": 155,
+   "share": 0.3548
+  },
+  "Q1": {
+   "ai": 33,
+   "announcements": 76,
+   "share": 0.4342
+  },
+  "Q2": {
+   "ai": 65,
+   "announcements": 105,
+   "share": 0.619
+  },
+  "Q3": {
+   "ai": 28,
+   "announcements": 81,
+   "share": 0.3457
+  },
+  "Q4": {
+   "ai": 27,
+   "announcements": 74,
+   "share": 0.3649
+  }
+ },
+ "version_2_events_at_least_30_days_old_at_review": {
+  "year": {
+   "ai": 179,
+   "announcements": 425,
+   "share": 0.4212
+  },
+  "H1": {
+   "ai": 119,
+   "announcements": 233,
+   "share": 0.5107
+  },
+  "H2": {
+   "ai": 60,
+   "announcements": 192,
+   "share": 0.3125
+  },
+  "Q1": {
+   "ai": 42,
+   "announcements": 99,
+   "share": 0.4242
+  },
+  "Q2": {
+   "ai": 77,
+   "announcements": 134,
+   "share": 0.5746
+  },
+  "Q3": {
+   "ai": 36,
+   "announcements": 112,
+   "share": 0.3214
+  },
+  "Q4": {
+   "ai": 24,
+   "announcements": 80,
+   "share": 0.3
+  }
+ },
+ "blind_first_coding_only": {
+  "year": {
+   "ai": 166,
+   "announcements": 457,
+   "share": 0.3632
+  },
+  "H1": {
+   "ai": 103,
+   "announcements": 234,
+   "share": 0.4402
+  },
+  "H2": {
+   "ai": 63,
+   "announcements": 223,
+   "share": 0.2825
+  },
+  "Q1": {
+   "ai": 36,
+   "announcements": 99,
+   "share": 0.3636
+  },
+  "Q2": {
+   "ai": 67,
+   "announcements": 135,
+   "share": 0.4963
+  },
+  "Q3": {
+   "ai": 32,
+   "announcements": 114,
+   "share": 0.2807
+  },
+  "Q4": {
+   "ai": 31,
+   "announcements": 109,
+   "share": 0.2844
+  }
+ },
+ "blind_first_coding_company_stated": {
+  "year": {
+   "ai": 135,
+   "announcements": 457,
+   "share": 0.2954
+  },
+  "H1": {
+   "ai": 82,
+   "announcements": 234,
+   "share": 0.3504
+  },
+  "H2": {
+   "ai": 53,
+   "announcements": 223,
+   "share": 0.2377
+  },
+  "Q1": {
+   "ai": 27,
+   "announcements": 99,
+   "share": 0.2727
+  },
+  "Q2": {
+   "ai": 55,
+   "announcements": 135,
+   "share": 0.4074
+  },
+  "Q3": {
+   "ai": 28,
+   "announcements": 114,
+   "share": 0.2456
+  },
+  "Q4": {
+   "ai": 25,
+   "announcements": 109,
+   "share": 0.2294
+  }
+ },
+ "people": {
+  "version_1": {
+   "H1": {
+    "sum_of_known_figures": 80245,
+    "with_figure": 149,
+    "without_figure": 85
+   },
+   "H2": {
+    "sum_of_known_figures": 36048,
+    "with_figure": 128,
+    "without_figure": 97
+   }
+  },
+  "version_2": {
+   "H1": {
+    "sum_of_known_figures": 79772,
+    "with_figure": 156,
+    "without_figure": 77
+   },
+   "H2": {
+    "sum_of_known_figures": 34431,
+    "with_figure": 130,
+    "without_figure": 92
+   }
+  }
+ },
+ "reasons_version_2": {
+  "H1": {
+   "cost_cutting": 66,
+   "organizational_consolidation": 44,
+   "ai_productivity": 42,
+   "strategic_priorities": 42,
+   "organizational_realignment": 38,
+   "ai_investment_reallocation": 34,
+   "strategic_pivot": 33,
+   "ai_work_redesign": 27,
+   "ai_transition": 26,
+   "market_conditions": 24,
+   "operational_efficiency": 22,
+   "unit_closure": 22,
+   "financial_distress": 20,
+   "ai_substitution": 17,
+   "work_relocation": 17,
+   "demand_decline": 16,
+   "ai_market_disruption": 15,
+   "m_and_a": 15,
+   "shutdown": 15,
+   "performance_cull": 6,
+   "regulatory": 5,
+   "market_exit": 4,
+   "ipo_prep": 3,
+   "lost_contract": 2,
+   "overhiring_correction": 2
+  },
+  "H2": {
+   "cost_cutting": 70,
+   "strategic_priorities": 54,
+   "organizational_realignment": 47,
+   "organizational_consolidation": 42,
+   "strategic_pivot": 31,
+   "shutdown": 28,
+   "operational_efficiency": 26,
+   "financial_distress": 26,
+   "market_conditions": 23,
+   "demand_decline": 18,
+   "ai_investment_reallocation": 18,
+   "unit_closure": 17,
+   "work_relocation": 15,
+   "ai_work_redesign": 14,
+   "ai_market_disruption": 14,
+   "m_and_a": 13,
+   "ai_transition": 13,
+   "ai_productivity": 13,
+   "ai_substitution": 12,
+   "regulatory": 6,
+   "performance_cull": 5,
+   "overhiring_correction": 3,
+   "market_exit": 2,
+   "lost_contract": 2,
+   "ipo_prep": 1
+  }
+ },
+ "recent_tail": [
+  {
+   "month": "2026-01",
+   "announcements": 33,
+   "days_to_review_min": 329,
+   "days_to_review_max": 352,
+   "complete": 27,
+   "with_figure": 26,
+   "with_sourced_reason": 33
+  },
+  {
+   "month": "2026-02",
+   "announcements": 31,
+   "days_to_review_min": 300,
+   "days_to_review_max": 326,
+   "complete": 22,
+   "with_figure": 22,
+   "with_sourced_reason": 26
+  },
+  {
+   "month": "2026-03",
+   "announcements": 35,
+   "days_to_review_min": 269,
+   "days_to_review_max": 298,
+   "complete": 27,
+   "with_figure": 24,
+   "with_sourced_reason": 35
+  },
+  {
+   "month": "2026-04",
+   "announcements": 38,
+   "days_to_review_min": 239,
+   "days_to_review_max": 268,
+   "complete": 30,
+   "with_figure": 23,
+   "with_sourced_reason": 36
+  },
+  {
+   "month": "2026-05",
+   "announcements": 48,
+   "days_to_review_min": 210,
+   "days_to_review_max": 235,
+   "complete": 37,
+   "with_figure": 34,
+   "with_sourced_reason": 45
+  },
+  {
+   "month": "2026-06",
+   "announcements": 48,
+   "days_to_review_min": 178,
+   "days_to_review_max": 207,
+   "complete": 38,
+   "with_figure": 27,
+   "with_sourced_reason": 42
+  },
+  {
+   "month": "2026-07",
+   "announcements": 44,
+   "days_to_review_min": 147,
+   "days_to_review_max": 177,
+   "complete": 36,
+   "with_figure": 28,
+   "with_sourced_reason": 42
+  },
+  {
+   "month": "2026-08",
+   "announcements": 40,
+   "days_to_review_min": 116,
+   "days_to_review_max": 146,
+   "complete": 25,
+   "with_figure": 24,
+   "with_sourced_reason": 36
+  },
+  {
+   "month": "2026-09",
+   "announcements": 28,
+   "days_to_review_min": 86,
+   "days_to_review_max": 115,
+   "complete": 20,
+   "with_figure": 15,
+   "with_sourced_reason": 26
+  },
+  {
+   "month": "2026-10",
+   "announcements": 33,
+   "days_to_review_min": 56,
+   "days_to_review_max": 85,
+   "complete": 22,
+   "with_figure": 21,
+   "with_sourced_reason": 32
+  },
+  {
+   "month": "2026-11",
+   "announcements": 52,
+   "days_to_review_min": 25,
+   "days_to_review_max": 53,
+   "complete": 36,
+   "with_figure": 29,
+   "with_sourced_reason": 49
+  },
+  {
+   "month": "2026-12",
+   "announcements": 25,
+   "days_to_review_min": 4,
+   "days_to_review_max": 24,
+   "complete": 16,
+   "with_figure": 13,
+   "with_sourced_reason": 22
+  }
+ ],
+ "adjudication": {
+  "H1": {
+   "decisions": 603,
+   "previous": 105,
+   "blind": 473,
+   "neither": 15,
+   "unresolved": 9,
+   "rule": 1,
+   "decided_by_accumulated_link": 57
+  },
+  "H2": {
+   "decisions": 455,
+   "blind": 271,
+   "previous": 161,
+   "neither": 15,
+   "rule": 4,
+   "agreed": 2,
+   "unresolved": 2,
+   "decided_by_accumulated_link": 92
+  }
+ },
+ "large_without_ai_reason": [
+  {
+   "record_id": "layoff-2026-163",
+   "company": "Microsoft (corporate)",
+   "date": "2026-07-06",
+   "laid_off": 4800,
+   "reasons": [
+    "cost_cutting",
+    "organizational_consolidation",
+    "strategic_pivot",
+    "strategic_priorities"
+   ],
+   "closure": "complete",
+   "primary_source": "read"
+  },
+  {
+   "record_id": "layoff-2026-339",
+   "company": "Uber",
+   "date": "2026-09-02",
+   "laid_off": 3300,
+   "reasons": [
+    "cost_cutting",
+    "organizational_consolidation",
+    "strategic_priorities"
+   ],
+   "closure": "complete",
+   "primary_source": "quoted_by_press"
+  },
+  {
+   "record_id": "layoff-2026-405",
+   "company": "Fiserv",
+   "date": "2026-11-03",
+   "laid_off": 3000,
+   "reasons": [
+    "cost_cutting"
+   ],
+   "closure": "complete",
+   "primary_source": "quoted_by_press"
+  },
+  {
+   "record_id": "layoff-2026-014",
+   "company": "Ericsson",
+   "date": "2026-01-15",
+   "laid_off": 1600,
+   "reasons": [
+    "cost_cutting",
+    "demand_decline"
+   ],
+   "closure": "complete",
+   "primary_source": "read"
+  },
+  {
+   "record_id": "layoff-2026-183",
+   "company": "Lucid Motors",
+   "date": "2026-06-22",
+   "laid_off": 1500,
+   "reasons": [
+    "cost_cutting",
+    "demand_decline",
+    "organizational_consolidation"
+   ],
+   "closure": "complete",
+   "primary_source": "quoted_by_press"
+  },
+  {
+   "record_id": "layoff-2026-270",
+   "company": "Amazon",
+   "date": "2026-03-05",
+   "laid_off": 1110,
+   "reasons": [
+    "unit_closure",
+    "organizational_realignment"
+   ],
+   "closure": "complete",
+   "primary_source": "quoted_by_press"
+  },
+  {
+   "record_id": "layoff-2026-113",
+   "company": "Sama",
+   "date": "2026-04-16",
+   "laid_off": 1108,
+   "reasons": [
+    "lost_contract"
+   ],
+   "closure": "complete",
+   "primary_source": "quoted_by_press"
+  },
+  {
+   "record_id": "layoff-2026-077",
+   "company": "Epic Games",
+   "date": "2026-03-24",
+   "laid_off": 1000,
+   "reasons": [
+    "cost_cutting",
+    "demand_decline",
+    "financial_distress",
+    "market_conditions"
+   ],
+   "closure": "complete",
+   "primary_source": "quoted_by_press"
+  },
+  {
+   "record_id": "layoff-2026-377",
+   "company": "Netflix",
+   "date": "2026-10-14",
+   "laid_off": 1000,
+   "reasons": [
+    "organizational_realignment",
+    "strategic_priorities"
+   ],
+   "closure": "complete",
+   "primary_source": "read"
+  },
+  {
+   "record_id": "layoff-2026-388",
+   "company": "eBay",
+   "date": "2026-10-21",
+   "laid_off": 1000,
+   "reasons": [
+    "operational_efficiency",
+    "strategic_priorities"
+   ],
+   "closure": "complete",
+   "primary_source": "quoted_by_press"
+  }
+ ],
+ "capped_or_range_figures": [
+  {
+   "record_id": "layoff-2026-050",
+   "company": "TrueCar",
+   "date": "2026-02-24",
+   "laid_off_v1": 100,
+   "alternatives": [
+    {
+     "value": null,
+     "pct": null,
+     "attribution": "press_reported",
+     "note": "LA Business Journal: under 100 of about 400",
+     "source_url": "https://labusinessjournal.com/retail/truecar-cuts-30-of-staff-across-all-offices"
+    }
+   ]
+  },
+  {
+   "record_id": "layoff-2026-127",
+   "company": "ApnaMart",
+   "date": "2026-05-06",
+   "laid_off_v1": 35,
+   "alternatives": [
+    {
+     "value": null,
+     "pct": null,
+     "attribution": "press_reported",
+     "note": "around 35-40 employees (range)",
+     "source_url": "https://entrackr.com/news/apna-mart-lays-off-10-of-workforce-shifts-base-from-bengaluru-to-gurugram-11805807"
+    }
+   ]
+  },
+  {
+   "record_id": "layoff-2026-146",
+   "company": "Cisco",
+   "date": "2026-05-13",
+   "laid_off_v1": 4000,
+   "alternatives": [
+    {
+     "value": 4000,
+     "pct": 0.05,
+     "attribution": "company_stated",
+     "note": "Upper bounds: fewer than 4,000, under 5%",
+     "source_url": "https://blogs.cisco.com/news/our-path-forward"
+    },
+    {
+     "value": 4000,
+     "pct": 0.05,
+     "attribution": "press_reported",
+     "note": "Press wording: nearly 4,000, around 5%",
+     "source_url": "https://techcrunch.com/2026/05/14/cisco-cuts-nearly-4000-jobs-to-spend-more-on-ai-reports-record-quarterly-revenue/"
+    }
+   ]
+  },
+  {
+   "record_id": "layoff-2026-150",
+   "company": "Dune",
+   "date": "2026-05-14",
+   "laid_off_v1": 35,
+   "alternatives": []
+  },
+  {
+   "record_id": "layoff-2026-157",
+   "company": "ClickUp",
+   "date": "2026-05-21",
+   "laid_off_v1": 290,
+   "alternatives": [
+    {
+     "value": 290,
+     "pct": null,
+     "attribution": "press_reported",
+     "note": "Search snippet only (about 290 of 1,300); no page read states it.",
+     "source_url": null
+    }
+   ]
+  },
+  {
+   "record_id": "layoff-2026-201",
+   "company": "Zencity",
+   "date": "2026-06-07",
+   "laid_off_v1": 15,
+   "alternatives": [
+    {
+     "value": 15,
+     "pct": null,
+     "attribution": "press_reported",
+     "note": "Range 15 to 20 of 130.",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/rkxkiagbgg"
+    }
+   ]
+  },
+  {
+   "record_id": "layoff-2026-256",
+   "company": "GoKwik",
+   "date": "2026-07-11",
+   "laid_off_v1": 100,
+   "alternatives": [
+    {
+     "value": 120,
+     "pct": null,
+     "attribution": "press_reported",
+     "note": "headline 'around 120'",
+     "source_url": "https://inc42.com/buzz/exclusive-gokwik-lays-off-around-120-employees-amid-ai-push/"
+    },
+    {
+     "value": 100,
+     "pct": null,
+     "attribution": "press_reported",
+     "note": "lower bound of range",
+     "source_url": "https://inc42.com/buzz/exclusive-gokwik-lays-off-around-120-employees-amid-ai-push/"
+    }
+   ]
+  },
+  {
+   "record_id": "layoff-2026-280",
+   "company": "Krutrim",
+   "date": "2026-07-28",
+   "laid_off_v1": 20,
+   "alternatives": [
+    {
+     "value": null,
+     "pct": null,
+     "attribution": "press_reported",
+     "note": "\"20-25 employees\" (range)",
+     "source_url": "https://inc42.com/buzz/krutrim-cuts-nearly-half-of-remaining-workforce-in-fresh-layoffs/"
+    }
+   ]
+  },
+  {
+   "record_id": "layoff-2026-347",
+   "company": "Samsung",
+   "date": "2026-09-08",
+   "laid_off_v1": 80,
+   "alternatives": [
+    {
+     "value": null,
+     "pct": null,
+     "attribution": "press_reported",
+     "note": "Range 80 to 100 in the first phase",
+     "source_url": "https://www.peoplematters.in/news/strategic-hr/samsung-india-layoffs-100-employees-asked-to-leave-despite-stronger-earnings-51945"
+    },
+    {
+     "value": 100,
+     "pct": null,
+     "attribution": "press_reported",
+     "note": "Business Today: nearly 100 asked to leave",
+     "source_url": "https://www.businesstoday.in/technology/news/story/samsung-lays-off-nearly-100-executives-in-india-as-appliance-businesses-face-mounting-pressure-553842-2026-09-08"
+    }
+   ]
+  },
+  {
+   "record_id": "layoff-2026-349",
+   "company": "PhonePe",
+   "date": "2026-09-10",
+   "laid_off_v1": 7,
+   "alternatives": [
+    {
+     "value": null,
+     "pct": null,
+     "attribution": "press_reported",
+     "note": "Seven to eight engineers",
+     "source_url": "https://inc42.com/buzz/phonepe-shuts-down-engineering-office-in-the-us-report/"
+    }
+   ]
+  }
+ ]
+}

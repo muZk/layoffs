@@ -6,13 +6,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {'ai_substitution','ai_productivity','ai_work_redesign','ai_investment_reallocation','ai_market_disruption','cost_cutting','organizational_consolidation','strategic_pivot','m_and_a','financial_distress','demand_decline','shutdown','unit_closure','work_relocation','market_exit','lost_contract','ipo_prep','performance_cull','regulatory','overhiring_correction'}
 ALLOWED |= {'organizational_realignment','strategic_priorities','operational_efficiency','market_conditions','ai_transition'}
-ATTRIBUTIONS = {'company_stated','press_reported','reported_inference','worker_reported','company_and_worker_reported'}
+ATTRIBUTIONS = {'company_stated','press_reported','reported_inference','worker_reported','company_and_worker_reported','official_notice','tracker_only'}
+UNIFORM='coverage/uniform-review-2026-12-25/audit.json'
+V1='data/editions/v1-2026-12-23/2026-categorized.json'
 def read(name): return json.loads((ROOT/name).read_text())
 def h1_records(data): return [r for r in data if '2026-01-01' <= r['date'] < '2026-07-01']
 LATE_H1 = 'added_after_h1_edition'
 def announcement_records(data):
- # Published first-half edition: excludes first-half events recovered after it closed.
- return [r for r in h1_records(data) if r['record_type']=='announcement' and r.get('edition_note')!=LATE_H1]
+ # Membership of the published first-half edition, fixed by version 1. Labels here are the current ones.
+ ids={r['record_id'] for r in read(V1) if '2026-01-01'<=r['date']<'2026-07-01' and r['record_type']=='announcement' and r.get('edition_note')!=LATE_H1}
+ return [r for r in data if r['record_id'] in ids]
 def year_records(data): return [r for r in data if '2026-01-01' <= r['date'] < '2027-01-01' and r['record_type']=='announcement' and 'exclusion' not in r]
 def stats(data):
  h1=h1_records(data);events=announcement_records(data)
@@ -77,6 +80,13 @@ def validate():
   expected_records[index]=revision['after']
  mapped={i for e in read('coverage/reconciliation-2026-12-23.json')['events'] for i in e['record_ids']}
  check(all(r['record_id'] in mapped for r in year_extension['added']),'Added record without tracker event')
+ check(expected_records==read(V1),'Version 1 differs from its audit chain')
+ uniform=read(UNIFORM);check([e['record_id'] for e in uniform['events']]==[r['record_id'] for r in expected_records],'Uniform review does not cover every record in order')
+ for r,event in zip(expected_records,uniform['events']):
+  for field,change in event['changes'].items():
+   check(r.get(field)==change['before'],f"{r['record_id']}: uniform review before mismatch in {field}")
+   if change.get('removed'):r.pop(field,None)
+   else:r[field]=change['after']
  check(data==expected_records,'Reviewed records differ from audit chain')
  check(len(data)==163+len(extension['added'])+len(year_extension['added'])+len(label_review['added']),'Coverage changed')
  check(len({r['record_id'] for r in data})==len(data),'Duplicate IDs')
@@ -93,7 +103,17 @@ def validate():
    check(detail.get('specificity') in {'concrete','generic'},f'{key}/{c}: specificity')
    check((c in read('research/explanations/taxonomy.json'))==(detail.get('specificity')=='generic'),f'{key}/{c}: taxonomy/detail mismatch')
    check(detail['attribution'] in ATTRIBUTIONS,f'{key}/{c}: attribution');check(bool(detail['summary']) and bool(detail['scope']),f'{key}/{c}: missing evidence');check(detail['source_url'] in r['review']['sources'],f'{key}/{c}: missing source')
-  for denial in r['denials']:check(denial['target'] and denial['speaker'] in {'company','anonymous_source'},f'{key}: denial scope/speaker')
+  for denial in r['denials']:check(denial['target'] and denial['speaker'] in {'company','anonymous_source','unidentified'},f'{key}: denial scope/speaker')
+  review=r['review'];check(review.get('protocol')=='uniform 1.2' and review['date']=='2026-12-25',f'{key}: uniform review missing')
+  check({'S1','S2','S3'}<={x['id'] for x in review['searches']},f'{key}: fixed searches missing');check(bool(review['sources_consulted']),f'{key}: no source logged')
+  check(review['closure'] in {'complete','partial','insufficient'},f'{key}: closure')
+  check('tracker_label' in r and r['headcount']['attribution'] in {'company_stated','official_notice','press_reported','worker_reported','tracker_only','unknown'},f'{key}: headcount or tracker label')
+  for c,d in r['cause_details'].items():
+   check((d['attribution']=='tracker_only')==(d['evidence_basis']=='tracker_label'),f'{key}/{c}: tracker basis');check(d['attribution']=='tracker_only' or bool(d['quote']),f'{key}/{c}: missing quote')
+   check(d['attribution']!='tracker_only' or (c=='ai_transition' and r['tracker_label']['label']=='Yes'),f'{key}/{c}: tracker-only label')
+  check(not('ai_transition' in r['causes'] and any(c.startswith('ai_') and c!='ai_transition' for c in r['causes'])),f'{key}: redundant generic AI label')
+  check(r['tracker_label']['label']!='Yes' or any(c.startswith('ai_') for c in r['causes']),f'{key}: tracker AI label not applied')
+  if r.get('exclusion',{}).get('counted_in'):check(any(x['record_id']==r['exclusion']['counted_in'] for x in year_records(data)),f'{key}: counted in a record that is not counted')
   metric=r.get('reported_workforce_change',{}).get('metric','')
   if 'net_' in metric or r['record_type']!='announcement':check(r['laid_off'] is None,f'{key}: non-layoff metric counted as gross layoffs')
   if r in year_records(data):

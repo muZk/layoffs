@@ -21,3 +21,21 @@
 - u13: cifra solo del tracker con pct con fuente (regla 3); memos o WARN relatados por prensa (regla 10); revisión acumulada de un anuncio previo no listado; cambios anuales de plantilla: period_total o not_2026.
 - 2026-12-25: u18, s01, s02 y s03 se cortaron por límite de cuota; se retoman desde lo guardado.
 - s03: la cita de shutdown en K4773 (GoLemon) está en technext24.com, no en la URL anotada (nairametrics); se deja como se entregó.
+## Adjudicación
+- a08: K3080 LSports sin resolver (cost_cutting, ai_productivity; Geektime 403); K7021 Gopuff sin verificar. Dudas: "from a position of strength" como desmentido; cifra neta como desmentido (excluida, Xero); dos códigos genéricos de una misma frase; anotadores de datos = operations.
+- a04: Bungie = 400 de prensa ("could be affected") sobre WARN 292 de Washington (regla 2: revisar que "could" no sea conjetura); VideoAmp 50; FalconX genéricos; InvestCloud blog personal como reported_inference.
+- a07: fuente nombrada ajena a la empresa codificada como anonymous_source (normalizar a named_source al integrar); no se mostraban los códigos en que ambas versiones coinciden, así que la redundancia de genéricos se revisa al final con una pasada igual para todos; pct solo del tracker (Meta); nombres de equipo como funciones.
+- a01: Automattic (tramo) = include por regla 8; Upwork y N-able tracker_only; fecha "la semana pasada" = primer reporte.
+- a05: C3.ai ai_productivity sin verificar (CIO bloqueado); fecha: aviso, primer hecho o presentación judicial (Cisco, Movement Labs); abrió páginas de la única búsqueda en evidence (Glossier, C3.ai).
+- a03: sin resolver K2635 organizational_realignment, K6648 unit_closure, K2924 ai_transition (páginas bloqueadas); una frase puede dar organizational_consolidation y work_relocation (ambas).
+- a06: día de Gemini (2026-02-05) apoyado en "early February"; Intel genérico de la empresa junto a concreto de prensa; Opendoor ai_productivity y ai_work_redesign; GoCardless sin fecha de comunicación; Salesforce WARN "technology"; Webflow cifra de prensa sin fuente.
+- a02: K4380 funciones sin resolver; K5041 discutir solo la escala no es desmentido; K2196 sustitución como company_stated con lectura de prensa (revisar); K3574 blogs sin fuente no confirman (tracker_only).
+- a13: K5889 unit_closure sin resolver (Globes 403); algunas páginas largas revisadas por extractos, no completas; publicaciones anónimas de empleados contadas como desmentido; equipos Operations/Technology llevados a funciones.
+- a10: K5364 Credit Karma = part_of_another (Intuit; control existente, confirmado); hablante nombrado ajeno a la empresa; genéricos frente a códigos compartidos no mostrados; strategic_pivot y modelos operativos.
+- a16: sin resolver K8847 strategic_priorities y K1876 ai_substitution (403); K1033 pct con base estimada por terceros (regla 4); K9551 m_and_a por venta de unidad hermana.
+- a11: Meta K6459 part_of_another con ronda madre ambigua (revisar); Pump.fun 40 worker_reported quizá de otra ronda (revisar); TrueCar "under 100" = null (regla de topes); moderadores = operations.
+- a09: sin resolver K8886 Bitvavo operational_efficiency y organizational_realignment (403); Qt conserva genérico de la empresa y concreto de prensa; Front 'more sustainable business' no es cost_cutting.
+- Revisión del encargado: Pump.fun (K de layoff-2026-240) laid_off pasa de 40 a null: la cifra describe una ronda de julio.
+- a14: K1339 fecha: abril confirmado, día no (la regla llevaría a la fecha de septiembre del tracker; revisar); K9729 ai_transition y K8429 funciones sin resolver; K1203, K3368 redacción.
+- a15: porcentajes con fuente aproximada o de una revisión posterior (K2990, K3786); total anual en laid_off (K7451); 'appear designed to' como conjetura (K2990).
+- a12: K7561 fecha sin día exacto y K9309 funciones sin resolver; K4484 Amperity (IA) y K9309 m_and_a apoyados sobre todo en agregadores débiles.

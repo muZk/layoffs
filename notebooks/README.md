@@ -23,7 +23,8 @@ También se pueden abrir los `.ipynb` y ejecutar todas las celdas desde `noteboo
 
 ## Dependencias
 
-- `data/normalized/`: tablas, SQLite y manifest con hashes.
+- `data/normalized/`: tablas, SQLite y manifest con hashes. Las usa el notebook del año completo.
+- `data/editions/v1-2026-12-23/`: copia de la versión 1. La usan los dos notebooks de enero-junio, para conservar sus resultados.
 - `research/hiring/company-history.json`: observaciones de plantilla, fechas, fuentes y exclusiones.
 - `research/hiring/industry-review.json`: decisiones y fuentes de la clasificación exploratoria de industrias.
 - `research/ai-tracker-comparison/`: snapshot del tracker y decisiones para compararlo.

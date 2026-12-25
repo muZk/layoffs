@@ -1,9 +1,9 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "canonical_source": "../../2026-categorized.json",
-  "canonical_sha256": "05646b242fc8d110a6831a4889f3d81a7037de39640ce1b726aea8535eb75982",
-  "builder_sha256": "5db0b3c894be2985bb9265a8ebb9bfb5107b1314a3be5dc3ff0f496a27ea62a6",
-  "latest_record_review": "2026-12-23",
+  "canonical_sha256": "e3eddea57e3b683d8f3aa7ff6ddb62d86d7df05e574dbd69ee88601accb28247",
+  "builder_sha256": "9845bf6e4d84966e230af11ef439d7e177a9736ec07274358ce5dcfea802c85f",
+  "latest_record_review": "2026-12-25",
   "coverage_snapshot": "2026-12-23",
   "h1_edition_coverage_snapshot": "2026-09-17",
   "report_window": [
@@ -28,7 +28,7 @@
       "kind": "table"
     },
     "sources": {
-      "rows": 996,
+      "rows": 2501,
       "columns": [
         "source_id",
         "url"
@@ -71,11 +71,21 @@
         "funding_stage",
         "country",
         "headcount_scope",
+        "headcount_type",
+        "headcount_coverage",
+        "headcount_precision",
+        "headcount_attribution",
+        "headcount_source_id",
+        "tracker_ai_label",
         "source_id",
         "source_used_id",
         "review_date",
         "review_status",
         "review_note",
+        "review_closure",
+        "primary_source_status",
+        "independent_source_status",
+        "days_from_event_to_review",
         "cause_status",
         "affected_work_status",
         "work_review_date",
@@ -86,7 +96,7 @@
       "kind": "table"
     },
     "record_causes": {
-      "rows": 828,
+      "rows": 1143,
       "columns": [
         "record_id",
         "cause_code",
@@ -94,12 +104,15 @@
         "scope",
         "summary",
         "source_id",
-        "evidence_access"
+        "evidence_access",
+        "evidence_basis",
+        "source_published",
+        "quote"
       ],
       "kind": "table"
     },
     "record_functions": {
-      "rows": 285,
+      "rows": 387,
       "columns": [
         "record_id",
         "function_code"
@@ -107,7 +120,7 @@
       "kind": "table"
     },
     "function_evidence": {
-      "rows": 152,
+      "rows": 205,
       "columns": [
         "evidence_id",
         "record_id",
@@ -119,7 +132,7 @@
       "kind": "table"
     },
     "function_evidence_functions": {
-      "rows": 286,
+      "rows": 389,
       "columns": [
         "evidence_id",
         "function_code"
@@ -127,7 +140,7 @@
       "kind": "table"
     },
     "record_sources": {
-      "rows": 1844,
+      "rows": 2027,
       "columns": [
         "record_id",
         "source_id",
@@ -135,8 +148,41 @@
       ],
       "kind": "table"
     },
+    "consulted_sources": {
+      "rows": 2353,
+      "columns": [
+        "record_id",
+        "source_id",
+        "source_type",
+        "published",
+        "accessed",
+        "access",
+        "independent"
+      ],
+      "kind": "table"
+    },
+    "searches": {
+      "rows": 1692,
+      "columns": [
+        "record_id",
+        "search_id",
+        "query",
+        "search_date"
+      ],
+      "kind": "table"
+    },
+    "unresolved_items": {
+      "rows": 11,
+      "columns": [
+        "record_id",
+        "item",
+        "recorded_in",
+        "note"
+      ],
+      "kind": "table"
+    },
     "review_issues": {
-      "rows": 519,
+      "rows": 9,
       "columns": [
         "record_id",
         "issue"
@@ -153,7 +199,7 @@
       "kind": "table"
     },
     "context": {
-      "rows": 552,
+      "rows": 607,
       "columns": [
         "context_id",
         "record_id",
@@ -164,7 +210,7 @@
       "kind": "table"
     },
     "denials": {
-      "rows": 50,
+      "rows": 105,
       "columns": [
         "denial_id",
         "record_id",
@@ -176,7 +222,7 @@
       "kind": "table"
     },
     "work_units": {
-      "rows": 66,
+      "rows": 134,
       "columns": [
         "unit_id",
         "record_id",
@@ -232,7 +278,7 @@
       "kind": "table"
     },
     "coverage": {
-      "rows": 328,
+      "rows": 489,
       "columns": [
         "record_id",
         "tracker",
@@ -260,11 +306,21 @@
         "funding_stage",
         "country",
         "headcount_scope",
+        "headcount_type",
+        "headcount_coverage",
+        "headcount_precision",
+        "headcount_attribution",
+        "headcount_source_id",
+        "tracker_ai_label",
         "source_id",
         "source_used_id",
         "review_date",
         "review_status",
         "review_note",
+        "review_closure",
+        "primary_source_status",
+        "independent_source_status",
+        "days_from_event_to_review",
         "cause_status",
         "affected_work_status",
         "work_review_date",
@@ -279,7 +335,7 @@
       "kind": "view"
     },
     "announcement_causes": {
-      "rows": 343,
+      "rows": 543,
       "columns": [
         "record_id",
         "cause_code",
@@ -287,12 +343,15 @@
         "scope",
         "summary",
         "source_id",
-        "evidence_access"
+        "evidence_access",
+        "evidence_basis",
+        "source_published",
+        "quote"
       ],
       "kind": "view"
     },
     "announcement_functions": {
-      "rows": 122,
+      "rows": 188,
       "columns": [
         "record_id",
         "function_code"
@@ -300,7 +359,7 @@
       "kind": "view"
     },
     "announcements_2026": {
-      "rows": 459,
+      "rows": 455,
       "columns": [
         "record_id",
         "company_id",
@@ -318,11 +377,21 @@
         "funding_stage",
         "country",
         "headcount_scope",
+        "headcount_type",
+        "headcount_coverage",
+        "headcount_precision",
+        "headcount_attribution",
+        "headcount_source_id",
+        "tracker_ai_label",
         "source_id",
         "source_used_id",
         "review_date",
         "review_status",
         "review_note",
+        "review_closure",
+        "primary_source_status",
+        "independent_source_status",
+        "days_from_event_to_review",
         "cause_status",
         "affected_work_status",
         "work_review_date",
@@ -338,7 +407,7 @@
       "kind": "view"
     },
     "announcement_causes_2026": {
-      "rows": 777,
+      "rows": 1070,
       "columns": [
         "record_id",
         "cause_code",
@@ -346,12 +415,15 @@
         "scope",
         "summary",
         "source_id",
-        "evidence_access"
+        "evidence_access",
+        "evidence_basis",
+        "source_published",
+        "quote"
       ],
       "kind": "view"
     },
     "announcement_functions_2026": {
-      "rows": 258,
+      "rows": 353,
       "columns": [
         "record_id",
         "function_code"
@@ -370,7 +442,7 @@
       "kind": "view"
     },
     "excluded_records_2026": {
-      "rows": 32,
+      "rows": 36,
       "columns": [
         "record_id",
         "company_label",
@@ -395,36 +467,39 @@
     "AI announcement count matches canonical records"
   ],
   "files": {
-    "announcement_causes.csv": "44bdc2a6c826ed4ba46e3bee143a2ee0badda0280203ed40dd608384705c4228",
-    "announcement_causes_2026.csv": "b1d854530dd5bb99c0e6eabdf6b4b06b1ea0383f1e9b8955997229051eeb04a4",
-    "announcement_functions.csv": "a1306889010df0cb0a74248319705a94c65a53b67e6a837c637e6b6de26118a4",
-    "announcement_functions_2026.csv": "7db82e463b16a813805a3e3c3d6838512633c27f40521cd76795accb12c6f9ba",
-    "announcements.csv": "66c765ea2d3248c6e9842d6856b3bc97057a4a25242aa0ef7f426064837b7094",
-    "announcements_2026.csv": "00573a99bd5578c267c35de23d5fd2d09d9c723195cfb6e507698cac7d05ecd9",
+    "announcement_causes.csv": "ad1740ebb56a0f5532d57d2bb4fe974c4d7c6c7b190c54b5b84c3ea99b86c485",
+    "announcement_causes_2026.csv": "9602a86059b7c088783857eec679020927ced90f423e996d954520c769c8c956",
+    "announcement_functions.csv": "7b5dfcdc5d3df6507a11728ab9e7e53360064483e5f9bd1433434b1936c4e4e2",
+    "announcement_functions_2026.csv": "bf057240cc1ff141cb6a62442a17ed1adcaa457159045ed0aff178c9361a5e40",
+    "announcements.csv": "c87e79d1d3156e25ebf975488d08af8f27f67d8652525f0f6017a67763ce4d08",
+    "announcements_2026.csv": "40df5a8b062065bd0ab877bc0fdf70a125d12cccf93dd10764b86f9386ae06b5",
     "causes.csv": "a2b1bac66c6f2b7d5bd70d87558b52ab8cc578879bdcb60af20a84131730755e",
     "companies.csv": "f9b9328a958645235286aa56abf0410570be096e019043482972315e95ec3161",
-    "context.csv": "65a6b902c864d1aad5cff00789e361be0cda08bc46d900ca692c93067a6fccc6",
-    "coverage.csv": "5ccc07224c627e5524210ff5dc4ca7209db64f4b01496ba537c9bd5075e9600c",
-    "denials.csv": "9cc3874625ae1b4e3054ef0910c5faeb0e34786647f37f7ec8f3b8fac6725078",
+    "consulted_sources.csv": "2b3e090963c8fc315a352f498225ff6748def015f99ce2120a4f2e7a53601c3d",
+    "context.csv": "42ac5965179abeabefb6361365db24246117e81f635c75be13fcf1ecc7dac5b2",
+    "coverage.csv": "5ee32a29c914fbf2efb2a74e71e87d8cce8f0bb427607be46a4db8ed72f8ebf5",
+    "denials.csv": "d819b8318afca6ef8a038f157ea33e8e44fc2dcfc9ddc05c7e32799761e8b8aa",
     "examples.sql": "cc7020c9b29af44e8ec2b78bb6b8fb568e0419b230430f83745f016802db7514",
-    "excluded_records.csv": "71d75cb24f71c4bcf2259910ad8009447ec1b93cfc8c21e7b56eb4b1fea0336d",
-    "excluded_records_2026.csv": "81d8fe40fef11b5afe3a4603fb650b78dd8813f661a7409ce030524b30a8e0b1",
-    "function_evidence.csv": "c68334663911ea71904ed62763ab679b6dc7a358cea1ebc29a1f089aa87742b6",
-    "function_evidence_functions.csv": "70b4067872b11d6b02887a0e616ccda3fccde02e925c80b9be044bffe2aa585e",
+    "excluded_records.csv": "a8311bfa8af8c9efd6f0b2cee78b16217eff720496fd8ce3c21da8da2e14424e",
+    "excluded_records_2026.csv": "3ec7d26d0ce02fbf1af9485600fcc359acd8b4b47fcc6b221ed6527c761f1f7f",
+    "function_evidence.csv": "c3427bd41db5e606bf4292702e0ea8aeadff82e14b13ea65cca77ee202c96963",
+    "function_evidence_functions.csv": "5af90ec39dab1079822082f3ff5ce4883061a101688cd33fb7cbf6935c307002",
     "functions.csv": "96d4125d68adb2a5edf544efb69da99f8e4c668f8dba0f0ada77a745586389a3",
     "headcount_accounts.csv": "a788c48522ca39e42a0340a31ac971a56d92cac87f4036958654b0d825a05c67",
-    "layoffs.sqlite": "c455b1cb95e6f73c94c8b8101043adf981aa6930a7b917e0ec6cec848a7fedff",
+    "layoffs.sqlite": "c2637071513283d71360c2bdd329de1a961039d09c4bf567c7c2316d792fecc5",
     "locations.csv": "b5c73a99bd35e262f939507ffd8c6d9249b06c74a459371f83e7ad0ddcb39b1f",
-    "record_causes.csv": "9028284ef90af153e56ce64fb70c81f220caae226ff05d9e82aaab3b81109a4b",
-    "record_functions.csv": "530520dd46b0a42dd43818d95d8cce6447fd9b08b0c7edbedea3ed2ed537c496",
-    "record_sources.csv": "50c4aa504c780d1b7caa0b376c04514735d08a28cc698ff2b8a7cbd0c37ee042",
-    "records.csv": "3211c25edcb12ae4facde4ff2f1d75957e847173ec9fa559e2b9823e3e7a99ed",
+    "record_causes.csv": "c8d57567d6ee12d540bdd30223d713a8a6ccf52a47b7ded41043eb38615b44a7",
+    "record_functions.csv": "609e7fe1a90be5dab4b5f5bde78dc90c8a4d7b199fcbd1fcef769db6668be759",
+    "record_sources.csv": "c4b55be0de964254a7e18e0416cbe7d120cfab56e6aded4280d25211629d388f",
+    "records.csv": "c21500b5810cc7a964b375805b172c191106628bd0a10eae4e79c37447b38819",
     "related_records.csv": "603ebec0b2346e5f51e5657b8da1c733008019d8e27047a5feebab4b63aeaeed",
-    "review_issues.csv": "1fd215297975cc8d5f568bac7626838826a295ad710b6d14f43639644ea2a707",
-    "schema.sql": "aac8a6ce90df1e29f23062132b69c73eb318395b09db76e1b2d63487901e369a",
-    "sources.csv": "8ffce90e04c752603c299c8ea8a7ce61b4b7fd1060622ad0210ad43552f322d5",
+    "review_issues.csv": "c3b706f787e80c3198dce169f2460eaf9f42bc1e6f4769f61b1333af172c2de1",
+    "schema.sql": "cf8ec42bc7a46ab73446c8319c04104e0b63878c775925808eb8b929a397dff2",
+    "searches.csv": "8ccf5af04dadefb5ec7f8e62c2833a23666731ed12000272882e1e58f6aea64b",
+    "sources.csv": "1f026e18d5c62e076426426893a306c7d4ee0db0f503b8d590bd88c96104d507",
+    "unresolved_items.csv": "6dcec818001a6985b747e222fbaa4842d5a016f76471e61469c8f4d0f7b697f2",
     "work_levels.csv": "c4ed1857d238fd51b0de6b1bf8c395f2f3ff48d91b3312ac4793cc97b6d6a19d",
-    "work_units.csv": "e8c38c4803987957236b881ad2b0d0ca6b91a5f815219658306a93eeafe807ec",
+    "work_units.csv": "07e5b480b151e10b9f33fac608c04206114f36db9177663c622400628007ad00",
     "workforce_metrics.csv": "08ee66c7daab81a0838fe2d3db51b4b23020cfc0904c2fe046a7acf5b8d2264b"
   }
 }

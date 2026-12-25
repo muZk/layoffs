@@ -1,0 +1,67 @@
+unit_id,record_id,name,summary,source_id
+layoff-2026-009_work_units_0,layoff-2026-009,Reality Labs / VR,Cuts concern the VR business; augmented-reality staff are reported outside the affected scope.,src_b13e19e4dea6a96dd401
+layoff-2026-020_work_units_0,layoff-2026-020,Loss-making units,Employees describe closing loss-making units; no occupation inventory recovered.,src_9f4bb4516c19da0fa0e9
+layoff-2026-037_work_units_0,layoff-2026-037,Agentforce / Heroku,Affected units also include Agentforce and Heroku; unit names are not additional occupations.,src_d21b69d2d71b0dfab628
+layoff-2026-038_work_units_0,layoff-2026-038,Consumer business,The cuts accompany the move away from the consumer business.,src_96fc3b725c56813ed44f
+layoff-2026-044_work_units_0,layoff-2026-044,Cloud / Toga Networks,The specific development center and cloud division are identified.,src_644bae172dd33ca77884
+layoff-2026-048_work_units_0,layoff-2026-048,Salaried workforce,"Hourly manufacturing, logistics and quality workers are expressly excluded; no positive occupation inventory recovered.",src_552fa56ec14458a4acb3
+layoff-2026-066_work_units_0,layoff-2026-066,Digital Wealth,CEO identifies Digital Wealth as the affected division; APL and Private Markets are excluded.,src_9d9eb1c9b4afa65c97e9
+layoff-2026-076_work_units_0,layoff-2026-076,The Ringer / Spotify Studios,Most cuts fall in these podcast units.,src_6cf274223009e3fd1c3e
+layoff-2026-112_work_units_0,layoff-2026-112,Poe,"Poe-focused teams are also identified, without an occupation inventory.",src_56c0b778351308d86dee
+layoff-2026-143_work_units_0,layoff-2026-143,Identity Manager,The affected product is Identity Manager.,src_65450c84608c0fc540c1
+layoff-2026-162_work_units_0,layoff-2026-162,Xbox,"Reductions across Activision, Bethesda/ZeniMax, Blizzard, King, Mojang and Xbox Game Studios.",src_f1495ad55adb34fe824d
+layoff-2026-181_work_units_0,layoff-2026-181,Offline store network,Store closures and a country-head departure are reported; shop-floor occupations are not individually identified.,src_e3ddd1803a49b0050846
+layoff-2026-189_work_units_0,layoff-2026-189,Public Cloud,"Public Cloud is the business unit, not an occupational category.",src_7bdfca1cc0dcf738164b
+layoff-2026-204_work_units_0,layoff-2026-204,Google Cloud / GTIG / Mandiant,Cybersecurity teams within Cloud are named in reporting.,src_a5a333d6339d2864f15c
+layoff-2026-222_work_units_0,layoff-2026-222,Google GBike service,"Accessible original reporting identifies the bike-service site; it does not establish whether workers are mechanics, drivers or other occupations.",src_e442fef5c3b7bb14baea
+layoff-2026-232_work_units_0,layoff-2026-232,2XKO development team,"Game-development team is identified but not an occupational split between code, art, production and other work.",src_531add8a2d93bce798f7
+layoff-2026-243_work_units_0,layoff-2026-243,Trust and Safety (AI data service and operations),Dublin team proposed for restructuring.,src_9a95e782f5ac918755bb
+layoff-2026-245_work_units_0,layoff-2026-245,Kerala operations (Kochi and Kozhikode),"About 600 in Kochi and 200 in Kozhikode, medical coding.",src_00b41463c4ef190d84cf
+layoff-2026-249_work_units_0,layoff-2026-249,YGG Play,"Crypto game publishing arm, shut down by 1 August 2026.",src_c1e8e140396b74c62c50
+layoff-2026-263_work_units_0,layoff-2026-263,Mobile division,Plano cuts include staff in the mobile division.,src_0194a53ac9d4cfcd6043
+layoff-2026-264_work_units_0,layoff-2026-264,"Samsung Electronics America (consumer electronics, mobile)",Unit affected; chips excluded.,src_0194a53ac9d4cfcd6043
+layoff-2026-265_work_units_0,layoff-2026-265,Data Center Group,Affected unit; number not disclosed.,src_e976b9de4dbeb1781a09
+layoff-2026-269_work_units_0,layoff-2026-269,AGI organization / AGI Lab,Roles eliminated; lab reportedly closed.,src_7e5d2434f758cbfc8a67
+layoff-2026-272_work_units_0,layoff-2026-272,Community Operations,Global customer support organisation; 10% of jobs cut.,src_44fad0a612231a459642
+layoff-2026-279_work_units_0,layoff-2026-279,"HuffPost, BuzzFeed, Tasty",Cuts span all three.,src_211b9df461377219b8dd
+layoff-2026-307_work_units_0,layoff-2026-307,Israel R&D center (LinkedIn Marketing Solutions measurement tools),Center integrating Oribi technology.,src_bb225b17f1913cdb2957
+layoff-2026-311_work_units_0,layoff-2026-311,Netflix Games,Night School Studio and Moonloot closed; further cuts in the in-house games team.,src_42864abc9d59455d0a8f
+layoff-2026-317_work_units_0,layoff-2026-317,TikTok Shop / Global E-Commerce,Many listed positions belong to global e-commerce.,src_9844c54d792d1a8dcb8f
+layoff-2026-319_work_units_0,layoff-2026-319,"Vision Pro (gaming, immersive video)",about 100 roles,src_51a3e19145d0dd7ab274
+layoff-2026-319_work_units_1,layoff-2026-319,Siri and software teams,about 100 roles,src_51a3e19145d0dd7ab274
+layoff-2026-319_work_units_2,layoff-2026-319,Intelligent Systems Experience,also affected,src_51a3e19145d0dd7ab274
+layoff-2026-323_work_units_0,layoff-2026-323,MonieWorld (Moniepoint GB),UK remittance product closed.,src_4d4b35a7bc3c8ee1047f
+layoff-2026-325_work_units_0,layoff-2026-325,Insurance business,Being phased down.,src_5d02640f8c4c3cb967c3
+layoff-2026-331_work_units_0,layoff-2026-331,Customer support (Hyderabad),Centre closed.,src_43af397cb84cabe66593
+layoff-2026-347_work_units_0,layoff-2026-347,TV and home appliance business,Target of the cuts; smartphones spared for now.,src_e1af77009bb85c373e82
+layoff-2026-350_work_units_0,layoff-2026-350,Copenhagen IT development site,To be closed.,src_77a874c124468c8db2e6
+layoff-2026-351_work_units_0,layoff-2026-351,America Cloud Infrastructure,"546 of 7,185 covered staff (7.6%) per internal document.",src_f6a82392285a90739eec
+layoff-2026-356_work_units_0,layoff-2026-356,Apple Fitness+,Audio content team.,src_7fcf5b26e7dca4e5005b
+layoff-2026-358_work_units_0,layoff-2026-358,"Xbox / XGS (Halo Studios, first-party studios, central functions)",268 roles named in the memo.,src_5b5c8cf768da4a7dffec
+layoff-2026-358_work_units_1,layoff-2026-358,Cloud + AI,Small number of roles.,src_5b5c8cf768da4a7dffec
+layoff-2026-362_work_units_0,layoff-2026-362,Product and Technology,Primary unit affected.,src_9503f9bd80a63dc8982b
+layoff-2026-367_work_units_0,layoff-2026-367,Stores,"including customer service and selling partner services, per internal Slack",src_5f778613a118f076332d
+layoff-2026-368_work_units_0,layoff-2026-368,Hopper Technology Solutions,Several of the reported cuts were in the B2B unit.,src_2a661d5b76cd37258d9c
+layoff-2026-385_work_units_0,layoff-2026-385,WordPress.com,Affected.,src_454849b21b81ea80c0bd
+layoff-2026-385_work_units_1,layoff-2026-385,WordPress VIP,Affected.,src_454849b21b81ea80c0bd
+layoff-2026-386_work_units_0,layoff-2026-386,BioWare,Studio closed; about 50 of the 400.,src_4c61fb4b72bd77562865
+layoff-2026-390_work_units_0,layoff-2026-390,Caper Cart,Smart shopping cart business being wound down.,src_1a639c65ff1fa702a28c
+layoff-2026-393_work_units_0,layoff-2026-393,Devices and Services,Unit where the cuts fell.,src_9538d08b7fc245d738d1
+layoff-2026-404_work_units_0,layoff-2026-404,"Product, Growth and Platform",Merged into one Product Org.,src_ce3721a19712a9d47c7d
+layoff-2026-407_work_units_0,layoff-2026-407,Cash App and Square,affected per people familiar and worker posts,src_4762e65e1fa565b7b301
+layoff-2026-419_work_units_0,layoff-2026-419,Hotels & Other,"425 employee and contractor roles removed, about 150 moving to Viator.",src_e8fa42b9aa41a4c1f263
+layoff-2026-419_work_units_1,layoff-2026-419,Cruise Critic,Shrinking about 60% to around 20 people.,src_26cf507893a4deeaeb32
+layoff-2026-428_work_units_0,layoff-2026-428,"Blockchain, wallet, ecosystem support, communications",Teams where departures occurred.,src_46c436197c542b75d7f8
+layoff-2026-429_work_units_0,layoff-2026-429,"SpaceX Super Intelligence (xAI), Grok Imagine",Most of the video/image generation team cut.,src_b914ec1bc1fef390ee23
+layoff-2026-435_work_units_0,layoff-2026-435,Product and technology organization,Organization being changed.,src_63ca860e57b72351798b
+layoff-2026-440_work_units_0,layoff-2026-440,Global IT,Affected organization per Business Insider.,src_c839002c78c7c394bfae
+layoff-2026-449_work_units_0,layoff-2026-449,Google Cloud India,About 30 roles.,src_490405278c77a09ddcd9
+layoff-2026-453_work_units_0,layoff-2026-453,SBS,74Software's banking software business; sole scope of the plan.,src_931b4ef10ec8f9a431f1
+layoff-2026-455_work_units_0,layoff-2026-455,Instamart (quick commerce),All cuts are in this unit.,src_4f6bdae9c43cce75532c
+layoff-2026-460_work_units_0,layoff-2026-460,"Books, Kindle, Amazon Business, HR",Divisions reported affected.,src_d214207a46cd0d8f7263
+layoff-2026-470_work_units_0,layoff-2026-470,Dutch technology organization,Scope of the revised figure.,src_dabd20f767641eac29e4
+layoff-2026-472_work_units_0,layoff-2026-472,Frontier data team,Dozens affected.,src_f20ba47abab9f31b6a34
+layoff-2026-477_work_units_0,layoff-2026-477,Workforce Management (WFM),150,src_5867ca9ca2287960c616
+layoff-2026-477_work_units_1,layoff-2026-477,Global Administration (GA),80,src_5867ca9ca2287960c616
+layoff-2026-479_work_units_0,layoff-2026-479,Advertising and other units,"Changes across Global Units, Experience, Platform, Personalization, Markets, Subscriptions and Advertising.",src_936fdfc7ab8d18fa423f
+layoff-2026-488_work_units_0,layoff-2026-488,US operations,At risk of closure; warehouses reported closed.,src_0a44f0a71377543dfe5f

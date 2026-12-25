@@ -6,16 +6,16 @@ Exportación derivada de `../../2026-categorized.json`. No se edita a mano ni su
 
 ## Empezar
 
-- **`announcements_2026.csv`**, **`announcement_causes_2026.csv`** y **`announcement_functions_2026.csv`**: el año completo, con 459 anuncios y su trimestre en `quarter`.
-- **`announcements.csv`**: 228 filas, una por anuncio de la edición enero-junio. Contiene dimensiones, cifras, estado de revisión, número de razones, indicador de IA y número de funciones identificadas. No hay listas ni objetos JSON en las celdas.
+- **`announcements_2026.csv`**, **`announcement_causes_2026.csv`** y **`announcement_functions_2026.csv`**: el año completo, con 455 anuncios y su trimestre en `quarter`.
+- **`announcements.csv`**: 228 filas, una por anuncio de la edición enero-junio publicada, **con las etiquetas de la versión 2**. Para reproducir las cifras publicadas (108 anuncios con IA) se usa la copia de la [versión 1](../editions/v1-2026-12-23). Contiene dimensiones, cifras, estado de revisión, número de razones, indicador de IA y número de funciones identificadas. No hay listas ni objetos JSON en las celdas.
 - **`layoffs.sqlite`**: todas las tablas, tipos, claves, relaciones y vistas, lista para SQL, pandas, R o herramientas BI.
-- **`announcement_causes.csv`**: 343 filas anuncio–razón, con atribución, alcance, resumen y fuente. Unir por `record_id`.
-- **`announcement_functions.csv`**: 122 filas anuncio–función. Unir por `record_id`.
+- **`announcement_causes.csv`**: 543 filas anuncio–razón, con atribución, alcance, resumen y fuente. Unir por `record_id`.
+- **`announcement_functions.csv`**: 188 filas anuncio–función. Unir por `record_id`.
 - **`manifest.json`**: origen, hash de la fuente canónica, alcance, columnas, filas y comprobaciones.
 - **`schema.sql`**: definición ejecutable de las tablas y vistas.
-- **`examples.sql`**: consultas verificadas contra los hallazgos.
+- **`examples.sql`**: consultas de ejemplo; con las etiquetas actuales no devuelven las cifras publicadas de enero-junio.
 
-La base conserva 491 registros. `excluded_records_2026.csv` lista los 32 que no cuentan en el año, con su motivo y, si corresponde, el anuncio que los contiene (`counted_in`). La vista `announcements` selecciona los mismos 228 del análisis. `excluded_records.csv` explica las siete exclusiones: cinco medidas históricas o de período y dos entradas de julio. Los siete no se mezclan con los anuncios al usar las vistas `announcement_*`.
+La base conserva 491 registros. `excluded_records_2026.csv` lista los 36 que no cuentan en el año, con su motivo y, si corresponde, el anuncio que los contiene (`counted_in`). La vista `announcements` selecciona los mismos 228 registros de la edición enero-junio. `excluded_records.csv` contiene las siete exclusiones de esa edición, con su motivo. Los siete no se mezclan con los anuncios al usar las vistas `announcement_*`.
 
 ```python
 import sqlite3
@@ -24,7 +24,7 @@ import pandas as pd
 with sqlite3.connect("data/normalized/layoffs.sqlite") as db:
     announcements = pd.read_sql_query("SELECT * FROM announcements", db)
     reasons = pd.read_sql_query("SELECT * FROM announcement_causes", db)
-    ai = announcements.loc[announcements.has_ai_reason.eq(1)]  # 108 filas
+    ai = announcements.loc[announcements.has_ai_reason.eq(1)]  # 118 filas
 
 # Alternativa, sin base de datos:
 announcements = pd.read_csv(
@@ -56,6 +56,9 @@ announcements = pd.read_csv(
 | `related_records` | Relación explícita entre registros; no deduplicación automática | Ambos IDs |
 | `review_issues` | Advertencia de calidad o alcance | `record_id`, `issue` |
 | `locations` | Etiqueta de ubicación de la fuente | `record_id`, `position` |
+| `consulted_sources` | Página que se intentó leer en la revisión uniforme, con su resultado y fechas | `record_id` |
+| `searches` | Búsqueda hecha para un registro, con la consulta exacta | `record_id` |
+| `unresolved_items` | Punto que ninguna fuente legible permitió resolver | `record_id` |
 | `coverage` | Metadatos de incorporación desde el rastreador | `record_id` |
 
 `announcements`, `announcement_causes`, `announcement_functions`, sus versiones `_2026`, `excluded_records` y `excluded_records_2026` son vistas, también exportadas como CSV. `schema.sql` contiene los tipos y las claves de cada columna. Todas las tablas se exportan con cabecera aunque no tengan filas.
@@ -69,6 +72,8 @@ announcements = pd.read_csv(
 - Indicadores como `in_report`, `has_ai_reason` e `is_ai` son enteros `0/1`. Ausencia de una razón de IA no demuestra ausencia de influencia de IA.
 - Industria, etapa y ubicación permanecen en el registro: no se asume que sean constantes por empresa. Los IDs de empresa son hashes estables de la etiqueta exacta. No se fusionan matrices, filiales ni nombres parecidos.
 - Los IDs de evidencia con sufijo numérico son locales al orden del registro; no son identificadores persistentes de una publicación.
+- Las tablas `records` y `record_causes` incluyen el estado de cierre de la revisión, los días entre el evento y la revisión, el tipo de evidencia, la cita y la fecha de publicación de la fuente.
+- `headcount_accounts`, `related_records`, `work_levels` y `workforce_metrics` vienen de la versión 1 y no se recogieron de forma uniforme.
 - `specificity` se conserva como dato de auditoría. Todos los niveles cuentan en las vistas del análisis.
 
 ## Cómo evitar dobles conteos

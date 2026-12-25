@@ -1,0 +1,778 @@
+record_id,cause_code,attribution,scope,summary,source_id,evidence_access
+layoff-2026-002,ai_productivity,company_stated,event,The filing attributes the reduction in part to AI-driven efficiency improvements.,src_675423b86ccab12c3d7a,
+layoff-2026-002,cost_cutting,company_stated,event,Company targets lower operating expenses and annual savings.,src_675423b86ccab12c3d7a,
+layoff-2026-003,ai_productivity,company_stated,event,The company attributes part of the efficiency measures and staffing reduction to growing adoption of AI tools.,src_843a8f2ca1378b5eddce,
+layoff-2026-004,ai_investment_reallocation,company_stated,event,Company explicitly reallocates investment from slower-adopting segments toward robotics and Physical AI and links the staffing adjustment to that reallocation.,src_21678cbe75c11f754beb,
+layoff-2026-004,strategic_pivot,company_stated,event,"Company redirects effort toward robotics and Physical AI; this is a product-market pivot, not employee replacement.",src_21678cbe75c11f754beb,
+layoff-2026-005,organizational_consolidation,company_stated,event,Company reorganizes go-to-market teams around customer segments and account management.,src_5dc19f42157b3dd423e5,
+layoff-2026-006,ai_market_disruption,company_stated,event,Founder attributes falling site traffic and paid conversions to AI.,src_a1f9637478ae489e6a2d,
+layoff-2026-006,financial_distress,company_stated,event,Founder projects inadequate payroll funding after the revenue decline.,src_a1f9637478ae489e6a2d,
+layoff-2026-007,cost_cutting,company_stated,event,Filing describes facility consolidation and margin improvement. Prior regulatory attribution is unsupported.,src_0192f963683e2dc43f9c,
+layoff-2026-007,organizational_consolidation,company_stated,event,Filing describes facility consolidation and margin improvement. Prior regulatory attribution is unsupported.,src_0192f963683e2dc43f9c,
+layoff-2026-008,ai_work_redesign,press_reported,event,Reporter describes designers absorbing UX-writing work with AI tools; correction says this was not the official company statement.,src_65ec8191d5f8a27c21c1,
+layoff-2026-008,organizational_consolidation,company_stated,event,Company describes integrating content and design within user experience.,src_65ec8191d5f8a27c21c1,
+layoff-2026-009,ai_investment_reallocation,press_reported,event,Reporting connects the Reality Labs reduction to reallocating investment toward AI and smart glasses. This broader context supports the tracker AI label; it does not establish task replacement.,src_81527446b6aa2c73aa81,full
+layoff-2026-009,cost_cutting,company_stated,event,Resources shift within Reality Labs.,src_b13e19e4dea6a96dd401,
+layoff-2026-009,strategic_pivot,company_stated,event,Company prioritizes wearables over VR.,src_b13e19e4dea6a96dd401,
+layoff-2026-011,organizational_realignment,company_stated,event,Company links the reduction to aligning its organizational structure with business needs and long-term growth.,src_2f54aaecd1989a5e319a,full
+layoff-2026-012,strategic_priorities,company_stated,event,Company says the cuts concentrate capabilities and resources on customer priorities and areas with greater growth potential.,src_7025b4c16af50c477f9d,full
+layoff-2026-013,ai_productivity,company_stated,event,"The CEO links the restructuring to smaller teams enabled by AI and automation; the gains are an expectation, not an independently measured result.",src_6d3787c7a8b2a420f2c4,
+layoff-2026-013,strategic_pivot,company_stated,event,The restructuring concentrates development and resources on fewer games rather than broad portfolio expansion.,src_6d3787c7a8b2a420f2c4,
+layoff-2026-014,cost_cutting,company_stated,event,"Company release explicitly names cost position. Market stagnation is context, not evidence of collapsing demand.",src_ff1600eb016dec79ea62,
+layoff-2026-015,strategic_pivot,company_stated,event,CEO describes shifting toward mid-market customers and changing development priorities; the previous cost-cutting tag lacked support.,src_bb15daf6933140109bf9,
+layoff-2026-016,m_and_a,company_stated,event,Company links eliminated duplicate roles to acquisitions; reported percentage and net staffing are disputed.,src_ab00aa4aa4013147da72,
+layoff-2026-018,ai_investment_reallocation,company_stated,event,"The CEO lists reinvestment in AI, platform and industry-cloud capabilities among the drivers of the reduction; completing the go-to-market transformation is the primary driver.",src_4828391f332e6f02a96d,
+layoff-2026-018,organizational_consolidation,press_reported,event,"The cuts, mainly in customer-facing sales, complete a multi-year go-to-market transformation.",src_4828391f332e6f02a96d,
+layoff-2026-019,ai_transition,press_reported,event,"Reporting links the partnerships restructuring to a stronger agentic-commerce focus. This is a product-strategy transition, not evidence of employee task automation.",src_34ff43ba7842985f4104,
+layoff-2026-019,strategic_pivot,press_reported,event,Reporting connects partnership cuts with changed commerce priorities; this does not describe AI doing employees' work.,src_34ff43ba7842985f4104,
+layoff-2026-020,unit_closure,press_reported,event,Employees report management described closing loss-making units. Separate meeting attendance and layoff estimates should not be conflated.,src_9f4bb4516c19da0fa0e9,
+layoff-2026-021,shutdown,company_stated,event,Founder closes the business after finding its model unsuitable for venture-scale growth.,src_9c9f1310a069501a599b,
+layoff-2026-022,organizational_consolidation,press_reported,event,The company explicitly links role eliminations and new roles to simplifying its structure and reducing organizational layers.,src_f4b411b12eedfd1a4184,
+layoff-2026-023,operational_efficiency,company_stated,event,Company describes targeted streamlining in two units after reviewing operations and internal processes.,src_3413bd0fd5ef5c9b8d47,full
+layoff-2026-024,ai_investment_reallocation,company_stated,event,Resources redirected toward AI capabilities and AI-focused roles.,src_8e0def7de1651a7ddcfe,
+layoff-2026-025,organizational_consolidation,company_stated,event,Company replaces matrix organization with dedicated product/module teams and removes associated management roles.,src_36171da3c2e2b8cdbf13,
+layoff-2026-026,ai_transition,reported_inference,event,"Layoffs.fyi classifies this specific event as AI-related. Retained as an attributed general AI link under the tracker-first policy; the precise mechanism in its explanation has not been independently corroborated. This is a tracker classification, not company confirmation or verified task replacement.",src_252fa44d41c8afce29ee,full
+layoff-2026-026,organizational_consolidation,company_stated,event,Current company memo identifies management layers and bureaucracy. AI attribution cannot be imported from another round.,src_1570434e8c7820b93266,
+layoff-2026-027,ai_productivity,company_stated,event,CEO links workforce reductions to AI-enabled operating efficiencies.,src_02f5b6e9493c5a8479b2,
+layoff-2026-027,cost_cutting,company_stated,event,The cuts and resource reallocation support the stated profitability target.,src_02f5b6e9493c5a8479b2,
+layoff-2026-027,m_and_a,company_stated,event,CEO links the reduction to operating efficiencies arising from acquisitions.,src_02f5b6e9493c5a8479b2,
+layoff-2026-027,organizational_consolidation,company_stated,event,The letter says targeted reductions eliminate duplication.,src_02f5b6e9493c5a8479b2,
+layoff-2026-028,operational_efficiency,company_stated,event,"Company attributes the changes to greater agility, simpler work and faster decisions.",src_114a222a9fa01676cd35,full
+layoff-2026-029,cost_cutting,press_reported,event,Reporting connects the reduction with the existing savings and profitability plan.,src_ac1213bc7efe6b81b75f,
+layoff-2026-030,cost_cutting,press_reported,event,Reporting links cuts to the real-money-gaming ban and lower costs; company describes moving toward other games and content.,src_dd01a855c1651fa6be5b,
+layoff-2026-030,regulatory,press_reported,event,Reporting links cuts to the real-money-gaming ban and lower costs; company describes moving toward other games and content.,src_dd01a855c1651fa6be5b,
+layoff-2026-030,strategic_pivot,company_stated,event,Reporting links cuts to the real-money-gaming ban and lower costs; company describes moving toward other games and content.,src_dd01a855c1651fa6be5b,
+layoff-2026-032,performance_cull,company_stated,event,Company explicitly describes its regular performance-review process.,src_a57c3f7ddaf14c0c389e,
+layoff-2026-033,organizational_consolidation,company_stated,event,Company consolidates office operations in New Jersey.,src_7bb4affbb4b48590e84e,
+layoff-2026-034,work_relocation,company_stated,event,Company transfers R&D work to other development centers.,src_921f15a1a841b788f477,
+layoff-2026-035,strategic_priorities,company_stated,event,Company says organizational changes align resources with long-term business priorities.,src_b88e8a8181c50424e186,full
+layoff-2026-036,strategic_priorities,company_stated,event,Company links the reduction to aligning resources with its highest priorities.,src_3e73a3a62029148bd200,full
+layoff-2026-037,ai_substitution,reported_inference,event,"Forrester analyst Charlie Dai interprets this fresh round as AI/automation replacing workers. This is an external analyst inference, not a company admission or independently established displacement; the company response discusses support staffing over the preceding year.",src_0ec9774d2deac6dd4cd0,full
+layoff-2026-038,strategic_pivot,company_stated,event,Founder explains a shift away from consumer products toward B2B offerings.,src_96fc3b725c56813ed44f,
+layoff-2026-040,cost_cutting,press_reported,event,"Puck attributes the February reduction to management seeking profitability. This is the publication’s causal account, separate from the company’s general agility explanation; no savings amount is established.",src_3c8b9fbfcbc3f099a90e,partial
+layoff-2026-040,operational_efficiency,company_stated,event,"Company says smaller, more agile teams will accelerate decisions and execution.",src_075dc0dcdc200ab806ce,full
+layoff-2026-041,ai_transition,reported_inference,event,"Layoffs.fyi classifies this specific event as AI-related. Retained as an attributed general AI link under the tracker-first policy; the precise mechanism in its explanation has not been independently corroborated. This is a tracker classification, not company confirmation or verified task replacement.",src_252fa44d41c8afce29ee,full
+layoff-2026-043,ai_productivity,reported_inference,event,Market estimates cited by CTech attribute the reduction to AI-enabled engineering efficiency. No direct company attribution is supplied.,src_dd660c455e5eb4fbfc46,
+layoff-2026-044,organizational_consolidation,company_stated,event,Reported integration of staff and work into other organizational units identifies consolidation.,src_644bae172dd33ca77884,
+layoff-2026-045,m_and_a,reported_inference,event,Article infers elimination of overlapping roles after acquisition; this is an attributed inference.,src_75c0e3ddbcd72b5b9953,
+layoff-2026-047,ai_substitution,company_stated,multi_round_period,"The spokesperson links staff reductions to AI agents integrated across sales, operations, design and marketing, with manual roles phased out as workflows were automated.",src_742535d001dc0091b706,
+layoff-2026-048,cost_cutting,company_stated,event,Company memo ties cuts to profitability.,src_552fa56ec14458a4acb3,
+layoff-2026-049,ai_transition,reported_inference,event,"NEXT.io places this reduction in an AI-led operating-cost strategy. This is the publication interpretation, not a company statement that specific jobs were automated.",src_54164919725949b8ef86,full
+layoff-2026-049,strategic_priorities,company_stated,event,Company says teams are being reorganized around its highest priorities and investment areas.,src_54164919725949b8ef86,full
+layoff-2026-050,cost_cutting,company_stated,event,Company names profitability and lower operating costs; returning to a core mission is not a specified product pivot.,src_422ed008a01e78116f12,
+layoff-2026-051,ai_substitution,company_stated,multi_year_plan,Company describes AI automating work formerly requiring larger operational teams.,src_379d0a01b5956f8e2e41,
+layoff-2026-051,m_and_a,company_stated,multi_year_plan,Company identifies integration of the acquired e2open business within its transformation.,src_379d0a01b5956f8e2e41,
+layoff-2026-052,ai_productivity,company_stated,event,"The CEO cites AI-driven productivity gains across functions as part of the explanation for reducing headcount, alongside the cost-reduction program.",src_3f543f3da4fe8e56b6fa,
+layoff-2026-052,cost_cutting,press_reported,event,CEO Stephen Ehikian said the cost structure was 'simply too high' after aggressive 2024-25 hiring outpaced slower enterprise AI adoption; also cites AI-driven efficiency. Came alongside a wider loss and stock drop.,src_3f543f3da4fe8e56b6fa,
+layoff-2026-053,market_exit,company_stated,event,"Company withdraws from specified markets, eliminating associated operations.",src_a856a1d92d4f151adebb,
+layoff-2026-054,ai_productivity,company_stated,event,"The shareholder letter links the reduction to operating with a smaller team using intelligence tools, citing internal experience of increased output.",src_cc7e8e4fcf08b6389aea,
+layoff-2026-055,ai_productivity,company_stated,event,Results explicitly name AI efficiencies in the lower technology and support spending plan.,src_2842ae78b81821a6d8c1,
+layoff-2026-055,cost_cutting,company_stated,event,Company targets £150 million less technology and support spending.,src_2842ae78b81821a6d8c1,
+layoff-2026-055,organizational_consolidation,company_stated,event,Company combines Solutions and Automation operations.,src_2842ae78b81821a6d8c1,
+layoff-2026-056,organizational_consolidation,company_stated,event,Company identifies areas of duplication among the criteria for the current cuts.,src_f02582462e1a4cd07b33,full
+layoff-2026-057,ai_productivity,company_stated,event,CTO attributes the reduction from 18 to 10 employees to an AI-driven efficiency shift.,src_c886730b84a3bd34b5f4,
+layoff-2026-057,ai_substitution,worker_reported,event,Former employees say Martha AI handles first-line enquiries and automation made roles redundant.,src_c886730b84a3bd34b5f4,
+layoff-2026-057,cost_cutting,company_stated,event,Company links restructuring to aligning operating costs with revenue.,src_c886730b84a3bd34b5f4,
+layoff-2026-058,m_and_a,reported_inference,event,"Reporting links overlapping functions to the Calabrio combination; company confirms the combination, not each causal detail.",src_65c850db2e77f3ac4af3,
+layoff-2026-059,cost_cutting,company_stated,event,Filing explicitly links consolidation of Redmond activities into Orlando to lower operating costs.,src_7ac4d2123ea24cfe5c15,
+layoff-2026-059,organizational_consolidation,company_stated,event,Filing explicitly links consolidation of Redmond activities into Orlando to lower operating costs.,src_7ac4d2123ea24cfe5c15,
+layoff-2026-060,organizational_realignment,company_stated,event,Company describes a regular organizational review to position teams to innovate and deliver for customers.,src_752617e203d710a1f5b0,full
+layoff-2026-061,cost_cutting,company_stated,event,CEO identifies profitability as the objective of the reduction.,src_0d6531b964054f702222,
+layoff-2026-062,ai_investment_reallocation,company_stated,event,"The CEO says the reductions lower operating costs to fund further product, marketing and AI investment.",src_98e0b6209502505170d5,
+layoff-2026-062,cost_cutting,press_reported,event,"CEO Hichame Assi cited the need to respond to rapidly changing customer expectations and to reduce operating costs in order to invest further in product, marketing, and AI.",src_98e0b6209502505170d5,
+layoff-2026-062,organizational_consolidation,company_stated,event,The CEO describes removing management layers and reorganizing around smaller teams and individual contributors.,src_98e0b6209502505170d5,
+layoff-2026-063,cost_cutting,press_reported,event,Company targets lower operating costs.,src_9e3ac7dd01327183c6f6,
+layoff-2026-063,organizational_consolidation,press_reported,event,Company consolidates operations in Irvine.,src_9e3ac7dd01327183c6f6,
+layoff-2026-064,ai_transition,reported_inference,event,"Layoffs.fyi classifies this specific event as AI-related. Retained as an attributed general AI link under the tracker-first policy; the precise mechanism in its explanation has not been independently corroborated. This is a tracker classification, not company confirmation or verified task replacement. Later reporting on the visuals team may concern a different round; that timing remains unresolved, so no substitution mechanism is assigned to this February reduction reported in March.",src_252fa44d41c8afce29ee,full
+layoff-2026-064,market_conditions,company_stated,event,Company reported economic reasons for the layoffs to the provincial government; the reason is not further specified.,src_57b983c28b31b1c17a3e,full
+layoff-2026-065,performance_cull,company_stated,event,Company attributes cuts to performance reviews.,src_d3ceb54a730a09b5fdf9,
+layoff-2026-066,ai_productivity,company_stated,event,CEO attributes the reduction partly to AI-driven productivity and faster delivery.,src_9d9eb1c9b4afa65c97e9,
+layoff-2026-066,organizational_consolidation,company_stated,event,Digital Wealth operations are being concentrated into fewer centers.,src_9d9eb1c9b4afa65c97e9,
+layoff-2026-066,strategic_pivot,company_stated,event,"CEO describes replacing bespoke client solutions with repeatable, standardized products.",src_9d9eb1c9b4afa65c97e9,
+layoff-2026-067,ai_investment_reallocation,company_stated,event,The CEO says the staffing reduction will self-fund further investment in AI and enterprise sales.,src_bbefc935918809022f3d,
+layoff-2026-067,cost_cutting,company_stated,event,The CEO links the reduction to improving the financial profile and accelerating sustained profitability.,src_bbefc935918809022f3d,
+layoff-2026-068,ai_market_disruption,company_stated,event,Founder says AI bots undermined the service.,src_09ab689e89a7088872cb,
+layoff-2026-068,strategic_pivot,company_stated,event,Company rebuilds the product.,src_09ab689e89a7088872cb,
+layoff-2026-069,market_conditions,company_stated,event,Company connects the restructuring to its review of market conditions and evolving business needs.,src_152929fdae1b31c45186,full
+layoff-2026-069,strategic_priorities,company_stated,event,"Company says the restructuring aligns resources with product development, customer experience and sustainable growth.",src_152929fdae1b31c45186,full
+layoff-2026-070,ai_transition,press_reported,event,An unnamed source says progress in AI initiatives contributed to the decision; no concrete mechanism is given.,src_bb70227513ccb9f35c6b,full
+layoff-2026-070,operational_efficiency,company_stated,event,Company describes structural adjustments as part of simplification and efficiency efforts.,src_bb70227513ccb9f35c6b,full
+layoff-2026-072,financial_distress,company_stated,event,Accessible report quotes founder on insufficient funding and closing the marketplace; full report restricted.,src_079c6f7c0c8bf33a9c11,
+layoff-2026-072,shutdown,company_stated,event,Accessible report quotes founder on insufficient funding and closing the marketplace; full report restricted.,src_079c6f7c0c8bf33a9c11,
+layoff-2026-073,ai_work_redesign,company_stated,event,The CEO says enterprise-wide AI integration changes role requirements and that the reduction targets roles that do not adapt.,src_d0026afec35ac5e46ffc,
+layoff-2026-074,ai_transition,reported_inference,event,"Layoffs.fyi classifies this specific event as AI-related. Retained as an attributed general AI link under the tracker-first policy; the precise mechanism in its explanation has not been independently corroborated. This is a tracker classification, not company confirmation or verified task replacement.",src_252fa44d41c8afce29ee,full
+layoff-2026-074,strategic_priorities,company_stated,event,Company attributes targeted cuts to alignment with its long-term strategy.,src_a80359751eea71d6a200,full
+layoff-2026-075,ai_productivity,company_stated,year_to_date,Shareholder letter links its smaller workforce to AI-enabled output across engineering and other work.,src_edab231affb8491e5ef8,
+layoff-2026-075,cost_cutting,company_stated,year_to_date,Company targets a lower operating cost base.,src_edab231affb8491e5ef8,
+layoff-2026-075,market_exit,company_stated,year_to_date,Company exits international markets to focus resources on the US business.,src_edab231affb8491e5ef8,
+layoff-2026-076,organizational_consolidation,press_reported,event,Bloomberg reports the podcast reorganization removes management layers.,src_bcce98344941cb0c1369,
+layoff-2026-077,cost_cutting,company_stated,event,Company says spending exceeded revenue.,src_9513906047389ea1d637,
+layoff-2026-077,demand_decline,company_stated,event,Company cites declining Fortnite engagement.,src_9513906047389ea1d637,
+layoff-2026-078,strategic_priorities,company_stated,event,Company explains the cuts through organizational alignment with strategic priorities and long-term growth.,src_39e1db3f128e3c2a5ff0,full
+layoff-2026-079,ai_investment_reallocation,company_stated,event,"In its response about this reorganization and closure, the company links the changes to reallocating talent and resources toward priorities including AI-enabled services.",src_18e61470c521c3b388aa,
+layoff-2026-079,unit_closure,press_reported,event,Alternate report confirms Serbian office closure. Company discusses AI-enabled services but does not identify employee replacement.,src_18e61470c521c3b388aa,
+layoff-2026-080,ai_investment_reallocation,press_reported,event,Reuters connects the March restructuring to offsetting AI investment costs. This supports an AI funding link rather than a claim that AI replaced the affected roles.,src_34e971e986a0776d2c40,full
+layoff-2026-080,organizational_realignment,company_stated,event,Company says team restructurings are intended to help achieve their goals.,src_9c1f985cca7214cc75de,full
+layoff-2026-081,ai_productivity,company_stated,event,"The CEO links smaller teams to AI-enabled work in product prototyping, support and engineering, as part of the restructuring.",src_64699b049bbc2d1816c4,
+layoff-2026-081,organizational_consolidation,press_reported,event,The recorded explanation links the cuts to a flatter organization; AI productivity remains a separate narrative.,src_64699b049bbc2d1816c4,
+layoff-2026-082,shutdown,company_stated,event,Company announces a wind-down expected to finish later in 2026; not a completed closure on the record date.,src_7ae22d6b47e2b5a0560e,
+layoff-2026-083,unit_closure,press_reported,event,Reporting identifies closure of the affected customer-services unit; no verified AI mechanism.,src_f37690a3525941308d82,
+layoff-2026-084,financial_distress,company_stated,event,Founder describes failed funding/acquisition options preceding closure.,src_92e4460c1f4f3f1b4769,
+layoff-2026-084,shutdown,company_stated,event,Founder describes failed funding/acquisition options preceding closure.,src_92e4460c1f4f3f1b4769,
+layoff-2026-085,market_exit,company_stated,event,Company announces withdrawal from the US market.,src_66c1dbdd5adb859d99aa,
+layoff-2026-086,ai_investment_reallocation,press_reported,announced_plan,Reuters relays Bloomberg reporting that the planned March cuts respond to financing pressure from AI data-center expansion. Matching this announced March plan to the March 31 execution is a documented inference; neither source allocates all affected jobs to AI.,src_dbdeb87f8ab81105ca4b,full
+layoff-2026-086,organizational_realignment,company_stated,event,The March termination email attributes role elimination to a broader organizational change following a review of business needs. It does not specify an AI mechanism.,src_9f6d3041c6dac06e7f91,full
+layoff-2026-087,financial_distress,company_stated,event,Company describes persistent inability to operate profitably.,src_7a79581004e721bd338a,
+layoff-2026-087,shutdown,company_stated,event,Company closes the business.,src_7a79581004e721bd338a,
+layoff-2026-088,ai_market_disruption,company_stated,event,Founders attribute declining product usefulness to rapid AI advances.,src_98d512b832b1cc3ae1d1,
+layoff-2026-088,shutdown,company_stated,event,Founders close the service.,src_98d512b832b1cc3ae1d1,
+layoff-2026-089,organizational_consolidation,press_reported,event,Reporting describes eliminating fragmentation across marketing teams.,src_5ab96e0322d7e436d131,
+layoff-2026-090,ai_investment_reallocation,company_stated,event,"The CEO links the reduction to redirecting the business and resources toward the Starwood and Exaion initiatives, identified in the same report as AI and HPC infrastructure.",src_3b5e1828910a3aa4ddbd,
+layoff-2026-090,strategic_pivot,company_stated,event,Company shifts from pure Bitcoin mining toward energy and digital infrastructure.,src_3b5e1828910a3aa4ddbd,
+layoff-2026-091,ai_transition,reported_inference,event,"Layoffs.fyi classifies this specific event as AI-related. Retained as an attributed general AI link under the tracker-first policy; the precise mechanism in its explanation has not been independently corroborated. This is a tracker classification, not company confirmation or verified task replacement.",src_252fa44d41c8afce29ee,full
+layoff-2026-091,organizational_realignment,company_stated,event,A Meta spokesperson explains the reported reductions through regular team restructuring to achieve organizational goals; no concrete operating mechanism is given.,src_929b24d9e09d75cad8db,full
+layoff-2026-092,financial_distress,company_stated,event,"Founder cites distribution difficulties, loss of a major client and unpaid dues. Being an AI business does not establish AI disruption.",src_c14f2afdbe675aa17c62,
+layoff-2026-092,lost_contract,company_stated,event,"Founder cites distribution difficulties, loss of a major client and unpaid dues. Being an AI business does not establish AI disruption.",src_c14f2afdbe675aa17c62,
+layoff-2026-092,shutdown,company_stated,event,"Founder cites distribution difficulties, loss of a major client and unpaid dues. Being an AI business does not establish AI disruption.",src_c14f2afdbe675aa17c62,
+layoff-2026-094,organizational_realignment,press_reported,event,An anonymous account describes reorganization and a change of focus as the reason communicated for the cuts. This is not a verified company statement.,src_33e46c7c9d3e6887de73,full
+layoff-2026-095,ai_transition,company_stated,event,"CEO connects the cuts to becoming a leaner, AI-centered organization, without naming affected tasks.",src_696a2ea547268eaf377e,full
+layoff-2026-096,cost_cutting,company_stated,event,Company restructuring plan explicitly targets lower operating costs.,src_a2dac0f3f945d45f6f91,
+layoff-2026-097,ai_transition,company_stated,event,The CEO connects this restructuring to adapting the company for customers building and using AI agents; no internal task replacement is established.,src_dfe5dd7d499c522e6c5b,
+layoff-2026-097,strategic_pivot,company_stated,event,CEO describes refocusing the product for customers building AI agents.,src_dfe5dd7d499c522e6c5b,
+layoff-2026-098,cost_cutting,company_stated,event,"Filing describes corporate-function consolidation and savings. Announcement was April 28, not April 8.",src_da4bda79776c12ff6fea,
+layoff-2026-098,organizational_consolidation,company_stated,event,"Filing describes corporate-function consolidation and savings. Announcement was April 28, not April 8.",src_da4bda79776c12ff6fea,
+layoff-2026-099,cost_cutting,company_stated,event,Filing links changes to a simpler organization and lower costs; AI product work is a separate initiative.,src_ddf04b1c9ea6ec6db8c7,
+layoff-2026-099,organizational_consolidation,company_stated,event,Filing links changes to a simpler organization and lower costs; AI product work is a separate initiative.,src_ddf04b1c9ea6ec6db8c7,
+layoff-2026-100,financial_distress,company_stated,event,Chapter 7 liquidation and business closure establish insolvency and shutdown.,src_d13716603d2ca25492dd,
+layoff-2026-100,shutdown,company_stated,event,Chapter 7 liquidation and business closure establish insolvency and shutdown.,src_d13716603d2ca25492dd,
+layoff-2026-101,ai_investment_reallocation,company_stated,event,CEO links departures to moving investment into AI-native capabilities and roles.,src_d316bfe3faf436749304,
+layoff-2026-102,organizational_realignment,company_stated,event,"Company says eOS is restructuring to align with technology developments, signed agreements and anticipated customers.",src_b723ef0d1f4e2a7d6c81,full
+layoff-2026-103,m_and_a,company_stated,event,"The new lead links a reduction of the pre-acquisition workforce with the post-acquisition operating model and incoming Bending Spoons product-development staff. This supports acquisition integration, without asserting duplicate roles or AI substitution.",src_766a9364011a3642fd72,full
+layoff-2026-104,strategic_pivot,company_stated,event,Company shifts from infrastructure research toward revenue-generating products.,src_b1e20cb8919873c96f13,
+layoff-2026-106,organizational_realignment,company_stated,event,Company describes ongoing workforce adjustments in response to market developments and customer needs.,src_1310655b015bc0c2169b,full
+layoff-2026-107,ai_market_disruption,company_stated,event,CEO says AI agents undermine the process-management work served by the earlier product.,src_b568905b3bee836b8be0,
+layoff-2026-107,ai_productivity,company_stated,event,CEO expects a smaller team using AI throughout its work to ship faster.,src_b568905b3bee836b8be0,
+layoff-2026-107,strategic_pivot,company_stated,event,CEO reorganizes around the Spark product.,src_b568905b3bee836b8be0,
+layoff-2026-108,ai_productivity,company_stated,event,CEO explicitly links smaller teams to AI productivity and operating-cost savings.,src_ff6e3195b1870dff4d46,
+layoff-2026-108,cost_cutting,company_stated,event,CEO explicitly links smaller teams to AI productivity and operating-cost savings.,src_ff6e3195b1870dff4d46,
+layoff-2026-109,m_and_a,company_stated,event,Company identifies duplicate roles following acquisitions.,src_a59d772f41bafb131933,
+layoff-2026-111,ai_transition,company_stated,event,Company includes AI-driven technological changes among market shifts motivating the restructuring.,src_d7094cf76dfec7328d28,full
+layoff-2026-111,market_conditions,company_stated,event,Company also cites changing customer expectations and software competition as reasons for the restructuring.,src_d7094cf76dfec7328d28,full
+layoff-2026-112,cost_cutting,company_stated,event,CEO seeks a self-sustaining Quora business rather than continued subsidy of Poe. Product ownership does not establish job automation.,src_56c0b778351308d86dee,
+layoff-2026-113,lost_contract,company_stated,event,Termination of a specific Meta workstream eliminates associated work.,src_45260470d6b9d566c68d,
+layoff-2026-114,unit_closure,press_reported,event,Israeli development center closes; the source does not identify work transferred to a destination.,src_1289f0f8c6b2b64e5feb,
+layoff-2026-115,ai_work_redesign,press_reported,event,"Anonymous sources describe reorganizing AI-enabled workflows; IPO proximity is background, not a demonstrated cause.",src_371b5a14eceac8dafcf4,
+layoff-2026-116,ai_transition,company_stated,event,The acting CEO attributes the reduction to aligning the company with AI developments and an expanded creative offering; this does not establish automation of employee jobs.,src_f2c716d79ad2156b60b0,
+layoff-2026-116,strategic_pivot,company_stated,event,Company changes its creative-product offering; AI business transition is not employee replacement.,src_37cae645a0168bcd2873,
+layoff-2026-117,ai_transition,company_stated,event,Company frames the cuts around technology change and greater use of AI for operational efficiency; affected tasks are not specified.,src_18228bb7d575ea952c4f,full
+layoff-2026-117,operational_efficiency,company_stated,event,Company describes internal streamlining and optimization of how it works.,src_18228bb7d575ea952c4f,full
+layoff-2026-118,demand_decline,company_stated,event,Chairman attributes the restructuring to weaker demand and declining revenue.,src_f1829296179365ae7505,
+layoff-2026-119,ai_transition,press_reported,event,Reporting links this restructuring to accelerating an AI-first organizational and product roadmap; no internal productivity gain is demonstrated.,src_3739c72b0fe9f66345fa,
+layoff-2026-119,strategic_pivot,press_reported,event,"Reporting describes a changed AI product roadmap and organization, not demonstrated internal productivity gains.",src_bcaf3d8795157fa2ce96,
+layoff-2026-120,ai_investment_reallocation,press_reported,event,"CTech reports that these cuts redirect resources toward AI and product development; the company statement links organizational and resource changes to AI-driven products while continuing to recruit in product, engineering and AI. No amount is assigned to the transfer.",src_4ec39c36255e9760769a,full
+layoff-2026-121,ai_transition,reported_inference,event,"Layoffs.fyi classifies this specific event as AI-related. Retained as an attributed general AI link under the tracker-first policy; the precise mechanism in its explanation has not been independently corroborated. This is a tracker classification, not company confirmation or verified task replacement.",src_252fa44d41c8afce29ee,full
+layoff-2026-122,ai_productivity,company_stated,event,CEO and spokesperson attribute a smaller team to AI-agent productivity; claims are not independently measured.,src_2152065eccb48cb1b82d,
+layoff-2026-123,cost_cutting,press_reported,event,Reporting describes cost reduction. Demand/market withdrawal discussion refers to an earlier round.,src_3fea76e3b2d9b4582dec,
+layoff-2026-124,ai_productivity,company_stated,event,"The CEO links the reduction to AI-enabled work by smaller teams, with examples from engineering and other functions.",src_6f6c593f45fbbf7c810c,
+layoff-2026-124,cost_cutting,press_reported,event,Adjusting cost structure amid crypto market downturn while leveraging AI tools so smaller teams can do more.,src_6f6c593f45fbbf7c810c,
+layoff-2026-124,demand_decline,press_reported,event,Adjusting cost structure amid crypto market downturn while leveraging AI tools so smaller teams can do more.,src_6f6c593f45fbbf7c810c,
+layoff-2026-124,organizational_consolidation,company_stated,event,The CEO specifies a maximum of five management layers below the CEO/COO and larger manager spans as part of the restructuring.,src_6f6c593f45fbbf7c810c,
+layoff-2026-125,ai_substitution,company_stated,event,"CEO says technology, systems and AI now handle manual tasks previously requiring multiple teams; AI-only contribution is not isolated.",src_0132d5177a0e588c9123,
+layoff-2026-125,organizational_consolidation,company_stated,event,"CEO identifies overlapping commercial roles, centralized functions and fewer management layers.",src_0132d5177a0e588c9123,
+layoff-2026-126,ai_work_redesign,company_stated,multi_year_plan,"Company names process-by-process redesign with AI, especially in technology development and customer support.",src_49dc304ac4559f45a721,
+layoff-2026-126,cost_cutting,company_stated,multi_year_plan,Company targets at least $1.5 billion of annualized savings over two to three years.,src_49dc304ac4559f45a721,
+layoff-2026-126,organizational_consolidation,company_stated,multi_year_plan,Company removes duplicated responsibilities and management layers.,src_49dc304ac4559f45a721,
+layoff-2026-127,ai_substitution,company_stated,event,The company says AI-led automation made some roles redundant; relocation also contributed to departures.,src_aa79b1db79a05f82232d,
+layoff-2026-127,work_relocation,press_reported,event,The recorded explanation links cuts to moving product and technology teams from Bengaluru to Gurugram.,src_aa79b1db79a05f82232d,
+layoff-2026-128,ai_investment_reallocation,company_stated,event,"Spokesperson explicitly links the cuts to AI investment. Attribution is company, not reporter inference.",src_e5e74306d1778e72ff99,
+layoff-2026-129,ai_productivity,company_stated,event,CEO says AI coding and support agents allow the reduced workforce to sustain growth.,src_fb7d7506306767173a05,
+layoff-2026-129,cost_cutting,company_stated,event,CEO says currency movements increased labor costs; cuts would also be needed without AI.,src_fb7d7506306767173a05,
+layoff-2026-130,performance_cull,company_stated,event,Company describes performance reviews; worker accounts dispute the characterization and scope. Payroll transfers are separate from layoffs.,src_2818a4b2506cfd7c6028,
+layoff-2026-131,ai_productivity,company_stated,event,Company links AI-enabled operations to doing work with fewer resources.,src_0083f955493f078c45f3,
+layoff-2026-131,cost_cutting,company_stated,event,Company targets lower payroll and vendor costs.,src_0083f955493f078c45f3,
+layoff-2026-131,work_relocation,company_stated,event,Company moves work between operating locations.,src_0083f955493f078c45f3,
+layoff-2026-132,cost_cutting,company_stated,event,Company states a profitability objective. Broader AI investments alone do not establish which layoffs funded AI.,src_71c2e4cf12a32c4fcf5c,
+layoff-2026-133,ai_work_redesign,company_stated,event,"The founders describe reorganizing roles, teams and processes around agentic AI as the reason for the workforce reduction.",src_9afd8fa54c15d59ec2ed,
+layoff-2026-134,ai_productivity,company_stated,event,The founder links the reduction to smaller teams with AI embedded in workflows and routine work increasingly handled by AI.,src_208a08de2ad4add1d426,
+layoff-2026-134,organizational_consolidation,company_stated,event,The founder describes reducing organizational layers as part of the workforce restructuring.,src_208a08de2ad4add1d426,
+layoff-2026-135,ai_transition,press_reported,event,Hoodline attributes this restructuring to an AI-oriented strategy. Keep the press attribution alongside the company explanation about priorities and layers; neither proves automated replacement of each role.,src_1dec783de7fa391ac5d8,full
+layoff-2026-135,organizational_consolidation,company_stated,event,Company describes fewer management layers and consolidated teams. Earlier AI product strategy is context.,src_d346324db4d16699f565,
+layoff-2026-136,cost_cutting,company_stated,event,Company explicitly targets lower operating costs.,src_48a94d6dbb2ef413e65d,
+layoff-2026-136,demand_decline,company_stated,event,Company identifies weaker advertising revenue and partner contributions.,src_48a94d6dbb2ef413e65d,
+layoff-2026-136,organizational_consolidation,company_stated,event,Company describes a simpler organization.,src_48a94d6dbb2ef413e65d,
+layoff-2026-137,ai_productivity,company_stated,event,"The CEO says AI enables smaller, differently resourced product and engineering teams to deliver greater impact, in the memo announcing the reduction.",src_6f0d903efd942ac0e1cd,
+layoff-2026-137,cost_cutting,press_reported,event,"Upwork cut ~24% of workforce. CEO Hayden Brown's memo: 'Two pizza teams are dead. AI means smaller, differently resourced teams in product and engineering can make a bigger impact than ever.' Also: 'Fewer layers means faster decisions. Flatter is better.' Cited slower near-term growth in Q1 and profitability goals.",src_6f0d903efd942ac0e1cd,
+layoff-2026-137,organizational_consolidation,press_reported,event,The CEO memo explicitly calls for fewer layers and a flatter organization.,src_6f0d903efd942ac0e1cd,
+layoff-2026-139,financial_distress,company_stated,event,Bankruptcy and closure support financial distress and shutdown.,src_edece7689aff13f714ad,
+layoff-2026-139,shutdown,company_stated,event,Bankruptcy and closure support financial distress and shutdown.,src_edece7689aff13f714ad,
+layoff-2026-140,cost_cutting,worker_reported,event,Employee accounts describe cost reduction and shuttered exam verticals; company explanation remains general. IPO timing is context.,src_b5686f5afca4bae25d18,
+layoff-2026-140,unit_closure,worker_reported,event,Employee accounts describe cost reduction and shuttered exam verticals; company explanation remains general. IPO timing is context.,src_b5686f5afca4bae25d18,
+layoff-2026-141,ai_transition,company_stated,event,"Company attributes cuts broadly to increased AI adoption across products and operations, without detailing which work changes.",src_ddbdc8a0fdd9599b65a9,full
+layoff-2026-142,ai_substitution,company_stated,event,CEO says AI removes work that previously needed dedicated headcount.,src_fcf08257ae19de6866c6,
+layoff-2026-142,work_relocation,company_stated,event,CEO identifies relocation of work as a separate reason.,src_fcf08257ae19de6866c6,
+layoff-2026-143,ai_work_redesign,press_reported,event,Heise reports that development and support move from Germany to Hungary with AI assistance. The retrieved article excerpt supports AI-assisted work redesign but does not quantify substitution.,src_65450c84608c0fc540c1,partial
+layoff-2026-143,work_relocation,press_reported,event,Accessible headline describes development work moving abroad; full original report unavailable.,src_65450c84608c0fc540c1,
+layoff-2026-144,ai_market_disruption,company_stated,event,"The CEO connects reduced guidance and restructuring to AI-driven purchasing uncertainty and pressure on seat-based software, with a shift toward data consumption.",src_16d7341bed7646d25922,full
+layoff-2026-144,ai_productivity,company_stated,event,"In the May 11 earnings call, executives explain the 600-role restructuring alongside AI-enabled productivity and reduced need for front-end developers. This is an attributed operating rationale, not independently measured replacement of all 600 positions.",src_16d7341bed7646d25922,full
+layoff-2026-144,cost_cutting,company_stated,event,The CFO states that the announced restructuring is expected to reduce annual operating expenses by about $60 million.,src_16d7341bed7646d25922,full
+layoff-2026-144,strategic_pivot,company_stated,event,CEO redirects resources from smaller customers toward enterprise customers and customer-facing engineering.,src_b1a19d370a12d44668e9,
+layoff-2026-144,work_relocation,company_stated,event,CEO closes the Israeli site and transfers some positions to other countries.,src_b1a19d370a12d44668e9,
+layoff-2026-146,ai_investment_reallocation,company_stated,event,"The CEO links the workforce reduction to redirecting investment toward silicon, optics, security and AI opportunities. This is a mixed investment program, not an AI-only allocation.",src_fed720a1b05ead7a1256,
+layoff-2026-147,ai_transition,company_stated,event,"Company attributes role adjustments to preparing for the AI era, without specifying an operating mechanism.",src_c95e7d2061798a4dac8f,full
+layoff-2026-148,ai_productivity,company_stated,event,The company links planned headcount reductions to process automation through expanded use of AI tools.,src_a2bbd5939c9b8805f6b3,
+layoff-2026-148,cost_cutting,press_reported,event,Reducing headcount and process automation through expansion of AI tools to improve operational efficiency and cut costs.,src_a2bbd5939c9b8805f6b3,
+layoff-2026-149,ai_work_redesign,company_stated,event,Internal communications reported by ET connect the May 13 restructuring with changing engineering work under AI-led development. Preserve the separate anonymous denial of replacing jobs with AI; redesign and replacement are different claims.,src_e395abc30d8562d578ee,full
+layoff-2026-149,organizational_realignment,company_stated,event,Company describes regular business planning intended to position it for future success.,src_10964fc555ea7a4fcb0f,full
+layoff-2026-150,ai_investment_reallocation,press_reported,event,The report explicitly identifies investment in AI-powered products as a motivating force for the reduction. It does not establish automation of the affected employees.,src_aceebbe54f6a89a2dd9c,
+layoff-2026-150,strategic_pivot,company_stated,event,"CEO describes refocusing on core data products and institutional customers; AI tooling is product strategy, not proven internal job replacement.",src_aceebbe54f6a89a2dd9c,
+layoff-2026-151,ai_work_redesign,company_stated,event,"Company makes AI foundational to team structures and processes, enabling smaller teams.",src_a2892f38a652faed7368,
+layoff-2026-151,cost_cutting,company_stated,event,Company expects $13 million annual savings from the proposed restructuring.,src_a2892f38a652faed7368,
+layoff-2026-152,ai_transition,company_stated,event,CEO describes a transition to an AI-native company in the internal communication about the cuts.,src_f44b6893276c837f5c22,full
+layoff-2026-152,strategic_priorities,company_stated,event,Company says it is aligning its team with current business priorities.,src_f44b6893276c837f5c22,full
+layoff-2026-153,ai_productivity,press_reported,event,Anonymous reporting attributes part of the optimization to AI efficiency.,src_4907df9cd761588b48d6,
+layoff-2026-153,ipo_prep,press_reported,event,Anonymous reporting describes the optimization as preparation for listing.,src_4907df9cd761588b48d6,
+layoff-2026-154,ai_market_disruption,company_stated,event,Company describes changes in model economics undermining its earlier strategy.,src_c99d905e7970276bbba8,
+layoff-2026-154,strategic_pivot,company_stated,event,Company moves from standalone language models toward agent optimization.,src_c99d905e7970276bbba8,
+layoff-2026-155,ai_investment_reallocation,company_stated,announced_plan,"The employee letter links the announced reduction to reallocating resources toward three strategic priorities, including scaling an AI-native platform. This mixed plan does not assign every eliminated role to AI; the separate CEO denial is retained.",src_26913df9b282e5e3e762,
+layoff-2026-155,organizational_consolidation,company_stated,event,Company simplifies management and consolidates teams.,src_f2b6fb6ddc60a115002a,
+layoff-2026-156,ai_investment_reallocation,press_reported,event,Reported CEO memo connects workforce changes with AI priorities.,src_159cd5a91cb24a1c264d,
+layoff-2026-157,ai_work_redesign,company_stated,event,"The CEO describes a restructuring into builders, system managers and frontline roles organized around AI agents, changing the work and skills required.",src_5cb6263507033ac78b90,
+layoff-2026-158,ai_transition,reported_inference,event,CTech interprets this round in relation to AI-era role redundancy and AI-related pressures. The company declined comment; the report does not identify the tasks replaced.,src_dade628ba41cfbfb2e69,
+layoff-2026-158,cost_cutting,press_reported,event,CTech frames the reduction as a response to cost pressure; Wix declined comment.,src_dade628ba41cfbfb2e69,
+layoff-2026-159,ai_investment_reallocation,company_stated,announced_plan,Company plans to reinvest most savings into its agentic product and technology strategy.,src_64ae35e88aaefe95db70,
+layoff-2026-159,organizational_consolidation,company_stated,announced_plan,Company reduces layers and handoffs.,src_64ae35e88aaefe95db70,
+layoff-2026-159,work_relocation,company_stated,announced_plan,Company reduces its employment-country footprint while continuing customer service and offering some staff relocation.,src_64ae35e88aaefe95db70,
+layoff-2026-160,organizational_consolidation,company_stated,event,CEO links the cuts to flatter organizational structures and avoiding a heavily layered organization.,src_d156faaeacc94650ea63,full
+layoff-2026-161,demand_decline,company_stated,event,Company links staffing changes to Destiny 2 performance and changed product priorities; recorded size needs independent confirmation.,src_a1f65c76f4dd181f1b58,
+layoff-2026-161,strategic_pivot,company_stated,event,Company links staffing changes to Destiny 2 performance and changed product priorities; recorded size needs independent confirmation.,src_a1f65c76f4dd181f1b58,
+layoff-2026-162,cost_cutting,company_stated,announced_plan,Company targets reduced vendor spending and stronger margins.,src_f1495ad55adb34fe824d,
+layoff-2026-162,demand_decline,company_stated,announced_plan,Company cites declining player numbers and playtime.,src_f1495ad55adb34fe824d,
+layoff-2026-162,organizational_consolidation,company_stated,announced_plan,Company reduces management layers.,src_f1495ad55adb34fe824d,
+layoff-2026-162,strategic_pivot,company_stated,announced_plan,Company narrows investment toward core gaming priorities.,src_f1495ad55adb34fe824d,
+layoff-2026-163,strategic_priorities,company_stated,event,Memo says changing customer needs and business models require adjusting resources and roles; it denies that AI is replacing the eliminated roles.,src_432c3ecf1f6e1a7c65fc,full
+layoff-2026-164,demand_decline,company_stated,event,Parent attributes the wind-down to slower market growth affecting automotive cybersecurity.,src_0fd5ade03303f6ef49ca,
+layoff-2026-164,shutdown,company_stated,event,Parent is winding down the business.,src_0fd5ade03303f6ef49ca,
+layoff-2026-165,ai_market_disruption,company_stated,event,AI agents change the website-building market and undermine the traditional model.,src_de2da7c2afaac063b6de,
+layoff-2026-165,organizational_consolidation,company_stated,event,Company specifies a flatter structure with fewer management layers.,src_de2da7c2afaac063b6de,
+layoff-2026-168,strategic_priorities,company_stated,event,"Company frames the cuts as redirecting resources toward cloud computing, sales and product development.",src_87e93937562249e7fe19,full
+layoff-2026-169,organizational_realignment,worker_reported,event,Employee accounts describe a marketing reorganization; no company rationale is available.,src_3236a0dee522ea1ef6c8,prior_review
+layoff-2026-170,financial_distress,press_reported,event,"Sources attribute closure to funding shortfalls, high infrastructure costs and failed acquisition talks.",src_ec839a5a9829c5f1c92e,
+layoff-2026-170,shutdown,press_reported,event,Employees were told to leave as the company wound down operations.,src_ec839a5a9829c5f1c92e,
+layoff-2026-171,ai_transition,reported_inference,event,"Layoffs.fyi classifies this specific event as AI-related. Retained as an attributed general AI link under the tracker-first policy; the precise mechanism in its explanation has not been independently corroborated. This is a tracker classification, not company confirmation or verified task replacement.",src_252fa44d41c8afce29ee,full
+layoff-2026-171,strategic_priorities,company_stated,event,CEO Caroline Rawlinson attributes the June organizational changes across teams to aligning investment with refreshed strategic priorities. The same article explicitly locates the AI-product pivot in the separate November 2025 round.,src_aa4cf2a61615c2cc4330,partial
+layoff-2026-172,ai_transition,company_stated,event,Company says broader adoption of AI changes its investment priorities and team needs; the concrete staffing mechanism is unspecified.,src_91cc7f4d29c8cda550a7,full
+layoff-2026-173,organizational_consolidation,company_stated,event,Company says the cuts remove layers and streamline teams.,src_e26f62684c1eaf13ca99,
+layoff-2026-174,ai_investment_reallocation,company_stated,event,"The CEO links the reduction to concentrating people and resources on security, trading, stablecoins, settlement and AI-powered infrastructure. AI is one destination within a mixed resource-allocation decision.",src_0f55c5025d9f927c0374,
+layoff-2026-174,strategic_pivot,company_stated,event,CEO narrows focus to named financial-services priorities.,src_51bea092f1229d96c31e,
+layoff-2026-175,ai_transition,company_stated,event,"The CEO connects team reductions and restructuring to the speed and security needs of AI-driven software development. This is adaptation to the AI market, not a claim that AI performs eliminated jobs.",src_f62403133fd4cbeaf6c3,
+layoff-2026-175,organizational_consolidation,company_stated,event,R&D and go-to-market are unified and leadership is flattened.,src_f62403133fd4cbeaf6c3,
+layoff-2026-176,ai_productivity,company_stated,event,AI and automation allow some areas to operate with leaner teams.,src_e3e12e999088eb55c3fd,
+layoff-2026-176,organizational_consolidation,company_stated,event,Fewer management layers and three engineering areas under senior leaders.,src_e3e12e999088eb55c3fd,
+layoff-2026-177,unit_closure,press_reported,event,Company closes its Israeli operation and dismisses the local workforce.,src_45223d841aeff820c432,
+layoff-2026-178,operational_efficiency,company_stated,event,"Company says its role review seeks a focused, efficient organization aligned with current business needs.",src_81e498bc1021ac3cfc3f,full
+layoff-2026-179,organizational_consolidation,press_reported,event,Work is grouped into five clusters as part of the restructuring.,src_e54a8e4374423c3b0aa4,
+layoff-2026-181,demand_decline,press_reported,event,Sources attribute the reduction to missed growth expectations and weaker commercial-vehicle demand.,src_e3ddd1803a49b0050846,
+layoff-2026-181,market_exit,company_stated,event,CEO confirms withdrawal from selected markets to focus on northern India.,src_e3ddd1803a49b0050846,
+layoff-2026-181,unit_closure,press_reported,event,Reporting and store operators identify closures in the offline store network.,src_e3ddd1803a49b0050846,
+layoff-2026-182,operational_efficiency,company_stated,event,Company says a leaner organization will allow greater focus and flexibility following its review.,src_f03c5f64fc589d109887,full
+layoff-2026-183,cost_cutting,company_stated,event,Plan targets operating-expense savings and positive cash flow.,src_f3654349be631abb06d7,
+layoff-2026-183,organizational_consolidation,company_stated,event,COO position is eliminated as the organizational structure is streamlined.,src_f3654349be631abb06d7,
+layoff-2026-184,ai_transition,company_stated,event,CEO presents the cuts as part of an AI push and plans AI training for remaining staff; displaced work is not identified.,src_eb1750fc13288f5bdd86,full
+layoff-2026-185,ai_investment_reallocation,company_stated,announced_plan,"Capital is reallocated to AI applications, data infrastructure and specialist expertise.",src_0f9da3c39bac4ca0c886,
+layoff-2026-185,ai_work_redesign,company_stated,announced_plan,Company redesigns core workflows around AI tools.,src_0f9da3c39bac4ca0c886,
+layoff-2026-185,cost_cutting,company_stated,announced_plan,Company forecasts annualized savings of EUR16 million.,src_0f9da3c39bac4ca0c886,
+layoff-2026-186,strategic_pivot,company_stated,event,Company focuses on enterprise and regulated-finance infrastructure requiring a different mix of roles.,src_78e1c05b8eca534df09d,
+layoff-2026-187,ai_substitution,company_stated,event,CEO says AI removes work chains and makes certain roles redundant.,src_b2f90c5dcbc8f2221cdf,
+layoff-2026-187,organizational_consolidation,company_stated,event,Company flattens the organization to reduce delivery delays.,src_b2f90c5dcbc8f2221cdf,
+layoff-2026-189,ai_investment_reallocation,company_stated,event,Filing explicitly reallocates resources from legacy service delivery to enterprise AI.,src_7bdfca1cc0dcf738164b,
+layoff-2026-189,cost_cutting,company_stated,event,"Plan is expected to save $75–85 million annually, with substantial reinvestment.",src_7bdfca1cc0dcf738164b,
+layoff-2026-189,strategic_pivot,company_stated,event,Company deemphasizes legacy Public Cloud service delivery as its operating model shifts.,src_7bdfca1cc0dcf738164b,
+layoff-2026-190,cost_cutting,company_stated,event,Company links team reductions to scaling the business profitably.,src_f4e4a8ce70d839625275,
+layoff-2026-191,operational_efficiency,company_stated,event,"Company attributes the changes to stronger focus, simpler decisions and faster product delivery.",src_59991296728e256cc344,full
+layoff-2026-192,ai_transition,reported_inference,event,"Layoffs.fyi classifies this specific event as AI-related. Retained as an attributed general AI link under the tracker-first policy; the precise mechanism in its explanation has not been independently corroborated. This is a tracker classification, not company confirmation or verified task replacement.",src_252fa44d41c8afce29ee,full
+layoff-2026-193,ai_transition,reported_inference,event,"Layoffs.fyi classifies this specific event as AI-related. Retained as an attributed general AI link under the tracker-first policy; the precise mechanism in its explanation has not been independently corroborated. This is a tracker classification, not company confirmation or verified task replacement. The linked article explicitly leaves the causal link uncertain; retain that uncertainty alongside the tracker label.",src_252fa44d41c8afce29ee,full
+layoff-2026-193,organizational_realignment,company_stated,event,Company describes regular review and adjustment of staffing needs; the report explicitly leaves an AI connection unclear.,src_e8d2380fa646607ebb1b,full
+layoff-2026-194,ai_work_redesign,company_stated,event,The CEO links the India closure to returning operational work to the US and reorganizing into smaller AI-native teams; AI contribution and affected headcount are not quantified.,src_f3e47acb4975baeb91bf,
+layoff-2026-194,unit_closure,company_stated,event,India operations are shut down.,src_f3e47acb4975baeb91bf,
+layoff-2026-194,work_relocation,company_stated,event,Operational work is brought back to the US.,src_f3e47acb4975baeb91bf,
+layoff-2026-195,cost_cutting,company_stated,announced_plan,June Expense Reduction Plan targets lower workforce and third-party operating costs.,src_56a1e1e9ca042da56c78,
+layoff-2026-196,ai_transition,reported_inference,event,"Layoffs.fyi classifies this specific event as AI-related. Retained as an attributed general AI link under the tracker-first policy; the precise mechanism in its explanation has not been independently corroborated. This is a tracker classification, not company confirmation or verified task replacement. The source separates performance-related exits from new AI hiring; the broader AI link is attributed to the tracker, not the company.",src_252fa44d41c8afce29ee,full
+layoff-2026-196,performance_cull,company_stated,event,Departures follow the current employee performance appraisal cycle.,src_a70f7211d498ea5cccd4,
+layoff-2026-198,ai_transition,reported_inference,event,"Layoffs.fyi classifies this specific event as AI-related. Retained as an attributed general AI link under the tracker-first policy; the precise mechanism in its explanation has not been independently corroborated. This is a tracker classification, not company confirmation or verified task replacement.",src_252fa44d41c8afce29ee,full
+layoff-2026-199,ai_transition,company_stated,event,"The announcement links the reduction to a sharper focus on Physical AI, robotics and drones, alongside a changed distribution model; selling AI alone is not the inclusion criterion.",src_5e33a00d835bdb81a9ed,
+layoff-2026-199,strategic_pivot,company_stated,event,Company redirects its focus toward Physical AI markets and a partner-led distribution model.,src_5e33a00d835bdb81a9ed,
+layoff-2026-200,strategic_priorities,company_stated,event,Company email links changes in roles and teams to its next stage of strategy and operating priorities.,src_de2b577f5f8cde2b9ea1,full
+layoff-2026-201,operational_efficiency,press_reported,event,CTech frames the current cuts as an efficiency effort in its headline. The article supplies no company explanation or concrete mechanism; this is the publication’s attribution.,src_bb141036792f577bd771,full
+layoff-2026-202,ai_transition,worker_reported,event,Laid-off employees identify greater emphasis on AI among the reasons they believe led to the cuts; no concrete staffing mechanism is specified.,src_0cda71f0a2b5c176bd48,full
+layoff-2026-202,market_conditions,worker_reported,event,Laid-off employees attribute the cuts partly to prediction-market competition and economic uncertainty.,src_0cda71f0a2b5c176bd48,full
+layoff-2026-202,operational_efficiency,company_stated,event,"Company says the changes seek agility, focus and execution of its long-term strategy.",src_0cda71f0a2b5c176bd48,full
+layoff-2026-205,organizational_consolidation,company_stated,event,Company removes overlap and fragmentation in its people organization.,src_b344c4c6792b172edfe5,
+layoff-2026-206,ai_transition,company_stated,event,"Company links its workforce adjustment to AI-related changes in how work is conducted, without specifying the tasks or roles transformed.",src_2ca7fe5be37fabe8dd15,full
+layoff-2026-207,cost_cutting,press_reported,event,Cuts and outsourcing are intended to reduce operating costs.,src_ad556b70cea39cf96004,
+layoff-2026-207,strategic_pivot,press_reported,event,Company changes to a production model relying mainly on outside manufacturers.,src_ad556b70cea39cf96004,
+layoff-2026-208,operational_efficiency,company_stated,event,Company filing describes general efficiency and investment priorities without identifying an operating mechanism.,src_adef04e9298f4e6c7c84,full
+layoff-2026-209,ai_work_redesign,company_stated,event,AI-model activity requires specialists who have built models rather than the previous role mix.,src_20ec1377074925cc83ff,
+layoff-2026-209,strategic_pivot,company_stated,event,Company shifts toward AI-model licensing and enterprise customers.,src_20ec1377074925cc83ff,
+layoff-2026-211,ai_transition,press_reported,event,"Anonymous sources attribute the restructuring to increased AI automation, without specifying automated tasks. The cofounder disputes enrollment decline and the reported headcount; this is not his confirmation of AI displacement.",src_9f492205427844806603,
+layoff-2026-211,demand_decline,press_reported,event,Anonymous accounts link cuts to lower enrollment; the company disputes that decline.,src_9f492205427844806603,
+layoff-2026-212,ai_investment_reallocation,company_stated,event,"The CEO links the reduction to concentrating the company on its more profitable AI and data operations. The destination of resources supports AI investment reallocation, not employee replacement.",src_c45ad1243f44b0e94623,
+layoff-2026-212,strategic_pivot,company_stated,event,Company redirects focus toward its more profitable AI and data businesses.,src_c45ad1243f44b0e94623,
+layoff-2026-213,ai_investment_reallocation,company_stated,event,Company explicitly reallocates resources into AI and platform capabilities.,src_4c2ea64cc9fb154ec60f,
+layoff-2026-213,ai_productivity,company_stated,event,AI infrastructure enables a more focused team to operate at greater speed and scale.,src_4c2ea64cc9fb154ec60f,
+layoff-2026-213,unit_closure,press_reported,event,Company sources describe closure of an entire department.,src_4c2ea64cc9fb154ec60f,
+layoff-2026-214,ai_transition,press_reported,event,"Globes also frames the current strategy around adapting work processes to the AI era, without specifying those processes. The separate GenAI division and investment statements later in the article refer to 2025 and are not transferred to this round.",src_d3ba3e842e52c7cd5203,full
+layoff-2026-214,organizational_consolidation,press_reported,event,Globes attributes the May round to a strategy that includes a less hierarchical organization. It does not quantify layers or assign individual positions.,src_d3ba3e842e52c7cd5203,full
+layoff-2026-215,ai_work_redesign,company_stated,event,CEO links the reduction to a model in which scoped AI agents and employees operate as one team.,src_57f2c604904fd40ecf9c,
+layoff-2026-216,ai_market_disruption,company_stated,event,AI builders change the market for simple website requirements.,src_72b6a7a45017360950ee,
+layoff-2026-216,organizational_consolidation,company_stated,event,Simpler structure reduces handoffs and approvals.,src_72b6a7a45017360950ee,
+layoff-2026-216,strategic_pivot,company_stated,event,Company shifts toward an agentic web marketing platform for more complex customer needs.,src_72b6a7a45017360950ee,
+layoff-2026-217,strategic_pivot,worker_reported,reported_worker_subset,"CRN reports a support manager’s account that cancellation of his project led to his layoff. This is a worker-reported explanation for part of the event, not a reason established for all 77 positions.",src_8b82cbd601d9fa6e6504,full
+layoff-2026-217,strategic_priorities,company_stated,event,NetApp’s statement to CRN links the reduction to aligning investment and staffing with evolving customer priorities and growth opportunities. It does not specify which operating change removes these roles.,src_8b82cbd601d9fa6e6504,full
+layoff-2026-218,financial_distress,press_reported,event,Assets were transferred to an assignee to liquidate and repay creditors.,src_2fb653d10fdf224a33aa,
+layoff-2026-218,shutdown,press_reported,event,Company shut down and assets were assigned for liquidation.,src_2fb653d10fdf224a33aa,
+layoff-2026-219,ai_investment_reallocation,company_stated,announced_plan,"Company plans to reinvest part of restructuring savings into marketing, AI infrastructure and talent.",src_d3e3ad1a6200de1fbbe1,
+layoff-2026-219,cost_cutting,company_stated,announced_plan,Restructuring plan targets annualized cost savings.,src_d3e3ad1a6200de1fbbe1,
+layoff-2026-220,ai_transition,company_stated,event,Founder attributes workforce adjustments to a transition toward AI-first software development and operations.,src_d0eaaaf08a7e8fbbb06b,full
+layoff-2026-221,organizational_consolidation,company_stated,event,R&D locations are consolidated across global sites.,src_5333ae047537a0071339,
+layoff-2026-221,unit_closure,press_reported,event,Sydney R&D function is closed while other local functions continue.,src_5333ae047537a0071339,
+layoff-2026-221,work_relocation,press_reported,event,Sydney engineering work moves to Taipei.,src_5333ae047537a0071339,
+layoff-2026-223,unit_closure,company_stated,named_employing_entity,"Termination-agreement templates reported by Polish media cite liquidation of employer Orion Software, a Zondacrypto group company. This supports closure of that employing entity, not a claim that the entire exchange formally entered bankruptcy.",src_27e9030344a400e8c8c8,full
+layoff-2026-224,cost_cutting,company_stated,announced_plan,Company targets approximately EUR20 million in annual savings.,src_38d0d6b51268276ae106,
+layoff-2026-224,m_and_a,company_stated,announced_plan,Reorganization is explicitly intended to realize acquisition synergies.,src_38d0d6b51268276ae106,
+layoff-2026-227,financial_distress,company_stated,event,Funding was exhausted after an attempted acquisition failed.,src_671dcf50049871a7f6c4,
+layoff-2026-227,shutdown,company_stated,event,Company ended active operations and dismissed its team.,src_671dcf50049871a7f6c4,
+layoff-2026-228,market_conditions,company_stated,event,Foundation attributes the reduction to macroeconomic uncertainty and the broader crypto-market downturn.,src_4ae7232751648ea91bac,full
+layoff-2026-229,strategic_pivot,company_stated,event,"CEO explicitly says the company will stop workstreams and do fewer things, rather than redistribute the same workload across fewer staff.",src_6b908a863b572c9dda2d,full
+layoff-2026-232,demand_decline,company_stated,event,Player engagement and momentum did not support the existing team size.,src_531add8a2d93bce798f7,
+layoff-2026-234,shutdown,company_stated,event,Founder announces the business closed after repeated unsuccessful pivots.,src_94c01df2210aebf91746,
+layoff-2026-236,ai_productivity,company_stated,event,"The restructuring includes scaling productivity with AI and automation in customer service, permitting and forecasting.",src_302c3048c04bc88fbaae,full
+layoff-2026-236,cost_cutting,company_stated,event,CEO letter cites tightening spending and a shift to profitability.,src_302c3048c04bc88fbaae,full
+layoff-2026-236,demand_decline,company_stated,event,Company expects lower near-term demand after the 25D credit expired.,src_302c3048c04bc88fbaae,full
+layoff-2026-236,regulatory,company_stated,event,"Company calls the move a direct response to the US policy shift, including the end of the 25D credit.",src_302c3048c04bc88fbaae,full
+layoff-2026-236,work_relocation,company_stated,event,Certain functions move to lower-cost regions.,src_7c04958b038ad79a5f13,full
+layoff-2026-237,ai_substitution,company_stated,event,FiscalNote's 2026 guidance describes a workforce transformation leveraging AI automation (with offshoring and streamlining) to enable a roughly 25% headcount reduction.,src_6fb8b7a6bac4ca84c3e8,full
+layoff-2026-237,cost_cutting,company_stated,event,The cut is meant to lower the cash operating cost base and reach positive free cash flow by Q1 2027.,src_6fb8b7a6bac4ca84c3e8,full
+layoff-2026-237,work_relocation,company_stated,event,The company names offshoring as one of the means of the reduction.,src_6fb8b7a6bac4ca84c3e8,full
+layoff-2026-239,financial_distress,company_stated,event,"Martinelli and CEO Marcus Hardt say the entity had no revenue, carried legal liability from the November 2025 exploit and was overspending on liquidity relative to protocol revenue.",src_f06ad7793a7d935d4ca6,full
+layoff-2026-239,shutdown,company_stated,event,"Co-founder Fernando Martinelli announced Balancer Labs, the corporate entity, is winding down; the protocol continues.",src_f06ad7793a7d935d4ca6,full
+layoff-2026-240,overhiring_correction,company_stated,event,Sandmark reports that co-founder Noah Tweedale attributed the layoffs to the company growing too quickly.,src_e7f440dd8b61d4210411,partial
+layoff-2026-241,overhiring_correction,company_stated,event,Straubel wrote that parts of the company had expanded faster than needed.,src_15ed93802971fe570b07,full
+layoff-2026-241,strategic_pivot,company_stated,event,"CEO JB Straubel links the cuts to the direction the company is taking, with momentum in its new energy storage business; TechCrunch frames it as restructuring for energy storage.",src_15ed93802971fe570b07,partial
+layoff-2026-242,ai_work_redesign,company_stated,event,"ABC says the restructure aimed to make every employee a player-coach of AI agents, per an internal document.",src_f481defc6d09904e040d,full
+layoff-2026-242,strategic_pivot,press_reported,event,"Investor NRFC says the company is shifting from product development to commercialising its technology globally, changing the skills mix.",src_f481defc6d09904e040d,full
+layoff-2026-243,ai_substitution,reported_inference,event,Press reporting links the Dublin cuts to automated moderation taking over work done by people; TikTok says automation already removes over 85% of violating content.,src_e33a25992b84423952e2,full
+layoff-2026-243,organizational_realignment,company_stated,event,"TikTok describes a reorganisation of its Trust and Safety operating model, with new specialist roles and redeployment.",src_287ef8ca293e377f2973,full
+layoff-2026-243,work_relocation,press_reported,event,TikTok plans to consolidate Dublin quality assurance work into other regional hubs.,src_9a95e782f5ac918755bb,full
+layoff-2026-244,organizational_realignment,company_stated,event,TikTok said it is realigning its R&D organization toward areas that can drive sustainable long-term growth.,src_566b14e7d19f0a31e6fc,full
+layoff-2026-245,ai_substitution,worker_reported,event,A laid-off former operations manager says AI was a major factor: coding work that needed about 100 coders now needs about 20 to validate AI output.,src_a341f6ecb84eaff8f4e2,full
+layoff-2026-245,demand_decline,company_stated,event,Company officials told the Kerala labour minister they did not have sufficient business to keep operating in the state (relayed by the minister).,src_f1de8fecbd82532a16ba,full
+layoff-2026-245,unit_closure,press_reported,event,"The company decided to close its Kerala operations, per the state government's account of its meeting with the company.",src_f1de8fecbd82532a16ba,full
+layoff-2026-245,work_relocation,worker_reported,event,Employees allege a separate entity was set up in Uttar Pradesh with many hires to shift the workload out of Kerala.,src_00b41463c4ef190d84cf,full
+layoff-2026-247,cost_cutting,company_stated,event,The company said the combined business is restructuring its workforce to optimise its cost structure and operating model.,src_8cc04ec0cda6ac82b8e5,partial
+layoff-2026-247,m_and_a,company_stated,event,The company says it is cutting as part of integrating Udemy after the May acquisition (8-K as reported via Reuters).,src_8cc04ec0cda6ac82b8e5,partial
+layoff-2026-248,organizational_realignment,company_stated,event,The company describes the cut of about 10% of the group as an organizational restructuring.,src_b8de15f419de1cba2c13,full
+layoff-2026-248,strategic_priorities,company_stated,event,"Hotmart says the restructuring concentrates resources and energy on the main fronts aligned with its Creator Economy vision, to accelerate expansion.",src_44a9fb7ad36ae3b1f60a,full
+layoff-2026-249,ai_investment_reallocation,company_stated,event,Company is refocusing resources into the AI data economy alongside the cuts.,src_f16d05a5ade349579eef,full
+layoff-2026-249,cost_cutting,company_stated,event,Sunset and restructure extend operating runway to four years.,src_f16d05a5ade349579eef,full
+layoff-2026-249,demand_decline,company_stated,event,"Company says YGG Play cannot be commercially sustainable given the crypto downturn and weak game publishing market, with no near-term recovery expected.",src_f16d05a5ade349579eef,full
+layoff-2026-249,unit_closure,company_stated,event,"YGG Play, the publishing arm, is shut down with 35 jobs.",src_c1e8e140396b74c62c50,full
+layoff-2026-250,unit_closure,company_stated,event,"Founder Mayank Bidawatka shut PicSee, the company's photo-sharing app, because it could not acquire whole friend networks and so did not scale; it was pre-revenue.",src_3cc4a663ca980bef95fc,full
+layoff-2026-251,ai_transition,company_stated,event,"Darrow says advances in technology and its own technical milestones, with new agentic infrastructure as an example, required rebalancing team capabilities.",src_9dd6de492f664e393e84,full
+layoff-2026-251,organizational_realignment,company_stated,event,"Company describes a reorganization into a smarter, more agile, multidisciplinary organization.",src_77c7b486def42a367aa5,full
+layoff-2026-252,ai_productivity,company_stated,event,Valtr told Skift the affected roles were built for an era that is ending because one employee can now do much more with AI.,src_1ef306c8eca571f0d361,full
+layoff-2026-252,ai_substitution,company_stated,event,"Founder Richard Valtr wrote that AI can now handle much of the execution layer of the work at scale, and more profitably.",src_86c47c37e059aa22c90c,full
+layoff-2026-252,ai_work_redesign,company_stated,event,"Skift reports Valtr saying that with AI, workers can own more of a task end to end, replacing hand-offs between functional specialist teams.",src_1ef306c8eca571f0d361,partial
+layoff-2026-253,organizational_consolidation,press_reported,event,Trade press reports the cuts are part of Flutter's transformation programme bringing PokerStars closer to FanDuel and its other brands under a locally focused operating model.,src_e70ee21721e9cb8a83f1,partial
+layoff-2026-254,operational_efficiency,press_reported,event,"ICE, citing Globes' first report, describes the layoffs as a broad efficiency move.",src_72d4c1607954f365b4c9,partial
+layoff-2026-255,organizational_realignment,company_stated,event,Company spokesperson says the changes are part of ongoing organizational planning.,src_4ec957f6f8030793e076,full
+layoff-2026-256,ai_substitution,press_reported,event,"Unnamed sources told Inc42 the layoffs were part of GoKwik's AI push as it seeks to automate more of its operations, with onboarding, implementation and tech teams among the hardest hit.",src_66232359019b052267c7,full
+layoff-2026-257,cost_cutting,company_stated,event,"Alarum says it began a broad operational efficiency plan to align its cost structure with current business conditions after the NetNut disruption, affecting about one third of staff.",src_96f01a0b51f4598514a8,full
+layoff-2026-258,financial_distress,company_stated,event,CEO Okundaye told Condia the reasons were inability to raise capital plus high KYC and infrastructure costs; the company statement cites the early-stage funding environment.,src_1801e4c7206c31cd1e6e,full
+layoff-2026-258,shutdown,company_stated,event,Gigbanc announced it is winding down operations.,src_234b79c3763c26119841,full
+layoff-2026-259,ai_work_redesign,company_stated,event,CEO ties smaller Product and Engineering teams and streamlined processes to AI re-engineering how R&D works.,src_1a9a533fe47db46a34f2,full
+layoff-2026-259,organizational_realignment,company_stated,event,"CEO describes simplifying the organization and reducing complexity, without naming layers or merged functions.",src_1a9a533fe47db46a34f2,full
+layoff-2026-259,strategic_pivot,company_stated,event,Workstreams not delivering are wound down and teams shifted to higher-leverage opportunities.,src_1a9a533fe47db46a34f2,full
+layoff-2026-261,ai_investment_reallocation,company_stated,event,StockStory reports management expects the headcount reductions to support margin and more investment in high-return areas like its Trellis AI agent.,src_eb358bcc6b896871e83e,full
+layoff-2026-261,cost_cutting,company_stated,event,Company expects at least $50M annualized cost reduction and improved operating margins.,src_87e2c31aa128b7362bef,full
+layoff-2026-261,organizational_consolidation,company_stated,event,"CEO on the Q2 call: too many layers slowed decisions, so the company removed layers.",src_87e2c31aa128b7362bef,full
+layoff-2026-262,cost_cutting,company_stated,event,The merger exercise is aimed at reaching profitability in 2027; the internal message cites a stronger financial foundation.,src_a4fae76d579af3caee64,full
+layoff-2026-262,m_and_a,company_stated,event,CEO Marc Boiron tied the layoffs to integrating the Coinme team as part of a broader merger exercise.,src_a4fae76d579af3caee64,full
+layoff-2026-262,strategic_pivot,company_stated,event,Boiron said the cuts complete the shift from a blockchain foundation to a blockchain-enabled payments company.,src_a4fae76d579af3caee64,full
+layoff-2026-264,organizational_consolidation,company_stated,event,Samsung says the move is meant to bring more teams together and optimize the organization.,src_0194a53ac9d4cfcd6043,full
+layoff-2026-264,work_relocation,company_stated,event,"Samsung says the 739 roles are affected by the plan to move SEA headquarters to Texas, which may remove roles of people unable to relocate.",src_0194a53ac9d4cfcd6043,full
+layoff-2026-265,organizational_realignment,company_stated,event,"Intel spokesperson says the data center group is aligning its organization to have the right roles and skills, within a strategy to become more focused and efficient.",src_e976b9de4dbeb1781a09,full
+layoff-2026-266,strategic_pivot,company_stated,event,"Magic Leap says it sharpened its focus on waveguide manufacturing and device integration, stepping back from its own headsets, and is aligning its workforce with that direction.",src_8d331366a5be770e0bdc,full
+layoff-2026-268,market_conditions,press_reported,event,Calcalist describes the cuts as part of streamlining in response to changes in the global macroeconomic environment.,src_241b5c1926fcbb76cce6,full
+layoff-2026-268,operational_efficiency,press_reported,event,"Reported as a broader, cross-functional streamlining effort.",src_241b5c1926fcbb76cce6,full
+layoff-2026-268,strategic_priorities,company_stated,event,WSC says the cut is necessary to keep investing in the strategic areas it is expanding into.,src_241b5c1926fcbb76cce6,full
+layoff-2026-269,strategic_priorities,company_stated,event,"Amazon says it is sharpening focus on customer-relevant initiatives, eliminating some AGI roles.",src_a7ecc46ce20c997e4df4,full
+layoff-2026-269,unit_closure,press_reported,event,Press reports Amazon closed its AGI Lab as part of the layoffs.,src_7e5d2434f758cbfc8a67,partial
+layoff-2026-270,unit_closure,company_stated,event,"Amazon is temporarily closing the Port St. Lucie site (and earlier Homestead) to rebuild it as a sortable fulfillment center, laying off staff who do not transfer.",src_c0139ccbab45f42b8d6c,full
+layoff-2026-271,ai_investment_reallocation,company_stated,event,"Founders say the vast majority of savings will be reinvested in people, products, AI and growth.",src_59565e2a70ac973f7483,full
+layoff-2026-271,ai_work_redesign,company_stated,event,Founders say the organization built for the previous chapter does not fit the AI era and they are moving to smaller autonomous teams.,src_59565e2a70ac973f7483,full
+layoff-2026-271,organizational_consolidation,company_stated,event,Restructuring includes reducing management layers.,src_59565e2a70ac973f7483,full
+layoff-2026-271,strategic_pivot,company_stated,event,Company is shifting from managing work to doing the work for customers with AI agents (AI Work Platform).,src_59565e2a70ac973f7483,full
+layoff-2026-272,ai_work_redesign,company_stated,event,Community operations VP Megha Yethadka wrote that the organisation must be restructured so AI can be layered on; a spokesperson said the changes continue to embrace AI.,src_a25b974e9519dc0d3092,full
+layoff-2026-272,organizational_realignment,company_stated,event,Company calls the support organisation too complex and siloed and wants it simpler.,src_a25b974e9519dc0d3092,full
+layoff-2026-273,shutdown,company_stated,event,BitMEX's owner HDR Global Trading decided to close the exchange on September 23 after a strategic review.,src_1eb111d691ae86eb1587,full
+layoff-2026-274,ai_transition,company_stated,event,"Conte said AI has transformed the industry and affects how Patreon operates and organizes, while denying replacement.",src_edb0805ab3d2c277ab1a,full
+layoff-2026-274,cost_cutting,company_stated,event,Conte said Patreon must respond to market changes and adjust its cost structure to remain stable.,src_edb0805ab3d2c277ab1a,full
+layoff-2026-274,market_conditions,company_stated,event,Conte said the market had changed profoundly in six months.,src_4b0642e828e09fbd558a,full
+layoff-2026-274,organizational_consolidation,company_stated,event,Patreon is flattening its org chart and refocusing teams on top priorities.,src_edb0805ab3d2c277ab1a,full
+layoff-2026-276,cost_cutting,press_reported,event,City AM reports Nothing is cutting jobs to reduce costs following rapid hiring and a swelling cost base.,src_8111a9855d503cd96a62,full
+layoff-2026-276,organizational_consolidation,company_stated,event,The company says it is introducing dedicated business units and consolidating individual countries into regional hubs.,src_8111a9855d503cd96a62,full
+layoff-2026-276,overhiring_correction,press_reported,event,Sources tell City AM the cuts appear designed to bring the team back toward its previous size after rapid hiring.,src_8111a9855d503cd96a62,full
+layoff-2026-276,work_relocation,press_reported,event,City AM reports some mobile and software product marketing work is expected to move to India.,src_8111a9855d503cd96a62,full
+layoff-2026-277,ai_transition,company_stated,event,"Papaya says AI integration lets it work differently and shorten processes, without naming the roles or workflows that changed.",src_ea8be48e4908ab5e40ab,full
+layoff-2026-277,market_conditions,company_stated,event,"The company also cites a more challenging environment, including geopolitical uncertainty and the stronger shekel.",src_ea8be48e4908ab5e40ab,full
+layoff-2026-277,organizational_realignment,company_stated,event,Papaya says it is adapting its structure into a more focused organization.,src_ea8be48e4908ab5e40ab,full
+layoff-2026-278,shutdown,company_stated,event,"BitMart announced an orderly wind-down of its trading platform, ending trading Aug. 26 and operations Jan. 31, 2027.",src_93a4fe4bf72c5f4d46c0,full
+layoff-2026-279,cost_cutting,company_stated,event,"Cuts are required for profitable growth, with $29-32 million in expected annual savings.",src_211b9df461377219b8dd,full
+layoff-2026-279,financial_distress,company_stated,event,Leadership memo frames the cuts against the March going-concern warning.,src_211b9df461377219b8dd,full
+layoff-2026-280,ai_substitution,press_reported,event,Reports say some teams are down to one person as the company automates more internal operations with AI.,src_5de2c67beb361f55da75,partial
+layoff-2026-280,strategic_pivot,press_reported,event,CIOL reports the restructuring as part of Krutrim's continuing pivot from full-stack AI to AI cloud and enterprise services.,src_5de2c67beb361f55da75,full
+layoff-2026-280,strategic_priorities,company_stated,event,"Krutrim's spokesperson said it reviews team structure to align with evolving priorities, without addressing the specifics.",src_05e42e38c68ae6ae973e,full
+layoff-2026-281,demand_decline,company_stated,event,Luno attributes the cuts partly to a downturn in retail crypto trading.,src_eebf2a43784b7748e919,full
+layoff-2026-281,operational_efficiency,company_stated,event,"CEO says automation tools are changing the resource model, allowing a leaner structure.",src_cd8d58f70548da011737,full
+layoff-2026-281,strategic_pivot,press_reported,event,Business is reorganized into three units as Luno moves toward B2B and institutional infrastructure (Decrypt).,src_cd8d58f70548da011737,full
+layoff-2026-282,ai_investment_reallocation,company_stated,event,A spokesperson linked the structural changes to investing in and hiring AI-focused skills while holding year-end headcount flat.,src_baac4ace100803ea68ad,full
+layoff-2026-282,ai_productivity,company_stated,announced_plan,ServiceNow's quarterly filing describes optimizing the workforce through AI-driven efficiencies in a program that runs through 2026.,src_0e3fec053d01ba38df86,full
+layoff-2026-282,operational_efficiency,company_stated,event,The spokesperson said the company is driving efficiencies across the business.,src_baac4ace100803ea68ad,full
+layoff-2026-282,organizational_realignment,company_stated,event,"The company said it needs the right talent in the right roles, which means changing how it is structured.",src_baac4ace100803ea68ad,full
+layoff-2026-283,financial_distress,company_stated,event,The company says it could not raise more money or find a sustainable path in time.,src_ddf4f340b266af36891d,full
+layoff-2026-283,shutdown,company_stated,event,GoLemon closed its grocery delivery operations.,src_ddf4f340b266af36891d,full
+layoff-2026-284,ai_work_redesign,company_stated,event,"CEO says the company is adapting its structure because of AI, with broader spans of control.",src_095b6a2c385e4dfbbb1f,full
+layoff-2026-284,cost_cutting,company_stated,event,CFO: a company-wide cost optimization initiative completed in late July will further cut operating expenses.,src_095b6a2c385e4dfbbb1f,full
+layoff-2026-284,organizational_consolidation,company_stated,event,CEO says AI is letting spans of control grow and the organization flatten.,src_095b6a2c385e4dfbbb1f,full
+layoff-2026-285,ai_work_redesign,company_stated,event,"CEO memo says AI changes what is possible but requires new skills, within a new structure and capabilities.",src_5ad34b8771c5c3e62df2,full
+layoff-2026-285,cost_cutting,company_stated,event,CEO cites the need for operating discipline and a more profitable business as a public company.,src_5ad34b8771c5c3e62df2,full
+layoff-2026-285,organizational_consolidation,company_stated,event,CEO memo describes a flatter structure with smaller squads and fewer layers.,src_5ad34b8771c5c3e62df2,full
+layoff-2026-286,ai_productivity,company_stated,event,"The Logic reports CEO Dax Dasilva said AI tools and a more focused strategy had reduced staffing requirements, particularly in product development.",src_ae27b68e699339e47cc3,full
+layoff-2026-286,operational_efficiency,company_stated,event,Dasilva told BetaKit the cuts were to find efficiencies in the business while hiring continued.,src_063b9bf7264b3f6095bf,full
+layoff-2026-286,strategic_priorities,company_stated,event,The CEO cited a more focused strategy alongside AI as reducing staffing needs.,src_ae27b68e699339e47cc3,full
+layoff-2026-287,ai_market_disruption,company_stated,event,"CEO Robert Huynh says advances in AI are closing the gap the product sold into, as customers will soon build much of it themselves.",src_887cc0d552640fd806a3,full
+layoff-2026-287,shutdown,company_stated,event,Reforged Labs is winding down the company.,src_887cc0d552640fd806a3,full
+layoff-2026-288,ai_market_disruption,company_stated,event,Founder says increased AI use reduced activity in other parts of the business.,src_1cf3f2aa602a727434aa,full
+layoff-2026-288,demand_decline,company_stated,event,Activity fell in other parts of the business.,src_1cf3f2aa602a727434aa,full
+layoff-2026-288,strategic_pivot,company_stated,event,Company narrows from full-service geospatial engineering to data infrastructure.,src_1cf3f2aa602a727434aa,full
+layoff-2026-289,market_conditions,press_reported,event,"Bloomberg, via Cointelegraph, reports FalconX cut about 10% as it prepares for a prolonged crypto downturn.",src_5f19f41206e18b6236ab,partial
+layoff-2026-289,strategic_pivot,press_reported,event,Anonymous sources say FalconX is refocusing Singapore on crypto derivatives and dropping its MAS licence application.,src_0c154abba54d1b5b9179,partial
+layoff-2026-289,strategic_priorities,company_stated,event,FalconX said it is concentrating resources on priority areas while keeping an Asia-Pacific presence and expanding in Europe.,src_0c154abba54d1b5b9179,partial
+layoff-2026-290,financial_distress,company_stated,event,WARN notice says the closure follows a bid to buy the company falling through; FOX19 reports it could not secure capital.,src_f422d6aeaa20a89239fc,full
+layoff-2026-290,shutdown,company_stated,event,Company announced it is winding down operations.,src_f422d6aeaa20a89239fc,full
+layoff-2026-291,ai_investment_reallocation,company_stated,event,"A spokesperson told CRN the reduction helps Nutanix invest in AI, NKP, external storage and customer-facing sales.",src_cc354cb51d1d88c65440,full
+layoff-2026-291,operational_efficiency,company_stated,event,The same filing cites operational efficiency and agility.,src_cc354cb51d1d88c65440,full
+layoff-2026-291,organizational_realignment,company_stated,event,The SEC filing as quoted by CRN says the reduction streamlines and realigns the organisational structure.,src_cc354cb51d1d88c65440,full
+layoff-2026-292,cost_cutting,company_stated,event,CEO Jeremy Wacksman's post ties the cuts to a disciplined cost structure and efficiency.,src_8c630c7de30df1bdb920,partial
+layoff-2026-293,shutdown,company_stated,event,The startup announced it is shutting down permanently.,src_3aa77b27174f0a2200c7,full
+layoff-2026-294,organizational_consolidation,company_stated,event,"CEO memo: an organization with fewer silos to reduce handoffs, and flatter, faster teams.",src_2d50b5a1f2c37f7632cf,full
+layoff-2026-296,ai_transition,company_stated,event,Management (call summary) says the cut simplifies the organization and aligns resources behind initiatives enabled by AI-embedded operations.,src_28715cebc272917b7fb2,partial
+layoff-2026-296,cost_cutting,company_stated,event,Call summaries cite about $14M annualized savings from restructuring and AI-enabled efficiencies and higher margin targets.,src_28715cebc272917b7fb2,partial
+layoff-2026-297,financial_distress,company_stated,event,The company said it had failed to build a product and sustainable business.,src_eb88bf515bdf508af3b3,full
+layoff-2026-297,shutdown,company_stated,event,Proof of Play said it will cease operations.,src_5e0eae29986f576d5597,full
+layoff-2026-299,unit_closure,company_stated,event,A spokesperson confirmed Infineon is winding down manufacturing and closing the Mesa facility by September 30.,src_43ee92929ee0d2fa79b8,full
+layoff-2026-299,work_relocation,press_reported,event,"6/8-inch front-end epitaxy production is to move mainly to strategic foundry partners, per media reports.",src_0e04948f5bb4b6fa81c6,partial
+layoff-2026-300,ai_transition,reported_inference,event,Layoffs.fyi classifies the event as AI-related (moderation shifted to AI); not corroborated by company or reporting found.,src_252fa44d41c8afce29ee,partial
+layoff-2026-300,operational_efficiency,company_stated,event,Spokesperson: the closure is to streamline operations and better align teams.,src_7c6c09c77ddce3de1db8,full
+layoff-2026-300,unit_closure,company_stated,event,TikTok USDS is permanently closing the Nashville office.,src_eb3845b33498d44addde,full
+layoff-2026-302,ai_investment_reallocation,company_stated,event,CEO says organization and resources are being aligned to support investment in agentic software development and an AI-powered platform.,src_02ab7cc93022f7e5ee7e,full
+layoff-2026-302,organizational_consolidation,press_reported,event,Press reports the company is also moving to a flatter structure for efficiency.,src_02ab7cc93022f7e5ee7e,full
+layoff-2026-303,market_conditions,company_stated,event,CEO Himanshu Gupta blamed geopolitical and climate headwinds.,src_611a4b835840b90f621d,full
+layoff-2026-303,shutdown,company_stated,event,ClimateAi announced it is shutting down and returning capital.,src_611a4b835840b90f621d,full
+layoff-2026-304,ai_productivity,company_stated,event,"In explaining the reduction, the CEO cites productivity gains from AI across sales development, marketing, support and engineering.",src_4fe6d2918852d4c4441a,full
+layoff-2026-304,cost_cutting,company_stated,event,"Company ties the reduction to productivity and profitable growth, with $11-13m annualized opex savings expected.",src_4fe6d2918852d4c4441a,full
+layoff-2026-304,strategic_priorities,company_stated,event,CEO describes shifting resources toward areas of stronger demand.,src_4fe6d2918852d4c4441a,full
+layoff-2026-305,ai_investment_reallocation,company_stated,event,The CEO said the restructuring creates capacity to increase investment in AI-driven solutions.,src_d13b8a6e15a7bbf75aed,full
+layoff-2026-305,cost_cutting,company_stated,event,"The company targets a 20% non-GAAP operating margin in Q4 2026 and better 2027 free cash flow, with layoffs and other efficiency measures helping.",src_d13b8a6e15a7bbf75aed,full
+layoff-2026-305,strategic_priorities,company_stated,event,"The plan aligns resources and investment to the core platform, with focus on detection and response and exposure management.",src_d13b8a6e15a7bbf75aed,full
+layoff-2026-306,financial_distress,company_stated,event,The founder says the company needed to raise more capital and could not justify another round.,src_0a5f2942030df02db2c7,full
+layoff-2026-306,shutdown,company_stated,event,The founder announces Validient has officially closed.,src_0a5f2942030df02db2c7,full
+layoff-2026-307,strategic_priorities,company_stated,event,LinkedIn says the proposed changes focus teams and business on the highest-impact priorities.,src_bb225b17f1913cdb2957,full
+layoff-2026-307,unit_closure,press_reported,event,Calcalist reports LinkedIn is ending its Israeli R&D operations and laying off nearly all staff there.,src_bb225b17f1913cdb2957,full
+layoff-2026-308,market_conditions,reported_inference,event,Press reports the cut came amid a prolonged crypto market downturn.,src_c96e4847450f3801da5c,full
+layoff-2026-309,shutdown,company_stated,event,"CEO Roger Kirkness closed the company because its collaboration platform did not win enough paying or active customers, and returned the remaining cash to investors.",src_a5ea55bbcecc81b033ff,full
+layoff-2026-310,ai_productivity,company_stated,event,CEO says AI efficiencies are real across every team.,src_87a41c2b4168a0ad353a,full
+layoff-2026-310,organizational_consolidation,company_stated,event,Overlap between teams was slowing the company down.,src_87a41c2b4168a0ad353a,full
+layoff-2026-310,strategic_priorities,company_stated,event,"Deeper focus where company strategy and customer needs meet, including AI supply-chain security and agents.",src_87a41c2b4168a0ad353a,full
+layoff-2026-311,strategic_pivot,company_stated,event,"A spokesperson said games efforts are being focused on kids, party, story-driven and mainstream titles, with organisational changes to match.",src_42864abc9d59455d0a8f,full
+layoff-2026-311,unit_closure,press_reported,event,Netflix is closing Night School Studio and Moonloot and cutting jobs in its games team.,src_42864abc9d59455d0a8f,full
+layoff-2026-312,ai_transition,company_stated,event,Pentera says it is integrating AI into all work processes and links the cuts to meeting these goals.,src_70cff04d4b51f6391a32,full
+layoff-2026-312,strategic_pivot,company_stated,event,"Pentera says it is making its platform AI-native in response to rapid AI adoption, and that this required the cuts.",src_70cff04d4b51f6391a32,full
+layoff-2026-313,shutdown,company_stated,event,Relay.app told customers it would shut down.,src_8d1c44b7e07dbc7b5706,full
+layoff-2026-314,financial_distress,company_stated,event,Management's letter says no assets are expected to remain for unsecured creditors and senior lenders may face a deficiency; a prior offer could not cover total debts.,src_2d503c4ab9ae111036cf,full
+layoff-2026-314,shutdown,company_stated,event,Investor letter announces an orderly wind-down and liquidation.,src_2d503c4ab9ae111036cf,full
+layoff-2026-316,m_and_a,company_stated,event,Qualtrics ties the cuts to overlap between Qualtrics and Press Ganey Forsta found during integration (CEO memo reported by GeekWire).,src_4c3aec4726dbc5a9e2d5,partial
+layoff-2026-316,organizational_consolidation,company_stated,event,The memo describes function-by-function review identifying areas of overlap in the combined organization.,src_4c3aec4726dbc5a9e2d5,partial
+layoff-2026-317,organizational_realignment,company_stated,event,TikTok's WARN notice ties the 75 Bellevue layoffs to a recent restructuring of its operations.,src_9844c54d792d1a8dcb8f,full
+layoff-2026-318,performance_cull,company_stated,event,Spokesperson says those leaving were not meeting expectations in the mid-year review.,src_b5af04076e7ab324d51a,full
+layoff-2026-319,ai_investment_reallocation,press_reported,event,"Apple is eliminating some Siri roles, reallocating resources and creating new positions for the updated Siri.",src_51a3e19145d0dd7ab274,partial
+layoff-2026-319,ai_work_redesign,press_reported,event,The rebuilt Siri AI architecture changes the expertise the Siri team needs.,src_51a3e19145d0dd7ab274,partial
+layoff-2026-319,cost_cutting,press_reported,event,Immersive video was expensive and strained the business given few active Vision Pro users.,src_333322f1bd867a5e0562,partial
+layoff-2026-319,strategic_pivot,press_reported,event,Bloomberg reports Apple is largely shutting its Vision Pro gaming group and scaling back immersive video as it turns to smart glasses.,src_51a3e19145d0dd7ab274,partial
+layoff-2026-319,strategic_priorities,company_stated,event,Apple says the changes evolve the business and that it will create new roles while removing a limited number.,src_51a3e19145d0dd7ab274,full
+layoff-2026-320,financial_distress,company_stated,event,Co-founder says slow market adoption made it increasingly hard to raise the funding needed to expand.,src_a441cb3a1b0d7ef25097,full
+layoff-2026-320,shutdown,company_stated,event,Company is shutting down.,src_a441cb3a1b0d7ef25097,full
+layoff-2026-321,financial_distress,company_stated,event,The founders said the business and investment climate left the company unable to continue; Calcalist adds it failed to build commercial momentum.,src_fa54c6c3a633095a3956,full
+layoff-2026-321,shutdown,company_stated,event,Minimus announced it is ending operations and returning remaining cash to investors.,src_fa54c6c3a633095a3956,full
+layoff-2026-322,work_relocation,press_reported,event,"Globes, citing industry sources, reports the cuts followed a decision to move NVMe SSD development for cloud and AI servers to India.",src_a5180e0da149029bb537,full
+layoff-2026-324,ai_substitution,company_stated,event,"CEO says affected roles were concentrated in support functions now being automated, citing AI and autonomous support deflection.",src_d8d60c4f3713a4a0a28b,full
+layoff-2026-324,cost_cutting,company_stated,event,Management links the restructuring to higher operating margin and faster progress to a 30% target.,src_d8d60c4f3713a4a0a28b,full
+layoff-2026-324,strategic_priorities,company_stated,event,8-K: reallocating roles to better align resources with strategic priorities and reinvest in key sales and engineering work.,src_32d46b8d7e570a168573,full
+layoff-2026-325,cost_cutting,press_reported,event,A source told Entrackr the job cuts come as Even looks to reduce its cost base.,src_5d02640f8c4c3cb967c3,full
+layoff-2026-325,strategic_pivot,press_reported,event,Entrackr reports Even is phasing down its insurance business and shifting resources to a hospital-led care model.,src_5d02640f8c4c3cb967c3,full
+layoff-2026-326,ai_transition,worker_reported,event,"Staff were told the company's growing investment in and use of AI is a contributing, more minor, factor.",src_b8a88ac24fd79076813a,full
+layoff-2026-326,market_conditions,worker_reported,event,"Employees told TheJournal that management cited financial pressure, including being out-priced by competitors as clients want more work for a better price.",src_b8a88ac24fd79076813a,full
+layoff-2026-328,organizational_realignment,company_stated,event,Restructuring aims to simplify operations.,src_8144a71079672d629cda,partial
+layoff-2026-328,strategic_priorities,company_stated,event,CEO says the restructuring refocuses on core business priorities.,src_8144a71079672d629cda,partial
+layoff-2026-330,financial_distress,company_stated,event,Capital came only in small tranches; funds were at zero and investors walked away.,src_4690fcde88a3bf64aa92,full
+layoff-2026-330,shutdown,company_stated,event,Founder shut the company on August 28.,src_4690fcde88a3bf64aa92,full
+layoff-2026-331,organizational_consolidation,press_reported,event,"Remaining in-house support is being consolidated at Gurugram headquarters next to product, tech and business teams.",src_43af397cb84cabe66593,full
+layoff-2026-331,unit_closure,press_reported,event,Zomato is shutting its Hyderabad customer support operations (ET report).,src_07d8c4ca84188f9eb9be,full
+layoff-2026-331,work_relocation,press_reported,event,Sources say a larger share of support work has moved to external partners over six months and the rest is moving to Gurugram.,src_43af397cb84cabe66593,full
+layoff-2026-335,ipo_prep,reported_inference,event,Nation's Restaurant News reports the layoffs streamline the business ahead of a planned IPO.,src_ef1e4a061d4130e4b09f,full
+layoff-2026-335,strategic_priorities,company_stated,event,A Wonder spokesperson said roles were eliminated to focus resources on key growth areas.,src_ef1e4a061d4130e4b09f,full
+layoff-2026-336,organizational_realignment,company_stated,event,Bitvavo's own announcement frames the reorganisation as readying the organisation for its next phase of growth.,src_5b7a4f75b397bfa6b3ae,partial
+layoff-2026-337,organizational_realignment,company_stated,event,Bizzabo says the layoffs are part of organizational changes as it moves to a faster way of working and building for the events market.,src_bff9a9ea28a5dc59ee8e,full
+layoff-2026-339,cost_cutting,company_stated,event,The savings are to be reinvested in growth and innovation.,src_8ad2556104054c11894f,full
+layoff-2026-339,organizational_consolidation,company_stated,event,"CEO memo: growth added layers and fragmented ownership; Uber is removing layers, cutting micro-teams and combining teams.",src_8ad2556104054c11894f,full
+layoff-2026-339,strategic_priorities,company_stated,event,"The company is focusing people and investment on its biggest opportunities, including an autonomous future.",src_8ad2556104054c11894f,full
+layoff-2026-340,financial_distress,company_stated,event,Company says it could not make Hale financially sustainable or scale as wanted.,src_43a2e62b682480f60d5c,full
+layoff-2026-340,shutdown,company_stated,event,Hale is winding down.,src_43a2e62b682480f60d5c,full
+layoff-2026-341,financial_distress,company_stated,event,The company says it closed after a forensic audit confirmed more than US$7M in custodied assets had moved to wallets it did not control.,src_075e058373757fcbc6e6,full
+layoff-2026-341,shutdown,company_stated,event,Orionx announced the definitive closure of its operations.,src_075e058373757fcbc6e6,full
+layoff-2026-343,ai_investment_reallocation,company_stated,event,"The more efficient model is said to allow continued aggressive investment, including in AI.",src_d1d56f0bc88cccaa8ef6,full
+layoff-2026-343,cost_cutting,company_stated,event,Management expects over $100M in 2027 gross savings from the workforce actions.,src_d1d56f0bc88cccaa8ef6,full
+layoff-2026-343,organizational_realignment,company_stated,event,CEO Green: teams reorganized into smaller pods with more focus and speed.,src_ace97104e63697a23da5,full
+layoff-2026-344,ai_investment_reallocation,company_stated,event,CEO calls it a reallocation of resources with better investment for the AI era; the filing says it frees capacity for AI and growth initiatives.,src_281be6647f044050fe3a,full
+layoff-2026-346,operational_efficiency,company_stated,event,"Building almost everything at once added complexity and slowed the company; it will operate as a simpler, faster team.",src_3e9dc6080c089684a032,full
+layoff-2026-346,strategic_priorities,company_stated,event,CEO Andrew Chau says all energy now goes to the core mission and the company will build fewer things.,src_3e9dc6080c089684a032,full
+layoff-2026-347,cost_cutting,press_reported,event,Rising chip prices and costs are squeezing margins.,src_e1af77009bb85c373e82,partial
+layoff-2026-347,demand_decline,press_reported,event,Weaker sales in consumer electronics.,src_e1af77009bb85c373e82,partial
+layoff-2026-347,organizational_consolidation,press_reported,event,"Branch offices are being combined, making some positions redundant.",src_e1af77009bb85c373e82,partial
+layoff-2026-348,ai_transition,company_stated,event,"Booksy says it is accelerating new ways of working and AI adoption, and restructuring teams to match, to serve its AI-first vision.",src_2202551b1bbc6e8ff99b,full
+layoff-2026-348,operational_efficiency,company_stated,event,The restructuring is described as driven by simplification and enabled by technology.,src_2202551b1bbc6e8ff99b,full
+layoff-2026-348,strategic_priorities,company_stated,event,Deeper focus on core markets and more investment in self-service tools.,src_2202551b1bbc6e8ff99b,full
+layoff-2026-349,cost_cutting,press_reported,event,A person familiar says consolidating the work was also a way to cut costs.,src_7d0deb2e39194334fed9,partial
+layoff-2026-349,unit_closure,press_reported,event,US engineering office shut.,src_7d0deb2e39194334fed9,partial
+layoff-2026-349,work_relocation,press_reported,event,A person familiar says the US work is being consolidated; the team worked alongside Bengaluru platform teams.,src_7d0deb2e39194334fed9,partial
+layoff-2026-350,ai_productivity,company_stated,event,A spokesperson told AWP that resource requirements are changing because of more efficient work methods and new technologies such as AI.,src_32a7433d76ffda193baf,full
+layoff-2026-350,cost_cutting,company_stated,event,CEO Andrej Majcen told Finews the relocation is driven by cost.,src_d3d38304d0cebd764673,full
+layoff-2026-350,strategic_pivot,company_stated,event,The company is repositioning from a Swiss crypto specialist to an international wealth and asset manager.,src_be6bfcf7260c35702e99,full
+layoff-2026-350,work_relocation,company_stated,event,"Back-office, administrative and software development work is moving to international hubs such as Bratislava and Vietnam.",src_be6bfcf7260c35702e99,full
+layoff-2026-351,ai_investment_reallocation,press_reported,event,Business Insider reports Oracle planned this round to reduce payroll while borrowing billions to fund AI infrastructure.,src_407fb5cdad751c82777b,partial
+layoff-2026-351,cost_cutting,press_reported,event,The same reporting says the aim of the planned round was to reduce payroll.,src_407fb5cdad751c82777b,partial
+layoff-2026-351,organizational_realignment,company_stated,event,Oracle's termination email says roles were eliminated as part of a broader organizational change.,src_407fb5cdad751c82777b,partial
+layoff-2026-353,shutdown,company_stated,event,Pulley announced it will cease operations after December 8.,src_8165862638028f096bf9,partial
+layoff-2026-355,organizational_consolidation,company_stated,event,"CEO Johan Tjarnberg wrote that structures became too complex, work is duplicated and ownership unclear (Breakit via Dagens PS).",src_d20c00b08cb72f2228a2,full
+layoff-2026-355,strategic_priorities,company_stated,event,A spokesperson says the aim is sharpening focus and concentrating investment behind priorities.,src_bcbe962a5ca27e49d539,full
+layoff-2026-356,cost_cutting,press_reported,event,Gurman reports the cuts are seen inside Fitness+ as the start of more drastic cost cutting.,src_9a9fbbb6ad56626397d4,partial
+layoff-2026-357,organizational_realignment,company_stated,event,Expedia says Global Finance is simplifying its org structure; some employees move roles or locations and some roles are eliminated.,src_b6018298cc7d3868b8ce,partial
+layoff-2026-360,cost_cutting,company_stated,event,"The release says the reorganization also aims to maximize profitability and free cash flow, with about $19M in annualized savings.",src_403e34be0202c409bd31,full
+layoff-2026-360,strategic_pivot,company_stated,event,Thinkific is shifting investment to its mid-market/enterprise Plus offering and stepping back from very small businesses; the CEO says cuts concentrated there.,src_99e62f8401ced0308019,full
+layoff-2026-361,organizational_realignment,worker_reported,event,BBJ reports roles were eliminated in a reorganization.,src_66972aedaac090fbe702,full
+layoff-2026-362,strategic_priorities,company_stated,event,8-K: reorganizations to better align team structures with strategic growth priorities.,src_9503f9bd80a63dc8982b,full
+layoff-2026-363,cost_cutting,company_stated,event,"Blaize says the plan cuts operating expenses, saving about $7.5M-8.4M a year, as promised on the Q2 call.",src_cd581464b095fbabecf0,full
+layoff-2026-363,strategic_priorities,company_stated,event,"Resources are redirected to higher-growth, more profitable areas: hybrid AI platform and services, autonomous systems and sovereign AI programs.",src_cd581464b095fbabecf0,full
+layoff-2026-365,market_conditions,press_reported,event,"Cointelegraph, relaying The Information, says the prolonged crypto market downturn was cited as the backdrop for the reduction.",src_9f900ac7777f5a86155f,partial
+layoff-2026-366,ai_transition,company_stated,event,CEO links the reorganization to the AI strategy shift while denying AI efficiency as a driver.,src_82830c62b96c83a2fd65,full
+layoff-2026-366,organizational_consolidation,company_stated,event,Flatter organization with fewer management layers and less fragmented ownership.,src_82830c62b96c83a2fd65,full
+layoff-2026-366,strategic_pivot,company_stated,event,"Strategy moved from software that helps customers grow to delivering outcomes with AI, changing product and pricing.",src_82830c62b96c83a2fd65,full
+layoff-2026-367,organizational_realignment,company_stated,event,Amazon says it adjusted the structure of parts of its Stores business to better deliver on priorities and cut a small number of roles.,src_9b081b297e2a369f7612,full
+layoff-2026-368,market_conditions,reported_inference,event,Skift reports rising competition from Booking's consolidated B2B units may have been a factor; hedged and partly from a former employee.,src_2a661d5b76cd37258d9c,partial
+layoff-2026-368,organizational_realignment,press_reported,event,Skift describes a restructuring/reorganization after the leadership change at HTS.,src_2a661d5b76cd37258d9c,partial
+layoff-2026-369,strategic_priorities,company_stated,event,A spokesperson described the voluntary separation programme behind the reduction as positioning the company for its next phase of growth.,src_8ea7fa4beacfbf5ed234,full
+layoff-2026-370,ai_transition,company_stated,event,HoneyBook says the reorganization aligns its structure and workflows with the AI era.,src_df49611bbfbbd89f4f7a,full
+layoff-2026-371,m_and_a,company_stated,event,"Airtable's new product lead announced post-acquisition cuts of the pre-acquisition team, with Bending Spoons staff embedded.",src_9cd96c3c0345629ac15a,full
+layoff-2026-371,organizational_realignment,company_stated,event,"New owner wants smaller, faster-moving teams with streamlined responsibilities.",src_9cd96c3c0345629ac15a,full
+layoff-2026-372,financial_distress,company_stated,event,Co-founders say it could not raise the financing needed to pursue development.,src_948e9efc3ad0559036f1,full
+layoff-2026-372,shutdown,company_stated,event,Co-founders confirmed the company has ceased activities.,src_948e9efc3ad0559036f1,full
+layoff-2026-374,cost_cutting,company_stated,event,Spokesperson says the decisions support growing responsibly and profitably while reinvesting.,src_c52df01c625799451726,full
+layoff-2026-374,operational_efficiency,company_stated,event,Globe and Mail: the company says the cuts are meant to simplify operations and create room to reinvest.,src_a0ebc8e1b29626f771be,partial
+layoff-2026-375,organizational_consolidation,company_stated,event,CEO Aaron Rubin says the company will have a flatter org with fewer handoffs.,src_87a2a0945fd8f8ad4534,full
+layoff-2026-375,strategic_priorities,company_stated,event,"Rubin says ShipHero will do less and do it better, and must earn warehousing growth.",src_87a2a0945fd8f8ad4534,full
+layoff-2026-376,m_and_a,press_reported,event,Layoffs follow the sale of XM Cyber's IP to CrowdStrike; the company acknowledged the reorganization follows that deal.,src_69d7860fb71b2fc7c818,full
+layoff-2026-377,organizational_realignment,company_stated,event,The co-CEOs' memo says organizational changes lead to letting go about 6% of staff.,src_0fd30feedae25e0435fb,full
+layoff-2026-377,strategic_priorities,company_stated,event,The memo cites focused choices on where to put people and resources while investing in high-impact areas; business is strong and on forecast.,src_0fd30feedae25e0435fb,full
+layoff-2026-378,cost_cutting,company_stated,event,CFO links lower expected salary costs and a more efficient cost base to the realignment.,src_c3ca42dd8a9ffe0c6812,full
+layoff-2026-378,organizational_consolidation,company_stated,event,Reorganized into three divisions with fewer management layers.,src_c3ca42dd8a9ffe0c6812,full
+layoff-2026-379,m_and_a,press_reported,event,BH Business reports post-acquisition layoffs; transaction filings had stated Sword expected to cut corporate staff where the two organisations overlapped.,src_c6c44dcc58050609d13d,full
+layoff-2026-379,organizational_consolidation,company_stated,event,The filing says Sword anticipates reducing corporate staff to remove redundancies.,src_c6c44dcc58050609d13d,full
+layoff-2026-380,cost_cutting,company_stated,event,VP of marketing Brett Goodwin told GeekWire the company needed to realign costs.,src_149cc6a2b77bd9b3d779,partial
+layoff-2026-380,market_conditions,company_stated,event,The company attributes the realignment to broader economic conditions.,src_149cc6a2b77bd9b3d779,partial
+layoff-2026-381,ai_work_redesign,company_stated,event,CEO says AI changes how much of certain work is needed and creates work needing other skills and team structures.,src_8e3dd23b3ab13b225a50,full
+layoff-2026-383,strategic_priorities,company_stated,event,The co-founder and CTO said the cuts are part of changes to focus on the areas that matter most for customers and the company's future.,src_75c057dccc21567925e8,full
+layoff-2026-384,performance_cull,company_stated,event,CEO Cristiano Amon told staff of a performance-focused reduction following annual reviews (memo seen by Reuters).,src_be89608e225a5ac8c67b,full
+layoff-2026-385,organizational_realignment,company_stated,event,"A spokesperson calls them organizational changes, staggered to offer better severance.",src_454849b21b81ea80c0bd,full
+layoff-2026-386,cost_cutting,reported_inference,event,Bloomberg reports the cuts and BioWare closure are to cut costs.,src_4c61fb4b72bd77562865,partial
+layoff-2026-386,strategic_pivot,company_stated,event,EA is concentrating teams and investment on three priorities and dropping projects including the next Mass Effect.,src_65bd2d3811093e826290,full
+layoff-2026-386,unit_closure,company_stated,event,BioWare and its Edmonton workspace are closed.,src_65bd2d3811093e826290,full
+layoff-2026-387,ai_transition,worker_reported,event,"A laid-off-meeting attendee told Seven Days the CEO presented a streamlined, product-oriented company with AI front and center.",src_b796fb8b173736a2e82c,full
+layoff-2026-387,organizational_realignment,company_stated,event,VIP says the layoffs follow a review of organizational structure and business priorities alongside a product-led transition.,src_27e6f39c9d69d7b7f90c,full
+layoff-2026-388,cost_cutting,company_stated,event,Value Added Resource reports the CFO linked the layoffs to freeing resources for highest growth priorities.,src_9b782b9446854a1868b9,partial
+layoff-2026-388,operational_efficiency,company_stated,event,"CEO memo, as reported by Reuters: simplify operations.",src_168a69dc4bdd54cf242a,full
+layoff-2026-388,strategic_priorities,company_stated,event,"eBay says the restructuring moves resources to its top strategic priorities (memo and company statement, as reported).",src_168a69dc4bdd54cf242a,full
+layoff-2026-389,organizational_consolidation,company_stated,event,The smaller team is meant to have fewer layers between staff and merchants.,src_43c41840fe675f6b29e2,full
+layoff-2026-389,strategic_priorities,company_stated,event,"CEO describes choosing focus, with a smaller team.",src_43c41840fe675f6b29e2,full
+layoff-2026-390,strategic_pivot,company_stated,event,"The company says its in-store strategy moves from smart carts to software, data and AI tools.",src_277524f12061a6ce58c5,full
+layoff-2026-390,unit_closure,company_stated,event,"Instacart is winding down its Caper Cart smart-cart business, with $12-17M in expected termination costs.",src_1a639c65ff1fa702a28c,full
+layoff-2026-391,cost_cutting,company_stated,event,Company took restructuring actions to streamline its cost structure.,src_ee081ef9f9f6aa23bb90,full
+layoff-2026-391,demand_decline,reported_inference,event,Calcalist links the repeated cuts to weakened solar demand and distributor inventory.,src_059bef516817c638e268,full
+layoff-2026-391,market_exit,company_stated,event,Company is deemphasizing select geographic markets.,src_ee081ef9f9f6aa23bb90,full
+layoff-2026-391,strategic_pivot,company_stated,event,Resources shifted to accelerate a data-center opportunity.,src_ee081ef9f9f6aa23bb90,full
+layoff-2026-392,strategic_priorities,company_stated,event,"CEO post: focus resources on what matters most to customers, build a more sustainable business and invest in the next generation of Front.",src_6d62323e92fa126e2e47,full
+layoff-2026-393,operational_efficiency,company_stated,event,An Amazon spokesperson said the changes would help it operate more efficiently.,src_9538d08b7fc245d738d1,full
+layoff-2026-393,strategic_priorities,company_stated,event,The spokesperson said the changes better align the workforce with the product roadmap.,src_9538d08b7fc245d738d1,full
+layoff-2026-394,organizational_realignment,company_stated,event,The memo says Dropbox is changing how it is organized and will streamline teams.,src_e3cc194b6f7ac380b7a6,full
+layoff-2026-394,strategic_priorities,company_stated,event,"Co-CEO Alkarmi says resources will be concentrated on the priorities with greatest customer impact and growth, scaling back or stopping other work.",src_e3cc194b6f7ac380b7a6,full
+layoff-2026-395,lost_contract,company_stated,event,"Termination letters reviewed by India Today cite a ramp-down of the business assignment, not individual performance. Separately, the company later told investors its largest customer ended a program in mid-October.",src_41333edadd7fe7ffdde9,full
+layoff-2026-396,ai_market_disruption,company_stated,event,"AI has changed how small businesses find and buy software, hurting Pipedrive's acquisition model.",src_cd560dd5a317ecc86dd4,full
+layoff-2026-396,demand_decline,company_stated,event,Organic traffic that powered growth fell sharply.,src_cd560dd5a317ecc86dd4,full
+layoff-2026-396,organizational_consolidation,company_stated,event,"Fewer teams, management layers and locations.",src_cd560dd5a317ecc86dd4,full
+layoff-2026-396,strategic_pivot,company_stated,event,"Move to a product-led model with fewer priorities and an AI-native sales system, less paid search.",src_cd560dd5a317ecc86dd4,full
+layoff-2026-396,unit_closure,press_reported,event,"Äripäev, via ERR, reports that Pipedrive is closing its Portuguese office.",src_cdf493e60d59ef57ae7c,full
+layoff-2026-397,financial_distress,company_stated,event,"With larger entrants in AI assistants, it became harder to stand out, grow and raise the capital needed.",src_4413e75a33c5a4c92893,full
+layoff-2026-397,shutdown,company_stated,event,CEO Bill Lennon announced Ollie shuts down on November 6.,src_4413e75a33c5a4c92893,full
+layoff-2026-398,ai_investment_reallocation,company_stated,event,Company reduces headcount to focus resources on strategic priorities while continuing to invest in its platform and autonomous IT agent Robin.,src_001ca0c01d897b359d64,full
+layoff-2026-398,operational_efficiency,company_stated,event,Organizational changes designed to improve efficiency.,src_8e461d0f03ce99cbd53e,full
+layoff-2026-400,ai_substitution,company_stated,event,The memo ties automation and AI to greatly diminished need for some existing roles.,src_ab9f51c8b2c31abdc330,full
+layoff-2026-400,ai_work_redesign,company_stated,event,"The CEO memo says AI and modern tooling are changing workflows, enabling flatter reporting lines and requiring a new organizational design.",src_ab9f51c8b2c31abdc330,full
+layoff-2026-400,cost_cutting,company_stated,event,The memo says the current cost base will not carry the company forward.,src_ab9f51c8b2c31abdc330,full
+layoff-2026-401,organizational_consolidation,company_stated,event,"CEO memo calls for smaller teams, more player coaches and a simplified structure.",src_5b25b5bec02dcd687614,full
+layoff-2026-402,cost_cutting,company_stated,event,Company statement: restructuring intended to streamline costs and enhance operational efficiency.,src_59ff4ea7197a54d048aa,full
+layoff-2026-403,cost_cutting,company_stated,event,The reduction of about 300 roles targets $50M-60M in annual run-rate savings.,src_831b12250020f2d9adaa,full
+layoff-2026-403,organizational_consolidation,company_stated,event,"Search-result summary of Angi's Q3 release (page itself blocked): cuts mostly in middle management and support, to sharpen focus.",src_6d9b01464c41e91acc68,partial
+layoff-2026-404,organizational_consolidation,company_stated,event,"Perkins says Canva is merging three orgs into one, removing layers and consolidating overlapping responsibilities.",src_ce3721a19712a9d47c7d,full
+layoff-2026-404,work_relocation,company_stated,event,"Sydney becomes the main base for more product teams and other roles, with some staff asked to move.",src_0a8b8ff0321cd3fe73f2,full
+layoff-2026-405,cost_cutting,company_stated,multi_round_period,He presented the reduction as an example of actions under the expanded Project Elevate savings program ($1B target).,src_ea2b308131e2aa399b03,full
+layoff-2026-406,ai_investment_reallocation,company_stated,event,Company is changing resource allocation toward AI-driven customer experience as it cuts.,src_5eb46bd2c2fe69c95c78,full
+layoff-2026-406,ai_market_disruption,reported_inference,event,Press links the restructuring to AI challenging traditional offerings while customers delay spending.,src_5eb46bd2c2fe69c95c78,full
+layoff-2026-406,organizational_consolidation,company_stated,event,Plan reduces management layers and simplifies decisions.,src_d3a3ac3eec6c75016437,full
+layoff-2026-407,organizational_realignment,company_stated,event,"Block's email says it is reducing roles, changing responsibilities and shifting reporting lines in Customer Ops, Risk Ops and Learning & Content Operations.",src_4762e65e1fa565b7b301,partial
+layoff-2026-408,organizational_realignment,company_stated,event,Circle says the cut better aligns the organizational structure with its operating model and strategic priorities.,src_d60f717a5ab8b8df1130,full
+layoff-2026-409,financial_distress,company_stated,event,Founders say the company could not turn growth into a sustainable business.,src_15c2d727dcf8f832f04d,full
+layoff-2026-409,shutdown,company_stated,event,Founders Omer Har and Or Tamir announced Explorium is ceasing operations.,src_15c2d727dcf8f832f04d,full
+layoff-2026-410,strategic_priorities,company_stated,event,CEO Thomas Kelly says investment was not going to the right teams and markets and the team is being rebalanced.,src_85f27fe706a9b79dbe67,full
+layoff-2026-411,cost_cutting,company_stated,event,"Phunware cut staff and contractors to reduce operating expenses, targeting about $2M annual savings.",src_5f626e705ac27611ede2,partial
+layoff-2026-412,ai_productivity,company_stated,event,"CEO says the cuts were made because companies can be more efficient today, in the AI context of the example that follows.",src_ae481c7ab5929ae94b7d,full
+layoff-2026-412,ai_substitution,company_stated,event,CEO says he also let go the person responsible for Salesforce and HubSpot because Claude does that now. (Quote translated from Hebrew: 'today Claude does it'.),src_ae481c7ab5929ae94b7d,full
+layoff-2026-412,organizational_consolidation,company_stated,event,Global model-development team downsized and consolidated into the Israeli team.,src_ababcb8bbceb978c0acb,full
+layoff-2026-412,strategic_pivot,company_stated,event,Company frames the cut as organizational change and strategic focus: the model is now developed specifically for visual agents for marketers.,src_ae481c7ab5929ae94b7d,full
+layoff-2026-413,cost_cutting,press_reported,event,The 27% reduction and synergies are meant to reach positive adjusted EBITDA in the second half of 2027.,src_80a9fb802e1eb0f58556,full
+layoff-2026-413,m_and_a,company_stated,event,"Cost actions come from integrating LivePerson, mainly eliminating redundancies and consolidating overlapping systems.",src_8f9dbbf9dfc2af34ea89,full
+layoff-2026-414,organizational_consolidation,company_stated,event,The company says it is realigning to flatten its organization.,src_ed1c2c967a7ec57c29f3,full
+layoff-2026-415,ai_investment_reallocation,company_stated,event,Company statement on this round: actively investing in and hiring for AI-focused skills while managing headcount.,src_0e3fec053d01ba38df86,full
+layoff-2026-415,ai_productivity,company_stated,announced_plan,ServiceNow's quarterly filing describes optimizing the workforce through AI-driven efficiencies; the program runs through 2026.,src_0e3fec053d01ba38df86,full
+layoff-2026-415,operational_efficiency,company_stated,event,Company says it is driving efficiencies and managing headcount to end 2026 where it started.,src_0e3fec053d01ba38df86,full
+layoff-2026-416,ai_work_redesign,company_stated,event,CEO says engineering is being reshaped around AI-driven ways of building software.,src_ce1d5a5afe2bc4e38eec,full
+layoff-2026-417,cost_cutting,company_stated,event,"The company filing says the plan aligns cost structure, operating model and personnel needs.",src_1e2807b79b21945a1678,full
+layoff-2026-417,m_and_a,press_reported,event,Dow Jones reports the cut looks to boost efficiency following the Udemy merger.,src_1e2807b79b21945a1678,full
+layoff-2026-418,organizational_realignment,company_stated,event,Company adjusted its team structure to evolving client and market needs while saying it keeps growing.,src_58d9942bc25526679031,full
+layoff-2026-419,cost_cutting,press_reported,event,The restructuring aims to save about $40M a year.,src_e8fa42b9aa41a4c1f263,full
+layoff-2026-419,organizational_realignment,press_reported,event,Plan is presented as simplifying the hotel segment.,src_981df79a3a681fdba2b5,full
+layoff-2026-419,strategic_pivot,company_stated,event,Tripadvisor is shrinking its legacy Hotels & Other segment and moving investment and about 150 roles to experiences (Viator).,src_26cf507893a4deeaeb32,full
+layoff-2026-420,organizational_consolidation,company_stated,event,Uber Freight says it is cutting layers and overlapping responsibilities and moving functions between teams.,src_afc8d3319fd9923b0008,full
+layoff-2026-421,shutdown,company_stated,event,Val Town is winding down.,src_86eadbab0d2e1b36bae6,full
+layoff-2026-422,cost_cutting,company_stated,event,Company announced the ~20% reduction to save about $17.5m a year and extend runway into 2028 (as reported).,src_5e0cf8c795fac36e5fa0,partial
+layoff-2026-422,demand_decline,press_reported,event,"Sources say the cuts stem from a major automotive customer postponing a vehicle launch by a year, delaying expected payments.",src_2e0293105eaa8cbf0c55,full
+layoff-2026-423,organizational_realignment,company_stated,event,"Polymarket said that with growth and new leadership it reorganized, involving new hires, personnel changes and some exits.",src_40de05e9edff8c563aa9,full
+layoff-2026-426,ai_productivity,company_stated,event,AI-assisted engineers build faster in smaller teams.,src_d40a2128b9549835718c,full
+layoff-2026-426,ai_substitution,company_stated,event,"Agents now handle routine tasks and long-tail accounts, meaning fewer people in some roles.",src_d40a2128b9549835718c,full
+layoff-2026-426,ai_work_redesign,company_stated,event,"Team structure changes to one accountable owner per customer, with new skills and roles.",src_d40a2128b9549835718c,full
+layoff-2026-426,strategic_pivot,company_stated,event,Business model moves from seats to outcomes.,src_d40a2128b9549835718c,full
+layoff-2026-427,strategic_priorities,company_stated,event,Marvell says it is reducing positions in one Israeli engineering team to align resources with changing business needs.,src_d4a834a615f8e585994b,full
+layoff-2026-428,strategic_pivot,press_reported,event,The Block: cuts are part of a restructuring to shift the company in a new direction.,src_ce12ed9ca8deb3f8821b,full
+layoff-2026-429,ai_investment_reallocation,press_reported,event,"The Information, as relayed by Tech Startups, reports resources being redirected from Grok Imagine video to AI coding and autonomous agents.",src_b914ec1bc1fef390ee23,partial
+layoff-2026-429,strategic_pivot,press_reported,event,Consumer video is deprioritised in favour of coding tools and agents.,src_a936869520cee0a3a773,partial
+layoff-2026-430,financial_distress,press_reported,event,Casual games did not replace the lost real-money revenue.,src_e63b2944d6576ed87e41,partial
+layoff-2026-430,regulatory,press_reported,event,Inc42 traces the collapse to India's real-money gaming ban.,src_e63b2944d6576ed87e41,partial
+layoff-2026-430,shutdown,press_reported,event,Inc42 reports Zupee laid off its whole workforce and is on the verge of shutting down.,src_e63b2944d6576ed87e41,partial
+layoff-2026-433,ai_transition,company_stated,event,"CEO Bob Segert's email links the reorganization to rethinking how work is done with AI, without naming a specific change.",src_1765b70479954aed4c77,full
+layoff-2026-433,demand_decline,company_stated,event,The CEO said provider visits have remained below expectations.,src_1765b70479954aed4c77,full
+layoff-2026-433,organizational_consolidation,company_stated,event,The CEO said the company had too many layers and unnecessary handoffs.,src_1765b70479954aed4c77,full
+layoff-2026-434,cost_cutting,company_stated,event,Management expects the reduction and associated changes to yield about $12.2M in annualised savings.,src_30a44f962b65f772c507,partial
+layoff-2026-435,ai_investment_reallocation,company_stated,event,Cellebrite says it is simplifying its product and technology organization and directing more investment to new products and AI-enabled capabilities.,src_63ca860e57b72351798b,full
+layoff-2026-435,cost_cutting,company_stated,event,"The Nov. 16 6-K, as reported, expects $15-17M annual savings, part of which will be reinvested in AI-native technology and developers.",src_c44738a1ffd1e111f44f,full
+layoff-2026-435,organizational_realignment,company_stated,event,The changes simplify the product and technology organization structure.,src_63ca860e57b72351798b,full
+layoff-2026-436,ai_work_redesign,company_stated,event,New operating model extends AI-native ways of working across the organization.,src_d76b42ed3916e8156008,full
+layoff-2026-436,cost_cutting,company_stated,event,Target of about EUR 13 million gross annual savings and stronger profitability.,src_d76b42ed3916e8156008,full
+layoff-2026-436,strategic_pivot,company_stated,event,Investment focus shifts to growth-stage products and new customer segments.,src_d76b42ed3916e8156008,full
+layoff-2026-437,financial_distress,company_stated,event,"The September 3 WARN notice, per Becker's as relayed by Hoodline, blames economic difficulties; GoHealth had filed Chapter 11 in June.",src_7c34a7a7ac2e16352c7b,partial
+layoff-2026-438,shutdown,company_stated,event,Company announced Mem will shut down.,src_cd3f9f2cc97c05f9f5b9,full
+layoff-2026-439,ai_work_redesign,company_stated,event,Co-CEO Josh Haas wrote that Bubble is changing the roles and skills it needs and building AI into how every team works.,src_56837c8acf84911b3141,full
+layoff-2026-439,cost_cutting,company_stated,event,The company says it is controlling costs across operating expenses.,src_56837c8acf84911b3141,full
+layoff-2026-439,organizational_realignment,company_stated,event,"Company moves to smaller teams that own a problem from start to finish, with fewer handoffs.",src_56837c8acf84911b3141,full
+layoff-2026-440,cost_cutting,reported_inference,event,Business Insider places the cuts in CEO Lip-Bu Tan's continuing effort to make Intel leaner; his restructuring plan targets lower expenses.,src_e9fcaecd98025475276a,partial
+layoff-2026-440,operational_efficiency,company_stated,event,Intel says it is becoming a more focused and efficient company and aligning resources to priorities.,src_e9fcaecd98025475276a,partial
+layoff-2026-442,ai_investment_reallocation,company_stated,event,"Company: shifting investments toward highest-impact areas as AI goes to the core, leading to layoffs.",src_cb3410eb8f49dc5e2fef,full
+layoff-2026-442,strategic_pivot,company_stated,event,Company: changes reinforce an Agentic AI platform for finance in the mid-market.,src_cb3410eb8f49dc5e2fef,full
+layoff-2026-443,ai_investment_reallocation,company_stated,event,"Yelp's 8-K says most savings will be reinvested, focused on high-return areas including AI-powered offerings.",src_3c195ad16a1bf994abc5,partial
+layoff-2026-443,cost_cutting,company_stated,event,The reduction reflects tighter expense management while prioritizing growth investments.,src_a4962da3b8158234439d,partial
+layoff-2026-444,ai_transition,company_stated,event,Cisco says winning in the AI era requires continuously shifting talent and investment.,src_841ec396e7b42d7db82d,full
+layoff-2026-444,strategic_priorities,company_stated,event,Cisco describes targeted adjustments to move resources to the areas of greatest customer demand and long-term value.,src_841ec396e7b42d7db82d,full
+layoff-2026-446,cost_cutting,company_stated,event,Cut operating costs to reach group profitability by 2027.,src_0948851350e3ea2c00b0,full
+layoff-2026-446,regulatory,company_stated,event,CEO says the higher capital requirement of the national licence forces greater efficiency.,src_0948851350e3ea2c00b0,full
+layoff-2026-448,ai_productivity,company_stated,event,Company lists scaling productivity through AI and automation among its restructuring priorities (quoted by AI Weekly).,src_4f2c15cb8cc1b444ea9d,partial
+layoff-2026-448,cost_cutting,press_reported,event,Aim is to align operating costs with current market conditions and reach $60-65M quarterly opex.,src_47e6e7504bb796c405b3,full
+layoff-2026-448,demand_decline,company_stated,event,"CEO's employee letter, as reported: the restructuring helps adapt to weaker-than-expected demand.",src_a8865edea2bed879098b,partial
+layoff-2026-448,organizational_consolidation,press_reported,event,Manufacturing operations streamlined and facilities consolidated.,src_47e6e7504bb796c405b3,full
+layoff-2026-448,regulatory,reported_inference,event,Coverage links the restructuring to the expiry of the federal residential solar tax credit; the company itself speaks of weaker demand.,src_47e6e7504bb796c405b3,full
+layoff-2026-448,work_relocation,press_reported,event,Some functions move to lower-cost regions.,src_47e6e7504bb796c405b3,full
+layoff-2026-449,strategic_priorities,company_stated,event,Google Cloud India said about 30 roles were eliminated as part of a re-prioritisation of work.,src_490405278c77a09ddcd9,full
+layoff-2026-450,cost_cutting,worker_reported,event,A former employee reportedly said Gopuff explained the layoffs and restructuring as a move toward profitability.,src_333d1e6d24a7e221850c,partial
+layoff-2026-451,ai_market_disruption,reported_inference,event,Spokesperson says the role of search is rapidly changing; press ties this to travellers using AI tools.,src_267b8e6bbf035e78fbbf,full
+layoff-2026-451,organizational_realignment,company_stated,event,"Company wants clearer decisions, fewer barriers between teams and more speed.",src_e097a01fe2eb3a9c2726,full
+layoff-2026-452,unit_closure,company_stated,event,Company notice says it is closing its North Loop 410 facility and laying off 89.,src_15c414f728ee6b22d5fe,full
+layoff-2026-453,cost_cutting,company_stated,event,Measures at SBS align cost structure with priorities and target EUR 25-30M in annual net savings.,src_931b4ef10ec8f9a431f1,full
+layoff-2026-453,organizational_consolidation,company_stated,event,The plan simplifies organizational and management structures.,src_931b4ef10ec8f9a431f1,full
+layoff-2026-453,strategic_pivot,company_stated,event,"SBS is moving to a leaner software-focused model, concentrating R&D on core software platforms.",src_931b4ef10ec8f9a431f1,full
+layoff-2026-455,ai_transition,company_stated,event,"An internal note quoted by IANS says Instamart is reshaping itself factoring in Gen AI, new ways of working and its organisation.",src_75afe6d7cf0fa7ab763e,partial
+layoff-2026-455,cost_cutting,press_reported,event,Moneycontrol calls it a cost-cutting exercise as Instamart faces sustained underperformance and widening losses.,src_4f6bdae9c43cce75532c,partial
+layoff-2026-455,organizational_consolidation,press_reported,event,"Sources say the exercise eliminates duplication, strengthens accountability and speeds decisions.",src_59e58e71df1849cfa201,full
+layoff-2026-456,financial_distress,company_stated,event,"Planned funding round was cancelled, leaving only months of runway.",src_6b99468b971a3e02dec1,full
+layoff-2026-456,shutdown,company_stated,event,Company closes on 31 December.,src_6b99468b971a3e02dec1,full
+layoff-2026-458,performance_cull,company_stated,event,CEO: decisions were based on sustained performance in role.,src_749b751734a80ecbf6a7,full
+layoff-2026-459,cost_cutting,company_stated,event,"Teads launched a programme to cut operating costs and improve margins, with over $60M in annualised savings.",src_3fcc41439f8caf9f9f6d,partial
+layoff-2026-459,organizational_consolidation,company_stated,event,The programme centralises and streamlines the organisational structure.,src_3fcc41439f8caf9f9f6d,partial
+layoff-2026-460,organizational_realignment,company_stated,event,An Amazon spokesperson says parts of some teams were adjusted so the structure better delivers on priorities.,src_d214207a46cd0d8f7263,full
+layoff-2026-463,ai_market_disruption,company_stated,event,"The CEO cites AI disruption of Proposify's market, together with the macro environment, as hurting demand and churn.",src_400b19190a9dda42ed50,full
+layoff-2026-463,cost_cutting,company_stated,event,"Executing the strategy takes cash and time, which required eliminating roles.",src_400b19190a9dda42ed50,full
+layoff-2026-463,demand_decline,company_stated,event,"The CEO said it has become harder to generate demand and hold churn down, and revenue did not reach a level to support the team.",src_400b19190a9dda42ed50,full
+layoff-2026-464,ai_market_disruption,company_stated,event,CEO Christian Baesler writes that platforms send less reliable traffic and AI increasingly answers questions directly.,src_857f84c5b2e5aa4969c3,full
+layoff-2026-464,strategic_pivot,company_stated,event,The company moves from reach-only to franchises and premium subscriptions and becomes smaller.,src_037bc86bbd0adfc54fee,full
+layoff-2026-465,cost_cutting,company_stated,event,"The 8-K, as summarised, says the plan streamlines organization and cost structure.",src_85b4f33fa4a8945ecf21,partial
+layoff-2026-465,strategic_priorities,company_stated,event,The filing aligns the organization with the operating model and strategic priorities.,src_d5eaa1f5b5939c712341,partial
+layoff-2026-466,cost_cutting,company_stated,event,Company says it must manage costs given slower growth.,src_7e79776d9b0788b5911e,full
+layoff-2026-466,demand_decline,reported_inference,event,Press links the cut to cities and police departments dropping Flock contracts amid backlash.,src_defe3ab994d66e9e345f,full
+layoff-2026-467,cost_cutting,company_stated,event,Knightscope cut corporate headcount to reduce operating cash costs by about $6M a quarter.,src_b3bf4a4f36387de461a0,full
+layoff-2026-467,organizational_consolidation,company_stated,event,Management redundancy was removed and engineering and finance leaders took over manufacturing and service operations.,src_b3bf4a4f36387de461a0,full
+layoff-2026-468,ai_work_redesign,company_stated,event,"CEO memo: integrating AI into workflows means smaller, more agile, autonomous teams.",src_2c890d93828a38836d31,full
+layoff-2026-468,cost_cutting,company_stated,event,Need to align expenses with business performance as organic portfolio revenue is challenged.,src_2c890d93828a38836d31,full
+layoff-2026-469,ai_productivity,company_stated,event,A spokesperson said AI has changed how Spinny builds software and the team needed is smaller.,src_b53be2b7fbe199f50700,full
+layoff-2026-469,ai_substitution,press_reported,event,Unnamed people told Inc42 AI-led automation was the sole reason and AI agents write most of the code.,src_b53be2b7fbe199f50700,full
+layoff-2026-472,organizational_realignment,company_stated,event,Spokesperson: restructuring the frontier data team to better serve evolving customer needs.,src_f20ba47abab9f31b6a34,full
+layoff-2026-476,operational_efficiency,company_stated,event,"New organization will be leaner, with small autonomous teams to move faster.",src_b862ad634c1b0ab1e71e,full
+layoff-2026-477,ai_substitution,worker_reported,event,Two affected employees say their functions had been reduced by up to 40% because of AI.,src_5867ca9ca2287960c616,full
+layoff-2026-477,strategic_priorities,company_stated,event,"IBM says it periodically evaluates its workforce to have the strategic capabilities client work requires, and adjusts when needed.",src_2314a7d183a39466a1ea,full
+layoff-2026-477,work_relocation,worker_reported,event,Affected employees say management of the work will move to India (CRHoy reports the same).,src_5867ca9ca2287960c616,full
+layoff-2026-478,market_conditions,company_stated,event,Company cites rapid changes in the technology sector and intensifying competition.,src_b8574f971a81b5914e6b,full
+layoff-2026-478,operational_efficiency,company_stated,event,Goal is to streamline operations.,src_b8574f971a81b5914e6b,full
+layoff-2026-478,strategic_priorities,company_stated,event,Focus resources on strategic areas and growth drivers.,src_b8574f971a81b5914e6b,full
+layoff-2026-479,ai_transition,reported_inference,event,"Reuters reporting frames the restructuring as reshaping for the AI era, as generative AI raises new challenges for the industry; the memo itself does not mention AI.",src_f03447d8b02ade4408a2,full
+layoff-2026-479,organizational_consolidation,company_stated,event,"The co-CEOs are simplifying how the company works, with clearer ownership, unified teams such as Ads, and talent concentrated in key cities.",src_936fdfc7ab8d18fa423f,full
+layoff-2026-479,strategic_priorities,company_stated,event,"The memo frames the changes as acting on an industry shift with more focus, putting people and investment where they can succeed.",src_936fdfc7ab8d18fa423f,full
+layoff-2026-479,work_relocation,company_stated,announced_plan,Spotify proposes closing its Netherlands office and shrinking Germany engineering to concentrate R&D in fewer locations.,src_936fdfc7ab8d18fa423f,full
+layoff-2026-480,organizational_consolidation,company_stated,event,The CEO says PushPress is moving to smaller teams with fewer layers.,src_dcd925f8d991c56b757f,full
+layoff-2026-480,strategic_pivot,company_stated,event,The company is focusing on one core product and folding Grow and Train back into it.,src_dcd925f8d991c56b757f,full
+layoff-2026-481,m_and_a,company_stated,event,CEO attributes layoffs to duplication between Radial and the acquired Mindful Health Solutions.,src_ccf1a54a80f49343df22,full
+layoff-2026-481,organizational_consolidation,company_stated,event,Moving to a single operating model without overlapping roles.,src_ccf1a54a80f49343df22,full
+layoff-2026-482,ai_productivity,reported_inference,event,"The Next Web reads the CEO's second reason, that software is built differently now and small teams can do more, as AI reducing the engineering teams needed. The memo does not name AI and the company denies replacing roles with AI tools.",src_3b59e89a1d2afad6497e,full
+layoff-2026-482,organizational_consolidation,company_stated,event,"CEO: overlapping teams, roles and responsibilities across GTM, G&A and EPD are being removed.",src_60b03b8ee730839db853,full
+layoff-2026-482,overhiring_correction,company_stated,event,CEO says doubling headcount did not add revenue as modelled and left overlap and sluggishness.,src_60b03b8ee730839db853,full
+layoff-2026-483,cost_cutting,company_stated,event,The CEO's email says costs must be brought in line with performance and market conditions after 2026 results fell below expectations.,src_904d54cd5f2daa0a9251,full
+layoff-2026-483,organizational_consolidation,press_reported,event,PowerSchool is streamlining management and consolidating teams with overlapping responsibilities.,src_904d54cd5f2daa0a9251,full
+layoff-2026-484,shutdown,company_stated,event,Sitch told users it has decided to close.,src_f8aaafec03bdddfdbc98,partial
+layoff-2026-485,cost_cutting,company_stated,event,"The layoffs are part of a larger cost-reduction initiative announced with the CEO change, per the securities filing; it targets $5-6M in annual cash compensation savings.",src_6432bd28829c0225bf3b,full
+layoff-2026-486,financial_distress,company_stated,event,Failed to fund its next phase or raise fresh capital.,src_87355fd9565cf8756227,full
+layoff-2026-486,shutdown,press_reported,event,Company shuts down this month.,src_87355fd9565cf8756227,full
+layoff-2026-487,cost_cutting,company_stated,event,The plan cuts workforce and fixed expenses to lower cash burn and extend runway into 2028.,src_ddecb583eb67318efacd,full
+layoff-2026-487,strategic_pivot,company_stated,event,"Rail Vision moves from direct commercialization to a partnership, technology-transfer and royalty model.",src_ddecb583eb67318efacd,full

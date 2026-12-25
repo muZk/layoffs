@@ -128,13 +128,13 @@ market_conditions, ai_transition. Event-specific AI transition language is diffe
 from background AI products or investment. The latter stays in context. Transferred
 AI claims are removed from ai_link_unspecified context to avoid duplicate axes.
 
-Current H1 coverage: 163 announcements with at least one concrete mechanism,
+H1 coverage in version 1 (`data/editions/v1-2026-12-23`): 163 announcements with at least one concrete mechanism,
 43 with generic reasons only, 11 with no reason identified, 9 with insufficient
 causal evidence and 2 without a recovered causal source (228 total).
 Generic-only counts cover those 43 records; generic language is not exhaustively
 coded alongside previously concrete explanations across the whole collection.
 
-Concrete AI mechanisms occur in 74 records; the other 34 AI-linked records have only a general AI attribution. All-explanation mode counts 108 AI-attributed records, including 11 whose general link is retained from the tracker without separate mechanism corroboration. Neither measure counts verified replacement. Hiring comparisons use all attributed reasons.
+In version 1, concrete AI mechanisms occur in 74 records; the other 34 AI-linked records have only a general AI attribution. All-explanation mode counts 108 AI-attributed records, including 11 whose general link is retained from the tracker without separate mechanism corroboration. Neither measure counts verified replacement. Hiring comparisons use all attributed reasons.
 
 `generic_review` documents the follow-up of all 46 announcements initially carrying
 only generic reasons: `outcome` = mechanism_recovered (5),
@@ -206,3 +206,18 @@ Added after the second review:
 - `shutdown` requires the whole company to close. Closing a product or most operations does not qualify (Billion Hearts, GoHealth).
 - A company that says it could not build a sustainable business states a viability constraint, so `financial_distress` applies.
 - An outlet's reading that AI explains a cut can support an AI reason as `reported_inference` when it interprets a reason the company gave for that cut, even if the company does not name AI (Vanta). A general remark by the outlet is not enough.
+
+## Uniform review fields (version 2, 2026-12-25)
+
+Present in all 491 records.
+
+- `review.closure`: `complete` (company statement read or quoted verbatim, and an independent report read), `partial`, `insufficient`. `primary_source` and `independent_source` give the state of each. `closure_reported_by_coder` keeps the coder's own judgment before the common rule was applied.
+- `review.sources_consulted`: every page tried, with type, publication date, access date and result. `review.searches`: exact queries. `review.limits`: what could not be checked. `review.sought`: whether headcount, reasons, denials and functions were found after searching.
+- `review.days_from_event_to_review`: days between the event and December 25, 2026.
+- `headcount`: `type`, `coverage`, `precision`, `attribution`, source, quote and `alternatives`. Caps ("fewer than N"), ranges and net figures stay in `alternatives` and `laid_off` is null.
+- `cause_details.*`: adds `quote`, `published` (publication date of the source, null if unknown) and `evidence_basis`: `page_read`, `page_partial`, `search_text_only` or `tracker_label`. `other_attributions` lists further attributions of the same reason.
+- `tracker_label`: Layoffs.fyi's AI label in the December 23 snapshot, or null when the event is not in it. The attribution `tracker_only` marks an `ai_transition` supported by nothing else.
+- `unresolved`: items no readable page could settle, with the version that recorded them.
+- `headcount_scope` is now derived from `headcount.type` for announcements. `headcount_accounts` and `related_records` come from version 1 and were not collected uniformly.
+
+`explanation_review`, `generic_review`, `tracker_review`, `consistency_review` and `evidence_followup` exist only in version 1.

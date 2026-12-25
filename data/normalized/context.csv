@@ -1,553 +1,608 @@
 context_id,record_id,kind,summary,source_id
-layoff-2026-012_context_0,layoff-2026-012,ai_product_strategy,The employer builds AI products; that alone does not establish an AI layoff cause.,src_7025b4c16af50c477f9d
-layoff-2026-017_context_0,layoff-2026-017,acquisition,Acquired by Bending Spoons; role duplication is not established.,src_8d34e20228570d0f67c7
-layoff-2026-022_context_0,layoff-2026-022,earlier_period,AI comments in coverage concern earlier earnings commentary.,src_f4b411b12eedfd1a4184
-layoff-2026-037_context_0,layoff-2026-037,earlier_period,Earlier AI customer-support cuts are not this announcement.,src_d21b69d2d71b0dfab628
-layoff-2026-041_context_0,layoff-2026-041,acquisition,Clari/Salesloft merger is documented; mechanism remains unverified.,src_326e8c9218ec8afa5a33
-layoff-2026-042_context_0,layoff-2026-042,earlier_period,IPO preparation explanation concerns the November 2025 round.,src_41435b45d764e14ac2e1
-layoff-2026-046_context_0,layoff-2026-046,ai_product_strategy,AI products are mentioned without attribution of curriculum layoffs to automation.,src_a8adb8d4c879bf194c33
-layoff-2026-049_context_0,layoff-2026-049,broader_ai_adoption,"Earlier coding, chatbot and other AI uses are described; current role replacement is not established.",src_54164919725949b8ef86
-layoff-2026-056_context_0,layoff-2026-056,acquisition,Recent Depop deal is mentioned without explaining these cuts as integration.,src_b73591b7d861bc20b445
-layoff-2026-060_context_0,layoff-2026-060,earlier_period,AI discussion describes an earlier company-wide round.,src_349fb60f4bfab723b907
-layoff-2026-074_context_0,layoff-2026-074,ai_product_strategy,Earlier CEO comments describe developing AI products; current replacement attribution is absent.,src_a80359751eea71d6a200
-layoff-2026-078_context_0,layoff-2026-078,earlier_period,AI expectations date from earlier rounds; current statement is general.,src_39e1db3f128e3c2a5ff0
-layoff-2026-080_context_0,layoff-2026-080,broader_ai_investment,"AI expenditure is background, not an event-specific allocation.",src_01ffc3e52f8aedf6b7a6
-layoff-2026-086_context_0,layoff-2026-086,broader_plan,FY2026 10-K Risk Factors acknowledges past AI-related reductions; Note 7 includes AI efficiencies in a broader plan. Neither allocates the March cuts or an AI headcount.,src_399ce87c8e72f98c2a3a
-layoff-2026-086_context_1,layoff-2026-086,broader_plan_ai_productivity,"Oracle states on March 10 that AI code generation enables smaller development teams. This is direct company evidence for the development plan, not a job-by-job allocation of the March 31 round.",src_eddb911a3f59c372ea87
-layoff-2026-092_context_0,layoff-2026-092,ai_product_strategy,Company sells AI services; cited closure explanation identifies client loss and financial pressure.,src_c14f2afdbe675aa17c62
-layoff-2026-099_context_0,layoff-2026-099,ai_product_strategy,AI products are described separately from the reorganization.,src_ddf04b1c9ea6ec6db8c7
-layoff-2026-110_context_0,layoff-2026-110,ai_product_strategy,AI development is mentioned without a specified staffing mechanism.,src_353fba4de173cd9f40a4
-layoff-2026-112_context_0,layoff-2026-112,ai_product_strategy,Poe is an AI product supported by company resources; internal job replacement is not established.,src_56c0b778351308d86dee
-layoff-2026-115_context_0,layoff-2026-115,ipo_context,Possible IPO is not identified as the reason for cuts.,src_371b5a14eceac8dafcf4
-layoff-2026-132_context_0,layoff-2026-132,broader_ai_investment,Existing AI investment is not an explicit allocation of this cut.,src_71c2e4cf12a32c4fcf5c
-layoff-2026-135_context_0,layoff-2026-135,earlier_period,AI product vision predates the current layoff explanation.,src_d346324db4d16699f565
-layoff-2026-140_context_0,layoff-2026-140,ipo_context,IPO timing does not establish IPO preparation as the cause.,src_b5686f5afca4bae25d18
-layoff-2026-160_context_0,layoff-2026-160,ai_link_unspecified,Technology framing is nonspecific; earlier workforce growth alone does not establish overhiring.,src_d156faaeacc94650ea63
-layoff-2026-163_context_0,layoff-2026-163,broader_ai_investment,Concurrent AI investments do not establish funding from these specific layoffs.,src_432c3ecf1f6e1a7c65fc
-layoff-2026-178_context_0,layoff-2026-178,reported_ai_nonconnection,HRO relays Business Times reporting that the cuts are not related to AI initiatives; this is not recorded as a company denial without a named source.,src_81e498bc1021ac3cfc3f
-layoff-2026-180_context_0,layoff-2026-180,broader_plan_ai,Annual filing acknowledges AI-related reductions and AI integration in the broader efficiency plan. It does not allocate the net workforce change or March cuts to AI.,src_a74c98c112d8219e917c
-layoff-2026-211_context_0,layoff-2026-211,disputed_explanation,Cofounder disputes the anonymous enrollment-decline claim and says fewer than 50 employees were affected. Anonymous sources report 80–100.,src_9f492205427844806603
-layoff-2026-234_context_0,layoff-2026-234,event_timing,Founder says the closure decision was made in October 2025; January 2026 is the public reporting date.,src_94c01df2210aebf91746
-layoff-2026-237_context_0,layoff-2026-237,financial_condition,Q4 2025 revenue was $22.2M versus $29.5M a year earlier (partly reflecting divestitures); the company reported a net loss and was reviewing strategic options.,src_6fb8b7a6bac4ca84c3e8
-layoff-2026-237_context_1,layoff-2026-237,risk_disclosure,"The filing lists as a risk that general-purpose generative and agentic AI tools may compete with and reduce demand for subscription products; this is boilerplate, not a stated cause of the cut.",src_6fb8b7a6bac4ca84c3e8
-layoff-2026-237_context_2,layoff-2026-237,press_report,"Washington Business Journal, as relayed by Hoodline, reports the plan automates some routine tasks with AI and sends other work offshore.",src_6299e05bd9194300ad78
-layoff-2026-238_context_0,layoff-2026-238,figure_unconfirmed,"A recruiting firm's September 2026 review found the ~800 figure only on aggregators and employee forums, unconfirmed by IBM, filings or major news.",src_b32a757f2d497f59ca5f
-layoff-2026-238_context_1,layoff-2026-238,acquisition,"IBM completed the $11bn acquisition, framed around enterprise AI data streaming; the statement as reported does not mention job cuts.",src_ea1562dec1b6a9f40905
-layoff-2026-238_context_2,layoff-2026-238,press_analysis,"SaaSocalypse, an industry analysis site, reports roughly 800 layoffs arriving with IBM's close of the acquisition and reads them as integration and consolidation.",src_b6fdd47e11135abe54f2
-layoff-2026-239_context_0,layoff-2026-239,security_incident,The 3 November 2025 exploit drained an estimated $128M (other outlets say $110M-$116M); TVL fell sharply afterwards.,src_e1597e46f6224efa40a0
-layoff-2026-239_context_1,layoff-2026-239,restructuring_plan,"Proposed lean path: end BAL emissions, route fees to the DAO, reduce the team as much as possible.",src_f06ad7793a7d935d4ca6
-layoff-2026-240_context_0,layoff-2026-240,worker_allegation,Former employees say they were dismissed about two months before a quarter of their token grants vested in June 2026.,src_cbdbec367676b1c4e499
-layoff-2026-240_context_1,layoff-2026-240,financial_position,DefiLlama showed revenue rising month on month and the team unlocked about $102M of PUMP on July 12.,src_cbdbec367676b1c4e499
-layoff-2026-241_context_0,layoff-2026-241,financing,Three months after a $425M round at over $6B valuation; CEO said this was not a sign of distress.,src_15ed93802971fe570b07
-layoff-2026-241_context_1,layoff-2026-241,prior_round,About 5-6% cut in November 2025 amid a shift to critical minerals and storage as EV demand disappointed.,src_eac118a99a3deb2a5ef7
-layoff-2026-242_context_0,layoff-2026-242,us_expansion,Harrison launched Frontier Radiology in the US and was hiring clinicians.,src_f481defc6d09904e040d
-layoff-2026-242_context_1,layoff-2026-242,government_funding,It received $32M from the National Reconstruction Fund in 2025 to keep operations in Australia.,src_f481defc6d09904e040d
-layoff-2026-242_context_2,layoff-2026-242,ipo_readiness,A June job ad referred to IPO readiness for an ASX listing; no source ties this to the cuts.,src_f481defc6d09904e040d
-layoff-2026-242_context_3,layoff-2026-242,voluntary_exits,A company leader said some staff chose to leave rather than join the AI transformation.,src_f481defc6d09904e040d
-layoff-2026-243_context_0,layoff-2026-243,company_hiring,TikTok says the plan creates hundreds of new specialist roles in Dublin and redeployment opportunities.,src_287ef8ca293e377f2973
-layoff-2026-243_context_1,layoff-2026-243,union,The CWU says cuts will affect user safety and that TikTok is pushing outsourcing and AI tools.,src_9a95e782f5ac918755bb
-layoff-2026-243_context_2,layoff-2026-243,other_locations,"Cuts in Singapore, Indonesia and Malaysia were reported the same day; they are not part of the 300.",src_c2350ad58790332ecad7
-layoff-2026-244_context_0,layoff-2026-244,ownership,"TikTok took control of Tokopedia (75.01% stake); the realignment follows that merger, but no source ties this round to integration.",src_7eea0f11f0efd1dbcc22
-layoff-2026-245_context_0,layoff-2026-245,company_hiring_elsewhere,"Workers and the minister say the company is hiring in other states, including UP and Hyderabad.",src_00b41463c4ef190d84cf
-layoff-2026-245_context_1,layoff-2026-245,contradicting_fact,MP Hibi Eden and the minister said the Kerala operation had been profitable.,src_f1de8fecbd82532a16ba
-layoff-2026-245_context_2,layoff-2026-245,regulatory,Eden said the company claimed it could not hire or win new business because of the latest US policy (policy not specified).,src_f1de8fecbd82532a16ba
-layoff-2026-245_context_3,layoff-2026-245,labor_dispute,"Workers allege retaliation for overtime/labour-law complaints; the company reportedly relied on the new Industrial Relations Code to retrench without approval, which the state disputes.",src_e4d8c5df6cdb8d9aa4d7
-layoff-2026-245_context_4,layoff-2026-245,outcome,Settlement: five months' gross salary for about 850 workers; a proposal to relocate 12% of them was rejected by the government.,src_034d8936956d5ca92318
-layoff-2026-245_context_5,layoff-2026-245,press_analysis,Onmanorama reports the company attributed the cuts to operational changes and restructuring while observers point to AI.,src_a341f6ecb84eaff8f4e2
-layoff-2026-246_context_0,layoff-2026-246,no_company_announcement,"FinanceFeeds reports the July 2 and August 31 Washington notices arrived with no newsroom post, memo or comment.",src_1f14d8dc1f5d926b5682
-layoff-2026-246_context_1,layoff-2026-246,notice_dates,"WARN notice filed July 2, 2026, effective August 3, 2026, 57 employees, Seattle and Bellevue.",src_5e16e966571bf8fd73ba
-layoff-2026-246_context_2,layoff-2026-246,notification_period,"Search excerpt of GeekWire: employees across various teams, including director and senior manager levels, were notified through May and early June.",src_ab84feaf4cf09d8bee77
-layoff-2026-247_context_0,layoff-2026-247,merger_synergy_target,"The merger targeted $115M in annual run-rate cost synergies within 24 months; combined headcount was nearly 2,700 at end-2025. Charges of $8M-11M expected.",src_8cc04ec0cda6ac82b8e5
-layoff-2026-248_context_0,layoff-2026-248,financial_position,"Company says it is profitable and growing consistently year after year; roughly 1,600 employees.",src_44a9fb7ad36ae3b1f60a
-layoff-2026-248_context_1,layoff-2026-248,ai_link_unspecified,"Months earlier Hotmart announced AI agents and AI tools for creators, and its CEO named AI as one of three strategic pillars; not linked to the layoffs by the company.",src_b8de15f419de1cba2c13
-layoff-2026-248_context_2,layoff-2026-248,company_scope,"Startups reports, from people familiar, that the cuts hit several areas of the company.",src_b8de15f419de1cba2c13
-layoff-2026-249_context_0,layoff-2026-249,financial_position,YGG reported $20.6 million in treasury at the end of Q1 2026.,src_f16d05a5ade349579eef
-layoff-2026-250_context_0,layoff-2026-250,capital_return,Billion Hearts will return nearly 65% of about ₹33 Cr raised to investors.,src_3cc4a663ca980bef95fc
-layoff-2026-250_context_1,layoff-2026-250,company_continuity,A secondary site says the founders indicated Billion Hearts will continue as a venture studio.,src_9ce83e4b4bd6582153f4
-layoff-2026-251_context_0,layoff-2026-251,profitability,Company says it has been profitable for three consecutive years with year-over-year growth.,src_77c7b486def42a367aa5
-layoff-2026-251_context_1,layoff-2026-251,affected_work,Many affected are legal analysts whose expertise built the AI platform that now powers the business (Calcalist).,src_77c7b486def42a367aa5
-layoff-2026-252_context_0,layoff-2026-252,company_health,Valtr said the company is in a very strong position and growing fast; it still listed 36 openings.,src_86c47c37e059aa22c90c
-layoff-2026-252_context_1,layoff-2026-252,funding,"Raised a $300M Series D in January 2026, partly earmarked for agentic AI.",src_86c47c37e059aa22c90c
-layoff-2026-252_context_2,layoff-2026-252,scope,Cuts span all teams and regions; customer-facing roles largely unaffected.,src_8ef013f9a121e53f859c
-layoff-2026-253_context_0,layoff-2026-253,parent_financials,Flutter cut 2026 revenue guidance after a 38% fall in Q1 net income; no source states this caused the PokerStars cuts.,src_e70ee21721e9cb8a83f1
-layoff-2026-253_context_1,layoff-2026-253,related_parent_round,FanDuel had its own layoffs and executive departures beforehand.,src_e70ee21721e9cb8a83f1
-layoff-2026-253_context_2,layoff-2026-253,regulatory_competition,A secondary rewrite says a Flutter representative cited stricter regulation and competition; not verified against the original.,src_993103782870a0cd855b
-layoff-2026-254_context_0,layoff-2026-254,ownership,Control of MyHeritage was sold to Francisco Partners in 2021 (about $600M valuation). No source links ownership to the cut.,src_a1dabf95abcd38b65d0d
-layoff-2026-255_context_0,layoff-2026-255,prior_rounds,"BetaKit: part of a three-year business optimization plan to contain costs (with asset sales to pay debt); cuts in 2024, May 2025 and March 2026 (about 880).",src_4ec957f6f8030793e076
-layoff-2026-255_context_1,layoff-2026-255,hiring,Company says Canadian headcount grew 6% over the past year and it keeps investing there.,src_4ec957f6f8030793e076
-layoff-2026-257_context_0,layoff-2026-257,law_enforcement_action,US authorities opened an investigation into NetNut over alleged non-consensual use of home devices and seized domains; Alarum denies the allegations.,src_40f9540dd08365ab8ae1
-layoff-2026-257_context_1,layoff-2026-257,prior_hiring,Alarum nearly doubled its workforce during 2025 and had about 100 employees and contractors.,src_40f9540dd08365ab8ae1
-layoff-2026-257_context_2,layoff-2026-257,business_disruption,"Calcalist reports that the company warned the service suspension would materially hurt financial performance, reducing the need for its existing workforce.",src_40f9540dd08365ab8ae1
+layoff-2026-001_context_0,layoff-2026-001,statement_on_headcount,The company says it employs slightly fewer people but rewards them more.,src_3bfc8d43ca77c38d92af
+layoff-2026-003_context_0,layoff-2026-003,growth,Company reports significant growth and new deals.,src_843a8f2ca1378b5eddce
+layoff-2026-004_context_0,layoff-2026-004,fundraising,Cuts came as Hailo prepared a new funding round.,src_21678cbe75c11f754beb
+layoff-2026-005_context_0,layoff-2026-005,ipo_speculation,"A partner says cuts are expected under a new CEO with public market ambitions; speculation about the company, not a stated reason.",src_011cc36042e70db29457
+layoff-2026-005_context_1,layoff-2026-005,earlier_round,200 jobs were cut in October 2025.,src_011cc36042e70db29457
+layoff-2026-007_context_0,layoff-2026-007,ai_demand,LA Times notes the chip industry benefits from AI demand; not linked to the cut.,src_b88f06b42cd315645592
+layoff-2026-008_context_0,layoff-2026-008,strong_growth,"Company says it created 42,000 jobs in the region in 2025 and growth plans are unchanged.",src_6445a5ba8894d693386a
+layoff-2026-009_context_0,layoff-2026-009,unit_losses,Reality Labs has lost over $70 billion since 2021.,src_3c381df93c057b7dc19c
+layoff-2026-010_context_0,layoff-2026-010,timing,"Calcalist notes the cut came ahead of a planned SPAC listing, without stating it as the cause.",src_0e1a5c0ec4f83b879a1a
+layoff-2026-011_context_0,layoff-2026-011,share_price,Finance Magnates notes the stock had lost over half its value since listing; not linked by the company.,src_f6493ebccf6cc8908f6d
+layoff-2026-011_context_1,layoff-2026-011,israel_share,More than half of those affected are in Israel.,src_2f54aaecd1989a5e319a
+layoff-2026-012_context_0,layoff-2026-012,leadership_change,New management took over; founder left the CEO role.,src_c0e833d292cecf25b743
+layoff-2026-012_context_1,layoff-2026-012,weak_revenue,"Heidelberg24 recalls criticism over slow revenue, not stated as the cause.",src_9ae8a8ff9e12ffc86077
+layoff-2026-013_context_0,layoff-2026-013,israel_headcount,"About 1,000 of 3,500 employees are in Israel.",src_6d3787c7a8b2a420f2c4
+layoff-2026-013_context_1,layoff-2026-013,earlier_round,About 90 cut in June 2025.,src_6d3787c7a8b2a420f2c4
+layoff-2026-015_context_0,layoff-2026-015,earlier_round_reason,"LayoffCheck says the company was refocusing on mid-size customers, wording that matches the CEO's July 2025 statements about the previous round.",src_1d16cffad30063be6d0b
+layoff-2026-015_context_1,layoff-2026-015,earlier_round,July 2025 cuts tied by the CEO to a mid-market focus.,src_bb15daf6933140109bf9
+layoff-2026-017_context_0,layoff-2026-017,earlier_round,"Vimeo had cut about 10% in September 2025, before this round.",src_4a5fbe16ca7aba7c16d4
+layoff-2026-017_context_1,layoff-2026-017,owner_history,Press notes Bending Spoons' record of deep cuts after acquisitions (e.g. WeTransfer).,src_4a5fbe16ca7aba7c16d4
+layoff-2026-018_context_0,layoff-2026-018,prior_round,"About 1,350 jobs were cut the previous March.",src_9bfccb55edc2654579fa
+layoff-2026-019_context_0,layoff-2026-019,earlier_layoffs,"November 2025 cuts removed layers, per the company.",src_34ff43ba7842985f4104
+layoff-2026-019_context_1,layoff-2026-019,ai_mandate,April 2025 AI-usage expectation; not linked to this cut.,src_34ff43ba7842985f4104
+layoff-2026-020_context_0,layoff-2026-020,termination_method,Firm reportedly used an end-of-business code; a manager called the situation a political reputation assassination.,src_bb5b4bf83535070fc301
+layoff-2026-021_context_0,layoff-2026-021,earlier_rounds,Two earlier rounds of layoffs are mentioned.,src_9c9f1310a069501a599b
+layoff-2026-022_context_0,layoff-2026-022,ai_link_not_established,Skift notes AI hires and focus alongside the cuts without the company linking them.,src_f0c4efcd3e7fbb476b06
+layoff-2026-022_context_1,layoff-2026-022,open_roles,More than 250 open roles were promoted at the same time.,src_f0c4efcd3e7fbb476b06
+layoff-2026-023_context_0,layoff-2026-023,results,Company reports record 2025 revenue and growth.,src_3413bd0fd5ef5c9b8d47
+layoff-2026-024_context_0,layoff-2026-024,analyst_doubt,An Emarketer analyst called the cuts more defensive than strategic.,src_eff7dd7988f9ac9fd8bb
+layoff-2026-024_context_1,layoff-2026-024,office_space,Office space reductions accompany the plan.,src_eff7dd7988f9ac9fd8bb
+layoff-2026-025_context_0,layoff-2026-025,union_criticism,CNV and FNV question cutting while the company grows.,src_3540f3a3850741185a8c
+layoff-2026-025_context_1,layoff-2026-025,new_engineering_jobs,ASML says it will create engineering roles for some affected staff.,src_278cf52f06de498d7ff7
+layoff-2026-025_context_2,layoff-2026-025,later_reduction,Unions and ASML said in June that fewer jobs would be cut.,src_7257dc5ab28372d9249c
+layoff-2026-025_context_3,layoff-2026-025,ai_link_not_established,Coverage mentions AI-driven chip demand; no source links AI to the cut.,src_a99d594edd2bbc02b6fa
+layoff-2026-026_context_0,layoff-2026-026,ai_link_not_established,NBC notes AI was not cited in the memo; Al Jazeera frames the cuts amid AI reliance.,src_dbc52f63db0d99206a2d
+layoff-2026-026_context_1,layoff-2026-026,earlier_round_ai,Amazon tied the October 2025 round partly to AI.,src_d75de4618e69ac47460e
+layoff-2026-026_context_2,layoff-2026-026,store_closures,Amazon also announced closing Fresh and Go stores.,src_f11ebbd327d6c3f14598
+layoff-2026-027_context_0,layoff-2026-027,executive_pay,CEO and executive chair cut base salary to $1.,src_1de441c0c393ece6dcc2
+layoff-2026-027_context_1,layoff-2026-027,reallocation,"Resources are reallocated to highest-growth areas, not specified as AI.",src_1de441c0c393ece6dcc2
+layoff-2026-028_context_0,layoff-2026-028,financial_results,Outlets report a 2024 loss of EUR 9.4 million and falling revenue.,src_d3cf36e92cb49f90c238
+layoff-2026-030_context_0,layoff-2026-030,pct_source,The almost 40% share is the outlet figure.,src_bb84e8d245620bee9829
+layoff-2026-031_context_0,layoff-2026-031,same_round,The Austin workers join about 160 cut at the Seattle headquarters.,src_84ea000bbfa9f51b1617
+layoff-2026-033_context_0,layoff-2026-033,relocation,Corporate functions move to New Jersey; regional field and fleet operations stay local.,src_7bb4affbb4b48590e84e
+layoff-2026-035_context_0,layoff-2026-035,earlier_round,"The aggregator's reason text relates to the earlier October 2025 round, not to this cut.",src_ef829561acec1e01c689
+layoff-2026-036_context_0,layoff-2026-036,continued_hiring,Workday intends to keep hiring in key areas.,src_2b304bedc74dc653999b
+layoff-2026-037_context_0,layoff-2026-037,executive_shakeup,Cuts came amid leadership departures and appointments; no causal link stated.,src_46036ab4f5f0b1d34bf6
+layoff-2026-037_context_1,layoff-2026-037,earlier_ai_support_cuts,Benioff said in August 2025 AI agents cut support staff; a different round.,src_46036ab4f5f0b1d34bf6
+layoff-2026-038_context_0,layoff-2026-038,weak_monetisation,"Years of weak monetisation, stalled lending growth and earlier downsizing.",src_34150d989c3ea44c383a
+layoff-2026-039_context_0,layoff-2026-039,prior_year_plan,An 8-K of February 2025 announced about 5% cuts; it is not this event.,src_080e694ae2732fbf691e
+layoff-2026-040_context_0,layoff-2026-040,leadership_change,The cuts came as new CEO Colin Walsh began a new leadership chapter.,src_075dc0dcdc200ab806ce
+layoff-2026-040_context_1,layoff-2026-040,competition,Brand has struggled with newer competitors and changing consumer habits.,src_075dc0dcdc200ab806ce
+layoff-2026-041_context_0,layoff-2026-041,earlier_round,An earlier November 2025 Sunnyvale notice; belongs to an earlier round.,src_8d677ed5c12ddd4d5729
+layoff-2026-042_context_0,layoff-2026-042,leadership,"CEO Dean Sysman stepped down the same week, citing family medical reasons.",src_41435b45d764e14ac2e1
+layoff-2026-042_context_1,layoff-2026-042,sale_talks,Calcalist reports Cisco acquisition talks; not stated as a reason for this round.,src_41435b45d764e14ac2e1
+layoff-2026-042_context_2,layoff-2026-042,earlier_round,About 100 were laid off in November 2025.,src_c24c1a8c074c93ac050b
+layoff-2026-043_context_0,layoff-2026-043,cash_position,Calcalist says Firebolt still held more than $100 million in cash.,src_dd660c455e5eb4fbfc46
+layoff-2026-044_context_0,layoff-2026-044,continued_hiring,Huawei keeps recruiting for other divisions.,src_644bae172dd33ca77884
+layoff-2026-045_context_0,layoff-2026-045,earlier_company_remark,In December Arora had said the integration would not mean 10% or 20% cuts.,src_4954ffa17c7ebc811efa
+layoff-2026-045_context_1,layoff-2026-045,functions_spared,CTech reports no layoffs planned in R&D and reads the cuts as hitting overlapping roles.,src_75c0e3ddbcd72b5b9953
+layoff-2026-045_context_2,layoff-2026-045,restructuring_cost,Palo Alto annual report estimates about $60 million for the plan.,src_bf80aa522eca38ea8379
+layoff-2026-046_context_0,layoff-2026-046,ai_link_not_established,An analyst page speculates about AI; no source connects AI to the cut.,src_b72fcb9c6461328ce52e
+layoff-2026-047_context_0,layoff-2026-047,funding_context,Entrepreneur India notes limited external funding and profitability questions around the move.,src_4b589a679510bc9dddd7
+layoff-2026-047_context_1,layoff-2026-047,cofounder_exit,Cofounder Saurabh Jain left.,src_742535d001dc0091b706
+layoff-2026-049_context_0,layoff-2026-049,ai_link_not_established,A headline mentions the company embracing AI; no source ties AI to the cut.,src_54164919725949b8ef86
+layoff-2026-050_context_0,layoff-2026-050,ownership,Cuts came weeks after the take-private deal.,src_1a428dd22f4eb101310b
+layoff-2026-050_context_1,layoff-2026-050,ai_link_not_established,Painter's strategy includes an AI agent partnership with Impel; not linked to the cut.,src_14df818acc85a335118c
+layoff-2026-051_context_0,layoff-2026-051,earlier_cuts,CEO said 500 positions were already eliminated since the previous July.,src_d4dffcc7c4f4def3b366
+layoff-2026-051_context_1,layoff-2026-051,governance_and_share_price,Shares fell amid governance allegations and AI concerns; not stated as cause.,src_01ab4f2a8270ab5f402d
+layoff-2026-052_context_0,layoff-2026-052,weak_results,Revenue fell about 50% year on year and guidance was cut.,src_bf113a8094a355b09278
+layoff-2026-052_context_1,layoff-2026-052,nonemployee_costs,Also targeting about 30% lower non-employee costs.,src_e75695dbba0dd4d96b70
+layoff-2026-053_context_0,layoff-2026-053,uk_hiring,DoorDash says Deliveroo can invest further in UK engineering roles.,src_0c6fc806531f0821cac0
+layoff-2026-054_context_0,layoff-2026-054,financial_effect,CNBC says Block expects restructuring charges; Banking Dive says guidance was raised given labor cost reduction; no stated savings objective.,src_6dabbc541519e9cbbdba
+layoff-2026-054_context_1,layoff-2026-054,ai_hiring,CFO says Block will keep investing in senior AI engineering talent and AI infrastructure.,src_6dabbc541519e9cbbdba
+layoff-2026-055_context_0,layoff-2026-055,partner_closures,"Kroger and Sobeys closing fulfilment centres; press gives this for the share fall, not as a stated reason for the cut.",src_7fd0535742e46b0e3c96
+layoff-2026-056_context_0,layoff-2026-056,depop,Announced a week earlier; acquisition not stated as creating duplicate roles.,src_f02582462e1a4cd07b33
+layoff-2026-056_context_1,layoff-2026-056,ai_link_not_established,CNBC notes heavy AI investment; ValueAddedResource says AI could be a factor in some areas.,src_9830f5d68528b0ca69cf
+layoff-2026-056_context_2,layoff-2026-056,israel_closure,"Israel R&D closure was a separate 2025 plan, largely done before this round.",src_9830f5d68528b0ca69cf
+layoff-2026-058_context_0,layoff-2026-058,pe_playbook,CTech describes a general private-equity pattern of tightening and margin focus.,src_65c850db2e77f3ac4af3
+layoff-2026-058_context_1,layoff-2026-058,ai_link_not_established,Verint had been pivoting to AI-powered automation; no source ties the cut to AI.,src_65c850db2e77f3ac4af3
+layoff-2026-058_context_2,layoff-2026-058,unconfirmed_by_company,CX Today says Verint had not confirmed the layoffs.,src_4c412fad56e25b98e074
+layoff-2026-060_context_0,layoff-2026-060,product_halt,Reuters notes the cuts come after Amazon halted the Blue Jay robot in January; not stated as a reason.,src_752617e203d710a1f5b0
+layoff-2026-060_context_1,layoff-2026-060,earlier_rounds_ai,"Reuters says Amazon tied its wider 30,000 corporate cuts to AI efficiency and culture; earlier rounds.",src_752617e203d710a1f5b0
+layoff-2026-061_context_0,layoff-2026-061,timing,"Staff were told just before the war began, according to the CEO.",src_0d6531b964054f702222
+layoff-2026-062_context_0,layoff-2026-062,owner,Shutterstock acquired Envato in 2024; no source ties the cut to the acquisition.,src_98e0b6209502505170d5
+layoff-2026-062_context_1,layoff-2026-062,number_not_confirmed,Envato declined to confirm numbers.,src_98e0b6209502505170d5
+layoff-2026-063_context_0,layoff-2026-063,program_delay,Outlets report slow progress versus rivals and paused development.,src_9e3ac7dd01327183c6f6
+layoff-2026-064_context_0,layoff-2026-064,creditor_protection,Filed for protection Aug 2025; founders won the buyback two days before the layoffs; not stated as the reason.,src_57b983c28b31b1c17a3e
+layoff-2026-064_context_1,layoff-2026-064,sales_decline_tariffs,"Court filings cite falling sales and the end of de minimis; background, not tied to this cut.",src_57b983c28b31b1c17a3e
+layoff-2026-064_context_2,layoff-2026-064,temporary_layoffs,Some affected were already on temporary layoff.,src_57b983c28b31b1c17a3e
+layoff-2026-064_context_3,layoff-2026-064,earlier_round,8% cut in May 2025 linked to tariffs.,src_01b04c675a1c5fd4aa90
+layoff-2026-065_context_0,layoff-2026-065,ipo_timing,Reports place the cuts ahead of a planned IPO without stating it as the reason.,src_d3ceb54a730a09b5fdf9
+layoff-2026-065_context_1,layoff-2026-065,shareholder_pressure,Inc42 notes Walmart pressure for efficiency and profitability.,src_976ddc45ee6c5395ec2f
+layoff-2026-066_context_0,layoff-2026-066,no_stated_reason,Aggregator says the company disclosed no business reason for the 150 cut.,src_aacdfd703c2e62e23af4
+layoff-2026-066_context_1,layoff-2026-066,ai_reason_disputed,Blog author calls the AI explanation false.,src_f1a958258b408ceda05a
+layoff-2026-067_context_0,layoff-2026-067,share_price,"Outlet notes a long share-price slide and SaaSpocalypse fears about AI replacing SaaS; its own background, not stated as the cause.",src_5c337fde42da00d7f9ad
+layoff-2026-067_context_1,layoff-2026-067,cto_change,CTO Rajeev Rajan steps down March 31.,src_a942fadaff63e40d6216
+layoff-2026-069_context_0,layoff-2026-069,ai_link_not_established,BetaKit mentions AI disruption fears for software valuations; no source ties the cut to AI.,src_152929fdae1b31c45186
+layoff-2026-070_context_0,layoff-2026-070,weak_results,Stock fell after Q4 results and guidance; payment volume growth slowed.,src_626a1a989a983e490ed3
+layoff-2026-070_context_1,layoff-2026-070,linx_sale,Sale of Linx to Totvs completed in late February; not stated as cause.,src_626a1a989a983e490ed3
+layoff-2026-070_context_2,layoff-2026-070,union_challenge,IT union says it will seek reinstatement for cuts made without negotiation.,src_626a1a989a983e490ed3
+layoff-2026-070_context_3,layoff-2026-070,leadership_change,New CEO took office in March.,src_2dbf05bcff2a0ab74017
+layoff-2026-071_context_0,layoff-2026-071,ai_link_not_established,Entrepreneur says Dell is not blaming AI for the shrinkage.,src_0848bc077b1cda3ba839
+layoff-2026-071_context_1,layoff-2026-071,return_to_office_attrition,Entrepreneur links some attrition to the five-day office policy.,src_0848bc077b1cda3ba839
+layoff-2026-073_context_0,layoff-2026-073,earlier_round,Cuts in 2022 and 2023 were tied to macro conditions and FTX.,src_d0026afec35ac5e46ffc
+layoff-2026-074_context_0,layoff-2026-074,ai_link_not_established,"BI notes the CEO earlier spoke of efficiency while building more AI products, and other firms' AI layoffs; no link to this cut is stated.",src_a80359751eea71d6a200
+layoff-2026-075_context_0,layoff-2026-075,losses,2025 net loss of about $585 million reported.,src_0e79e54a232ce44d6af1
+layoff-2026-076_context_0,layoff-2026-076,show_ended,"The Ringer show New York, New York with John Jastremski ends with the restructuring.",src_1c819682f54b68702e2f
+layoff-2026-078_context_0,layoff-2026-078,leadership_change,The cuts came a month before a new CEO was to start.,src_39e1db3f128e3c2a5ff0
+layoff-2026-080_context_0,layoff-2026-080,ai_capex,2026 capital spending of $115-135B.,src_9dd2153ad7e79d4026ba
+layoff-2026-080_context_1,layoff-2026-080,rumoured_larger_cut,Reuters report of up to 20% called speculative by Meta.,src_fad205e63fcbbb9ff4ab
+layoff-2026-081_context_0,layoff-2026-081,business_performance,The CEO says the company had just had its best quarter.,src_64699b049bbc2d1816c4
+layoff-2026-082_context_0,layoff-2026-082,parent,Quandoo is owned by Recruit Holdings.,src_de13cf22d21b069d9538
+layoff-2026-083_context_0,layoff-2026-083,replacement_hiring,Enpal says over 100 customer companions were already hired.,src_4faa72f4b051b0e7ad94
+layoff-2026-083_context_1,layoff-2026-083,works_council_dispute,Gruenderszene recalls a failed works council election in February; it does not tie it to the cut.,src_4faa72f4b051b0e7ad94
+layoff-2026-084_context_0,layoff-2026-084,cofounder_exit,CEO says decline began when the CTO left; two acquisition deals failed.,src_92e4460c1f4f3f1b4769
+layoff-2026-085_context_0,layoff-2026-085,european_licence,Monzo received a European banking licence in December 2025.,src_e80e1c67276774ead901
+layoff-2026-085_context_1,layoff-2026-085,leadership_change,CEO change after board disagreement over IPO timing.,src_7cf14048fab638130986
+layoff-2026-086_context_0,layoff-2026-086,investor_pressure,CNBC notes pressure over AI debt and cash flow.,src_dd52464ac3bc47927779
+layoff-2026-086_context_1,layoff-2026-086,restructuring_budget,Fiscal 2026 restructuring plan up to $2.1 billion.,src_36f2f568f2c109b4eeab
+layoff-2026-087_context_0,layoff-2026-087,earlier_layoffs,TechCrunch mentions significant layoffs earlier; other coverage dates major rounds to 2025.,src_7a79581004e721bd338a
+layoff-2026-087_context_1,layoff-2026-087,ai_link_not_established,Maker AI feature is mentioned as a product; no source links AI to the closure.,src_7a79581004e721bd338a
+layoff-2026-089_context_0,layoff-2026-089,new_cmo,Restructure follows the arrival of a new CMO.,src_e967477758b6f548c078
+layoff-2026-091_context_0,layoff-2026-091,march_round,"AngelOne: follows late-March layoffs in recruiting, sales, operations and Reality Labs.",src_71f79a680426745a9363
+layoff-2026-091_context_1,layoff-2026-091,may_round_mention,TNW cites the same WARN filings in its May-round report.,src_69f677426657cb2c6b26
+layoff-2026-094_context_0,layoff-2026-094,leadership_change,The insider message mentions the CEO and other C-level changed two months earlier; not stated as the reason.,src_33e46c7c9d3e6887de73
+layoff-2026-094_context_1,layoff-2026-094,earlier_round,About 10% (up to 80 people) were cut in the previous year.,src_33e46c7c9d3e6887de73
+layoff-2026-095_context_0,layoff-2026-095,equity_for_pay,In January staff were offered equity in lieu of pay.,src_696a2ea547268eaf377e
+layoff-2026-095_context_1,layoff-2026-095,culture_remarks,"In May the CEO blamed entitlement and overspending, speaking about his overhaul generally.",src_18a5a3189dc367cb7be5
+layoff-2026-096_context_0,layoff-2026-096,competition,Engadget places the cut in a competitive action-camera market.,src_74f47cacf9f99c96b99e
+layoff-2026-098_context_0,layoff-2026-098,rename,"IAC becomes People Incorporated, focused on publishing and the MGM stake.",src_16807b6b015061e3732c
+layoff-2026-099_context_0,layoff-2026-099,capital_return,Buyback target raised to $90M the same day.,src_40cd25204e8b13312281
+layoff-2026-099_context_1,layoff-2026-099,later_acquisition,Capital One later agreed to acquire Cars.com; not linked to the cut.,src_510a247b53da761cdd74
+layoff-2026-100_context_0,layoff-2026-100,disputed_charge,American Banker mentions a nearly $3 million disputed charge owed to a Global Payments subsidiary.,src_d13716603d2ca25492dd
+layoff-2026-101_context_0,layoff-2026-101,company_performance,Revenue grew 32% in 2025 and the company posted its first annual net income.,src_aa71dc0f628b95761010
+layoff-2026-102_context_0,layoff-2026-102,speculation,Ctech offers as a possibility that maturing technology needs fewer developers.,src_b723ef0d1f4e2a7d6c81
+layoff-2026-103_context_0,layoff-2026-103,sector_pattern,Reuters notes new owners often remove overlaps after acquisitions.,src_694cb4f801a0514df284
+layoff-2026-103_context_1,layoff-2026-103,headcount_base,636 employees at end of 2025.,src_602cec22f823838270be
+layoff-2026-104_context_0,layoff-2026-104,revenue_decline,Calcalist notes estimates of falling network revenue without stating it as the cause.,src_b1e20cb8919873c96f13
+layoff-2026-104_context_1,layoff-2026-104,new_units,Company splits into an applications unit and a Starknet development unit.,src_79f0c7caa8642eb37207
+layoff-2026-105_context_0,layoff-2026-105,company_correction,GoCardless says the restructure took place in 2025 and no job cuts are planned.,src_822ac29cb111e3ac910d
+layoff-2026-105_context_1,layoff-2026-105,earlier_report,A February 2025 report covered a 20% staff reduction.,src_7d5447330002245130ee
+layoff-2026-106_context_0,layoff-2026-106,earlier_round,July 2025 layoff of 70 was attributed to inefficiencies and cost discipline.,src_1310655b015bc0c2169b
+layoff-2026-106_context_1,layoff-2026-106,sector,"PYMNTS discusses sector-wide AI and margin pressure, not specific to Nayax.",src_c755d97221340c8a780b
+layoff-2026-107_context_0,layoff-2026-107,financial_position,CEO says the company is well-capitalized.,src_b568905b3bee836b8be0
+layoff-2026-107_context_1,layoff-2026-107,earlier_round,About 100 cut in November 2022.,src_08a35dd5825bbb1b083a
+layoff-2026-108_context_0,layoff-2026-108,activist_pressure,"Irenic Capital had publicly pushed for about 1,000 cuts two weeks earlier.",src_bfc68e512287ff9aff3b
+layoff-2026-108_context_1,layoff-2026-108,open_roles,More than 300 open roles also closed.,src_ff6e3195b1870dff4d46
+layoff-2026-109_context_0,layoff-2026-109,bitcoin_price,Bitcoin volatility is noted by press; ACS says Swyftx has not attributed the restructure to it.,src_9881d5aaf9fe46e29706
+layoff-2026-109_context_1,layoff-2026-109,ai_link_not_established,ACS notes other Australian tech cuts attributed to AI; not Swyftx.,src_9881d5aaf9fe46e29706
+layoff-2026-109_context_2,layoff-2026-109,leadership_change,CEO replaced by acting co-CEOs.,src_9881d5aaf9fe46e29706
+layoff-2026-110_context_0,layoff-2026-110,ai_link_not_established,Reports mention the DeeperDive AI product expansion; no source read says it caused the cut.,src_353fba4de173cd9f40a4
+layoff-2026-110_context_1,layoff-2026-110,parallel_hiring,Company keeps hiring.,src_353fba4de173cd9f40a4
+layoff-2026-111_context_0,layoff-2026-111,earlier_rounds,CBS12 says the transformation toward an AI-first company has included layoffs and relocation of some jobs overseas; not specific to this cut.,src_d7094cf76dfec7328d28
+layoff-2026-112_context_0,layoff-2026-112,ai_link_not_established,"CEO speaks of AI's potential for both products through smaller teams, without naming an AI mechanism for the cut.",src_56c0b778351308d86dee
+layoff-2026-113_context_0,layoff-2026-113,legal_case,Former content moderators' lawsuit against Meta and Sama is mentioned; not tied to the cut.,src_e1b461cd05f9583e6ae3
+layoff-2026-113_context_1,layoff-2026-113,speculation_automation,"tech-ish asks whether the work moves to automation or another provider; open question, no source links it.",src_e07e05cd3a74a9862d92
+layoff-2026-115_context_0,layoff-2026-115,pre_ipo,Inc42 headline calls it a pre-IPO restructuring; no source states the IPO as the cause.,src_371b5a14eceac8dafcf4
+layoff-2026-115_context_1,layoff-2026-115,leadership_change,CMO Ashish Mishra is leaving at the same time.,src_ebd79ba3f5b48f6c8f47
+layoff-2026-118_context_0,layoff-2026-118,component_costs,Outlet notes memory chip prices rose and prices were raised; not stated as cause by the company.,src_8c3d004d208fb8195cc4
+layoff-2026-118_context_1,layoff-2026-118,competition,Outlet notes strong Kindle Scribe competition; not linked by company.,src_8c3d004d208fb8195cc4
+layoff-2026-118_context_2,layoff-2026-118,earlier_round,Previous downsizing eight months earlier.,src_8c3d004d208fb8195cc4
+layoff-2026-121_context_0,layoff-2026-121,ai_link_not_established,"A former staffer says 'technological advancements' were partly to blame; outlets note the AI-usage mandate, but no source says AI caused this cut in so many words.",src_237fff67c60240c9353f
+layoff-2026-121_context_1,layoff-2026-121,earlier_rounds,Cuts follow early April and late January rounds.,src_237fff67c60240c9353f
+layoff-2026-122_context_0,layoff-2026-122,market,Token price had fallen sharply; the company did not comment on it.,src_2152065eccb48cb1b82d
+layoff-2026-123_context_0,layoff-2026-123,pakistan_ride_hailing_exit,Careem left Pakistan ride-hailing in July 2025; earlier event.,src_3fea76e3b2d9b4582dec
+layoff-2026-123_context_1,layoff-2026-123,speculation_regional,Some attribute the cuts to Middle East turbulence or regional uncertainty; speculative.,src_656e9eccb5268319399c
+layoff-2026-124_context_0,layoff-2026-124,severance_cost,Expected $50-60 million restructuring cost.,src_085bf00781ee0a896ed4
+layoff-2026-126_context_0,layoff-2026-126,business_context,"Profit down, branded checkout slowing and competition; reporters mention these around the plan.",src_20fbc15458c18133fd5f
+layoff-2026-126_context_1,layoff-2026-126,reorganization,Company reorganized into three business units.,src_50a44d608ccdba3ee30c
+layoff-2026-130_context_0,layoff-2026-130,efficiency_guess,Entrackr says the move appears to be an effort to improve revenue per employee.,src_2818a4b2506cfd7c6028
+layoff-2026-130_context_1,layoff-2026-130,contractor_transfer,"Over 2,000 contract workers moved to Quess Corp payroll; not counted as layoffs.",src_2818a4b2506cfd7c6028
+layoff-2026-130_context_2,layoff-2026-130,ai_link_not_established,Outlook Business mentions AI-driven expansion alongside the cut without linking them.,src_e800efccb8292f444876
+layoff-2026-132_context_0,layoff-2026-132,earlier_round,The starting link is a separate earlier message announcing a smaller reduction.,src_71c2e4cf12a32c4fcf5c
+layoff-2026-132_context_1,layoff-2026-132,other,Activist investor pressure and sale talks are mentioned by Reuters without being linked to the cut.,src_427e1e67b0b39abb741b
+layoff-2026-133_context_0,layoff-2026-133,company_performance,Quarterly revenue grew 34% year over year.,src_72f5ce50f72a8389dae0
+layoff-2026-135_context_0,layoff-2026-135,ai_link_not_established,"The president had recently presented on AI in ticketing, but neither he nor Pollstar says AI drove the cuts.",src_a7447218f6800cfaccb3
+layoff-2026-135_context_1,layoff-2026-135,results,Parent Live Nation had just reported strong Q1 results.,src_a7447218f6800cfaccb3
+layoff-2026-138_context_0,layoff-2026-138,generic_analysis,Interviewpal offers generic market and AI commentary not sourced to the company.,src_7dae2703c1a7ab48f912
+layoff-2026-139_context_0,layoff-2026-139,ceo_hindsight,"CEO wrote he would avoid over-hiring if he started over, without tying it to this shutdown.",src_edece7689aff13f714ad
+layoff-2026-140_context_0,layoff-2026-140,slow_growth,Employees cite slower growth and cash runway concerns.,src_738c982ae03508aeaa35
+layoff-2026-141_context_0,layoff-2026-141,sale_process,Private equity owners were reported to be exploring a sale of up to $10 billion.,src_ddbdc8a0fdd9599b65a9
+layoff-2026-145_context_0,layoff-2026-145,contract_mechanism,Non-renewal of fixed-term contracts at expiry under Egyptian law.,src_2bd54121c9b7e1e3953e
+layoff-2026-145_context_1,layoff-2026-145,recent_funding,Cut came under three months after a $50M raise; company says it is well capitalised.,src_2bd54121c9b7e1e3953e
+layoff-2026-145_context_2,layoff-2026-145,ai_link_not_established,"Outlet asked whether staff were told of an AI-first transition; company did not answer, and only said it keeps investing in AI technology.",src_2bd54121c9b7e1e3953e
+layoff-2026-145_context_3,layoff-2026-145,scope_unverified,Regional sources told the outlet cuts extend beyond tech; unverified.,src_2bd54121c9b7e1e3953e
+layoff-2026-146_context_0,layoff-2026-146,results,Announced with record quarterly revenue.,src_790b2ec9238c1a6a52c1
+layoff-2026-146_context_1,layoff-2026-146,cost_structure,CEO email says decisions include how the cost structure reflects the opportunity; TechCrunch repeats change of cost structure.,src_fed720a1b05ead7a1256
+layoff-2026-148_context_0,layoff-2026-148,long_running_restructuring,"TNW notes headcount halved since 2022, so restructuring predates the AI framing.",src_70cdec52a442a7fc7527
+layoff-2026-148_context_1,layoff-2026-148,automated_areas,"AI used in customer service, logistics, finance, marketing; not stated as the list of roles cut.",src_70cdec52a442a7fc7527
+layoff-2026-149_context_0,layoff-2026-149,ai_link_not_established,"IBTimes, citing Fast Company, says LinkedIn appears to be downsizing to facilitate the shift toward AI infrastructure investment; this is a guess.",src_1635cb43821c598d770c
+layoff-2026-150_context_0,layoff-2026-150,ai_capability,CEO notes Dune MCP lets teams and agents build dashboards without SQL; a headline reads this as needing fewer people.,src_393eb9174a155629194b
+layoff-2026-151_context_0,layoff-2026-151,business_headwinds,"Weak organic search and regulatory headwinds appear beside the cut, not as its stated reason.",src_d52891362ca4bbebf003
+layoff-2026-152_context_0,layoff-2026-152,earlier_rounds,Third round in four years per Inc42.,src_f44b6893276c837f5c22
+layoff-2026-153_context_0,layoff-2026-153,ipo_delay,Reports say the US IPO may slip to 2027; not stated as a cause.,src_841cf8806393c8b0e06f
+layoff-2026-153_context_1,layoff-2026-153,market,"Crypto price decline and weak earnings across the sector, not tied by a source to this cut beyond general remarks.",src_1b8884046852e7dc86c1
+layoff-2026-154_context_0,layoff-2026-154,deal_talks,Nebius acquisition talks ended and were replaced by a commercial agreement; sources report both together without stating it caused the cut.,src_0c8b24078f747e1e7bf3
+layoff-2026-156_context_0,layoff-2026-156,redeployment,"About 7,000 moved into AI-focused roles, per a person familiar.",src_37f0fe5d2f9c9eff06ab
+layoff-2026-156_context_1,layoff-2026-156,cancelled_open_roles,"6,000 open roles cancelled.",src_f053a93567eb188674d0
+layoff-2026-156_context_2,layoff-2026-156,ceo_memo,Zuckerberg's May 20 memo frames the moment around AI competition and less management.,src_37f0fe5d2f9c9eff06ab
+layoff-2026-156_context_3,layoff-2026-156,record_results,Q1 revenue up 33% year on year.,src_159cd5a91cb24a1c264d
+layoff-2026-157_context_0,layoff-2026-157,compensation_change,"Most savings are to flow to remaining staff, with salary bands up to USD 1 million.",src_c04863fbbd22a6f6b82b
+layoff-2026-158_context_0,layoff-2026-158,financials,"Q1 net loss, rising expenses and share price fall.",src_dade628ba41cfbfb2e69
+layoff-2026-158_context_1,layoff-2026-158,earlier_cuts,Earlier rounds after the pandemic mainly affected support staff.,src_dade628ba41cfbfb2e69
+layoff-2026-160_context_0,layoff-2026-160,performance_culture,The note speaks of raising the bar and a high performance culture; performance not stated as selection.,src_e53c0efb589cce38725d
+layoff-2026-160_context_1,layoff-2026-160,business_strength,Company says it acts from a position of strength with record volumes.,src_b3899c9445848b28d992
+layoff-2026-160_context_2,layoff-2026-160,crypto_slump,Outlets note crypto revenue fell; not linked to the cut by the company.,src_e53c0efb589cce38725d
+layoff-2026-160_context_3,layoff-2026-160,ai_link_not_established,"The announcement did not cite AI, though it mentions frontier technologies.",src_b3899c9445848b28d992
+layoff-2026-163_context_0,layoff-2026-163,ai_spending,Reuters notes heavy AI infrastructure spending and pressure for returns alongside the cut.,src_381d535025eb681926e0
+layoff-2026-163_context_1,layoff-2026-163,voluntary_retirement,Over 30% of eligible employees took an earlier voluntary retirement program.,src_582ec6ef346f71005e42
+layoff-2026-163_context_2,layoff-2026-163,stock_decline,Shares fell nearly 23% in first half 2026.,src_381d535025eb681926e0
+layoff-2026-164_context_0,layoff-2026-164,earlier_round,A first round of layoffs began in 2025.,src_0fd5ade03303f6ef49ca
+layoff-2026-165_context_0,layoff-2026-165,wix_comparison,JPost notes Wix cut staff a month earlier.,src_246598def4d596c7a39b
+layoff-2026-167_context_0,layoff-2026-167,effective_date,"Effective September 25, 2026.",src_9ce6e3b5deff1ba779a6
+layoff-2026-169_context_0,layoff-2026-169,growth,"Company shows growth signals and open roles in engineering, operations, product and sales.",src_3236a0dee522ea1ef6c8
+layoff-2026-171_context_0,layoff-2026-171,earlier_rounds,"November 2025 cut of 60 came with the AI Coach launch; earlier round, not this one.",src_aa4cf2a61615c2cc4330
+layoff-2026-171_context_1,layoff-2026-171,losses,A$91.5m losses over FY24-25.,src_e923334914b80cdde94b
+layoff-2026-171_context_2,layoff-2026-171,middle_management,Capital Brief sources say cuts focused on middle management.,src_e923334914b80cdde94b
+layoff-2026-172_context_0,layoff-2026-172,leadership_change,"Co-founders became co-CEOs shortly before the cuts, per search results.",src_91cc7f4d29c8cda550a7
+layoff-2026-173_context_0,layoff-2026-173,app_overhaul,Company is recovering from the 2024 app failure; outlets give this as background.,src_3d6becfd7cff987c498c
+layoff-2026-174_context_0,layoff-2026-174,hiring,Open roles remain listed.,src_f20c89e6185169dd8ae9
+layoff-2026-175_context_0,layoff-2026-175,asset_writeoff,Filing shows Helios and Enso technology fully amortized after a strategic shift; not stated as a cause of the layoffs.,src_b06b596e3386b5928f1d
+layoff-2026-175_context_1,layoff-2026-175,leadership_change,Interim CEO after the previous CEO stepped down in 2026.,src_52a5db816d236388de0e
+layoff-2026-175_context_2,layoff-2026-175,israel_center_closure,Aggregator citing Globes says the Israel development center closes with about 90 staff; unverified.,src_84a9d95be3d0a7bd6c06
+layoff-2026-175_context_3,layoff-2026-175,financial_results,2025 operating loss $202.7M on revenue $309.2M; not linked by the company to the cut.,src_b06b596e3386b5928f1d
+layoff-2026-176_context_0,layoff-2026-176,hiring,The company expects total headcount to grow.,src_e3e12e999088eb55c3fd
+layoff-2026-177_context_0,layoff-2026-177,us_concentration,Most staff are now in the United States.,src_233d8910124d284eea57
+layoff-2026-179_context_0,layoff-2026-179,leadership_departures,Several senior leaders left in the months before; not stated as a cause.,src_dcfecb7adf0a14ac0617
+layoff-2026-179_context_1,layoff-2026-179,ai_formal_verification_remark,Buterin said AI-assisted formal verification could reduce resources needed to ship protocol changes; not framed by him as the cause of the cut in that report.,src_3502ffc85860b1498b79
+layoff-2026-182_context_0,layoff-2026-182,leadership,Co-founder CEO left in May (seen only in search results).,src_9b6d9a5fe62a4aa7762a
+layoff-2026-183_context_0,layoff-2026-183,earlier_round,A 12% reduction was announced in February 2026.,src_8975e21d2e819f5c5bdc
+layoff-2026-183_context_1,layoff-2026-183,leadership,The COO role was eliminated.,src_f3654349be631abb06d7
+layoff-2026-184_context_0,layoff-2026-184,acquisition,"InterGame notes the cuts follow the Smartico acquisition, with both companies operating independently.",src_eb1750fc13288f5bdd86
+layoff-2026-186_context_0,layoff-2026-186,earlier_round,A 16% cut in September 2024 is a separate event.,src_54a773d76cb8e52a8f51
+layoff-2026-188_context_0,layoff-2026-188,loss,2025 pre-tax loss nearly doubled to $1.4bn.,src_61fe47d9ae449e0fc74a
+layoff-2026-188_context_1,layoff-2026-188,later_announcement,"In November FNZ said it was accelerating its transformation plan, cutting headcount, overheads and offices to improve performance and reduce complexity.",src_42eb77a999b38a9cbb8c
+layoff-2026-189_context_0,layoff-2026-189,debt,Over $2.7bn total debt after Q1 2026; not stated as a reason.,src_7b2570691523b5751beb
+layoff-2026-190_context_0,layoff-2026-190,autonomy_spending,Rivian pushed back its profitability goal because of autonomy spending; no source says this caused the cut.,src_f4e4a8ce70d839625275
+layoff-2026-191_context_0,layoff-2026-191,ai_link_not_established,Spokesperson cites the increasing role of new technologies without naming AI.,src_59991296728e256cc344
+layoff-2026-191_context_1,layoff-2026-191,ai_launch_timing,TNW says the cuts preceded the AI agents launch and were not directly tied to it.,src_ec1358169826bca60b32
+layoff-2026-191_context_2,layoff-2026-191,earlier_round,About 100 cut in autumn 2025.,src_59991296728e256cc344
+layoff-2026-192_context_0,layoff-2026-192,acquisition_integration,"HRKatha mentions acquisition integration as a possible factor, without company attribution.",src_1a0adcc847ca31afa73a
+layoff-2026-193_context_0,layoff-2026-193,ai_link_not_established,Straits Times/Bloomberg says it is unclear whether the cuts are tied to Sea's AI push; headlines frame them alongside AI adoption.,src_e8d2380fa646607ebb1b
+layoff-2026-193_context_1,layoff-2026-193,ai_link_not_established,HRD Asia headline says AI reshapes the workforce while reporting the link is unclear.,src_6c7911fbde898bc4ef0b
+layoff-2026-194_context_0,layoff-2026-194,cost_pressure,TechCrunch notes Opendoor had been cutting costs broadly during a weak housing market.,src_f3e47acb4975baeb91bf
+layoff-2026-196_context_0,layoff-2026-196,ai_link_not_established,Coverage frames the hiring push as an AI pivot and PeopleMatters suggests talent spend is being redirected; neither states that the cut funds or results from AI.,src_2991f6e39fcbb0e100af
+layoff-2026-196_context_1,layoff-2026-196,hiring,"Paytm says it added over 800 people in two months and is recruiting about 4,000 more.",src_a70f7211d498ea5cccd4
+layoff-2026-198_context_0,layoff-2026-198,ai_link_not_established,Coverage sets the cuts beside fears that AI could replace Salesforce software; no source says it caused them.,src_8039f6966d5361fd7da5
+layoff-2026-198_context_1,layoff-2026-198,reason_not_disclosed,Salesforce Ben says the company did not disclose a reason.,src_cb9a56c2192a103454a2
+layoff-2026-199_context_0,layoff-2026-199,sale_or_investment,Hailo says the leaner structure gives flexibility to potential investors or acquirers.,src_e8166496d47d9f5c3c53
+layoff-2026-200_context_0,layoff-2026-200,revenue_struggle,Press notes the company has struggled to make the Orb generate revenue; no source states this as the company's reason.,src_de2b577f5f8cde2b9ea1
+layoff-2026-200_context_1,layoff-2026-200,regulation,Regulatory pushback in several countries is mentioned as background.,src_75573575b8d0991778b0
+layoff-2026-201_context_0,layoff-2026-201,product,The company has a tool automating municipal analyst work; no link to the cut is made.,src_bb141036792f577bd771
+layoff-2026-201_context_1,layoff-2026-201,earlier_round,A 2022 round cut about 20%.,src_bb141036792f577bd771
+layoff-2026-202_context_0,layoff-2026-202,ceo_change,CEO Amy Howe pushed out in May.,src_0cda71f0a2b5c176bd48
+layoff-2026-202_context_1,layoff-2026-202,influencer_spending,One anonymous laid-off employee blamed spending on influencers and TV deals.,src_26e9adbb01fd055158ba
+layoff-2026-202_context_2,layoff-2026-202,industry_context,"FOS frames a wider gambling-industry wave tied to prediction markets, profitability and AI; general, not FanDuel-specific.",src_0cda71f0a2b5c176bd48
+layoff-2026-205_context_0,layoff-2026-205,new_division_head,Cuts follow Jill Hazelbaker's promotion to president.,src_d555a78e9489df93b4a7
+layoff-2026-205_context_1,layoff-2026-205,ai_spending_caps,Uber capped employee AI tool spending around the same time; no source ties it to these cuts in this record.,src_b344c4c6792b172edfe5
+layoff-2026-208_context_0,layoff-2026-208,ai_link_not_established,Panabee mentions generative and agentic AI as priorities and finsee suggests AI may automate deployment; layoffhedge says the 8-K does not state AI caused the cuts.,src_88861a4c1b5309ce14ed
+layoff-2026-210_context_0,layoff-2026-210,plan_level_reasons,"Intuit's wider plan also cites fewer management layers, hub consolidation and resource reallocation; not tied specifically to Credit Karma.",src_8beba13a4e6ee471a4d6
+layoff-2026-212_context_0,layoff-2026-212,weak_guidance,Revenue forecast below expectations.,src_94e99341f1ef445a7de4
+layoff-2026-213_context_0,layoff-2026-213,financial_position,The company says it is growing and profitable.,src_4c2ea64cc9fb154ec60f
+layoff-2026-214_context_0,layoff-2026-214,new_ceo,Shimie Hortig became CEO at end of March 2026.,src_b6af4515698daf631e19
+layoff-2026-214_context_1,layoff-2026-214,earlier_rounds,"Cuts in 2023-2025, including a 2025 round tied to a GenAI division.",src_b6af4515698daf631e19
+layoff-2026-214_context_2,layoff-2026-214,ai_investment_general,Annual report mentions freeing resources for new technologies and growth; AI redirection not specifically stated.,src_9963b33c0e54c1c89f90
+layoff-2026-215_context_0,layoff-2026-215,earlier_round,August 2025 layoff of 23% citing AI productivity.,src_feaf74b58b099da7a593
+layoff-2026-216_context_0,layoff-2026-216,financially_strong,Company says it is financially strong.,src_72b6a7a45017360950ee
+layoff-2026-216_context_1,layoff-2026-216,ai_marketing_team,Own marketing team to work with AI agents; not stated as the reason for cuts.,src_72b6a7a45017360950ee
+layoff-2026-216_context_2,layoff-2026-216,lockout,Employees reportedly locked out before notification.,src_a84fe3eedc36d3498bff
+layoff-2026-217_context_0,layoff-2026-217,fiscal_2026_plan,10-K describes a fiscal 2026 restructuring plan to redirect resources and reduce costs; no source ties it to this May notice.,src_2c6cea936a4459d3c1ca
+layoff-2026-218_context_0,layoff-2026-218,earlier_layoffs,Picnic had reported layoffs in 2023; not part of this event.,src_2967afc3d6ac8b18c0eb
+layoff-2026-219_context_0,layoff-2026-219,sales_team,Spokesperson says sales is not being fully replaced.,src_9074e7ba1409e0fc3061
+layoff-2026-220_context_0,layoff-2026-220,company_performance,Vax says the market is stronger than ever and the company operates in 25 countries.,src_d0eaaaf08a7e8fbbb06b
+layoff-2026-221_context_0,layoff-2026-221,cost_discipline_2025,iTnews notes 2025 cost discipline and headcount cuts; earlier period.,src_5333ae047537a0071339
+layoff-2026-223_context_0,layoff-2026-223,ceo_message,"CEO message reportedly blocks internal access and exempts staff from duties, citing attacks on infrastructure.",src_e30480c2e37510e2c3f9
+layoff-2026-223_context_1,layoff-2026-223,political_storm,Company under political and regulatory scrutiny; not stated as a reason for the cuts.,src_e30480c2e37510e2c3f9
+layoff-2026-228_context_0,layoff-2026-228,hq_move,Foundation had moved back to the US months earlier; not linked to the cut.,src_c5671f69797d1a7bb771
+layoff-2026-229_context_0,layoff-2026-229,base_departure,The Block and DL News note the cuts follow Base moving to its own stack; neither establishes causation.,src_8f7a81fc162fd3f2d582
+layoff-2026-230_context_0,layoff-2026-230,other_notices,"Aggregators list later WARN notices (51 in Georgia, June; 57 in New Jersey, May), not part of this event as far as shown.",src_790485f87f05e2480500
+layoff-2026-231_context_0,layoff-2026-231,earlier_round,About 700 roles were cut in 2023.,src_618b4f6967c44101d426
+layoff-2026-231_context_1,layoff-2026-231,ai_link_not_established,BusinessDesk mentions Xero AI products without linking them to the restructure.,src_618b4f6967c44101d426
+layoff-2026-232_context_0,layoff-2026-232,separate_cut,A later publishing-team cut of 12 roles (Feb 25) is not part of this event.,src_aa5e9a1156992a21e2ef
+layoff-2026-233_context_0,layoff-2026-233,acquisition,"An unsourced aggregator page attributes the 35 cuts to overlap after Salesforce's acquisition and lists sales, marketing and admin roles; not relied on.",src_958cbaa1be061f9c0009
+layoff-2026-235_context_0,layoff-2026-235,pattern_allegation,A Glassdoor review (seen in a search snippet) describes recurring overhiring for busy periods followed by layoffs; it is not tied to this cut.,src_1f01fcf55382d668ec40
+layoff-2026-237_context_0,layoff-2026-237,revenue_decline,"Release reports Q4 2025 revenue down 25% year on year, partly from divestitures.",src_d59266fff52941f7c229
+layoff-2026-239_context_0,layoff-2026-239,staff_transfer,Core members expected to move to Balancer OpCo subject to a governance vote.,src_09c960d676f4074c8531
+layoff-2026-239_context_1,layoff-2026-239,exploit,November 2025 exploit drained an estimated $116-128 million.,src_09c960d676f4074c8531
+layoff-2026-240_context_0,layoff-2026-240,vesting_timing_allegation,Former staff say they were dismissed shortly before token grants vested; Pump.fun has not responded and Sandmark could not verify the July claim.,src_d459d3e36c9862c0ee40
+layoff-2026-241_context_0,layoff-2026-241,earlier_round,Redwood had cut 5% about five months earlier.,src_15ed93802971fe570b07
+layoff-2026-241_context_1,layoff-2026-241,sector_stress,TechCrunch notes battery-industry difficulties; the CEO says the cuts are not a sign Redwood is on that path.,src_15ed93802971fe570b07
+layoff-2026-243_context_0,layoff-2026-243,automation_moderation,TNW notes automated systems handle more moderation and firms fund AI; general trend reading.,src_e33a25992b84423952e2
+layoff-2026-243_context_1,layoff-2026-243,new_roles,New specialist roles to be created at the same time.,src_f5b0b8b769bcf6ad7a97
+layoff-2026-244_context_0,layoff-2026-244,official_relay,"A Deputy House Speaker, relaying TikTok management, said only about 200 took compensation packages, disputing claims of mass cuts.",src_7eea0f11f0efd1dbcc22
+layoff-2026-245_context_0,layoff-2026-245,status,Layoffs temporarily on hold after labour minister talks.,src_00b41463c4ef190d84cf
+layoff-2026-246_context_0,layoff-2026-246,no_announcement,The July 2 and August 31 notices came without memo or comment.,src_1f14d8dc1f5d926b5682
+layoff-2026-247_context_0,layoff-2026-247,synergy_target,The merger deal targeted $115 million in run-rate cost synergies.,src_8cc04ec0cda6ac82b8e5
+layoff-2026-248_context_0,layoff-2026-248,ai_link_not_established,Outlet notes investment in AI agents without tying it to the layoffs.,src_b8de15f419de1cba2c13
+layoff-2026-248_context_1,layoff-2026-248,profitability,Company says it remains profitable and growing.,src_44a9fb7ad36ae3b1f60a
+layoff-2026-250_context_0,layoff-2026-250,capital_return,The company will return part of the raised capital to investors.,src_3cc4a663ca980bef95fc
+layoff-2026-251_context_0,layoff-2026-251,ai_link_not_established,"Calcalist notes the legal analysts helped build the AI platform, and the company cites advances in technology and agentic infrastructure, without saying AI replaced them.",src_77c7b486def42a367aa5
+layoff-2026-251_context_1,layoff-2026-251,outlet_guess,Artificial Lawyer guesses the roles were no longer needed.,src_9dd6de492f664e393e84
+layoff-2026-252_context_0,layoff-2026-252,hiring_and_growth,Company says it continues to grow fast and is hiring for some roles.,src_86c47c37e059aa22c90c
+layoff-2026-252_context_1,layoff-2026-252,functions_spared,Customer-facing roles were largely not impacted.,src_86c47c37e059aa22c90c
+layoff-2026-253_context_0,layoff-2026-253,uk_tax_and_profit,NEXT.io and AffPapa note UK Remote Gaming Duty rise and Flutter Q1 profit decline; background to the cut.,src_287261e164eaabe48969
+layoff-2026-254_context_0,layoff-2026-254,sector_pressure,ice.co.il mentions general tech market challenges and pressure on profitability.,src_72d4c1607954f365b4c9
+layoff-2026-254_context_1,layoff-2026-254,ownership,Francisco Partners bought control in 2021.,src_a1dabf95abcd38b65d0d
+layoff-2026-256_context_0,layoff-2026-256,funding,Raised $13M about a year earlier.,src_66232359019b052267c7
 layoff-2026-258_context_0,layoff-2026-258,acquisition_talks,Company says it is in acquisition discussions with a financial infrastructure firm.,src_234b79c3763c26119841
-layoff-2026-258_context_1,layoff-2026-258,funding_history,"Disclosed funding reported under $300,000 by data trackers, versus over $1 million reported by Condia; unconfirmed.",src_c5ca9de84f0987208606
-layoff-2026-259_context_0,layoff-2026-259,business_performance,"Calcalist: the cuts follow rapid growth, with about $300 million annual run rate at the start of 2026; about 70 of roughly 300 Israeli staff affected.",src_284ffd4e4888e55ec535
-layoff-2026-260_context_0,layoff-2026-260,leadership_change,New CEO Wael Mohamed took over from Corey Thomas in June 2026.,src_c6d4e80bf9c8fa94252c
-layoff-2026-260_context_1,layoff-2026-260,company_comment,"Rapid7 confirmed 21 layoffs, under 1% of staff, without further comment.",src_c6d4e80bf9c8fa94252c
-layoff-2026-260_context_2,layoff-2026-260,prior_round,Rapid7 cut almost 20% of staff in 2023.,src_c6d4e80bf9c8fa94252c
-layoff-2026-260_context_3,layoff-2026-260,ai_link_not_established,The Boston Globe sets the cuts against competition from AI-focused rivals; Rapid7 gave no reason.,src_c6d4e80bf9c8fa94252c
-layoff-2026-261_context_0,layoff-2026-261,results,Q2 revenue rose 11% to $123.8M with non-GAAP operating income above guidance.,src_c0058b5f3f7fd4e9ec16
-layoff-2026-261_context_1,layoff-2026-261,demand,Management noted continued pressure in the sub-$30K customer segment; not stated as the reason for the cut.,src_87e2c31aa128b7362bef
-layoff-2026-261_context_2,layoff-2026-261,capital_return,The company had a $50M share repurchase authorization it planned to use.,src_87e2c31aa128b7362bef
-layoff-2026-262_context_0,layoff-2026-262,acquisition,In January Polygon Labs agreed to spend about $250M on Coinme and Sequence.,src_a4fae76d579af3caee64
-layoff-2026-263_context_0,layoff-2026-263,internal_documents,SEA notified some employees on June 30 of an 'enterprise-wide reduction-in-force' with a significant number of impacts.,src_0194a53ac9d4cfcd6043
-layoff-2026-263_context_1,layoff-2026-263,business_results,Samsung's mobile division was expected to post its first loss and consumer electronics were squeezed by chip costs while the chip business hit record profit.,src_0194a53ac9d4cfcd6043
-layoff-2026-264_context_0,layoff-2026-264,financial_pressure,Chip division heading to record profit while consumer electronics suffer from higher chip costs; mobile expected to post its first loss.,src_0194a53ac9d4cfcd6043
-layoff-2026-264_context_1,layoff-2026-264,internal_notice,SEA documents notified staff on June 30 of an enterprise-wide reduction-in-force; an employee said about 100 were let go in Plano.,src_0194a53ac9d4cfcd6043
-layoff-2026-265_context_0,layoff-2026-265,financials,"Data Center and AI Group revenue was US$5.05bn in Q1 2026, up 22% year on year.",src_dbdea27cad16ce280a38
-layoff-2026-265_context_1,layoff-2026-265,prior_rounds,"Intel's workforce fell from nearly 132,000 (2022) to about 81,000 through divestitures and layoffs.",src_dbdea27cad16ce280a38
-layoff-2026-265_context_2,layoff-2026-265,related_filing,TrendForce reported on July 30 that Intel filed for 103 California cuts effective mid-August; not confirmed as this round.,src_9c8e81b9418b30b8f456
-layoff-2026-266_context_0,layoff-2026-266,product_end,"Direct sales of Magic Leap 2 ended March 31, 2026, per secondary reporting of the company pivot.",src_7fee50f3231b4c719a53
-layoff-2026-266_context_1,layoff-2026-266,ownership_funding,"Saudi Arabia's PIF is majority owner and added $205M in late 2025, per a secondary report citing Bloomberg.",src_7fee50f3231b4c719a53
-layoff-2026-267_context_0,layoff-2026-267,bankruptcy,Chapter 11 filing lists assets of $100k-500k and liabilities up to $10M.,src_28feeb04787ab3902cdf
-layoff-2026-267_context_1,layoff-2026-267,token_scandal_and_restructuring,"After a December 2024 token market-making scandal and the May 2025 removal of a co-founder, development shifted to Move Industries, which says it is not part of the filing.",src_9b8b81e4eadee1ed0b5f
-layoff-2026-268_context_0,layoff-2026-268,company_scope,"Company says the cuts are cross-functional and target no specific department, role or product area; about 550 of 680 staff are in Israel.",src_241b5c1926fcbb76cce6
-layoff-2026-269_context_0,layoff-2026-269,leadership_change,AGI head Rohit Prasad left at the end of 2025 and AGI Lab head David Luan in February; AGI was consolidated under Peter DeSantis in December.,src_a7ecc46ce20c997e4df4
-layoff-2026-269_context_1,layoff-2026-269,ai_spending,Amazon says building large AI models remains one of its most important priorities.,src_7e4d3e487412a86265cc
-layoff-2026-270_context_0,layoff-2026-270,automation,"The county EDC and WQCS say the renovation adds advanced robotics and AI; no source says robotics or AI caused the layoffs, and Amazon plans to hire over 1,000 on reopening in 2028.",src_ff4b979de998844cb3a8
-layoff-2026-270_context_1,layoff-2026-270,transfers,More than 200 of the 494 Port St. Lucie employees transferred; about 300 expected to take severance.,src_ff4b979de998844cb3a8
-layoff-2026-270_context_2,layoff-2026-270,legal_classification,WARN notices classify the separations as permanent although Amazon calls the closures temporary.,src_10169565ef5c11f18f4b
-layoff-2026-271_context_0,layoff-2026-271,stock,Stock lost more than half its value in 2026 amid AI-disruption selloff (TNW).,src_f3a9b05ccb8f624f5fe4
-layoff-2026-271_context_1,layoff-2026-271,results,Q1 revenue up 24% to $351.3M and operating profit doubled.,src_59565e2a70ac973f7483
-layoff-2026-271_context_2,layoff-2026-271,charges,"Restructuring charges of $45-55M, about half office impairments.",src_f3a9b05ccb8f624f5fe4
-layoff-2026-272_context_0,layoff-2026-272,return_to_office,Remote employees on the team were asked to relocate to a hub office.,src_a25b974e9519dc0d3092
-layoff-2026-272_context_1,layoff-2026-272,hiring_slowdown,"Uber said in May it would slow hiring because of internal AI use, while still recruiting for 500+ roles.",src_a25b974e9519dc0d3092
-layoff-2026-273_context_0,layoff-2026-273,failed_sale,BitMEX had sought a buyer since February 2025; it did not say whether any bid arrived.,src_1eb111d691ae86eb1587
-layoff-2026-273_context_1,layoff-2026-273,trading_volume,Since January 2026 daily volume topped $1 million only 14 times.,src_b7daa1d3bc67ec14a10f
-layoff-2026-273_context_2,layoff-2026-273,competition,Decentralized derivatives venues are taking share from centralized exchanges.,src_30b5439d187ee5418833
-layoff-2026-273_context_3,layoff-2026-273,market,The closure came amid weak crypto prices.,src_4b24428cf20313b3a534
-layoff-2026-273_context_4,layoff-2026-273,leadership,"Press search results report CEO, CFO and growth chief departed in June.",src_30b5439d187ee5418833
-layoff-2026-274_context_0,layoff-2026-274,financial,Company says core business is healthy with steady growth.,src_4b0642e828e09fbd558a
-layoff-2026-274_context_1,layoff-2026-274,history,Largest cut since 17% in 2022.,src_edb0805ab3d2c277ab1a
-layoff-2026-275_context_0,layoff-2026-275,scope_correction,"Fortune: Spector fired an outside agency paid about $50,000 a month and replaced it with a new in-house team using AI tools.",src_fef0dc6f8bad8984d443
-layoff-2026-275_context_1,layoff-2026-275,timing,"The change is dated 'late last year' (2025), with results measured January to April 2026; July 2026 is only the article date.",src_fef0dc6f8bad8984d443
-layoff-2026-275_context_2,layoff-2026-275,conflicting_report,"Startup Fortune says Dutch replaced its entire marketing team with AI, which the Fortune interview does not support.",src_fcc7e1ae433858c46bdc
-layoff-2026-276_context_0,layoff-2026-276,headcount_growth,City AM sources say the marketing cuts appear designed to take the team back towards its previous size after rapid growth.,src_8111a9855d503cd96a62
-layoff-2026-276_context_1,layoff-2026-276,memory_prices,TechTimes connects the layoffs to surging memory costs as press framing; the company statement does not.,src_6e0a45dd3c59580ea873
-layoff-2026-276_context_2,layoff-2026-276,sales_report_disputed,"Digit, as relayed by IBTimes, ties a planned pullback to soft phone sales; Nothing disputes that report.",src_52de54034b06dc8b2176
-layoff-2026-276_context_3,layoff-2026-276,accounts_overdue,City AM reports Nothing's 2024 accounts were still unfiled.,src_8111a9855d503cd96a62
-layoff-2026-276_context_4,layoff-2026-276,ai_link_not_established,The restructuring creates an AI-native unit; no source ties the cuts to AI.,src_8111a9855d503cd96a62
-layoff-2026-277_context_0,layoff-2026-277,litigation,"A US jury found Papaya liable in Skillz's false-advertising suit, awarding $420M plus an advisory $719M disgorgement; the judge later entered a $719M judgment (announced July 28).",src_ea8be48e4908ab5e40ab
-layoff-2026-278_context_0,layoff-2026-278,leadership,Global CEO Nenter Chow says he was told of his termination on July 24 and was not consulted on the wind-down.,src_9778746ad6b7a34cb1e7
-layoff-2026-278_context_1,layoff-2026-278,financial_signals,"BMX token fell nearly 70%, users reported delayed withdrawals, and Arkham-attributed wallets fell from about $102M to $71M since July 6.",src_93a4fe4bf72c5f4d46c0
-layoff-2026-278_context_2,layoff-2026-278,industry,BitMEX and Dango announced shutdowns the same week.,src_93a4fe4bf72c5f4d46c0
-layoff-2026-279_context_0,layoff-2026-279,revenue_decline,Advertising revenue fell nearly 20% year on year and net loss widened to $15.1 million in the latest quarter.,src_03dd10d2bc4a40b5d451
-layoff-2026-279_context_1,layoff-2026-279,ownership_change,Byron Allen took a 52% stake and the CEO role in May in a $120 million deal.,src_03dd10d2bc4a40b5d451
-layoff-2026-280_context_0,layoff-2026-280,pay_complaints,Employees allege unpaid reimbursements for over five months and delayed salary and leave payments.,src_05e42e38c68ae6ae973e
-layoff-2026-280_context_1,layoff-2026-280,financials,Krutrim claims FY26 revenue above ₹300 Cr and a first net profit; Inc42 earlier reported about 90% of FY25 revenue came from Ola Group companies.,src_05e42e38c68ae6ae973e
-layoff-2026-280_context_2,layoff-2026-280,prior_rounds,Workforce fell from 550+ (August 2025) to about 150-160 by March 2026.,src_05e42e38c68ae6ae973e
-layoff-2026-281_context_0,layoff-2026-281,prior_round,Luno cut 35% of staff in January 2023.,src_eebf2a43784b7748e919
-layoff-2026-281_context_1,layoff-2026-281,automation,"Luno cites ""material investments in automation""; none of the reviewed statements call it AI.",src_cd8d58f70548da011737
-layoff-2026-282_context_0,layoff-2026-282,company_performance,Quarterly results the prior week met or beat expectations and subscription revenue guidance was raised.,src_8564ecfcaba271945d1b
-layoff-2026-282_context_1,layoff-2026-282,acquisitions,Business Insider speculates integration of Armis and Veza is likely involved; not confirmed by the company.,src_8564ecfcaba271945d1b
-layoff-2026-282_context_2,layoff-2026-282,headcount_plan,CEO said early in 2026 the company would end the year with the same headcount.,src_8564ecfcaba271945d1b
-layoff-2026-284_context_0,layoff-2026-284,earlier_round,German outlet reports this is the second ~10% reorganization since March 2026.,src_74bf31f029d8fba23ae7
-layoff-2026-284_context_1,layoff-2026-284,filing,"8-K: ~10% of global workforce, ~$6M restructuring costs, implemented July 29.",src_f77fac4824541d279e6a
-layoff-2026-284_context_2,layoff-2026-284,financial,Q2 revenue grew; company says it is on a path to adjusted EBITDA-positive.,src_095b6a2c385e4dfbbb1f
-layoff-2026-284_context_3,layoff-2026-284,ai_link_unspecified,"CEO says AI initiatives have a quantifiable opex impact, doing more with less and doubling software output. It does not tie this to the July cut and says some staff were moved to other roles.",src_095b6a2c385e4dfbbb1f
-layoff-2026-285_context_0,layoff-2026-285,location_policy,Chime is also bringing more teams into offices.,src_5ad34b8771c5c3e62df2
-layoff-2026-285_context_1,layoff-2026-285,press_analysis,American Banker says bots are generally not directly replacing workers in these cases.,src_b18687871e94a78a4d99
-layoff-2026-286_context_0,layoff-2026-286,continued_hiring,Dasilva said Lightspeed was continuing to hire.,src_063b9bf7264b3f6095bf
-layoff-2026-286_context_1,layoff-2026-286,spending,"Adjusted operating expenses rose 7% year over year, partly from field and outbound sales hiring investment.",src_2b7ef8289369deebfd42
-layoff-2026-286_context_2,layoff-2026-286,results,"Quarterly revenue beat expectations, net loss narrowed to $2.4M, shares fell about 15% on an earnings miss.",src_063b9bf7264b3f6095bf
-layoff-2026-287_context_0,layoff-2026-287,market_size,Founder says the addressable market of large studios was small and expansion beyond gaming did not work well enough.,src_887cc0d552640fd806a3
-layoff-2026-289_context_0,layoff-2026-289,expansion,"The cut follows several acquisitions in 18 months (Arbelos Markets, 21Shares, bloXroute).",src_0c154abba54d1b5b9179
-layoff-2026-289_context_1,layoff-2026-289,industry_ai,"The article mentions AI reshaping roles across the financial sector, without tying FalconX's cut to AI.",src_0c154abba54d1b5b9179
-layoff-2026-290_context_0,layoff-2026-290,failed_acquisition,The potential purchaser withdrew on August 2; the deal would have kept the company and its employees.,src_b7ff50cab9b7a42dab28
-layoff-2026-290_context_1,layoff-2026-290,funding,Company said it could not secure the capital required to continue.,src_f422d6aeaa20a89239fc
-layoff-2026-290_context_2,layoff-2026-290,expansion,"Acquired three farms in Texas, Georgia and Colorado in March 2025 and merged with Soli Organics.",src_f422d6aeaa20a89239fc
-layoff-2026-291_context_0,layoff-2026-291,company_performance,Fiscal Q3 2026 revenue grew 10% year over year to $703M.,src_cc354cb51d1d88c65440
-layoff-2026-291_context_1,layoff-2026-291,cost,Severance and termination costs of $33M-$43M; completion by end of October 2026.,src_cc354cb51d1d88c65440
-layoff-2026-292_context_0,layoff-2026-292,financial_results,Q1 revenue rose 18% to $708m and profit rose to $46m from $8m.,src_8c630c7de30df1bdb920
-layoff-2026-292_context_1,layoff-2026-292,ai_positioning,Zillow has told investors it is becoming 'AI-native' and was retraining staff to use AI; it did not answer whether AI shaped these cuts.,src_8c630c7de30df1bdb920
-layoff-2026-292_context_2,layoff-2026-292,spending_and_legal,"Heavy spending on rentals, loan officers, advertising and legal matters; FTC antitrust trial and share price down sharply.",src_8c630c7de30df1bdb920
-layoff-2026-293_context_0,layoff-2026-293,no_reason,Coverage states the company did not disclose reasons.,src_3aa77b27174f0a2200c7
-layoff-2026-294_context_0,layoff-2026-294,financials,Q2 revenue beat estimates and guidance was raised; net loss of $46.7m including discontinued operations.,src_77ee6eceb005d301712c
-layoff-2026-294_context_1,layoff-2026-294,divestiture,Sale of Depop to eBay closed in July 2026.,src_77ee6eceb005d301712c
-layoff-2026-294_context_2,layoff-2026-294,competition,"Press notes growing competition from Amazon, Walmart, TikTok Shop and Temu.",src_77ee6eceb005d301712c
-layoff-2026-294_context_3,layoff-2026-294,ai_background,CEO also said AI is changing how everyone works and how products are built.,src_2d50b5a1f2c37f7632cf
-layoff-2026-294_context_4,layoff-2026-294,capital_return,The company authorised a $2bn share buyback the same day.,src_57a2e9bfb6b5e05569d7
-layoff-2026-295_context_0,layoff-2026-295,notice_content,The letter gives no reason; says cuts are permanent and not due to relocating or contracting work out of state. Notifications began July 8; separations early September to October 4.,src_2dc6c29c214eeef1d448
-layoff-2026-295_context_1,layoff-2026-295,departures,TNW notes four senior Google researchers left to found startups the same week; no link to the cuts is made by the company.,src_2dc6c29c214eeef1d448
-layoff-2026-296_context_0,layoff-2026-296,search_traffic_decline,Guidance was lowered to $795-805M citing Google's shift to AI-generated answers reducing search traffic and raising acquisition cost.,src_28715cebc272917b7fb2
-layoff-2026-296_context_1,layoff-2026-296,prior_round,This followed a 5% reduction earlier in 2026.,src_28715cebc272917b7fb2
-layoff-2026-296_context_2,layoff-2026-296,financials,Q2 revenue rose 7% with positive net income and $45.5M of buybacks.,src_2343764f322e3b5079da
-layoff-2026-297_context_0,layoff-2026-297,prior_closure,Pirate Nation and its two L3 chains were closed in August 2025 because the audience no longer justified investment.,src_eb88bf515bdf508af3b3
-layoff-2026-297_context_1,layoff-2026-297,funding_history,Raised a $33M seed round in 2023 led by a16z and Greenoaks.,src_eb88bf515bdf508af3b3
-layoff-2026-298_context_0,layoff-2026-298,business_performance,CEO says sales doubled year on year and denies financial trouble.,src_96b915d9430e7c28eea9
-layoff-2026-300_context_0,layoff-2026-300,ai_background,Social media companies increasingly rely on AI for moderation; the company did not attribute the closure to AI.,src_eb3845b33498d44addde
-layoff-2026-300_context_1,layoff-2026-300,ownership_change,TikTok's US operation moved to a new joint venture in January 2026.,src_eb3845b33498d44addde
-layoff-2026-301_context_0,layoff-2026-301,no_reason_in_filings,Neither the Washington nor California notice mentions AI or any reason; Washington says the cuts are not due to relocation or contracting out.,src_b3c4e102753dea77cc15
-layoff-2026-301_context_1,layoff-2026-301,ai_background,Benioff has spent the past year crediting AI tools for efficiency and Salesforce is pushing Agentforce; not linked to this round.,src_b3c4e102753dea77cc15
-layoff-2026-301_context_2,layoff-2026-301,company_performance,"Revenue growth had re-accelerated; 133 roles is a sliver of roughly 80,000 staff.",src_b3c4e102753dea77cc15
-layoff-2026-302_context_0,layoff-2026-302,ai_capability,Outlets note AI agents increasingly handle tasks developers did; not a company claim about specific roles.,src_02ab7cc93022f7e5ee7e
-layoff-2026-302_context_1,layoff-2026-302,prior_cuts,The CMO role was eliminated earlier in the year.,src_02ab7cc93022f7e5ee7e
-layoff-2026-303_context_0,layoff-2026-303,analysis,Failory: no clear budget owner and uneven ROI made forecasts hard to sell as recurring software (outside analysis).,src_585d3603bfb8fc04397e
-layoff-2026-303_context_1,layoff-2026-303,earlier_plan,In late 2024 the company expected profitability in 2025.,src_585d3603bfb8fc04397e
-layoff-2026-304_context_0,layoff-2026-304,leadership_and_market,New Chief Revenue Officer and evolving UEM/EDR market dynamics noted in Q2.,src_4fe6d2918852d4c4441a
-layoff-2026-305_context_0,layoff-2026-305,weak_results,Q2 revenue down 1.5% and ARR down 2% year over year; 2026 revenue guided to as low as $837M.,src_b1b66eee6ba3ed4d9760
-layoff-2026-305_context_1,layoff-2026-305,leadership_change,Wael Mohamed replaced Corey Thomas as CEO on June 1.,src_b1b66eee6ba3ed4d9760
-layoff-2026-305_context_2,layoff-2026-305,earlier_small_round,The Globe says the company had told it less than a month earlier it was laying off only 21 people.,src_d5b9915b2484aa56ec68
-layoff-2026-306_context_0,layoff-2026-306,location,"Validient was described as a Newport, Wales business, which conflicts with the tracker's Sydney/Australia location.",src_d6184481e273fe60612a
-layoff-2026-308_context_0,layoff-2026-308,company_framing,CEO says the remaining workforce is still the largest in the firm's history and expects growth.,src_b759686517a04034a210
-layoff-2026-308_context_1,layoff-2026-308,acquisition,Bitwise completed its acquisition of Chorus One in February; no source links it to the cuts.,src_c96e4847450f3801da5c
-layoff-2026-309_context_0,layoff-2026-309,runway,"The company still had several years of runway, so this was a voluntary wind-down, not insolvency.",src_a5ea55bbcecc81b033ff
-layoff-2026-309_context_1,layoff-2026-309,pivot_history,It divested its Modern Dropship e-commerce business in early 2025 and pivoted to an AI-era Slack alternative.,src_a5ea55bbcecc81b033ff
-layoff-2026-309_context_2,layoff-2026-309,competition,The CEO says larger firms were building their own solutions in-house.,src_a5ea55bbcecc81b033ff
-layoff-2026-310_context_0,layoff-2026-310,acquisitions,"The restructured platform now includes Outerbounds, Kilo and Enkrypt; the letter does not tie the overlap to these acquisitions.",src_87a41c2b4168a0ad353a
-layoff-2026-311_context_0,layoff-2026-311,contradicting_signal,"On 16 July co-CEO Greg Peters praised Unhinged, by Night School, as having really solid numbers.",src_0674a6bd9272516db6ac
-layoff-2026-311_context_1,layoff-2026-311,history,Netflix earlier closed Team Blue (2024) and Boss Fight (2025) and sold Spry Fox.,src_42864abc9d59455d0a8f
-layoff-2026-312_context_0,layoff-2026-312,company_hiring,Pentera plans to keep recruiting people with AI experience.,src_70cff04d4b51f6391a32
-layoff-2026-312_context_1,layoff-2026-312,financials,Annual revenue above $100m and $60m Series D in March 2025.,src_70cff04d4b51f6391a32
-layoff-2026-313_context_0,layoff-2026-313,team_move,Founder Jacob Bank became VP of Product for Chrome; some staff joined the team.,src_526cd2e1f6feaca60896
-layoff-2026-314_context_0,layoff-2026-314,business_problems,"Contracts failed or never started (Ithaca, Menlo Park, Milwaukee); rising rates squeezed margins; federal IRA electrification funds were frozen or cancelled.",src_2d503c4ab9ae111036cf
-layoff-2026-314_context_1,layoff-2026-314,prior_distress,In July 2026 the company was negotiating an asset sale or debt restructuring after losses; co-founders resigned in 2024.,src_9654e06630b232542ee7
-layoff-2026-315_context_0,layoff-2026-315,ipo_withdrawn_financing,"Three weeks after the listed date, Motive withdrew its S-1 after securing over $1.3B from General Catalyst; no source links this to layoffs.",src_d4afd2cbe4d73abe4727
-layoff-2026-315_context_1,layoff-2026-315,unverified_aggregator,An auto-written tracker page repeats 251 / 5% with speculative reasons; not used as evidence.,src_70154bce93486892c535
-layoff-2026-316_context_0,layoff-2026-316,prior_restructuring,The CEO removed five senior executives in April and reorganized several functions.,src_4c3aec4726dbc5a9e2d5
-layoff-2026-318_context_0,layoff-2026-318,worker_dispute,Two affected employees say no quality or output issues had been raised in one-on-ones or reviews.,src_b5af04076e7ab324d51a
-layoff-2026-318_context_1,layoff-2026-318,hiring,Company says it is backfilling and had 277 open roles.,src_b5af04076e7ab324d51a
-layoff-2026-318_context_2,layoff-2026-318,funding,Vast raised $500 million months earlier.,src_b5af04076e7ab324d51a
-layoff-2026-320_context_0,layoff-2026-320,adoption,Manufacturers were reluctant to integrate receivers without deployed transmitters.,src_a441cb3a1b0d7ef25097
-layoff-2026-320_context_1,layoff-2026-320,funding_total,"Calcalist puts funds raised at about $23M, versus $87M in the tracker.",src_a441cb3a1b0d7ef25097
-layoff-2026-321_context_0,layoff-2026-321,funding,Raised a $51M seed; had about 60 employees four months earlier.,src_fa54c6c3a633095a3956
-layoff-2026-321_context_1,layoff-2026-321,competition,Calcalist says the market already offered customers many competing security products.,src_fa54c6c3a633095a3956
-layoff-2026-322_context_0,layoff-2026-322,record_results,"Quarterly revenue about $9bn, nearly five times a year earlier, with about $6.9bn net profit.",src_8b6ba8dcb12d15ebc729
-layoff-2026-322_context_1,layoff-2026-322,partial_explanation,Israel gets a new Stargate platform; Globes says an exchange of projects alone would not require reducing jobs.,src_a5180e0da149029bb537
-layoff-2026-322_context_2,layoff-2026-322,labor_cost,A recruiter (not SanDisk) says Israeli engineers cost up to 40% more than Indian ones.,src_7b3ccaa0aa467ea35a00
-layoff-2026-323_context_0,layoff-2026-323,traction,Company reported 70% growth in monthly transaction volume.,src_4d4b35a7bc3c8ee1047f
-layoff-2026-323_context_1,layoff-2026-323,cost,Moniepoint GB reported a $1.2M loss for 2024 and spent about GBP 1.2M on setup.,src_89fc78fc0aa00b68fb1c
-layoff-2026-323_context_2,layoff-2026-323,redeployment,Most MonieWorld employees will be redeployed within the group.,src_89fc78fc0aa00b68fb1c
-layoff-2026-324_context_0,layoff-2026-324,financials,"Q2 revenue $124.4m, up 0.8%; FY27 guidance roughly flat.",src_d8d60c4f3713a4a0a28b
-layoff-2026-324_context_1,layoff-2026-324,leadership,CEO John DiLullo took over in May 2026.,src_18ba077e4474f9c2e20a
-layoff-2026-325_context_0,layoff-2026-325,cash_burn_and_raise,"FY25 losses widened while the company was raising a $50M round, $21M already closed; it also raised $20M in January 2026.",src_5d02640f8c4c3cb967c3
-layoff-2026-325_context_1,layoff-2026-325,no_comment,Even declined to comment to Inc42.,src_720105fa1db1b73d96f0
-layoff-2026-326_context_0,layoff-2026-326,ownership,SoftBank took control in a deal finalised in 2024; the company employs about 400-450.,src_1317da4fe80229afe0b9
-layoff-2026-327_context_0,layoff-2026-327,no_reason_given,Amazon did not specify a reason; the notice says it is not a relocation or contracting out of Washington operations.,src_5fd5667aa3ea2ddfff34
-layoff-2026-327_context_1,layoff-2026-327,ai_background,Press notes Amazon has cut staff repeatedly in 2026 while investing heavily in AI and that its CEO expects AI to reduce some corporate roles; not tied to this notice.,src_01fc34b363695d10a82a
-layoff-2026-329_context_0,layoff-2026-329,plan_ai,The May 2026 global plan included AI-enabled process redesign (dataset record layoff-2026-126); no source ties AI to the Irish redundancies. A TD reports worker concerns about AI's impact.,src_8f962014758fe26be937
-layoff-2026-329_context_1,layoff-2026-329,prior_hiring,In July 2025 PayPal announced 100 new AI and data science roles in Dublin.,src_d129e7835914927876ce
-layoff-2026-330_context_0,layoff-2026-330,founder_capacity,"Founder says the company closed because he had reached saturation, not because customers disappeared.",src_4690fcde88a3bf64aa92
-layoff-2026-330_context_1,layoff-2026-330,competition,Online grocery increasingly dominated by deep-pocketed quick-commerce firms (Inc42).,src_06a91477a15fa7279479
-layoff-2026-330_context_2,layoff-2026-330,unpaid_wages,A delivery executive stopped reporting because salary was unpaid.,src_4690fcde88a3bf64aa92
-layoff-2026-331_context_0,layoff-2026-331,ai_background,"Zomato launched the Nugget AI support platform in February 2025, claiming it resolves up to 80% of queries without humans; OfficeChai juxtaposes it with support cuts, without a sourced link to this one.",src_03c0b7997bec81a61892
-layoff-2026-331_context_1,layoff-2026-331,no_company_statement,The company had not publicly announced the closure.,src_e552b71b1f50d32e4820
-layoff-2026-333_context_0,layoff-2026-333,funding_and_growth,$45M Series C in February 2026 with ~30% origination growth and expansion plans.,src_cce68589a9c005cf3701
-layoff-2026-334_context_0,layoff-2026-334,multi_year_plan,"November 2025 plan to cut about 10% (about 2,000 jobs) by FY2027 to drive efficiencies after the $35bn Ansys acquisition; not tied by a source to this filing.",src_042ba2a686372f3bd145
-layoff-2026-334_context_1,layoff-2026-334,warn_history,"Sunnyvale WARN notices: 128 (Aug 31, 2026), 55 (Mar 23, 2026), 172+3 (Nov 2025).",src_b26f9f48a376d9d8bf3d
-layoff-2026-335_context_0,layoff-2026-335,funding,Wonder raised an additional $650M over the summer.,src_1757840a597bf9568a2f
-layoff-2026-335_context_1,layoff-2026-335,automation_deployment,In September Wonder began deploying an automated prep line bought from Sweetgreen; no source opened links it to this cut.,src_1757840a597bf9568a2f
-layoff-2026-337_context_0,layoff-2026-337,company_size,About 150 employees before the cut; raised about $200M; earlier large layoffs in 2022 and a valuation cut.,src_bff9a9ea28a5dc59ee8e
-layoff-2026-338_context_0,layoff-2026-338,plan_level_ai,The May plan attribution in the dataset includes AI-enabled process redesign; no source read ties AI to the India tranche specifically.,src_05f9882a9b4be177bfb0
-layoff-2026-339_context_0,layoff-2026-339,ai_not_mentioned,The CEO did not mention or blame AI; Business Standard (Bloomberg) nonetheless says the changes are also driven by a desire to use more technology in daily operations.,src_8ad2556104054c11894f
-layoff-2026-339_context_1,layoff-2026-339,ai_costs,Employees reportedly used the 2026 AI budget in four months.,src_e959003c8acc40e33658
-layoff-2026-339_context_2,layoff-2026-339,robotaxi,Uber plans over $10B for robotaxi partnerships and faces competitive worries from Waymo and Tesla.,src_e959003c8acc40e33658
-layoff-2026-339_context_3,layoff-2026-339,performance,Q2 2026 revenue rose 12% to $14.2B; CEO said business is performing well.,src_a0e4723e04e70283e292
-layoff-2026-339_context_4,layoff-2026-339,market_exit,Uber also exited Nigeria and Uganda the same day.,src_a0e4723e04e70283e292
-layoff-2026-339_context_5,layoff-2026-339,prior_cuts,In July Uber cut 10% of customer service roles citing AI.,src_a0e4723e04e70283e292
-layoff-2026-340_context_0,layoff-2026-340,location,Femtech Insider calls it an Italian company and says its Berlin headquarters will stay open while the library of resources remains available.,src_43a2e62b682480f60d5c
-layoff-2026-341_context_0,layoff-2026-341,alleged_fraud,Complaint alleges transfers between 2018 and 2021 by former executives Roberto Zibert and Joaquín Díaz.,src_2a55d9425dc08713d395
-layoff-2026-341_context_1,layoff-2026-341,regulatory,Chile CMF had rejected Orionx's Fintech Law registration in June 2026; the company does not cite this as the reason for closing.,src_d494481cf93d14a2ebb4
-layoff-2026-341_context_2,layoff-2026-341,liquidation,"Requested voluntary liquidation with debts near CLP 19,130M.",src_b6cdd6a01fadb8ad7a54
-layoff-2026-341_context_3,layoff-2026-341,funding,Tether led its Series A about 15 months earlier.,src_2a55d9425dc08713d395
-layoff-2026-342_context_0,layoff-2026-342,performance,"Q2 net profit down 12%, slowing branded checkout and competition from Apple Pay and Google Pay.",src_e19a9f399864a5e1257f
-layoff-2026-342_context_1,layoff-2026-342,ai_unknown,KRON4 says it is not known whether AI was a factor in these specific layoffs.,src_33364e73359c62ea5ded
-layoff-2026-342_context_2,layoff-2026-342,ai_link_not_established,The same report says the plan this round belongs to cuts costs while investing more in AI integration.,src_e19a9f399864a5e1257f
-layoff-2026-343_context_0,layoff-2026-343,business_pressure,"Slowest revenue growth since 2020, competition from Amazon and Yahoo DSPs, pricing complaints and a dispute with Publicis.",src_715c3c83fcf76b75c31b
-layoff-2026-343_context_1,layoff-2026-343,company_health,Green said the company has about $1.5B cash and no debt.,src_ace97104e63697a23da5
-layoff-2026-343_context_2,layoff-2026-343,restructuring_cost,$39-51M severance and benefit charges estimated.,src_ace97104e63697a23da5
-layoff-2026-344_context_0,layoff-2026-344,filing_summary,Secondary reading of the SEC filing: resources reallocated to add capacity for AI and growth initiatives.,src_6312a15d952abef80cd5
-layoff-2026-344_context_1,layoff-2026-344,sales_hiring,"Money is also going to more account executives, new-logo teams and channel resources.",src_281be6647f044050fe3a
-layoff-2026-344_context_2,layoff-2026-344,growth_concern,CEO had said in June the company was not attracting enough new customers.,src_281be6647f044050fe3a
-layoff-2026-344_context_3,layoff-2026-344,financials,Q4 revenue up 25% with record non-GAAP operating margin.,src_6312a15d952abef80cd5
-layoff-2026-345_context_0,layoff-2026-345,parent_plan,"Plan announced in May: about 20% of workforce and $1.5B savings over two to three years, per Bloomberg.",src_2ce11afe69f2521230d8
-layoff-2026-345_context_1,layoff-2026-345,business_pressure,"Slowing branded checkout and competition are PayPal's main challenges, per analysts and executives.",src_2ce11afe69f2521230d8
-layoff-2026-345_context_2,layoff-2026-345,ai_link_not_established,"JPost says the plan reduces the workforce, including management, as PayPal shifts its focus to AI integration.",src_f0bf16dae1b0be7da5f5
-layoff-2026-346_context_0,layoff-2026-346,company_scope,Cuts span nearly every part of the company.,src_3e9dc6080c089684a032
-layoff-2026-346_context_1,layoff-2026-346,hiring_record,Federal records show Neo had positive LMIAs to hire temporary foreign workers in 2025 and H1 2026.,src_7e51fa6218484b0c400c
-layoff-2026-347_context_0,layoff-2026-347,profitability,Samsung India reported higher revenue and profit in FY25.,src_0519e97e06be478cc9f5
-layoff-2026-347_context_1,layoff-2026-347,no_company_statement,Samsung had not confirmed or commented.,src_585b73b1778fb14d4444
-layoff-2026-349_context_0,layoff-2026-349,performance_of_unit,Source: the company did not see enough coming out of the US operation.,src_7d0deb2e39194334fed9
-layoff-2026-349_context_1,layoff-2026-349,financials,FY26 net loss widened 62%; IPO paused in March. Not linked to this closure.,src_7d0deb2e39194334fed9
-layoff-2026-351_context_0,layoff-2026-351,annual_filing_ai,Oracle's annual filing said AI deployment had already reduced its workforce and could lead to further cuts; not specific to this round.,src_26111aa5b36dad7ac9b9
-layoff-2026-351_context_1,layoff-2026-351,restructuring_reserve,Days earlier Oracle added $700m to its restructuring reserve (about $2.8bn total).,src_6b037759e6091c5e21a1
-layoff-2026-351_context_2,layoff-2026-351,capex,Q1 capex $28.5bn vs $8.5bn a year earlier; FY2027 forecast $90-95bn.,src_407fb5cdad751c82777b
-layoff-2026-351_context_3,layoff-2026-351,prior_reduction,"Headcount fell by 21,000 (13%) in the fiscal year to May 31.",src_407fb5cdad751c82777b
-layoff-2026-352_context_0,layoff-2026-352,administration_objective,Administration may still rescue the businesses as going concerns.,src_e8c648b79cb696a2251a
-layoff-2026-352_context_1,layoff-2026-352,earlier_cuts,About 319 of 435 staff were cut in the 2025 overhaul.,src_48b9e7189f06254beaee
-layoff-2026-353_context_0,layoff-2026-353,competition,"Pulley was a challenger to the much larger Carta, which now gets its customers under an exclusive assisted transition.",src_c95b2b5d72968e10911c
-layoff-2026-353_context_1,layoff-2026-353,timeline,"Announced September 15; services end December 8, 2026.",src_19002f77280a0d9124c9
-layoff-2026-354_context_0,layoff-2026-354,worker_account_reason,"The employee says the team was told the India team was not delivering expected output, and disputes this.",src_da5c16882836a79ebd93
-layoff-2026-354_context_1,layoff-2026-354,unverified,Claims about the reasons could not be independently verified.,src_da5c16882836a79ebd93
-layoff-2026-355_context_0,layoff-2026-355,financial_results,"2025 revenue fell 17% and losses grew to SEK 534M; bond interest is high, price pressure and US credit losses halved Q2 adjusted operating profit.",src_d20c00b08cb72f2228a2
-layoff-2026-355_context_1,layoff-2026-355,later_funding,On Oct 2 owners committed $40M+ and Trustly said it would use it to build AI products.,src_a4642d7afbba0fa4d365
-layoff-2026-355_context_2,layoff-2026-355,location,Most affected roles are understood to be in Brazil.,src_bcbe962a5ca27e49d539
-layoff-2026-356_context_0,layoff-2026-356,service_performance,"Gurman cites considerable costs, constant demand for new content and subscriber churn as making Fitness+ an easy place to cut.",src_7fcf5b26e7dca4e5005b
-layoff-2026-357_context_0,layoff-2026-357,relocation,"The statement mentions some employees moving to new roles or locations, without saying eliminated work is moving.",src_b6018298cc7d3868b8ce
-layoff-2026-357_context_1,layoff-2026-357,prior_round,An earlier 2026 round hit 162 Washington tech employees.,src_b6018298cc7d3868b8ce
-layoff-2026-358_context_0,layoff-2026-358,plan,Xbox plans to eliminate roughly 20% of its workforce by the end of Microsoft's fiscal year; the memo says actions since July complete about three quarters of the restructuring.,src_5b5c8cf768da4a7dffec
-layoff-2026-358_context_1,layoff-2026-358,prior_round,"July round was about 4,800 (2.1% of global workforce).",src_5b5c8cf768da4a7dffec
-layoff-2026-358_context_2,layoff-2026-358,closure_proposed,Ninja Theory faces a proposed closure after divestiture deals fell through.,src_5b5c8cf768da4a7dffec
-layoff-2026-359_context_0,layoff-2026-359,restructuring_background,"IBTimes places the 18 September filing among four California notices during Intel's transformation under Lip-Bu Tan, with Q3 revenue up 21% and global headcount down 7,300 year on year.",src_4c80f27a627c90330423
-layoff-2026-360_context_0,layoff-2026-360,ai_products,The release mentions new AI-first products as part of the next growth stage.,src_403e34be0202c409bd31
-layoff-2026-360_context_1,layoff-2026-360,market_reaction,Shares rose about 70% the day after.,src_99e62f8401ced0308019
-layoff-2026-361_context_0,layoff-2026-361,ai_efficiency_background,Q3 call: AI efficiencies and infrastructure optimization supported profitability and revenue per employee; no mention of the layoff.,src_9c0a4759b3d63e26e91c
-layoff-2026-362_context_0,layoff-2026-362,hiring,Company plans to keep hiring in key areas and locations through fiscal 2027.,src_9503f9bd80a63dc8982b
-layoff-2026-362_context_1,layoff-2026-362,no_ai_attribution,PeopleMatters notes Workday has not linked either 2026 round directly to AI.,src_849fb1cace730804d2b4
-layoff-2026-362_context_2,layoff-2026-362,ownership_talks,Silver Lake was reported in talks to acquire Workday; no link to the cut.,src_9503f9bd80a63dc8982b
-layoff-2026-363_context_0,layoff-2026-363,guidance_cut,"Q2: 2026 revenue outlook cut to $40-43M, citing engagements that did not convert and higher memory pricing; cost structure under review.",src_8720dd18d2e14c068075
-layoff-2026-363_context_1,layoff-2026-363,further_cuts,On December 8 Blaize said headcount had been reduced by more than about 60% and personnel costs by about $18M annualized since before Q3.,src_9397568441f0b50aae96
-layoff-2026-364_context_0,layoff-2026-364,continued_hiring,Workday is still recruiting AI software and machine learning engineers and business development staff in Ireland and keeps its AI centre of excellence.,src_888fcac7a33a050be2b9
-layoff-2026-364_context_1,layoff-2026-364,excess_office_space,Workday put a fifth of its new office space up for sublet as surplus.,src_888fcac7a33a050be2b9
-layoff-2026-365_context_0,layoff-2026-365,financing,$100M strategic investment from Tether at a $4.2B valuation earlier in 2026; expanding into stablecoin issuance.,src_9f900ac7777f5a86155f
-layoff-2026-365_context_1,layoff-2026-365,no_company_statement,"No public statement links the layoffs to a lost client, sanction or product failure.",src_78a6cdb199a40fdd557e
-layoff-2026-366_context_0,layoff-2026-366,guidance,Revenue and operating income guidance was reaffirmed the same day.,src_2a5633c25b36c2afb63e
-layoff-2026-367_context_0,layoff-2026-367,earlier_rounds_rationale,"Jeff Bezos attributed the earlier ~30,000 cuts to pandemic overhiring; not said about this round.",src_5f778613a118f076332d
-layoff-2026-367_context_1,layoff-2026-367,ai_spending,"IBTimes juxtaposes the cuts with about $220B of planned AI/data-centre capex, without a stated link.",src_4d27ade25b5d18060716
-layoff-2026-368_context_0,layoff-2026-368,lost_client,"Earlier in 2026 Capital One took the platform Hopper was developing, and its employees, in-house; not linked by sources to this cut.",src_f8e8563cd04abc9cff56
-layoff-2026-368_context_1,layoff-2026-368,leadership,Co-founder and HTS chief Dakota Smith announced his departure on September 28.,src_f8e8563cd04abc9cff56
-layoff-2026-369_context_0,layoff-2026-369,backlash,"Reuters notes mounting opposition, Florida banning plate readers from state highways, and legal challenges; timing only.",src_1d475280f729dfaeb83e
-layoff-2026-369_context_1,layoff-2026-369,avoid_layoffs,"Wired, via TechCrunch, reported the company cited the need to shrink staff to avoid mandatory layoffs.",src_8ea7fa4beacfbf5ed234
-layoff-2026-369_context_2,layoff-2026-369,later_round,"On 2 December Flock announced a further layoff of about 28%, calling the past year its most challenging.",src_8eace88ee404ff47135f
-layoff-2026-370_context_0,layoff-2026-370,finances,The company says the move is driven by financial strength; it is estimated to hold hundreds of millions of dollars in cash.,src_df49611bbfbbd89f4f7a
-layoff-2026-371_context_0,layoff-2026-371,not_impacted,Customer engagement and support teams were not affected.,src_a4bf514434489908dbff
-layoff-2026-371_context_1,layoff-2026-371,ai_link_not_established,AI features are one of three roadmap areas; the cuts are explained by the acquisition and a smaller team.,src_2fa7f5464c9055e50c4f
-layoff-2026-372_context_0,layoff-2026-372,funding,Disclosed funding totals US$9m; founders rejected reports of about US$20m.,src_bfd682fe3353f65e133d
-layoff-2026-373_context_0,layoff-2026-373,still_operating,"Character.AI expects to keep operating through the sale, but the platform could be wound down.",src_7bb669e3da6d1fef991e
-layoff-2026-373_context_1,layoff-2026-373,disney_bid,Disney is stalking-horse bidder ($20M non-exclusive IP license) and had hired former employees including the ex-CEO.,src_3021859f7ea93d3d6018
-layoff-2026-373_context_2,layoff-2026-373,prior_google_deal,In 2024 Google licensed the technology and rehired the co-founders.,src_7bb669e3da6d1fef991e
-layoff-2026-373_context_3,layoff-2026-373,litigation,"The company faces chatbot-safety lawsuits, including from Kentucky.",src_7bb669e3da6d1fef991e
-layoff-2026-374_context_0,layoff-2026-374,transformation_plan,Since 2025 Lightspeed has focused on North American retail and European hospitality and divested a US hospitality unit.,src_c52df01c625799451726
-layoff-2026-374_context_1,layoff-2026-374,earlier_ai_productivity_push,"In July, around the earlier ~100 cuts, BetaKit described an AI and productivity push; no source ties AI to the October round.",src_063b9bf7264b3f6095bf
-layoff-2026-376_context_0,layoff-2026-376,deal_terms,"Deal valued around $600 million; CrowdStrike acquired code and 45 patents, not employees or customers. Owner Schwarz Group bought XM Cyber for $700 million in 2021.",src_69d7860fb71b2fc7c818
-layoff-2026-376_context_1,layoff-2026-376,company_statement,XM Cyber says it will continue with about 150 employees and calls other workforce-size claims incorrect.,src_69d7860fb71b2fc7c818
-layoff-2026-376_context_2,layoff-2026-376,retention,Remaining staff were expected to receive retention bonuses; most would stay within Schwarz Group and some move to CrowdStrike.,src_0155b03a597e35eff4ba
-layoff-2026-377_context_0,layoff-2026-377,growth_slowdown,Co-CEO Sarandos said a month earlier the company was not growing as fast as he wanted; engagement has stagnated per CNBC.,src_fa1457e7b00631c126b7
-layoff-2026-377_context_1,layoff-2026-377,performance,"Q2 revenue rose 13.4% with 33.4% operating margin, but Q3 guidance missed expectations.",src_0fd30feedae25e0435fb
-layoff-2026-377_context_2,layoff-2026-377,competition,TechCrunch places the cuts after losing the Warner Bros. bid to Paramount Skydance and amid competition from YouTube and TikTok; no stated link.,src_2615ff273e13fa1a22e7
-layoff-2026-378_context_0,layoff-2026-378,revenue,Q3 revenue down 6% to EUR129M; automotive operational revenue down 19%.,src_c3ca42dd8a9ffe0c6812
-layoff-2026-378_context_1,layoff-2026-378,ai_growth,Company sees AI-driven growth in automated driving and location intelligence; not tied to the cuts.,src_c3ca42dd8a9ffe0c6812
-layoff-2026-378_context_2,layoff-2026-378,savings,EUR15M restructuring charge and EUR21M annual savings expected.,src_81773a3ce3ae6ee998d0
-layoff-2026-379_context_0,layoff-2026-379,workforce,"Before layoffs the combined US workforce was 1,203 (624 Sword, 579 Headspace).",src_c6c44dcc58050609d13d
-layoff-2026-379_context_1,layoff-2026-379,deal,"Deal reportedly valued at $300M, closed about two weeks earlier.",src_c6c44dcc58050609d13d
-layoff-2026-380_context_0,layoff-2026-380,revenue_ipo,Reported to have passed $100M revenue and to be aiming at an eventual IPO; no source links this to the cuts.,src_149cc6a2b77bd9b3d779
-layoff-2026-380_context_1,layoff-2026-380,scope,Cuts spanned multiple departments in the US and abroad.,src_0987c144b9d9e60451d0
-layoff-2026-382_context_0,layoff-2026-382,merger_timing,"Dialpad and Ada announced a combination on November 4, 2026; no layoffs mentioned.",src_b075b9dff3e923f34c9c
-layoff-2026-382_context_1,layoff-2026-382,partner_cuts,Ada (not Dialpad) had cut staff before the deal.,src_6b7383b55b1b351e4d8c
-layoff-2026-383_context_0,layoff-2026-383,no_details,"dev.by notes no reasons, numbers, roles or locations were given beyond the post.",src_f917d81aead43615951b
-layoff-2026-383_context_1,layoff-2026-383,seniors_affected,A former Ukraine employee says many long-tenured senior people were cut and finds the pattern puzzling.,src_ec91101685f362a5381a
-layoff-2026-384_context_0,layoff-2026-384,demand_and_revenue_pressure,Reuters notes a consumer-electronics slump from high memory prices and a faster decline in Apple revenue.,src_be89608e225a5ac8c67b
-layoff-2026-384_context_1,layoff-2026-384,diversification,"Qualcomm expects most chip sales outside smartphones in FY2027, expanding into AI data centers.",src_be89608e225a5ac8c67b
-layoff-2026-385_context_0,layoff-2026-385,governance,"Board failed to oust the CEO in September, followed by full board turnover and exits including the CFO, interim CFO and chief legal officer; the company staff page listed 1,397.",src_454849b21b81ea80c0bd
-layoff-2026-385_context_1,layoff-2026-385,financial_position,Insiders told TechCrunch layoffs will likely be spread over months in hopes of improving Q4 revenue figures ahead of a debt renegotiation in June.,src_454849b21b81ea80c0bd
-layoff-2026-386_context_0,layoff-2026-386,leveraged_buyout_debt,"EA went private in August in a $55 billion LBO with about $18 billion debt, and had told investors of a savings plan.",src_4c61fb4b72bd77562865
-layoff-2026-386_context_1,layoff-2026-386,cost_target,"EA told debt investors it would cut $700 million in annual costs (Schreier citing Bloomberg), about $1.8 billion annual interest against about $1.5 billion EBITDA.",src_a4a9e60d4a2c157fe49d
-layoff-2026-387_context_0,layoff-2026-387,acquisition,Cuts came about a month after VIP bought AI-focused Encompass Technologies; no source says they are integration duplicates.,src_b796fb8b173736a2e82c
-layoff-2026-387_context_1,layoff-2026-387,ownership,Warburg Pincus bought the employee-owned company in 2025 for a reported $1B.,src_27e6f39c9d69d7b7f90c
-layoff-2026-387_context_2,layoff-2026-387,ai_push,Company held an AI Week and pushed staff to learn AI tools.,src_b796fb8b173736a2e82c
-layoff-2026-387_context_3,layoff-2026-387,company_statement_omits_ai,The company's layoff statement does not mention AI.,src_27e6f39c9d69d7b7f90c
-layoff-2026-388_context_0,layoff-2026-388,results,"eBay expected, and on Oct 28 reported, strong Q3 results (revenue up 14%).",src_6a676a46aceaeacb04f8
-layoff-2026-388_context_1,layoff-2026-388,spend,Sales and marketing expense rose 23% with more investment in Depop (bought for about $1.4bn).,src_9b782b9446854a1868b9
-layoff-2026-388_context_2,layoff-2026-388,memo,"CEO: ""Our strategy is working"", but the company must choose where to focus and invest.",src_5fc2327c470c92f7970d
-layoff-2026-388_context_3,layoff-2026-388,charges,"Pretax charges of $130-150M, completion by March 2027.",src_9b782b9446854a1868b9
-layoff-2026-389_context_0,layoff-2026-389,ai_link_not_established,Among the areas the smaller company is doubling down on are network-learning models and AI built in-house to run Loop.,src_43c41840fe675f6b29e2
-layoff-2026-390_context_0,layoff-2026-390,adoption,Company: retailer adoption has not scaled quickly enough to justify continued investment.,src_1a639c65ff1fa702a28c
-layoff-2026-390_context_1,layoff-2026-390,sale_talks,The Bloomberg headline reports the wind-down came amid sale talks (article blocked).,src_625ec205f8a106958b89
-layoff-2026-390_context_2,layoff-2026-390,charges,Pre-tax charges of $55-80M; wind-down through Q2 2027.,src_1a639c65ff1fa702a28c
-layoff-2026-391_context_0,layoff-2026-391,financial,"Q2 revenue up about 20% and losses narrowed, but Q3 guidance disappointed.",src_059bef516817c638e268
-layoff-2026-393_context_0,layoff-2026-393,ai_not_linked,Cord Cutters News notes Amazon has not publicly linked the cuts to AI coding tools despite commentary on the software concentration.,src_5f178aa4b53b7edfc402
-layoff-2026-393_context_1,layoff-2026-393,timing,"Came after a string of hardware launches and about 1,000 retail cuts earlier in October.",src_9538d08b7fc245d738d1
-layoff-2026-394_context_0,layoff-2026-394,profitability,The memo says the business is profitable with momentum this year.,src_e3cc194b6f7ac380b7a6
-layoff-2026-394_context_1,layoff-2026-394,leadership_change,CTO Ali Dasdan leaves Nov 18 and Alkarmi is becoming CEO.,src_e3cc194b6f7ac380b7a6
-layoff-2026-395_context_0,layoff-2026-395,customer_program_end,"Q3 call: the historically largest customer ended a program in mid-October, costing about $12M in Q4 revenue, expected to be replaced by Q1.",src_4deee3930757cf0dea7f
-layoff-2026-395_context_1,layoff-2026-395,financial_position,Full-year 2026 revenue growth guidance was raised to at least 42%.,src_4deee3930757cf0dea7f
-layoff-2026-395_context_2,layoff-2026-395,litigation,A securities suit alleges the company concealed dependence on a single customer program.,src_32145f5d4218c8f518df
-layoff-2026-397_context_0,layoff-2026-397,competition,"Lennon named Muse, Instinct and other entrants in AI assistants.",src_4413e75a33c5a4c92893
-layoff-2026-397_context_1,layoff-2026-397,funding,Raised $5.5M in 2023 and $2M in 2025.,src_4413e75a33c5a4c92893
-layoff-2026-399_context_0,layoff-2026-399,growth_concerns,Deadline says Netflix has been grappling with slower growth and viewership and a declining share price; not stated as the reason for the cuts.,src_ae0c023a5a78e82bacdc
-layoff-2026-399_context_1,layoff-2026-399,company_health,The memo says the business is strong and on track.,src_5464825b0362d8860629
-layoff-2026-400_context_0,layoff-2026-400,voluntary_program,In September SUSE offered voluntary separation to align with long-term strategic priorities.,src_fc67b570d66b41a0aa53
-layoff-2026-400_context_1,layoff-2026-400,ownership,EQT was reportedly considering selling SUSE in March.,src_ab9f51c8b2c31abdc330
-layoff-2026-400_context_2,layoff-2026-400,investment,"The memo speaks of accelerating investment in high-priority areas and deprioritizing others, without naming them as AI.",src_ab9f51c8b2c31abdc330
-layoff-2026-401_context_0,layoff-2026-401,industry_change,"Memo, as quoted: technology has changed in ways not anticipated before the past 12 months.",src_1b6b0dfaf2c9914aada1
-layoff-2026-401_context_1,layoff-2026-401,competition,AI 'vibe-coding' builders have largely upended website building; Squarespace is launching its AI-native Forma.,src_4ca5045e7ee7fda1529c
-layoff-2026-401_context_2,layoff-2026-401,ownership,Private under Permira since October 2024; no source links that to the cut.,src_3d52c0058340c8642e1b
-layoff-2026-401_context_3,layoff-2026-401,ai_link_not_established,One outlet reads the memo as AI-driven; the memo as quoted does not name AI and the company rejects a link to AI infrastructure spending.,src_a5e82d39ddda83ae409d
-layoff-2026-402_context_0,layoff-2026-402,market_value,Valuation fell from $1.5bn to about $350m in two months.,src_59ff4ea7197a54d048aa
-layoff-2026-402_context_1,layoff-2026-402,financing,Private investment tied to the listing reduced from $152m to about $100m.,src_59ff4ea7197a54d048aa
-layoff-2026-402_context_2,layoff-2026-402,losses,2025 net loss $27m on about $20m revenue; Q1 2026 loss more than doubled.,src_59ff4ea7197a54d048aa
-layoff-2026-403_context_0,layoff-2026-403,weak_business,"Q3 revenue down about 9%, paid leads down and a $226M goodwill impairment in Q2.",src_c381f6ed0d6db091770e
-layoff-2026-403_context_1,layoff-2026-403,cash_and_debt,"Cost discipline is rebuilding cash ahead of the 2028 debt maturity, per finsee analysis.",src_d37c061f9d41eb428bd1
-layoff-2026-403_context_2,layoff-2026-403,ai_priority_not_linked,247wallst lists expanded AI integrations among the CEO's stated priorities; not linked to the cuts.,src_831b12250020f2d9adaa
-layoff-2026-404_context_0,layoff-2026-404,slowing_growth,Perkins wrote growth slowed for the first time in a decade; in August Canva cut its 2026 revenue growth forecast from 30% to 20% amid AI compute costs.,src_f8af5eace7e54639e408
-layoff-2026-404_context_1,layoff-2026-404,financial_position,Canva ended June with US$1.47bn cash and has reported profitable years; a US listing had been hoped for.,src_f8af5eace7e54639e408
-layoff-2026-404_context_2,layoff-2026-404,ai_link_not_established,Press sets the cuts against the impact of AI; the memo does not mention AI.,src_f8af5eace7e54639e408
-layoff-2026-405_context_0,layoff-2026-405,financial_position,"Q3 2026: revenue down 1%, $6.45B goodwill impairment, adjusted operating margin down to 31.2% from 37.0%.",src_1b777a955ee80203d31e
-layoff-2026-405_context_1,layoff-2026-405,investor_pressure,Activist Jana Partners had pushed for $1.25B in savings.,src_0a7285044b9271b4c8bb
-layoff-2026-405_context_2,layoff-2026-405,ai_link_unspecified,"CEO speaks of simplifying with an 'AI-everywhere mindset', and Elevate includes embedding AI in workflows (call transcript); neither is tied to the reported 3,000.",src_1b777a955ee80203d31e
-layoff-2026-405_context_3,layoff-2026-405,product_exit,Fiserv plans to exit more than a dozen small products (forward-looking).,src_0a7285044b9271b4c8bb
-layoff-2026-405_context_4,layoff-2026-405,management_reduction,"CEO says the 3,000 reduction since he took over includes more than 10% of senior management and should accelerate execution.",src_ea2b308131e2aa399b03
-layoff-2026-406_context_0,layoff-2026-406,financial_results,Q3 revenue rose 8% and AI ARR 46% to $392 million; GAAP operating income fell from $160.8 to $120.6 million.,src_d3a3ac3eec6c75016437
-layoff-2026-406_context_1,layoff-2026-406,earlier_pledge,In July the CEO pledged not to reduce the Israeli workforce; this round is expected to largely spare Israel.,src_fe8df015871c29671d5c
-layoff-2026-407_context_0,layoff-2026-407,ai_adjacent_language,The email did not mention AI but referenced using better tools to handle routine tasks and refocusing time on complex cases.,src_4762e65e1fa565b7b301
-layoff-2026-407_context_1,layoff-2026-407,earlier_round_ai,Dorsey tied February's >40% cut to AI intelligence tools.,src_4762e65e1fa565b7b301
-layoff-2026-407_context_2,layoff-2026-407,performance,"Came days after better-than-expected Q3 results, gross profit up 22%.",src_4762e65e1fa565b7b301
-layoff-2026-408_context_0,layoff-2026-408,results,"Revenue up 17%, net income from continuing operations $226M, adjusted EBITDA up.",src_d60f717a5ab8b8df1130
-layoff-2026-408_context_1,layoff-2026-408,reserve_income,Reserve income fell 8% as the reserve return rate declined.,src_d60f717a5ab8b8df1130
-layoff-2026-408_context_2,layoff-2026-408,restructuring_cost,$9.1M restructuring expense.,src_c9c4b21c140ec5a2b995
-layoff-2026-409_context_0,layoff-2026-409,funding,Raised over $127M; employed about 130 in 2021.,src_15c2d727dcf8f832f04d
-layoff-2026-409_context_1,layoff-2026-409,product,"AI-agent product reportedly reached 350,000 registered users.",src_15c2d727dcf8f832f04d
-layoff-2026-409_context_2,layoff-2026-409,ai_link_not_established,"Calcalist and the founders describe a pivot to AI-agent data tools in a fast-changing, turbulent AI market in which the company could not sustain itself.",src_15c2d727dcf8f832f04d
-layoff-2026-410_context_0,layoff-2026-410,rapid_hiring,Kos cited sevenfold workforce growth in 18 months (121 staff in Oct 2024 to 620+ in Oct 2026) and said not every decision would be right.,src_51eca927023e79586bc7
-layoff-2026-410_context_1,layoff-2026-410,funding,Raise announced in September (US$340M including a US$240M facility per SMH).,src_b66322162aefbc4485ca
-layoff-2026-410_context_2,layoff-2026-410,ai_capacity,"Kos said AI lets the company do far more with fewer people, while saying it did not cause the cuts.",src_51eca927023e79586bc7
-layoff-2026-410_context_3,layoff-2026-410,leadership_exits,Co-founders Waleed Mussa and Yu Liu announced departures the same week.,src_b66322162aefbc4485ca
-layoff-2026-410_context_4,layoff-2026-410,competition,Public dispute with practice-software maker Best Practice.,src_b66322162aefbc4485ca
-layoff-2026-411_context_0,layoff-2026-411,consultants,"Nine consultants were also terminated, not included in laid_off.",src_5f626e705ac27611ede2
-layoff-2026-413_context_0,layoff-2026-413,losses,Q3 GAAP operating loss $46.5M; nine-month operating cash burn $96M against $208M cash.,src_80a9fb802e1eb0f58556
-layoff-2026-413_context_1,layoff-2026-413,revenue_miss,Revenue up 48.5% but 5% below analyst estimates.,src_8f9dbbf9dfc2af34ea89
-layoff-2026-414_context_0,layoff-2026-414,ai_link_not_established,The company mentions a rare moment in health care and AI without linking AI to the cuts.,src_ed1c2c967a7ec57c29f3
-layoff-2026-415_context_0,layoff-2026-415,stock,Shares fell about 35% between Oct. 23 and Nov. 5 after Q4 guidance disappointed.,src_0e3fec053d01ba38df86
-layoff-2026-415_context_1,layoff-2026-415,restructuring_costs,$87M severance and related costs in Q3 and $167M in the first nine months of 2026.,src_0e3fec053d01ba38df86
-layoff-2026-415_context_2,layoff-2026-415,headcount_trend,"Headcount reported at about 29,000 at the start of 2026 and about 30,000 now.",src_94b14d3dbc0864e277bf
-layoff-2026-416_context_0,layoff-2026-416,growth,"ARR passed $200 million, up 35% year on year, announced May 2026.",src_ce1d5a5afe2bc4e38eec
-layoff-2026-416_context_1,layoff-2026-416,prior_rounds,About 100 cut in November 2025 and 40 in February 2026.,src_ce1d5a5afe2bc4e38eec
-layoff-2026-418_context_0,layoff-2026-418,funding,Raised a $50M Series B in June 2025.,src_58d9942bc25526679031
-layoff-2026-419_context_0,layoff-2026-419,performance,Q3 revenue fell 11% year over year.,src_e8fa42b9aa41a4c1f263
-layoff-2026-419_context_1,layoff-2026-419,ai_traffic_headwind,CFO Dive cites online traffic challenges related to AI and changing consumer behaviour hampering performance; not tied explicitly to the job cuts.,src_981df79a3a681fdba2b5
-layoff-2026-419_context_2,layoff-2026-419,investor_pressure,Starboard Value holds 9% and four of ten board seats; CEO and CFO are leaving.,src_26cf507893a4deeaeb32
-layoff-2026-420_context_0,layoff-2026-420,company_hiring,"290 open positions, concentrated in managed transportation.",src_afc8d3319fd9923b0008
-layoff-2026-420_context_1,layoff-2026-420,offices,"Frisco staff move to Dallas; Tinley Park office closed, staff moved to Chicago.",src_afc8d3319fd9923b0008
-layoff-2026-422_context_0,layoff-2026-422,financials,Q3 revenue $12.1m vs $15.3m; liquidity about $54.4m.,src_2903ce077111258240f3
-layoff-2026-422_context_1,layoff-2026-422,prior_rounds,Cuts of about 13% (2024) and 10% (2025); shares down 74% in 2026.,src_2e0293105eaa8cbf0c55
-layoff-2026-422_context_2,layoff-2026-422,strategy,Shift toward automotive sensing plus defence/homeland security.,src_2903ce077111258240f3
-layoff-2026-423_context_0,layoff-2026-423,competition,Polymarket now trails Kalshi in monthly trading volume.,src_65157b14f38d01a60115
-layoff-2026-423_context_1,layoff-2026-423,new_executives,New CFO Warren Jenson and chief growth officer Travis VanderZanden joined in 2026.,src_65157b14f38d01a60115
-layoff-2026-423_context_2,layoff-2026-423,regulatory_probe,CFTC is reportedly probing compliance with a 2022 enforcement deal.,src_65157b14f38d01a60115
-layoff-2026-423_context_3,layoff-2026-423,contractor_share,Over half of those cut were contractors.,src_65157b14f38d01a60115
-layoff-2026-424_context_0,layoff-2026-424,smartphone_pressure,"The smartphone market is under pressure and Qualcomm is diversifying into AI, automotive and data-center chips.",src_c495f6fe2e4432a12c2c
-layoff-2026-425_context_0,layoff-2026-425,workforce,"Average workforce fell from 26,969 to 24,179 (10.3%) in fiscal 2026.",src_9963b33c0e54c1c89f90
-layoff-2026-425_context_1,layoff-2026-425,ai_attribution_limit,Calcalist notes Amdocs has not attributed individual job reductions to AI.,src_9963b33c0e54c1c89f90
-layoff-2026-425_context_2,layoff-2026-425,financials,"Revenue +3.6%, operating income -6.7%; a T-Mobile dispute weighs on the fiscal 2027 outlook (not linked to these cuts).",src_9963b33c0e54c1c89f90
-layoff-2026-426_context_0,layoff-2026-426,profitability,Company says the core business remains highly profitable.,src_d40a2128b9549835718c
-layoff-2026-426_context_1,layoff-2026-426,headcount_provenance,270 comes from one person familiar; CEO confirmed cuts without a count.,src_234814ed69bd18d82bd7
-layoff-2026-427_context_0,layoff-2026-427,scope,"Targeted at one team in Israel (about 500 local staff), not a companywide round.",src_0d4d54b43a6dd9f509ab
-layoff-2026-427_context_1,layoff-2026-427,business,Marvell is growing on AI data-centre demand and announced a large Lumentum acquisition days earlier; no link to this cut.,src_0d4d54b43a6dd9f509ab
-layoff-2026-428_context_0,layoff-2026-428,company_statement,"Co-founder: ""brought together new capabilities and reorganized our teams"", resulting in a 20% reduction.",src_46c436197c542b75d7f8
-layoff-2026-428_context_1,layoff-2026-428,no_direct_link,Kong did not directly link the layoffs to the new strategy and gave no financial explanation.,src_71fb6f53b012a352e891
-layoff-2026-428_context_2,layoff-2026-428,investment,"$30M committed to new products, starting with AI inference.",src_ce12ed9ca8deb3f8821b
-layoff-2026-428_context_3,layoff-2026-428,ai_link_not_established,Press connects the timing with an AI product push; the co-founder did not make that link.,src_46c436197c542b75d7f8
-layoff-2026-429_context_0,layoff-2026-429,acquisitions,"SpaceX bought Cursor for $60B in August, part of its coding push.",src_b914ec1bc1fef390ee23
-layoff-2026-430_context_0,layoff-2026-430,ai_pivot,On October 16 Zupee announced it was exiting gaming to build AI-led ventures.,src_e63b2944d6576ed87e41
-layoff-2026-430_context_1,layoff-2026-430,other_closures,Zupee Studio and NeoAstro were shut and a planned Vertical TV acquisition fell through.,src_e63b2944d6576ed87e41
-layoff-2026-431_context_0,layoff-2026-431,restructuring,"Tan's plan aims to lower expenses, cut management layers and shift resources; headcount fell from 85,100 to 81,100 by September.",src_e9fcaecd98025475276a
-layoff-2026-431_context_1,layoff-2026-431,financial,Q3 revenue up 21% year on year.,src_4c80f27a627c90330423
-layoff-2026-432_context_0,layoff-2026-432,financials,"Q3 net contribution -13% and net income -74% to $15m, mainly weaker crypto trading; market value about $1.8bn.",src_67ee8770d46a8d94d454
-layoff-2026-432_context_1,layoff-2026-432,prior_round,"January 2026 cut of about 105 (7%), which the CEO linked partly to automation and AI; not attributed to this round.",src_f7a2ee0ccfefc0093249
-layoff-2026-433_context_0,layoff-2026-433,outside_opinion,A Boston consultant suspects excess spending and slow revenue growth under PE ownership drove the cuts more than AI.,src_1765b70479954aed4c77
-layoff-2026-433_context_1,layoff-2026-433,policy,"The Globe notes expired ACA subsidies are leading patients to postpone procedures, which could affect business.",src_1765b70479954aed4c77
-layoff-2026-433_context_2,layoff-2026-433,ownership,Owned by Bain Capital and Hellman & Friedman since 2022.,src_1765b70479954aed4c77
-layoff-2026-434_context_0,layoff-2026-434,revenue_decline,"Q3 revenue fell 30% to $32.9M and monthly qualified users fell 19%, amid a bank partner exit and disruption.",src_30a44f962b65f772c507
-layoff-2026-435_context_0,layoff-2026-435,financial_position,"Q3 2026 revenue $149M, up 18%, net income $26.7M, EBITDA guidance raised.",src_63ca860e57b72351798b
-layoff-2026-435_context_1,layoff-2026-435,leadership,New CEO since August and other executive changes.,src_63ca860e57b72351798b
-layoff-2026-437_context_0,layoff-2026-437,bankruptcy,June 7 prepackaged Chapter 11 filing over debt; company then said it would keep operating uninterrupted.,src_7c34a7a7ac2e16352c7b
-layoff-2026-437_context_1,layoff-2026-437,prior_round,"487 layoffs in January 2026, a separate action.",src_7c34a7a7ac2e16352c7b
-layoff-2026-437_context_2,layoff-2026-437,partial_wind_down,"The notice says GoHealth will shut down most current operations, cutting 103 of 111 Chicago HQ staff.",src_7c34a7a7ac2e16352c7b
-layoff-2026-438_context_0,layoff-2026-438,timeline,"Notes read-only Dec 18, 2026; closes Jan 15, 2027. New features shipped as late as July 2026.",src_cd3f9f2cc97c05f9f5b9
-layoff-2026-439_context_0,layoff-2026-439,spared_teams,Investment in user-facing support and success teams remains stable.,src_56837c8acf84911b3141
-layoff-2026-440_context_0,layoff-2026-440,restructuring_plan,"Tan's plan is designed to lower expenses, reduce management layers and shift resources from lower-priority work.",src_e9fcaecd98025475276a
-layoff-2026-440_context_1,layoff-2026-440,headcount,"81,100 employees at end of September vs 85,100 at end of 2025.",src_e9fcaecd98025475276a
-layoff-2026-441_context_0,layoff-2026-441,ai_spend_limits,Salesforce set employee AI token budgets the same week.,src_084455157a395e4f3947
-layoff-2026-441_context_1,layoff-2026-441,market,Shares fell amid fears about AI's effect on software; Benioff rejects the 'SaaSpocalypse' idea.,src_084455157a395e4f3947
-layoff-2026-441_context_2,layoff-2026-441,pending_acquisition,Proposed $5.6B Braze acquisition raised cost and debt questions.,src_d084e71927b840868d3e
-layoff-2026-442_context_0,layoff-2026-442,financing,$200m debt from Hercules (2025) and $150m in 2023; no equity round since 2021.,src_cb3410eb8f49dc5e2fef
-layoff-2026-442_context_1,layoff-2026-442,prior_rounds,"Cuts in January 2023, July 2025 and January 2026.",src_cb3410eb8f49dc5e2fef
-layoff-2026-443_context_0,layoff-2026-443,ai_productivity_statement_not_linked,"The Q3 letter, before the cut, cites AI efficiencies and faster product and engineering velocity and flat headcount; it does not tie them to this reduction.",src_e671fa368be76556cbbc
-layoff-2026-443_context_1,layoff-2026-443,results,Ad clicks fell 8% and Q3 revenue slipped year over year.,src_9530623d1b253d21909f
-layoff-2026-444_context_0,layoff-2026-444,prior_round,"Cisco cut about 4,000 jobs in May; headcount fell about 8,000 (8.8%) from July 2024 to July 2026.",src_841ec396e7b42d7db82d
-layoff-2026-445_context_0,layoff-2026-445,no_reason_disclosed,Filing does not give a complete explanation or company-wide percentage; no AI replacement established.,src_0cc8509684b1c84117b1
-layoff-2026-446_context_0,layoff-2026-446,investor_pressure,CEO says investors expect returns beyond valuations.,src_d9f7a0617bd22acd54ed
-layoff-2026-446_context_1,layoff-2026-446,consultation,"Roles are at risk pending consultation, not final.",src_badc57a245f0b653813c
-layoff-2026-447_context_0,layoff-2026-447,different_round,A December 2024 round of about 70 people (~13%) is documented; it is not this event.,src_30cb2eb159c22817445a
-layoff-2026-448_context_0,layoff-2026-448,tax_credit,"US 25D residential credit expired after 2025; Q3 revenue $293.3M, down 29%.",src_47e6e7504bb796c405b3
-layoff-2026-448_context_1,layoff-2026-448,prior_round,About 160 jobs cut in January 2026.,src_1adec71a3817a1fe711b
-layoff-2026-448_context_2,layoff-2026-448,ai_not_replacement,Announcement does not establish that AI directly replaced the 320 roles (Business News Today).,src_47e6e7504bb796c405b3
-layoff-2026-449_context_0,layoff-2026-449,anonymous_claims,A Blind poster alleged 24-hour resign-or-be-fired deadlines; unverified.,src_e22c492767ecbd4f4c9f
-layoff-2026-450_context_0,layoff-2026-450,funding,"Gopuff raised $250M in November 2025 for AI, faster fulfilment and consumer offering (per search summary).",src_333d1e6d24a7e221850c
-layoff-2026-451_context_0,layoff-2026-451,search_traffic,Skyscanner told the CMA that Google AI Overviews/AI Mode made content harder to monetise and raised acquisition costs (not tied by the company to this cut).,src_de917259ff90ed5286ea
-layoff-2026-452_context_0,layoff-2026-452,ownership,ECAM was created in 2025 when GardaWorld acquired Stealth Monitoring and combined it with ECAMSECURE into an AI-driven surveillance arm.,src_15c414f728ee6b22d5fe
-layoff-2026-453_context_0,layoff-2026-453,consultation,Scope and timetable remain subject to employee consultation; savings build through 2027.,src_931b4ef10ec8f9a431f1
-layoff-2026-454_context_0,layoff-2026-454,company_statement,SAP says AI is changing its business environment and it continuously reviews organization and workforce.,src_33d98bc4a60fd6df41c1
-layoff-2026-454_context_1,layoff-2026-454,prior_program,"A 2024 program affected about 10,000 roles.",src_33d98bc4a60fd6df41c1
-layoff-2026-454_context_2,layoff-2026-454,timing,A formal announcement is expected in early 2027; the final number is unsettled.,src_1bc467080f56e4546ec0
-layoff-2026-455_context_0,layoff-2026-455,financial_position,Instamart adjusted EBITDA loss widened to Rs 895 crore in Q2 FY27 from Rs 778 crore.,src_59e58e71df1849cfa201
-layoff-2026-455_context_1,layoff-2026-455,leadership,"First major restructuring under CEO Nandita Sinha, in post since August 3.",src_44c06216d2bf2bc15ca6
-layoff-2026-455_context_2,layoff-2026-455,cash,"Swiggy remains well capitalised with about Rs 13,500 crore in cash.",src_4f6bdae9c43cce75532c
-layoff-2026-456_context_0,layoff-2026-456,founder_health,Company says investors cancelled the round after CEO Vishal Virani's serious medical event in late September.,src_6b99468b971a3e02dec1
-layoff-2026-456_context_1,layoff-2026-456,due_diligence_report,Moneycontrol reported EY diligence put ARR in single-digit millions versus about $60 million presented.,src_2f9a3f39f1338cf915fc
-layoff-2026-457_context_0,layoff-2026-457,governance_turmoil,Follows a failed board attempt to remove CEO Mullenweg in September and several executive exits; TechCrunch does not state this caused the cuts.,src_e41beb780ceb73a3e454
-layoff-2026-457_context_1,layoff-2026-457,earlier_round,Mullenweg said October's layoffs were not above normal numbers.,src_e41beb780ceb73a3e454
-layoff-2026-457_context_2,layoff-2026-457,delivery_method,Sources say layoffs were delivered by automated emails; this is not AI replacement.,src_e41beb780ceb73a3e454
-layoff-2026-457_context_3,layoff-2026-457,company_comment,A spokesperson declined to comment.,src_e41beb780ceb73a3e454
-layoff-2026-458_context_0,layoff-2026-458,retraction,"CEO removed the post, calling its description of former colleagues disrespectful and hurtful.",src_749b751734a80ecbf6a7
-layoff-2026-458_context_1,layoff-2026-458,leadership_failure,"CEO called it a failure of leadership, systems and processes.",src_749b751734a80ecbf6a7
-layoff-2026-458_context_2,layoff-2026-458,hiring,Company says it continues to hire.,src_749b751734a80ecbf6a7
-layoff-2026-458_context_3,layoff-2026-458,ai_link_not_established,"Chinese-language security site paraphrases the deleted post: AI did not cause the performance gap but made fixing it more urgent as it changes the market, products and work.",src_dd845516a36232e8239e
-layoff-2026-459_context_0,layoff-2026-459,financial_pressure,"Q3 revenue fell 26%, net loss $325M, $608M high-cost debt from the 2025 Outbrain-Teads merger.",src_dc5b0eed058824e0e4e8
-layoff-2026-459_context_1,layoff-2026-459,traffic_and_ai,"Management has identified weaker publisher traffic, changing search behaviour and AI-generated answers as business pressures; not stated as the reason for the cuts.",src_8123e322161835bfd697
-layoff-2026-459_context_2,layoff-2026-459,prior_round,About a year earlier Teads announced a 10% cut.,src_dc5b0eed058824e0e4e8
-layoff-2026-460_context_0,layoff-2026-460,ai_memo_2025,CEO Andy Jassy's June 2025 memo said AI efficiency would reduce some corporate roles over several years; not linked by Amazon to this round.,src_d214207a46cd0d8f7263
-layoff-2026-460_context_1,layoff-2026-460,prior_rounds,"16,000 cut in January 2026 and 14,000 in October 2025.",src_d214207a46cd0d8f7263
-layoff-2026-461_context_0,layoff-2026-461,earlier_round,"Cisco cut about 4,000 jobs in May 2026.",src_841ec396e7b42d7db82d
-layoff-2026-462_context_0,layoff-2026-462,earlier_round,"May 2026: about 875 globally (606 in California), CEO cited reorganizing and redirecting investment; not stated to cover these 70.",src_01b77f4d43c5c0d326ba
-layoff-2026-462_context_1,layoff-2026-462,effective_date,Cuts take effect July 2027.,src_cfa6885201e50b85f7e2
-layoff-2026-464_context_0,layoff-2026-464,prior_rounds,"Earlier 2026 cuts hit newsroom (May), HR/legal/finance (July) and product/tech (September); 21% was cut in 2025.",src_037bc86bbd0adfc54fee
-layoff-2026-465_context_0,layoff-2026-465,financial_position,"Q3 revenue -17%, about $99M current debt against $10M cash, covenant default and going-concern doubt; headcount already down from 407 to 296.",src_afdaefea331093af9684
-layoff-2026-465_context_1,layoff-2026-465,divestitures,"FrontierView, Oxford Analytica and Dragonfly sold; focus on PolicyNote.",src_d5eaa1f5b5939c712341
-layoff-2026-466_context_0,layoff-2026-466,contract_cancellations,"About 300 local and state governments cancelled or did not renew contracts in 2026, per Secure Justice.",src_defe3ab994d66e9e345f
-layoff-2026-466_context_1,layoff-2026-466,peer_profitability,Company says changes bring it in line with similar peers that stayed profitable; drones consolidated as its fastest-growing line.,src_7e79776d9b0788b5911e
-layoff-2026-467_context_0,layoff-2026-467,funding_risk,The release's risk language mentions the need for additional financing and going-concern ability.,src_b3bf4a4f36387de461a0
-layoff-2026-467_context_1,layoff-2026-467,programs,"Outside engineering, consulting and marketing programs were ended or reduced; no client-site security agents affected.",src_b3bf4a4f36387de461a0
-layoff-2026-468_context_0,layoff-2026-468,portfolio,Revenue is challenging across much of the organic portfolio; DAU fell to 7.1M from 8.2M.,src_2c890d93828a38836d31
-layoff-2026-468_context_1,layoff-2026-468,profit,Q3 net income $40.4M; record adjusted EBITDA $252.1M with 37.4% margin.,src_2c890d93828a38836d31
-layoff-2026-468_context_2,layoff-2026-468,strategic_review,Strategic review ended in November with Playtika staying independent.,src_942c33e6c5f4143cdaa6
-layoff-2026-469_context_0,layoff-2026-469,ipo_timing,Spinny is preparing to list; no source links the cuts to the IPO.,src_b53be2b7fbe199f50700
-layoff-2026-469_context_1,layoff-2026-469,financials,Net loss narrowed 28% in FY25 with revenue up 25%.,src_b53be2b7fbe199f50700
-layoff-2026-470_context_0,layoff-2026-470,revision,Fewer cuts because staff could apply for more vacancies and the company keeps growing.,src_5912f50c642813298b9b
-layoff-2026-470_context_1,layoff-2026-470,union_dispute,"Unions called the reorganisation unnecessary given plans to hire 20,000.",src_962a2fc1a7801d9622f4
-layoff-2026-472_context_0,layoff-2026-472,history,After Meta's 2025 investment some customers halted work and Scale cut 14%; it has since shifted toward custom AI solutions.,src_f20ba47abab9f31b6a34
-layoff-2026-472_context_1,layoff-2026-472,revenue,"Revenue projected above $1bn this year (Forbes, via Business Insider).",src_f20ba47abab9f31b6a34
-layoff-2026-473_context_0,layoff-2026-473,voluntary,Participation was voluntary and subject to company approval.,src_7bd2626abb9452d0aef6
-layoff-2026-473_context_1,layoff-2026-473,results,Q3 revenue and recurring revenue grew about 11-12%.,src_7bd2626abb9452d0aef6
-layoff-2026-473_context_2,layoff-2026-473,company_declined,Search excerpt: a representative declined to say where affected workers worked or why the buyout is happening.,src_c70470477fd8764319c5
-layoff-2026-473_context_3,layoff-2026-473,earlier_round_rationale,CEO's memo for an earlier 2026 restructuring cited becoming AI-first; it is not about this program.,src_674b95464d935d0840c4
-layoff-2026-474_context_0,layoff-2026-474,competition_from_ai_labs,Fortune and outside commentators point to AI labs selling their own coding tools; the company gives no reason.,src_edc0cdeaa35410ec6aaf
-layoff-2026-474_context_1,layoff-2026-474,funding,It raised $11M at a $100M valuation a year earlier and spent $2M on its domain.,src_2a85c7e34ed3dd7f116b
-layoff-2026-475_context_0,layoff-2026-475,no_reason_given,Neither Magic Leap nor the Public Investment Fund has publicly explained the cuts; London headquarters closed and a new CEO is being sought.,src_7fee50f3231b4c719a53
-layoff-2026-475_context_1,layoff-2026-475,financing,PIF-controlled; added $205M in late 2025 after years of weak headset sales.,src_571829f0ddc19bef7cd8
-layoff-2026-476_context_0,layoff-2026-476,acquirer_pattern,Bending Spoons typically makes deep cuts after acquisitions.,src_9ae77ee3c9c5c66a54d5
-layoff-2026-476_context_1,layoff-2026-476,deal,"Bought for about $1.36 billion, about 90% below peak valuation; Miro had prior cuts in 2023 and 2024.",src_972027b54e0eeeb4798b
-layoff-2026-476_context_2,layoff-2026-476,acquisition,The post announcing the cuts presents them as a transition under Bending Spoons ownership.,src_b862ad634c1b0ab1e71e
-layoff-2026-477_context_0,layoff-2026-477,no_company_figures,IBM declined to disclose numbers.,src_2314a7d183a39466a1ea
-layoff-2026-478_context_0,layoff-2026-478,record_revenue,Company projects 2026 as a record revenue year and 2027 higher still.,src_b8574f971a81b5914e6b
-layoff-2026-478_context_1,layoff-2026-478,rounds,About 110 cut in January and 55 in June; about 365 across three rounds.,src_5eee1fc8acf54a64079b
-layoff-2026-479_context_0,layoff-2026-479,company_performance,Q3 revenue rose 16% and operating income 15%.,src_de88a464bb909ec99c79
-layoff-2026-479_context_1,layoff-2026-479,ai_costs,"R&D expense rose 35% in Q3, partly cloud and AI costs; the CFO said in October AI sped up shipping while headcount stayed flat. Neither is given as the reason.",src_df013cb729d952daeca4
-layoff-2026-479_context_2,layoff-2026-479,prior_savings,"Contractors, open roles, real estate and vendor spend were cut earlier in 2026.",src_936fdfc7ab8d18fa423f
-layoff-2026-480_context_0,layoff-2026-480,growth_by_hiring,The CEO says the company solved problems by adding people and that slowed it down ('That is on me').,src_dcd925f8d991c56b757f
-layoff-2026-480_context_1,layoff-2026-480,finances,The CEO says they acted while the business is strong.,src_dcd925f8d991c56b757f
-layoff-2026-482_context_0,layoff-2026-482,financials,Passed $400m ARR a week earlier; revenue targets not lowered.,src_60b03b8ee730839db853
-layoff-2026-482_context_1,layoff-2026-482,company_wording,CEO says a revolution in software development changed what a small team can do; the memo does not name AI and the company denies replacing roles with AI tools.,src_60b03b8ee730839db853
-layoff-2026-483_context_0,layoff-2026-483,repeat_rounds,At least the third reported round since Bain's 2024 deal; one in December 2025.,src_904d54cd5f2daa0a9251
-layoff-2026-483_context_1,layoff-2026-483,divestiture,PowerSchool sold its India-based Neverskip business the same week.,src_904d54cd5f2daa0a9251
-layoff-2026-483_context_2,layoff-2026-483,workforce_trend,Revelio Labs estimates headcount fell about 12% from June 2024 to June 2026.,src_904d54cd5f2daa0a9251
-layoff-2026-484_context_0,layoff-2026-484,earlier_cuts_and_pricing,Sitch trimmed staff earlier in 2026 and recently switched to a free model; it had raised about $9M.,src_f8aaafec03bdddfdbc98
-layoff-2026-485_context_0,layoff-2026-485,leadership,Board says performance has not met expectations; COO named interim CEO.,src_6432bd28829c0225bf3b
-layoff-2026-485_context_1,layoff-2026-485,financial_position,"Q3 revenue down 8.1% to $64.5M, net loss $82.8M; plant-based meat demand has weakened.",src_6432bd28829c0225bf3b
-layoff-2026-485_context_2,layoff-2026-485,savings,$5-6M cash compensation savings over 12 months; one-time charges $1.2-1.6M.,src_4ff64cf0313b04e410c2
-layoff-2026-486_context_0,layoff-2026-486,market_maturity,Founder says agentic commerce is at least two years from mainstream and revenue models to offset token costs must mature.,src_87355fd9565cf8756227
-layoff-2026-486_context_1,layoff-2026-486,competition,Flipkart and Meesho are expanding their own AI shopping features; no source says this caused the closure.,src_87355fd9565cf8756227
-layoff-2026-487_context_0,layoff-2026-487,headcount_base,48 employees plus five executives in March 2026; a 2023 round cut about 20%.,src_c3912decc0c3a5c2c684
-layoff-2026-487_context_1,layoff-2026-487,press_size,Calcalist says dozens are being laid off; the company gave no number.,src_c3912decc0c3a5c2c684
-layoff-2026-488_context_0,layoff-2026-488,spac,"MAK terminated the merger in October, saying UniUni exceeded its maximum cumulative pre-tax loss.",src_30e3ade7759905f416c2
-layoff-2026-488_context_1,layoff-2026-488,losses,"US$118M net loss in fiscal 2025 after $74M the year before, despite raising over $285M.",src_0a44f0a71377543dfe5f
-layoff-2026-488_context_2,layoff-2026-488,operations,Operations in Canada reported as functioning normally.,src_0a44f0a71377543dfe5f
+layoff-2026-260_context_0,layoff-2026-260,new_leadership,A new CEO took over in June.,src_c6d4e80bf9c8fa94252c
+layoff-2026-260_context_1,layoff-2026-260,later_round,"In August the company disclosed a plan affecting about 12%, initiated in the second quarter.",src_c6d4e80bf9c8fa94252c
+layoff-2026-261_context_0,layoff-2026-261,ai_link_not_established,Dow Jones places the cut beside other AI-driven software layoffs and notes Sprout AI product launches; Sprout does not name AI as a reason.,src_57c4d5262a9b506039e6
+layoff-2026-261_context_1,layoff-2026-261,restructuring_cost,Expected pre-tax charges of $18-20 million.,src_57c4d5262a9b506039e6
+layoff-2026-263_context_0,layoff-2026-263,business_performance,"Reuters sets the cuts against weak consumer units and higher chip costs versus record chip profits; offered as contrast, not as the company's reason.",src_0194a53ac9d4cfcd6043
+layoff-2026-263_context_1,layoff-2026-263,speculation,An employee voices concern that resources are being focused on chips.,src_0194a53ac9d4cfcd6043
+layoff-2026-263_context_2,layoff-2026-263,related_filing,Samsung SDS America indicated 179 potential cuts; Samsung says that relocation is unrelated to layoffs or restructuring.,src_0c09336eedbda24f202c
+layoff-2026-264_context_0,layoff-2026-264,business_performance,"Reuters sets the cuts against weak consumer units and higher chip costs versus record chip profits; offered as contrast, not as the company's reason.",src_0194a53ac9d4cfcd6043
+layoff-2026-264_context_1,layoff-2026-264,speculation,An employee voices concern that resources are being focused on chips.,src_0194a53ac9d4cfcd6043
+layoff-2026-264_context_2,layoff-2026-264,related_filing,Samsung SDS America indicated 179 potential cuts; Samsung says that relocation is unrelated to layoffs or restructuring.,src_0c09336eedbda24f202c
+layoff-2026-266_context_0,layoff-2026-266,ai_link_not_established,"The pivot targets AI display glasses, a product market; no source says AI changed the work.",src_8d331366a5be770e0bdc
+layoff-2026-267_context_0,layoff-2026-267,bankruptcy,Filed Chapter 11 on July 15 and continues operating while restructuring.,src_9a60068a863feb135430
+layoff-2026-267_context_1,layoff-2026-267,token_scandal,Market-making scandal and founder termination preceded the filing.,src_acb9439cc24eda3b1ae5
+layoff-2026-267_context_2,layoff-2026-267,work_transfer,Move Industries took over development in December 2025.,src_9a60068a863feb135430
+layoff-2026-268_context_0,layoff-2026-268,ai_link_not_established,InterviewPal asserts an AI-driven restructuring without any source; WSC's product is AI-based but Calcalist gives no AI link.,src_aecb859c41ba86946c9a
+layoff-2026-269_context_0,layoff-2026-269,ai_link_not_established,The cuts hit an AI development group while Amazon says AI remains a priority; no AI mechanism given.,src_7e4d3e487412a86265cc
+layoff-2026-269_context_1,layoff-2026-269,leadership_change,AGI leadership changed in late 2025 and February 2026.,src_a97ed59e2a8480e71dd5
+layoff-2026-270_context_0,layoff-2026-270,renovation,Both sites are expected to reopen after upgrades; notices give no reason for choosing them.,src_831c62afdd983f3d6b70
+layoff-2026-270_context_1,layoff-2026-270,transfers,"Over 300 Homestead workers accepted transfers, per a spokesperson.",src_3bb479d8079b6749d2b7
+layoff-2026-271_context_0,layoff-2026-271,stock_pressure,TNW notes the stock had lost more than half its value in 2026; not linked by the company to the cut.,src_f3a9b05ccb8f624f5fe4
+layoff-2026-272_context_0,layoff-2026-272,return_to_office,Remote staff on the team told to relocate to hub offices.,src_ec49e32bd13dfe276001
+layoff-2026-272_context_1,layoff-2026-272,ai_hiring_slowdown,In May Uber said AI would slow hiring; not about this cut.,src_44fad0a612231a459642
+layoff-2026-273_context_0,layoff-2026-273,leadership,Top executives were replaced in June as a sale was explored (seen in search results only).,src_28848eae32f8d09f2d82
+layoff-2026-273_context_1,layoff-2026-273,legal_history,Founders pleaded guilty in 2022 and were pardoned in 2025; not stated as a reason.,src_4b24428cf20313b3a534
+layoff-2026-275_context_0,layoff-2026-275,agency_replaced,"CEO said he fired an outside agency and built an in-house team using AI tools, timed late 2025 to January 2026.",src_fef0dc6f8bad8984d443
+layoff-2026-276_context_0,layoff-2026-276,rapid_hiring,City AM sources say cuts appear designed to return the marketing team to its previous size.,src_8111a9855d503cd96a62
+layoff-2026-277_context_0,layoff-2026-277,lawsuit,Cut came three months after a US jury found Papaya liable in the Skillz false-advertising suit.,src_ea8be48e4908ab5e40ab
+layoff-2026-278_context_0,layoff-2026-278,token_crash,BMX token fell sharply and users reported withdrawal delays; no source states this as the cause.,src_93a4fe4bf72c5f4d46c0
+layoff-2026-278_context_1,layoff-2026-278,leadership,Former global CEO says he was terminated July 24 and not consulted.,src_b460a319c0be424adfd8
+layoff-2026-278_context_2,layoff-2026-278,sector,Follows BitMEX's closure announcement.,src_b5daf9162f5344dd2aef
+layoff-2026-279_context_0,layoff-2026-279,ownership_change,First restructuring under Byron Allen; memo mentions synergies across his portfolio.,src_211b9df461377219b8dd
+layoff-2026-279_context_1,layoff-2026-279,ai_link_not_established,A new BuzzFeed AI division exists under Peretti; no source says AI caused the cut.,src_42661b42676977be4b24
+layoff-2026-279_context_2,layoff-2026-279,business_context,Advertising revenue down nearly 20% and wider net loss.,src_42661b42676977be4b24
+layoff-2026-280_context_0,layoff-2026-280,ai_link_not_established,"The startup is said to be automating internal operations with AI, not stated as the reason for the cut.",src_05e42e38c68ae6ae973e
+layoff-2026-280_context_1,layoff-2026-280,earlier_round,Earlier rounds in 2025 and earlier in 2026.,src_c676553fd926c4770d1f
+layoff-2026-281_context_0,layoff-2026-281,ai_link_not_established,Luno cites automation and tools changing its resource model; not described as AI.,src_eebf2a43784b7748e919
+layoff-2026-281_context_1,layoff-2026-281,earlier_round,35% cut in January 2023.,src_eebf2a43784b7748e919
+layoff-2026-282_context_0,layoff-2026-282,flat_headcount_target,CEO said early 2026 the company would end the year with the same headcount.,src_8564ecfcaba271945d1b
+layoff-2026-286_context_0,layoff-2026-286,continued_hiring,CEO says the company continues to hire.,src_063b9bf7264b3f6095bf
+layoff-2026-286_context_1,layoff-2026-286,divestiture,Upserve was sold in April.,src_ae27b68e699339e47cc3
+layoff-2026-287_context_0,layoff-2026-287,revenue,CEO says revenue was real and a smaller business was possible.,src_87fcbc52226e3f21c1db
+layoff-2026-289_context_0,layoff-2026-289,strategy,"Bloomberg also reports FalconX is refocusing Singapore on derivatives, withdrawing a license application and expanding in Europe; not stated as cause.",src_5f19f41206e18b6236ab
+layoff-2026-289_context_1,layoff-2026-289,company_size,About 350 employees before the cut.,src_5f19f41206e18b6236ab
+layoff-2026-290_context_0,layoff-2026-290,failed_acquisition,Prospective buyer unexpectedly withdrew on August 2.,src_1af28a85108ad15ef4b7
+layoff-2026-290_context_1,layoff-2026-290,earlier_expansion,"Acquired farms in Texas, Georgia and Colorado in 2025.",src_f422d6aeaa20a89239fc
+layoff-2026-292_context_0,layoff-2026-292,ai_link_not_established,CEO had called Zillow increasingly AI-native; the company denies a connection to these cuts.,src_f465fbbf30e39e40f417
+layoff-2026-292_context_1,layoff-2026-292,investment_support,"HR email says the restructuring helps operate efficiently and support investments, unspecified.",src_64c25b4c73af7bdbcfd6
+layoff-2026-294_context_0,layoff-2026-294,competition,"CNBC notes rising competition from Amazon, Walmart, TikTok Shop and Temu.",src_77ee6eceb005d301712c
+layoff-2026-294_context_1,layoff-2026-294,ai_link_not_established,"CEO says AI is changing how all work, while denying it drove the cut.",src_2d50b5a1f2c37f7632cf
+layoff-2026-295_context_0,layoff-2026-295,ai_link_not_established,IBTimes sets the cut beside Alphabet AI spending; no stated link.,src_952db0004d7afc60d397
+layoff-2026-295_context_1,layoff-2026-295,earlier_cloud_cuts,TNW mentions earlier Google Cloud cuts without tying them to this notice.,src_2dc6c29c214eeef1d448
+layoff-2026-296_context_0,layoff-2026-296,earlier_round,A 5% reduction was made earlier in the year.,src_28715cebc272917b7fb2
+layoff-2026-296_context_1,layoff-2026-296,market_backdrop,Google AI answers reduced traditional search traffic.,src_28715cebc272917b7fb2
+layoff-2026-299_context_0,layoff-2026-299,strong_results,Record quarterly revenue reported in early August; not presented as a reason.,src_0e04948f5bb4b6fa81c6
+layoff-2026-300_context_0,layoff-2026-300,ai_link_not_established,TechCrunch and TNW note wider use of AI in moderation; TikTok did not cite AI.,src_7c6c09c77ddce3de1db8
+layoff-2026-300_context_1,layoff-2026-300,us_venture,TNW notes the new US joint venture could explain it; speculation.,src_eb3845b33498d44addde
+layoff-2026-301_context_0,layoff-2026-301,ai_link_not_established,The Next Web says filings do not mention AI and the company has not spelled out whether automation drove the cuts.,src_b3c4e102753dea77cc15
+layoff-2026-301_context_1,layoff-2026-301,earlier_ai_remarks,Benioff's remarks about needing fewer support staff date to 2025.,src_0ffe71c97f56e5917754
+layoff-2026-302_context_0,layoff-2026-302,earlier_round,VideoAmp cut about 20% in 2024 and eliminated its CMO role earlier in 2026.,src_cfe44115d1c6339ac4dd
+layoff-2026-302_context_1,layoff-2026-302,sector,Digiday places it amid consolidation in TV measurement; a source warns against causal links between announcements.,src_75ffba580975e086fd65
+layoff-2026-303_context_0,layoff-2026-303,customer_budgets,Failory: ClimateAi said customers often lacked a standing budget for climate adaptation; not tied by the company to the closure.,src_585d3603bfb8fc04397e
+layoff-2026-305_context_0,layoff-2026-305,performance,Revenue and ARR were down year over year.,src_b1b66eee6ba3ed4d9760
+layoff-2026-305_context_1,layoff-2026-305,new_leadership,New CEO since June.,src_b1b66eee6ba3ed4d9760
+layoff-2026-306_context_0,layoff-2026-306,ai_link_not_established,Founder notes the product was built by hand without Claude; no AI link to the closure.,src_0a5f2942030df02db2c7
+layoff-2026-308_context_0,layoff-2026-308,company_growth_claim,CEO says the adjustment equips the firm for continued growth and the team remains its largest ever.,src_0b1da8784fe52b26a021
+layoff-2026-308_context_1,layoff-2026-308,fund_assets_decline,The Block notes Bitwise's flagship index fund net assets fell 31% in the first seven months of 2026.,src_c96e4847450f3801da5c
+layoff-2026-308_context_2,layoff-2026-308,acquisition,Chorus One acquisition completed in February; not linked to the cut by any source.,src_c96e4847450f3801da5c
+layoff-2026-309_context_0,layoff-2026-309,ai_link_not_established,The pivot product was aimed at AI-era work and customers build alternatives in-house; no source says AI changed demand enough to force closure.,src_a5ea55bbcecc81b033ff
+layoff-2026-309_context_1,layoff-2026-309,runway,The company still had years of runway and is returning cash.,src_a5ea55bbcecc81b033ff
+layoff-2026-311_context_0,layoff-2026-311,later_round,Further games layoffs were reported in November 2026 after the company-wide October cuts.,src_ef7e4e10e594da939ff2
+layoff-2026-312_context_0,layoff-2026-312,ai_hiring,Company continues recruiting AI-experienced staff.,src_70cff04d4b51f6391a32
+layoff-2026-313_context_0,layoff-2026-313,talent_hire,"Some staff including the CEO joined Google Chrome; reported as a hire, not an acquisition, and not stated as the cause.",src_d672a6607e70c67e0005
+layoff-2026-313_context_1,layoff-2026-313,category_crowding,Failory discusses a crowded automation category and maintenance burden as its own commentary.,src_d052fdfe5989d051c3b9
+layoff-2026-314_context_0,layoff-2026-314,failed_contracts,Some city contracts faltered or never started.,src_2d503c4ab9ae111036cf
+layoff-2026-316_context_0,layoff-2026-316,earlier_leadership_changes,Five senior executives were removed in April (search result only).,src_746ec8ae31f15cf89609
+layoff-2026-317_context_0,layoff-2026-317,earlier_round,TikTok had announced the Nashville office closure two weeks earlier; no source ties its reasons to Bellevue.,src_9844c54d792d1a8dcb8f
+layoff-2026-318_context_0,layoff-2026-318,still_hiring,Company says it is backfilling and has 277 open roles.,src_b5af04076e7ab324d51a
+layoff-2026-320_context_0,layoff-2026-320,insolvency,Failory says the company filed for insolvency in July 2026.,src_890ac311fdd959a988e6
+layoff-2026-321_context_0,layoff-2026-321,asset_sale,Key technology and assets acquired by Echo as part of the wind-down.,src_fdd247d9d457dfb90e24
+layoff-2026-322_context_0,layoff-2026-322,strong_results,Record revenue and profit driven by AI demand.,src_8b6ba8dcb12d15ebc729
+layoff-2026-322_context_1,layoff-2026-322,espp_timing,Workers resent timing before a share purchase plan; outlets and an outside consultant see no link.,src_8b6ba8dcb12d15ebc729
+layoff-2026-322_context_2,layoff-2026-322,cost_comparison,A recruiter says Israeli engineers cost more than Indian ones; general remark.,src_7b3ccaa0aa467ea35a00
+layoff-2026-323_context_0,layoff-2026-323,competition,Intense competition from NALA and LemFi in the corridor.,src_0d17e8f9e046b1e64dcb
+layoff-2026-323_context_1,layoff-2026-323,redeployment,Most MonieWorld team members are being redeployed within the group.,src_0d17e8f9e046b1e64dcb
+layoff-2026-325_context_0,layoff-2026-325,cash_burn,Entrackr notes high cash burn and a pending raise; its link to the cuts is the outlet's suggestion.,src_5d02640f8c4c3cb967c3
+layoff-2026-327_context_0,layoff-2026-327,ai_link_not_established,KOMO frames the notice amid the AI push and AI investment across rounds; no source gives AI as the reason for these 121 cuts.,src_01fc34b363695d10a82a
+layoff-2026-327_context_1,layoff-2026-327,general_direction,HRKatha notes the CEO pushes a leaner AI-driven model; general remark.,src_464467f1f830d8623067
+layoff-2026-327_context_2,layoff-2026-327,analyst_view,"FinanceFeeds argues Amazon is not cutting to pay for AI; general reading of the company, not a company denial.",src_1f14d8dc1f5d926b5682
+layoff-2026-329_context_0,layoff-2026-329,ai_link_not_established,Press mentions workforce concerns about AI without any source tying AI to these roles.,src_fc1fd1d4409831afda91
+layoff-2026-330_context_0,layoff-2026-330,competition,Inc42 notes the market is dominated by well-funded quick-commerce firms.,src_06a91477a15fa7279479
+layoff-2026-331_context_0,layoff-2026-331,ai_link_not_established,TOI mentions a broader industry trend toward outsourcing and automation; not tied to this cut as AI.,src_07d8c4ca84188f9eb9be
+layoff-2026-331_context_1,layoff-2026-331,earlier_round,Inc42 says an April 2025 layoff came as the company increased AI use; earlier round.,src_43af397cb84cabe66593
+layoff-2026-332_context_0,layoff-2026-332,no_reason_given,Neither filing gives a reason or mentions AI.,src_c0925d4568b3d7daa438
+layoff-2026-332_context_1,layoff-2026-332,ai_link_not_established,The blog argues AI spending makes an AI framing plausible; no source ties AI to these notices.,src_c0925d4568b3d7daa438
+layoff-2026-333_context_0,layoff-2026-333,funding,Raised a $45 million Series C in February and described growth; no reason for the cut given.,src_cce68589a9c005cf3701
+layoff-2026-334_context_0,layoff-2026-334,business_performance,"Revenue was up about 42% year on year, so weak demand is unlikely per the outlet.",src_86431f36fe31041ad52b
+layoff-2026-335_context_0,layoff-2026-335,ai_link_not_established,"NRN notes Wonder plans to invest new funding in AI and robotics, without linking that to the cut.",src_ef1e4a061d4130e4b09f
+layoff-2026-336_context_0,layoff-2026-336,market_shift,"Company post says the market has shifted (search summary only, not quoted).",src_5b7a4f75b397bfa6b3ae
+layoff-2026-338_context_0,layoff-2026-338,sector_remark,Outlet places the cuts within a broader wave at India capability centres as companies push AI-led efficiency.,src_05f9882a9b4be177bfb0
+layoff-2026-339_context_0,layoff-2026-339,robotaxi_competition,Outlets and analysts frame the cuts against robotaxi competition.,src_a0e4723e04e70283e292
+layoff-2026-339_context_1,layoff-2026-339,market_exit_same_day,Uber also confirmed leaving Nigeria and Uganda; no stated link to the job cuts.,src_a0e4723e04e70283e292
+layoff-2026-339_context_2,layoff-2026-339,strong_growth,Revenue growth remained strong.,src_a0e4723e04e70283e292
+layoff-2026-339_context_3,layoff-2026-339,remote_work_ended,Most remote staff must move to offices.,src_a0e4723e04e70283e292
+layoff-2026-340_context_0,layoff-2026-340,market_timing,Company says the category is only now beginning to be funded.,src_43a2e62b682480f60d5c
+layoff-2026-340_context_1,layoff-2026-340,residual_operations,"Resources, screening test and referrals remain available; Berlin headquarters stays open per the article.",src_43a2e62b682480f60d5c
+layoff-2026-342_context_0,layoff-2026-342,ai_link_not_established,KRON4 says it is not known if AI was a factor; outside experts speak generally about AI in tech layoffs.,src_33364e73359c62ea5ded
+layoff-2026-342_context_1,layoff-2026-342,business_context,Second-quarter net income down 12% and branded checkout slowdown amid competition; not tied by a source to this filing specifically.,src_2ce11afe69f2521230d8
+layoff-2026-343_context_0,layoff-2026-343,slowing_growth,Adweek places the cut after the slowest revenue growth since 2020 and competitive pressure.,src_715c3c83fcf76b75c31b
+layoff-2026-343_context_1,layoff-2026-343,ai_link_not_established,"CFO Dive mentions AI changing the media landscape as background, not as a reason for the cut.",src_ace97104e63697a23da5
+layoff-2026-344_context_0,layoff-2026-344,prior_customer_acquisition,CEO had said in June the company was not attracting enough new customers; not stated as a reason for the cut.,src_f9938c9617d7fba4cb15
+layoff-2026-344_context_1,layoff-2026-344,results,Fiscal Q4 revenue up 25% year on year.,src_6312a15d952abef80cd5
+layoff-2026-346_context_0,layoff-2026-346,partnerships_ended,BetaKit notes loyalty card partnerships with Tim Hortons and Hudson's Bay ended this year; no link to the cut is made.,src_7e51fa6218484b0c400c
+layoff-2026-347_context_0,layoff-2026-347,ai_link_not_established,A Free Press Journal headline mentions increased AI spending; its text does not link it to these cuts.,src_92ca135e7d29de46b1b0
+layoff-2026-347_context_1,layoff-2026-347,further_cuts,Up to 25% of electronics sales and marketing staff could eventually be affected.,src_0519e97e06be478cc9f5
+layoff-2026-347_context_2,layoff-2026-347,earnings,FY25 revenue and profit rose.,src_0519e97e06be478cc9f5
+layoff-2026-351_context_0,layoff-2026-351,parallel_hiring,Capacity notes continued hiring in AI-related roles.,src_e094bc45057b712bf668
+layoff-2026-352_context_0,layoff-2026-352,earlier_rounds,Roughly 319 of 435 jobs cut in an earlier restructuring; not this event.,src_48b9e7189f06254beaee
+layoff-2026-352_context_1,layoff-2026-352,entity_scope,Administration covers GT Flow Ltd; a new holding structure had been set up in 2025.,src_48b9e7189f06254beaee
+layoff-2026-355_context_0,layoff-2026-355,results,2025 revenue fell 17% and losses widened; heavy interest costs.,src_d20c00b08cb72f2228a2
+layoff-2026-355_context_1,layoff-2026-355,lost_clients,Two large clients moved volume away in 2024 and have since returned.,src_d20c00b08cb72f2228a2
+layoff-2026-355_context_2,layoff-2026-355,ai_link_not_established,Dagens PS notes management does not mention AI.,src_d20c00b08cb72f2228a2
+layoff-2026-356_context_0,layoff-2026-356,later_report,"Bloomberg via Macworld says several recently reduced groups include Fitness+, some cuts for performance and others for product direction, without saying which applies here.",src_7fb6ede21582238197e7
+layoff-2026-357_context_0,layoff-2026-357,ai_link_not_established,Earlier company memo remarks about AI concerned product and technology teams; the WARN letter and statement on these cuts do not mention AI.,src_42e6af94d2262c80db0a
+layoff-2026-362_context_0,layoff-2026-362,continued_hiring,Workday plans to keep hiring in strategic areas.,src_9503f9bd80a63dc8982b
+layoff-2026-363_context_0,layoff-2026-363,revenue_guidance_cut,Blaize lowered 2026 revenue guidance in early October; not tied to the cut by a source read.,src_cd581464b095fbabecf0
+layoff-2026-364_context_0,layoff-2026-364,affected_level,Affected roles are understood to be in people management.,src_888fcac7a33a050be2b9
+layoff-2026-365_context_0,layoff-2026-365,funding,The cut follows a USD 100 million Tether investment and stablecoin expansion.,src_39c9cf366c159deff4f9
+layoff-2026-366_context_0,layoff-2026-366,stock_decline,Boston Globe notes the cuts come amid a stock slump; no source states it as a reason from the company.,src_4ea347f93fd1b60c38b7
+layoff-2026-367_context_0,layoff-2026-367,earlier_rounds_overhiring,"Bezos attributed the earlier 30,000 cuts to pandemic overhiring.",src_5f778613a118f076332d
+layoff-2026-368_context_0,layoff-2026-368,competition_speculation,Skift says Booking's B2B consolidation may have been a factor; stated as possibility only.,src_2a661d5b76cd37258d9c
+layoff-2026-368_context_1,layoff-2026-368,leadership_change,Co-founder Dakota Smith left; link unclear per BetaKit.,src_f8e8563cd04abc9cff56
+layoff-2026-369_context_0,layoff-2026-369,public_backlash,Opposition to the surveillance network is reported as background.,src_3371b8230ff0bc1a081f
+layoff-2026-370_context_0,layoff-2026-370,cash,Company estimated to hold hundreds of millions of dollars in cash.,src_df49611bbfbbd89f4f7a
+layoff-2026-371_context_0,layoff-2026-371,ai_link_not_established,"The new owner also plans to invest in AI features; the press mentions smaller teams and AI features as central, without saying AI drives the cut.",src_2fa7f5464c9055e50c4f
+layoff-2026-371_context_1,layoff-2026-371,acquisition,Bending Spoons bought Airtable for $1.28 billion.,src_2fa7f5464c9055e50c4f
+layoff-2026-373_context_0,layoff-2026-373,bankruptcy,"The filing says high costs, litigation and regulatory matters left insufficient cash flow.",src_7bb669e3da6d1fef991e
+layoff-2026-373_context_1,layoff-2026-373,conditional_wind_down,The CEO says the platform will be wound down if no bid keeps it operating.,src_b2fa807e4b0dbdf2380f
+layoff-2026-374_context_0,layoff-2026-374,ai_link_not_established,The Logic recalls the CEO saying in July that AI reduced staffing needs; that referred to the earlier round.,src_7c52136a16b477d2f90f
+layoff-2026-376_context_0,layoff-2026-376,owner_underperformance_guess,CTech says Schwarz Group appears not to have developed the business as hoped; outlet speculation about the sale.,src_69d7860fb71b2fc7c818
+layoff-2026-377_context_0,layoff-2026-377,slowing_growth,"Press notes stagnating viewing, a co-CEO saying growth was too slow, and competition from YouTube; the memo says business is strong.",src_fa1457e7b00631c126b7
+layoff-2026-378_context_0,layoff-2026-378,ai_link_not_established,CEO cites AI-driven growth opportunities and Reuters mentions AI-powered location intelligence focus; no source says AI caused this cut.,src_c3ca42dd8a9ffe0c6812
+layoff-2026-378_context_1,layoff-2026-378,weak_results,Q3 revenue fell 6% and missed consensus.,src_eb2f48adbf56fa7dc321
+layoff-2026-378_context_2,layoff-2026-378,earlier_round,300 jobs cut in 2025 amid AI embrace; not this event.,src_eb2f48adbf56fa7dc321
+layoff-2026-379_context_0,layoff-2026-379,seniority,Social posts suggest several cuts at director and senior levels.,src_c6c44dcc58050609d13d
+layoff-2026-381_context_0,layoff-2026-381,redeployment,Some people were moved into new roles; leavers get severance.,src_8e3dd23b3ab13b225a50
+layoff-2026-382_context_0,layoff-2026-382,merger,Dialpad and Ada announced a combination on November 4; no source links it to the cut.,src_b075b9dff3e923f34c9c
+layoff-2026-383_context_0,layoff-2026-383,financial_results,An aggregator says the cut followed results below management expectations; no stated causal quote read.,src_7fe06ee513e94fc6c680
+layoff-2026-384_context_0,layoff-2026-384,demand_weakness,"Reports note weak handset demand from high memory prices, not stated as the memo reason.",src_7961d6e049f7f5ab6fce
+layoff-2026-384_context_1,layoff-2026-384,ai_link_not_established,Outlet notes a pivot to AI data centre and edge computing; the memo as reported does not tie the cut to AI.,src_ff6c322f87b8d643852c
+layoff-2026-385_context_0,layoff-2026-385,debt_renegotiation,Insiders: cuts spread out to improve Q4 revenue ahead of a June debt renegotiation.,src_454849b21b81ea80c0bd
+layoff-2026-385_context_1,layoff-2026-385,leadership_turmoil,Follows the failed September board attempt to oust the CEO; not stated as a cause.,src_454849b21b81ea80c0bd
+layoff-2026-386_context_0,layoff-2026-386,lbo_debt,Bloomberg notes the $55 billion buyout left about $18 billion in debt and a savings plan; not stated by EA as reason.,src_4c61fb4b72bd77562865
+layoff-2026-387_context_0,layoff-2026-387,acquisition,VIP was bought by Warburg Pincus last year and acquired Encompass Technologies a month earlier.,src_1bd6ca712e5c4d189fa0
+layoff-2026-387_context_1,layoff-2026-387,worker_account,An employee says staff were pushed to teach AI tools their jobs; not stated as the cause.,src_b796fb8b173736a2e82c
+layoff-2026-388_context_0,layoff-2026-388,depop,Depop acquisition completed in July; not linked to the cut.,src_10b07450434313a235aa
+layoff-2026-388_context_1,layoff-2026-388,earlier_round,February round of about 800.,src_10b07450434313a235aa
+layoff-2026-389_context_0,layoff-2026-389,ai_link_not_established,"The post lists in-house AI to resolve merchant issues among focus areas, not as a cause of the cuts.",src_43c41840fe675f6b29e2
+layoff-2026-390_context_0,layoff-2026-390,termination_charges,$12-17M expected for employee terminations.,src_3c16b5e666490c59e1cd
+layoff-2026-390_context_1,layoff-2026-390,pending_acquisition,Instacart's newsroom lists a DoorDash agreement to acquire it; no source read links it to this cut.,src_b2b6fc2a99467c124e76
+layoff-2026-391_context_0,layoff-2026-391,earlier_rounds,Fifth round of layoffs in under three years.,src_059bef516817c638e268
+layoff-2026-391_context_1,layoff-2026-391,new_market,The company is developing a transformer for AI data centers; no source links it to the cut.,src_471daa28c71b84044c63
+layoff-2026-392_context_0,layoff-2026-392,ai_link_not_established,Press frames the company as AI customer service and mentions AI jitters; nobody links AI to the cut.,src_4f9d163604c35942a64c
+layoff-2026-393_context_0,layoff-2026-393,earlier_rounds,Bezos attributed earlier cuts to pandemic-era hiring.,src_6c82aa4fe3712e74cbed
+layoff-2026-393_context_1,layoff-2026-393,timing,Cuts came the same day as new device launches.,src_6c82aa4fe3712e74cbed
+layoff-2026-394_context_0,layoff-2026-394,profitable,Memo says the business is profitable.,src_e3cc194b6f7ac380b7a6
+layoff-2026-394_context_1,layoff-2026-394,cto_departure,CTO Ali Dasdan leaves; no source ties it causally to the cut.,src_e3cc194b6f7ac380b7a6
+layoff-2026-395_context_0,layoff-2026-395,other_country,"Cuts were also reported in the Philippines, uncounted.",src_81e6501fbaa20c89abe8
+layoff-2026-397_context_0,layoff-2026-397,funding,Company raised $5.5M in 2023 and $2M in 2025.,src_4413e75a33c5a4c92893
+layoff-2026-398_context_0,layoff-2026-398,ai_link_not_established,"Company says it continues investing in Robin, its autonomous IT technology, and does not link the cut to AI.",src_8e461d0f03ce99cbd53e
+layoff-2026-399_context_0,layoff-2026-399,slowing_growth,"Deadline notes slower growth, viewership and share price.",src_ae0c023a5a78e82bacdc
+layoff-2026-400_context_0,layoff-2026-400,prior_voluntary_program,Voluntary separation offers in September reportedly drew insufficient uptake.,src_99c8081d89c2329dedb7
+layoff-2026-400_context_1,layoff-2026-400,ownership,Owner EQT was reportedly considering a sale in March; no source links it to the cut.,src_ab9f51c8b2c31abdc330
+layoff-2026-401_context_0,layoff-2026-401,ai_link_not_established,The memo says the way of working is changing without naming AI; The Verge and TechCrunch note AI products and vibe-coding competition.,src_4ca5045e7ee7fda1529c
+layoff-2026-402_context_0,layoff-2026-402,losses_and_valuation,Market value fell over 75% since listing and losses widened; CTech gives this as background.,src_59ff4ea7197a54d048aa
+layoff-2026-402_context_1,layoff-2026-402,executive_pay_cut,"Dealroom, citing Bizportal, reports a temporary 15% executive pay cut.",src_82cde01604ff9b58249f
+layoff-2026-403_context_0,layoff-2026-403,revenue_decline,Q3 revenue fell 8.9% year on year.,src_831b12250020f2d9adaa
+layoff-2026-403_context_1,layoff-2026-403,ai_link_not_established,StockStory discusses AI adoption as strategy but no read source ties this cut to AI.,src_421a6be8a98c8d10916e
+layoff-2026-404_context_0,layoff-2026-404,slowing_growth,CEO says growth slowed for the first time in a decade; 2026 growth forecast was cut in August.,src_0a8b8ff0321cd3fe73f2
+layoff-2026-404_context_1,layoff-2026-404,ai_link_not_established,"The note says new technology is transforming what people create; press mentions AI concerns, but no AI mechanism is stated for the cuts.",src_0a8b8ff0321cd3fe73f2
+layoff-2026-405_context_0,layoff-2026-405,activist_pressure,Jana Partners had urged a larger savings target.,src_3716f3c6356d5a6c7beb
+layoff-2026-405_context_1,layoff-2026-405,product_exits,Plans to exit more than a dozen non-core products; not tied to specific job cuts.,src_3716f3c6356d5a6c7beb
+layoff-2026-405_context_2,layoff-2026-405,ai_link_not_established,PeopleMatters says the CEO pointed to an AI-focused approach in plans to simplify; not stated as cause of the cuts.,src_0a7285044b9271b4c8bb
+layoff-2026-406_context_0,layoff-2026-406,profitability_pressure,Calcalist says a possible Actimize sale could add pressure to reduce costs; speculative.,src_9b4cfb704b5d5eb3fc59
+layoff-2026-406_context_1,layoff-2026-406,weak_sales,Customers had delayed contracts in the first half of 2026; not tied to the cut by the company.,src_fe8df015871c29671d5c
+layoff-2026-407_context_0,layoff-2026-407,ai_link_not_established,"Business Insider notes the email did not mention AI, only better tools for routine tasks.",src_4762e65e1fa565b7b301
+layoff-2026-407_context_1,layoff-2026-407,earlier_round,February 2026 cut was tied by Dorsey to AI; affected staff now get a similar separation package.,src_4762e65e1fa565b7b301
+layoff-2026-407_context_2,layoff-2026-407,company_results,Cuts came days after Block reported better-than-expected Q3 results; no source links them.,src_4762e65e1fa565b7b301
+layoff-2026-408_context_0,layoff-2026-408,peer_pattern,Decrypt notes other crypto firms cut staff citing markets or AI; it attributes neither to Circle.,src_c9c4b21c140ec5a2b995
+layoff-2026-408_context_1,layoff-2026-408,results,The quarter was profitable.,src_c9c4b21c140ec5a2b995
+layoff-2026-410_context_0,layoff-2026-410,leadership_change,Two of three co-founders announced departures.,src_b66322162aefbc4485ca
+layoff-2026-410_context_1,layoff-2026-410,demand_note,HLTH reports the CEO framed it as alignment with growth priorities rather than a decline in demand.,src_cd9e7d572a37e5a81f16
+layoff-2026-411_context_0,layoff-2026-411,business_change,The advertising business was wound down in Q3 to concentrate on software; no source ties it to this cut.,src_dad2ea30b656a0bce3f9
+layoff-2026-413_context_0,layoff-2026-413,contract_exits,Company is exiting or not renewing acquired contracts with negative gross margins and shifting to hosted services; reported alongside the cut.,src_e333f108c24122320dd0
+layoff-2026-413_context_1,layoff-2026-413,results,Record Q3 revenue with a wider adjusted EBITDA loss and lower gross margin.,src_7b2d1685eec66272eeb1
+layoff-2026-414_context_0,layoff-2026-414,ai_link_not_established,"Company refers to a 'rare moment in health care and AI' when explaining the realignment, without naming an AI mechanism.",src_ed1c2c967a7ec57c29f3
+layoff-2026-415_context_0,layoff-2026-415,stock_drop,CTech places the cuts amid a sharp share price fall after Q3 results.,src_0e3fec053d01ba38df86
+layoff-2026-415_context_1,layoff-2026-415,smaller_workforce,"CEO called a smaller workforce a gorgeous situation on the Q3 call, before these cuts.",src_0e3fec053d01ba38df86
+layoff-2026-416_context_0,layoff-2026-416,growth,ARR passed $200m in May 2026.,src_ce1d5a5afe2bc4e38eec
+layoff-2026-416_context_1,layoff-2026-416,earlier_rounds,About 100 cut in November 2025 and 40 in February 2026.,src_ce1d5a5afe2bc4e38eec
+layoff-2026-418_context_0,layoff-2026-418,ai_link_not_established,Company builds generative AI products; no source links AI to the cut.,src_58d9942bc25526679031
+layoff-2026-418_context_1,layoff-2026-418,funding,Raised $50 million in June 2025.,src_58d9942bc25526679031
+layoff-2026-419_context_0,layoff-2026-419,ai_link_not_established,"Outlets cite Google changes, agentic AI competition and SEO headwinds as business pressures, not as stated reasons for the cut.",src_e8fa42b9aa41a4c1f263
+layoff-2026-419_context_1,layoff-2026-419,activist_investor,Starboard pressure and TheFork sale preceded the cut.,src_981df79a3a681fdba2b5
+layoff-2026-420_context_0,layoff-2026-420,hiring,"About 290 open positions, concentrated in managed transportation.",src_afc8d3319fd9923b0008
+layoff-2026-420_context_1,layoff-2026-420,office_consolidation,Frisco and Tinley Park offices consolidated.,src_afc8d3319fd9923b0008
+layoff-2026-420_context_2,layoff-2026-420,performance_expectations,Memo stresses accountability; performance is not stated as the selection mechanism.,src_afc8d3319fd9923b0008
+layoff-2026-422_context_0,layoff-2026-422,results,Q3 revenue fell to $12.1 million and guidance was lowered.,src_fdcc16fc7ec8fcf9e696
+layoff-2026-423_context_0,layoff-2026-423,competition,Rival Kalshi has overtaken Polymarket in monthly trading volume.,src_dde433de625f5b8f9fcc
+layoff-2026-423_context_1,layoff-2026-423,new_leadership,"New executives, including a first CFO, joined and reviewed staffing.",src_dde433de625f5b8f9fcc
+layoff-2026-423_context_2,layoff-2026-423,contractors,"More than half of those affected were contractors, according to a person familiar.",src_dde433de625f5b8f9fcc
+layoff-2026-426_context_0,layoff-2026-426,profitability,CEO says the core business remains highly profitable.,src_53cb170e48ad454b3db3
+layoff-2026-427_context_0,layoff-2026-427,share_price,Press notes recent share decline and Lumentum deal; neither linked to the cut.,src_d4a834a615f8e585994b
+layoff-2026-428_context_0,layoff-2026-428,ai_link_not_established,Cuts came days after a $30 million commitment to AI products; Cointelegraph says Kong did not directly link the layoffs to the new strategy.,src_46c436197c542b75d7f8
+layoff-2026-429_context_0,layoff-2026-429,competitive_pressure,247 Wall St. reports compute cost and lagging benchmarks as pressures on video generation.,src_9a0262600a3f13c19395
+layoff-2026-429_context_1,layoff-2026-429,no_company_confirmation,SpaceX has not confirmed the layoffs.,src_9a0262600a3f13c19395
+layoff-2026-430_context_0,layoff-2026-430,ai_link_not_established,The AI pivot announcement coincided with the final layoffs; no source says AI replaced or changed the work.,src_40bda7672d65e5b1e9b6
+layoff-2026-431_context_0,layoff-2026-431,company_disclosure_gap,No figure given for global November layoffs.,src_4c80f27a627c90330423
+layoff-2026-432_context_0,layoff-2026-432,weak_results,Q3 net income fell 74% and market value dropped.,src_67ee8770d46a8d94d454
+layoff-2026-433_context_0,layoff-2026-433,analyst_speculation,A consultant suspects cost discipline and over-hiring more than AI.,src_1765b70479954aed4c77
+layoff-2026-433_context_1,layoff-2026-433,policy,Expired ACA subsidies may be reducing patient visits.,src_1765b70479954aed4c77
+layoff-2026-434_context_0,layoff-2026-434,weak_results,Q3 revenue down 30% and monthly qualified users down 19%; outlet places the cut beside these results.,src_30a44f962b65f772c507
+layoff-2026-435_context_0,layoff-2026-435,management_change,New CEO and other executive changes preceded the cut.,src_63ca860e57b72351798b
+layoff-2026-435_context_1,layoff-2026-435,strong_results,Came days after Q3 revenue rose 18%.,src_63ca860e57b72351798b
+layoff-2026-437_context_0,layoff-2026-437,chapter11,Chapter 11 filed June 7; debt and going-concern doubts are background.,src_7c34a7a7ac2e16352c7b
+layoff-2026-439_context_0,layoff-2026-439,support_teams,CEO says support and success teams are not affected.,src_56837c8acf84911b3141
+layoff-2026-441_context_0,layoff-2026-441,ai_spending_limits,Salesforce set AI token budgets the same week; no source says this caused the cuts.,src_084455157a395e4f3947
+layoff-2026-441_context_1,layoff-2026-441,investor_concern,Coverage notes stock fall and fears AI will disrupt software; not linked to these cuts.,src_084455157a395e4f3947
+layoff-2026-442_context_0,layoff-2026-442,earlier_rounds,Repeated rounds since 2023.,src_cb3410eb8f49dc5e2fef
+layoff-2026-443_context_0,layoff-2026-443,ai_usage,Q3 shareholder letter says AI tools already improved product and engineering velocity; not stated as a cause of the cut.,src_8af1aeb3e213c194b08f
+layoff-2026-444_context_0,layoff-2026-444,earlier_round,"The May round was linked by its CEO to investment in silicon, optics, security and employee AI use; not restated for November.",src_2727d66cb2a80400116b
+layoff-2026-444_context_1,layoff-2026-444,ai_link_not_established,SDxCentral says there is no suggestion this week’s layoffs relate to Cisco’s work with Codex.,src_841ec396e7b42d7db82d
+layoff-2026-445_context_0,layoff-2026-445,ai_link_not_established,Business News Today raises AI as a possibility but says the company has not established it.,src_0cc8509684b1c84117b1
+layoff-2026-445_context_1,layoff-2026-445,unverified_aggregator_claim,"InterviewPal asserts cost alignment, slower demand and AI pressure, citing an unlinked outlet; treated as unsupported.",src_8635d141827002d72a53
+layoff-2026-446_context_0,layoff-2026-446,earlier_round,A March 2026 restructuring had already cut staff.,src_0948851350e3ea2c00b0
+layoff-2026-449_context_0,layoff-2026-449,anonymous_claims,A Blind post alleged 24-hour resignation deadlines and further cuts; unverified.,src_e22c492767ecbd4f4c9f
+layoff-2026-449_context_1,layoff-2026-449,ai_link_not_established,Inc42 mentions Google's AI investment as general backdrop.,src_e22c492767ecbd4f4c9f
+layoff-2026-450_context_0,layoff-2026-450,funding,Gopuff raised $250 million in November 2025.,src_333d1e6d24a7e221850c
+layoff-2026-451_context_0,layoff-2026-451,outlet_analysis,"One outlet notes the official reason is speed and structure, not AI replacing staff.",src_de917259ff90ed5286ea
+layoff-2026-453_context_0,layoff-2026-453,voluntary_options,SBS will study internal mobility and voluntary departures.,src_c1e7416f99ed2662f69b
+layoff-2026-454_context_0,layoff-2026-454,other,"SAP stated that AI is changing its environment and roles will change, but that no decisions have been made on further measures.",src_33d98bc4a60fd6df41c1
+layoff-2026-454_context_1,layoff-2026-454,other,Other departments were reportedly asked to find cost reductions.,src_0d6e1df8b891f6c4410d
+layoff-2026-455_context_0,layoff-2026-455,competition,Rising quick-commerce competition.,src_4f6bdae9c43cce75532c
+layoff-2026-456_context_0,layoff-2026-456,due_diligence,"Moneycontrol, via TechCrunch and Inc42: the round fell through after diligence found revenue discrepancies.",src_6b99468b971a3e02dec1
+layoff-2026-457_context_0,layoff-2026-457,automation_of_notices,Layoffs were conducted through automated emails; not a reason.,src_e41beb780ceb73a3e454
+layoff-2026-457_context_1,layoff-2026-457,leadership_turmoil,Follows the failed board attempt to remove the CEO and executive departures.,src_e41beb780ceb73a3e454
+layoff-2026-458_context_0,layoff-2026-458,retraction,The CEO removed the post and apologized for how departed colleagues were described.,src_749b751734a80ecbf6a7
+layoff-2026-459_context_0,layoff-2026-459,merger_debt,CTech recounts the debt taken on for the Outbrain-Teads merger.,src_dc5b0eed058824e0e4e8
+layoff-2026-459_context_1,layoff-2026-459,listing_warning,Nasdaq compliance notices around the same time.,src_8123e322161835bfd697
+layoff-2026-460_context_0,layoff-2026-460,earlier_ai_memo,Fox recalls Jassy 2025 memo on AI reducing corporate headcount; not tied to this cut.,src_9ec2815eca2d3ce8b38d
+layoff-2026-460_context_1,layoff-2026-460,timing,Coincided with AWS re:Invent.,src_f8ec13cc608880a7c6ae
+layoff-2026-462_context_0,layoff-2026-462,earlier_round,Coverage places the filing after the larger May reduction without tying the 70 jobs to that plan.,src_01b77f4d43c5c0d326ba
+layoff-2026-464_context_0,layoff-2026-464,earlier_rounds,Several earlier 2026 rounds reported.,src_037bc86bbd0adfc54fee
+layoff-2026-464_context_1,layoff-2026-464,ai_native_teams,Memo says product and engineering move to an AI-native way of working; not stated as a cause of cuts.,src_ed8c18ef5acecdff8770
+layoff-2026-465_context_0,layoff-2026-465,revenue_decline,"Outlet notes Q3 revenue down about 17% and weaker recurring revenue, without the company tying the cut to it.",src_d5eaa1f5b5939c712341
+layoff-2026-465_context_1,layoff-2026-465,ai_link_not_established,Outlet frames the restructuring around AI; no source says AI caused this cut.,src_d5eaa1f5b5939c712341
+layoff-2026-466_context_0,layoff-2026-466,reorganization,The memo consolidates drones into one product-technical team; not stated as a reason for the cut.,src_b42a9024403404b9fc3d
+layoff-2026-466_context_1,layoff-2026-466,earlier_round,The memo refers to a recent Voluntary Separation Program.,src_b42a9024403404b9fc3d
+layoff-2026-468_context_0,layoff-2026-468,press_paraphrase_substitution,Ctech paraphrases the letter as AI tools increasingly taking over tasks; quoted text does not say which tasks.,src_2c890d93828a38836d31
+layoff-2026-468_context_1,layoff-2026-468,portfolio_weakness,CEO: revenue challenging across much of organic portfolio.,src_2c890d93828a38836d31
+layoff-2026-468_context_2,layoff-2026-468,earlier_round,January 2026 cut of about 500.,src_2c890d93828a38836d31
+layoff-2026-469_context_0,layoff-2026-469,ipo,Spinny is preparing to list; not linked to the cut.,src_b53be2b7fbe199f50700
+layoff-2026-469_context_1,layoff-2026-469,earlier_round,300 cut in 2023.,src_b53be2b7fbe199f50700
+layoff-2026-470_context_0,layoff-2026-470,fewer_cuts,Plan adjustments and growth created more vacancies.,src_68e688fbe6519962c3d5
+layoff-2026-471_context_0,layoff-2026-471,aggregator_speculation,An aggregator ties the cuts to digital media pressure and AI tools without naming a source.,src_8904d1ae3f1c8ae57d38
+layoff-2026-471_context_1,layoff-2026-471,ownership,Search results say TechCrunch was acquired by Regent in 2025.,src_8194aa6fd0df713e8697
+layoff-2026-472_context_0,layoff-2026-472,ai_link_not_established,"Business Insider notes Scale is doubling down on custom AI solutions, but no source says money or people move from the cut team to it.",src_f20ba47abab9f31b6a34
+layoff-2026-472_context_1,layoff-2026-472,business_context,"Meta investment led some customers to halt business, and a 14% layoff followed in 2025; not linked to this cut.",src_f20ba47abab9f31b6a34
+layoff-2026-473_context_0,layoff-2026-473,refill,Company expects to refill some positions and make other investments.,src_beb72add91bdfb8edcfb
+layoff-2026-473_context_1,layoff-2026-473,efficiency_reading,Business News Today suggests management is pursuing organisational efficiency alongside growth; the outlet's guess.,src_7bd2626abb9452d0aef6
+layoff-2026-473_context_2,layoff-2026-473,reason_withheld,Company declined to say why it is conducting the buyout.,src_c70470477fd8764319c5
+layoff-2026-474_context_0,layoff-2026-474,product_change,App builder and Skydive platform wind down; company says it is taking a new direction.,src_2a85c7e34ed3dd7f116b
+layoff-2026-474_context_1,layoff-2026-474,competition,Crowded vibe-coding market and earlier App Store removals; neither is linked to staff cuts.,src_2a85c7e34ed3dd7f116b
+layoff-2026-475_context_0,layoff-2026-475,no_company_explanation,"Neither Magic Leap nor the Public Investment Fund has publicly explained the cuts, per WhatJobs.",src_7fee50f3231b4c719a53
+layoff-2026-476_context_0,layoff-2026-476,speculation,Interviewpal speculates about over-hiring and automation without evidence for this cut.,src_1b65281772e4457c0bcb
+layoff-2026-477_context_0,layoff-2026-477,company_statement,"International Finance says IBM confirmed the layoffs, citing regular workforce evaluation, without reasons for Costa Rica.",src_3a7d40487048a6f0b2a1
+layoff-2026-478_context_0,layoff-2026-478,ai_link_not_established,Company mentions rapid changes in the technology sector without naming AI.,src_b8574f971a81b5914e6b
+layoff-2026-478_context_1,layoff-2026-478,results,Company projects 2026 as a record revenue year.,src_b8574f971a81b5914e6b
+layoff-2026-479_context_0,layoff-2026-479,ai_link_not_established,"Fortune notes the memo does not mention AI, while placing the cut amid AI's upheaval of music.",src_de88a464bb909ec99c79
+layoff-2026-479_context_1,layoff-2026-479,locations,"Proposed closure of Netherlands office and smaller engineering footprint in Germany, subject to consultation.",src_936fdfc7ab8d18fa423f
+layoff-2026-479_context_2,layoff-2026-479,results,Q3 revenue up 16%; memo says the business is strong.,src_de88a464bb909ec99c79
+layoff-2026-480_context_0,layoff-2026-480,no_ai_link,The post on the cut does not mention AI.,src_dcd925f8d991c56b757f
+layoff-2026-480_context_1,layoff-2026-480,past_hiring,The CEO says the company solved problems by adding people; he does not call it overhiring.,src_dcd925f8d991c56b757f
+layoff-2026-481_context_0,layoff-2026-481,figure_disputed,A company spokesperson disputed the figure of 80 and gave no other.,src_ccf1a54a80f49343df22
+layoff-2026-481_context_1,layoff-2026-481,ai_link_not_established,Radial has an AI-native software suite; not linked to the cut.,src_ccf1a54a80f49343df22
+layoff-2026-482_context_0,layoff-2026-482,performance,ARR passed $400mm; revenue goals unchanged.,src_60b03b8ee730839db853
+layoff-2026-482_context_1,layoff-2026-482,strategy,Company plans to expand from compliance into risk and security; not stated as cause of cuts.,src_60b03b8ee730839db853
+layoff-2026-483_context_0,layoff-2026-483,earlier_rounds,Earlier reorganization in December 2025 and about 175 jobs in August 2024.,src_904d54cd5f2daa0a9251
+layoff-2026-483_context_1,layoff-2026-483,divestiture,"Sale of Neverskip business announced the same week, not linked to the cut.",src_904d54cd5f2daa0a9251
+layoff-2026-483_context_2,layoff-2026-483,cut_locations,Employees in India and North America were notified.,src_904d54cd5f2daa0a9251
+layoff-2026-484_context_0,layoff-2026-484,earlier_round,Staff were trimmed earlier in 2026.,src_f8aaafec03bdddfdbc98
+layoff-2026-484_context_1,layoff-2026-484,founder_departures,A cofounder left in February and the CEO founded another AI company in 2025; not linked to the closure.,src_f8aaafec03bdddfdbc98
+layoff-2026-484_context_2,layoff-2026-484,sector_remark,Business Insider notes the dating business is tough and incumbents are adding AI; general remarks.,src_f8aaafec03bdddfdbc98
+layoff-2026-485_context_0,layoff-2026-485,weak_performance,"Board says financial and operational performance has not met expectations, said of the CEO change.",src_e1831a4da7a8f34a21fe
+layoff-2026-485_context_1,layoff-2026-485,demand,Reuters notes sluggish plant-based demand as background.,src_e1831a4da7a8f34a21fe
+layoff-2026-485_context_2,layoff-2026-485,leadership_change,Founder Ethan Brown stepped down as CEO.,src_e1831a4da7a8f34a21fe
+layoff-2026-486_context_0,layoff-2026-486,market_timing,Founder says some bets were made too early and others held too long.,src_87355fd9565cf8756227
+layoff-2026-488_context_0,layoff-2026-488,canada_normal,"Operations in Canada are functioning normally, so a 100% company shutdown is not supported.",src_0a44f0a71377543dfe5f
+layoff-2026-488_context_1,layoff-2026-488,losses,$118 million net loss in fiscal 2025.,src_0a44f0a71377543dfe5f
+layoff-2026-488_context_2,layoff-2026-488,job_risk,A failure would cost sortation workers and drivers their jobs (gig and subcontracted).,src_0a44f0a71377543dfe5f
+layoff-2026-491_context_0,layoff-2026-491,transfer_option,"Affected staff may apply for other roles, including at the new Swedesboro plant.",src_8d17f0172323f5c01a04

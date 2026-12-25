@@ -1,0 +1,1370 @@
+[
+ {
+  "key": "K9230",
+  "company": "Rapyd",
+  "event": {
+   "event_date": "2026-05-28",
+   "country": "Israel",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://www.calcalistech.com/ctechnews/article/h1r00jfrgzl",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.ice.co.il/finance/news/article/1114627",
+   "https://www.israelhayom.com/2026/05/28/two-tech-giants-announce-israel-layoffs/",
+   "https://www.rapyd.net/blog/",
+   "https://www.calcalistech.com/ctechnews/article/h1r00jfrgzl",
+   "https://en.globes.co.il/en/article-rapyd-to-lay-off-30-and-replace-them-overseas-1001481833"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_work_redesign",
+    "A": {
+     "code": "ai_work_redesign",
+     "summary": "CEO letter says AI is now the centralized system running operations, changing how work is done.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/h1r00jfrgzl"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K4603",
+  "company": "AI21 Labs",
+  "event": {
+   "event_date": "2026-05-18",
+   "country": "Israel",
+   "figure_to_verify": {
+    "laid_off": 110,
+    "pct": 0.61
+   },
+   "starting_link": "https://en.globes.co.il/en/article-shashuas-ai21-labs-laying-off-60-of-employees-1001543241",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.globes.co.il/news/article.aspx?did=1001543233",
+   "https://en.globes.co.il/en/article-shashuas-ai21-labs-laying-off-60-of-employees-1001543241",
+   "https://www.ai21.com/blog/",
+   "https://www.ynetnews.com/business/article/skkze8ujfx",
+   "https://www.calcalistech.com/ctechnews/article/rjwumhukfx"
+  ],
+  "items": [
+   {
+    "item": "pct",
+    "A": 0.61,
+    "B": 0.6
+   },
+   {
+    "item": "reason:financial_distress",
+    "A": "not recorded",
+    "B": {
+     "code": "financial_distress",
+     "summary": "Company concluded selling models alone was not a sufficiently sustainable revenue stream.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/rjwumhukfx"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K8914",
+  "company": "Adda247",
+  "event": {
+   "event_date": "2026-05-10",
+   "country": "India",
+   "figure_to_verify": {
+    "laid_off": 200,
+    "pct": 0.2
+   },
+   "starting_link": "https://www.whalesbook.com/news/English/tech/Adda247-Cuts-Staff-Ahead-of-IPO-Signals-Profitability-Push/6a00cbb0707d23e84421af77",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://inc42.com/buzz/adda247-lays-off-20-workforce-ahead-of-ipo/",
+   "https://www.whalesbook.com/news/English/tech/Adda247-Cuts-Staff-Ahead-of-IPO-Signals-Profitability-Push/6a00cbb0707d23e84421af77",
+   "https://entrackr.com/news/google-backed-adda247-lays-off-over-200-employees-11823560",
+   "https://www.outlookbusiness.com/corporate/whats-behind-adda247s-fresh-round-of-layoffs-before-its-market-debut-read-here",
+   "https://www.business-standard.com/companies/start-ups/adda247-lays-off-over-20-employees-amid-restructuring-and-ipo-plans-126051000564_1.html",
+   "https://www.adda247.com/blog/"
+  ],
+  "items": [
+   {
+    "item": "reason:organizational_realignment",
+    "A": "not recorded",
+    "B": {
+     "code": "organizational_realignment",
+     "summary": "Company says it made structural adjustments to sharpen focus and improve execution.",
+     "attribution": "company_stated",
+     "source_url": "https://inc42.com/buzz/adda247-lays-off-20-workforce-ahead-of-ipo/"
+    }
+   },
+   {
+    "item": "attribution:cost_cutting",
+    "A": {
+     "code": "cost_cutting",
+     "summary": "Employee accounts describe cost reduction and shuttered exam verticals; company explanation remains general. IPO timing is context.",
+     "attribution": "worker_reported",
+     "source_url": "https://www.business-standard.com/companies/start-ups/adda247-lays-off-over-20-employees-amid-restructuring-and-ipo-plans-126051000564_1.html"
+    },
+    "B": {
+     "code": "cost_cutting",
+     "summary": "Sources say the company wants to lower costs and losses before an IPO.",
+     "attribution": "press_reported",
+     "source_url": "https://www.outlookbusiness.com/corporate/whats-behind-adda247s-fresh-round-of-layoffs-before-its-market-debut-read-here"
+    }
+   },
+   {
+    "item": "reason:ipo_prep",
+    "A": "not recorded",
+    "B": {
+     "code": "ipo_prep",
+     "summary": "Reports frame the restructuring as ahead of the planned IPO.",
+     "attribution": "press_reported",
+     "source_url": "https://entrackr.com/news/google-backed-adda247-lays-off-over-200-employees-11823560"
+    }
+   },
+   {
+    "item": "reason:performance_cull",
+    "A": "not recorded",
+    "B": {
+     "code": "performance_cull",
+     "summary": "Junior employees were told selection was performance-linked.",
+     "attribution": "worker_reported",
+     "source_url": "https://inc42.com/buzz/adda247-lays-off-20-workforce-ahead-of-ipo/"
+    }
+   },
+   {
+    "item": "date",
+    "A": "2026-05-10",
+    "B": "2026-04-30"
+   },
+   {
+    "item": "functions",
+    "A": [
+     "content",
+     "operations",
+     "product_design"
+    ],
+    "B": [
+     "content",
+     "product_design"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "K4020",
+  "company": "ASML",
+  "event": {
+   "event_date": "2026-01-28",
+   "country": "Netherlands",
+   "figure_to_verify": {
+    "laid_off": 1700,
+    "pct": null
+   },
+   "starting_link": "https://www.asml.com/en/news/press-releases/2026/strengthening-focus-on-engineering-and-innovation",
+   "other_events_same_company": [
+    {
+     "key": "K9826",
+     "date": "2026-12-03",
+     "laid_off": 441
+    }
+   ]
+  },
+  "links": [
+   "https://www.tomshardware.com/tech-industry/asml-to-lay-off-employees-despite-ai-chip-boom-and-record-high-stock-price-company-to-streamline-it-and-technology-departments-proposed-cuts-mostly-affect-leadership-roles",
+   "https://nltimes.nl/2026/01/28/unions-criticize-asml-laying-staff-despite-expansion-plans",
+   "https://www.dutchnews.nl/2026/01/after-record-year-asml-is-to-cut-1700-jobs-mainly-in-nl/",
+   "https://bits-chips.com/article/asml-cuts-1700-leadership-roles-to-declutter/",
+   "https://rte.ie/news/business/2026/0128/1555484-asmls-fourth-quarter-bookings-beat-expectations/",
+   "https://news.bgov.com/artificial-intelligence/asml-plans-to-cut-1-700-jobs-to-reduce-management-layers-1",
+   "https://www.asml.com/en/news/press-releases/2026/strengthening-focus-on-engineering-and-innovation"
+  ],
+  "items": [
+   {
+    "item": "pct",
+    "A": null,
+    "B": 0.038
+   },
+   {
+    "item": "functions",
+    "A": [
+     "engineering",
+     "it_security"
+    ],
+    "B": []
+   },
+   {
+    "item": "laid_off",
+    "A": null,
+    "B": 1700
+   },
+   {
+    "item": "denials",
+    "A": [],
+    "B": [
+     {
+      "target": "financial_distress",
+      "speaker": "company",
+      "summary": "ASML says it is making the changes at a moment of strength.",
+      "source_url": "https://www.tomshardware.com/tech-industry/asml-to-lay-off-employees-despite-ai-chip-boom-and-record-high-stock-price-company-to-streamline-it-and-technology-departments-proposed-cuts-mostly-affect-leadership-roles"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "K2355",
+  "company": "Aleph Farms",
+  "event": {
+   "event_date": "2026-06-02",
+   "country": "Israel",
+   "figure_to_verify": {
+    "laid_off": 10,
+    "pct": null
+   },
+   "starting_link": "https://www.calcalistech.com/ctechnews/article/ppgzisqav",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.greenqueen.com.hk/aleph-farms-explains-latest-layoffs-as-global-alignment-of-asset-light-strategy/",
+   "https://www.ice.co.il/finance/news/article/1115329",
+   "https://www.calcalistech.com/ctechnews/article/ppgzisqav",
+   "https://aleph-farms.com/news/"
+  ],
+  "items": [
+   {
+    "item": "reason:work_relocation",
+    "A": {
+     "code": "work_relocation",
+     "summary": "CEO: Israel is adopting the asset-light model used in Switzerland and Singapore, with production moving to external manufacturing partners.",
+     "attribution": "company_stated",
+     "source_url": "https://www.greenqueen.com.hk/aleph-farms-explains-latest-layoffs-as-global-alignment-of-asset-light-strategy/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:financial_distress",
+    "A": {
+     "code": "financial_distress",
+     "summary": "Calcalist places the cut in a company that faced a severe cash crunch last year and is seeking to complete a new fundraising round.",
+     "attribution": "reported_inference",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/ppgzisqav"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:strategic_pivot",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_pivot",
+     "summary": "Company changes to a production model relying mainly on outside manufacturers.",
+     "attribution": "press_reported",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/ppgzisqav"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K9566",
+  "company": "Enphase Energy",
+  "event": {
+   "event_date": "2026-01-23",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 160,
+    "pct": 0.06
+   },
+   "starting_link": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825",
+   "other_events_same_company": [
+    {
+     "key": "K3029",
+     "date": "2026-11-20",
+     "laid_off": 320
+    }
+   ]
+  },
+  "links": [
+   "https://taiyangnews.info/business/enphase-energy-q4-2025-revenue-drops-announces-layoffs",
+   "https://www.pv-tech.org/enphase-to-cut-160-jobs-globally-as-q4-microinverter-shipments-drop-to-682mw/",
+   "https://www.pv-magazine.com/2026/02/03/enphase-energy-cuts-about-6-of-workforce",
+   "https://stocktitan.net/sec-filings/ENPH/8-k-enphase-energy-inc-reports-material-event-2ccf1fde29c6.html",
+   "https://www.stockopedia.com/share-prices/enphase-energy-NMQ:ENPH/news/enphase-energy-to-lay-off-about-160-employees-updated-019e6a06-6997-7271-8ef2-ef70c983e64f/",
+   "https://pv-magazine-usa.com/2026/02/02/enphase-energy-cuts-about-6-of-workforce/",
+   "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825",
+   "https://investor.enphase.com/static-files/52a97dd9-eddc-49dd-9ef1-1fb34605f662"
+  ],
+  "items": [
+   {
+    "item": "evidence:work_relocation",
+    "question": "support or reject with a readable page",
+    "A": {
+     "code": "work_relocation",
+     "summary": "Reuters, seen only as a search summary: certain functions move to lower-cost regions.",
+     "attribution": "company_stated",
+     "source_url": "https://www.stockopedia.com/share-prices/enphase-energy-NMQ:ENPH/news/enphase-energy-to-lay-off-about-160-employees-updated-019e6a06-6997-7271-8ef2-ef70c983e64f/"
+    },
+    "B": null
+   },
+   {
+    "item": "reason:strategic_pivot",
+    "A": {
+     "code": "strategic_pivot",
+     "summary": "Limits R&D in adjacent initiatives such as portable energy and balcony solar.",
+     "attribution": "company_stated",
+     "source_url": "https://pv-magazine-usa.com/2026/02/02/enphase-energy-cuts-about-6-of-workforce/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K6932",
+  "company": "MicroVision",
+  "event": {
+   "event_date": "2026-03-03",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 49,
+    "pct": null
+   },
+   "starting_link": "https://www.bizjournals.com/seattle/news/2026/03/03/microvision-lidar-redmond-layoffs-warn-cars.html",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.accessnewswire.com/newsroom/en/aerospace-and-defense/microvision-announces-fourth-quarter-and-full-year-2025-results-1143561",
+   "https://www.bizjournals.com/seattle/news/2026/03/03/microvision-lidar-redmond-layoffs-warn-cars.html",
+   "https://www.fool.com/earnings/call-transcripts/2026/03/04/microvision-mvis-q4-2025-earnings-transcript",
+   "https://opentools.ai/news/microvision-plans-major-shake-up-with-layoffs-at-redmond-hq",
+   "https://www.warntracker.com/layoff/microvision-2026-04-30",
+   "https://www.geekwire.com/2026/microvision-layoffs-impact-senior-level-engineering-roles/",
+   "https://halloftechnologie.blogspot.com/2026/03/microvision-layoffs-impact-senior-level.html",
+   "https://finviz.com/news/330058/microvision-announces-fourth-quarter-and-full-year-2025-results",
+   "https://www.sec.gov/Archives/edgar/data/65770/000149315226008898/R28.htm",
+   "https://ir.microvision.com/sec-filings/all-sec-filings/content/0001493152-26-008862/0001493152-26-008862.pdf",
+   "https://www.layofftracker.us/layoff-tracker/microvision-redmond-wa-apr-2026-layoffs/vHKxNF"
+  ],
+  "items": [
+   {
+    "item": "functions",
+    "A": [
+     "engineering",
+     "it_security",
+     "operations"
+    ],
+    "B": []
+   },
+   {
+    "item": "reason:m_and_a",
+    "A": {
+     "code": "m_and_a",
+     "summary": "Company links the reduction plan to streamlining after the Luminar and Scantinel asset acquisitions.",
+     "attribution": "company_stated",
+     "source_url": "https://finviz.com/news/330058/microvision-announces-fourth-quarter-and-full-year-2025-results"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:work_relocation",
+    "A": {
+     "code": "work_relocation",
+     "summary": "Company says engineering and operations functions move from Redmond to Orlando.",
+     "attribution": "company_stated",
+     "source_url": "https://finviz.com/news/330058/microvision-announces-fourth-quarter-and-full-year-2025-results"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K5364",
+  "company": "Credit Karma",
+  "event": {
+   "event_date": "2026-05-30",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 117,
+    "pct": null
+   },
+   "starting_link": "https://www.thestreet.com/employment/credit-karma-lays-off-hundreds-despite-631m-revenue-jump",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.warntracker.com/layoff/credit-karma-2026-07-31",
+   "https://www.thestreet.com/employment/credit-karma-lays-off-hundreds-despite-631m-revenue-jump",
+   "https://www.intuit.com/blog/news-social/architecting-intuit-for-a-new-chapter-of-growth/",
+   "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000024/fy26q3-ex9902.htm",
+   "https://siliconangle.com/2026/05/20/intuit-cuts-17-staff-focus-ai-refuses-blame-ai/",
+   "https://www.pulse.bot/cmo-pulse/news/credit-karma-cuts-117-jobs-despite-631-m-revenue-jump-sparking-brand-concerns-b6c69316-2a85-4ada-bb81-e7b9dcd8e060/",
+   "https://www.aol.com/articles/credit-karma-lays-off-hundreds-153300000.html"
+  ],
+  "items": [
+   {
+    "item": "counted",
+    "A": {
+     "counted": true,
+     "why": "include: WARN notice for 117 Oakland workers, filed May 20 with July 31 effective date. ADJUDICATE: it appears to be a local share of Intuit's May 20 cut of 17% (same dates, TurboTax/Credit Karma overlap); if an Intuit event is listed, recode as part_of_another. Coded include only because no Intuit "
+    },
+    "B": {
+     "counted": false,
+     "why": "{\"reason\": \"part_of_another_announcement\", \"counted_in\": \"layoff-2026-155\", \"note\": \"Subset of the Intuit plan. Remains in the first-half edition, which predates this rule.\"}"
+    }
+   },
+   {
+    "item": "functions",
+    "A": [],
+    "B": [
+     "content",
+     "corporate",
+     "engineering",
+     "it_security",
+     "marketing",
+     "people",
+     "product_design",
+     "support"
+    ]
+   },
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "ai",
+      "speaker": "company",
+      "summary": "Intuit CEO said none of the cut had to do with AI.",
+      "source_url": "https://siliconangle.com/2026/05/20/intuit-cuts-17-staff-focus-ai-refuses-blame-ai/"
+     }
+    ],
+    "B": []
+   },
+   {
+    "item": "reason:ai_investment_reallocation",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_investment_reallocation",
+     "summary": "The parent company employee letter includes Credit Karma reductions in the same announced reallocation plan that funds an AI-native platform. Retain that plan-level context without claiming every local role was replaced by AI; possible overlap with the parent announcement remains.",
+     "attribution": "company_stated",
+     "source_url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000024/fy26q3-ex9902.htm"
+    }
+   },
+   {
+    "item": "date",
+    "A": "2026-05-20",
+    "B": "2026-05-30"
+   }
+  ]
+ },
+ {
+  "key": "K3458",
+  "company": "Character.AI",
+  "event": {
+   "event_date": "2026-10-13",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://www.cnbc.com/2026/10/13/character-ai-chapter-11-disney-bid.html",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.cnbc.com/2026/10/13/character-ai-chapter-11-disney-bid.html",
+   "https://www.computerworld.com/?p=4236464",
+   "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/",
+   "https://techstartups.com/2026/10/13/character-ai-files-for-bankruptcy-as-disney-moves-to-buy-ai-startups-assets-for-20-million/",
+   "https://fourweekmba.com/ai-character-ai-staff-fell-13-in-3-months-before-its-app-sale/"
+  ],
+  "items": [
+   {
+    "item": "reason:financial_distress",
+    "A": "not recorded",
+    "B": {
+     "code": "financial_distress",
+     "summary": "Bankruptcy filings say high costs plus potential litigation liabilities and regulatory engagement left the company unable to generate enough cash to support the business.",
+     "attribution": "company_stated",
+     "source_url": "https://www.cnbc.com/2026/10/13/character-ai-chapter-11-disney-bid.html"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K7834",
+  "company": "Business Insider",
+  "event": {
+   "event_date": "2026-12-02",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.25
+   },
+   "starting_link": "https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://talkingbiznews.com/highlighted-news/business-insider-layoffs-here-are-the-memos/",
+   "https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/",
+   "https://thenextweb.com/news/business-insider-cuts-25-percent-staff-ai",
+   "https://www.aljazeera.com/economy/2026/12/2/business-insider-cuts-a-quarter-of-its-staff-in-major-layoffs",
+   "https://pressgazette.co.uk/publishers/digital-journalism/business-insider-cuts/"
+  ],
+  "items": [
+   {
+    "item": "reason:demand_decline",
+    "A": {
+     "code": "demand_decline",
+     "summary": "TheWrap: overhaul comes amid declining web traffic; memo says search and social traffic is less reliable.",
+     "attribution": "company_stated",
+     "source_url": "https://talkingbiznews.com/highlighted-news/business-insider-layoffs-here-are-the-memos/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "performance_cull",
+      "speaker": "company",
+      "summary": "Memo says the decisions do not reflect the value of those leaving.",
+      "source_url": "https://talkingbiznews.com/highlighted-news/business-insider-layoffs-here-are-the-memos/"
+     }
+    ],
+    "B": []
+   }
+  ]
+ },
+ {
+  "key": "K4456",
+  "company": "Automattic",
+  "event": {
+   "event_date": "2026-10-21",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://techcrunch.com/2026/10/21/automattic-begins-layoffs-following-board-upheaval-and-executive-departures/",
+   "other_events_same_company": [
+    {
+     "key": "K1801",
+     "date": "2026-11-30",
+     "laid_off": 30
+    }
+   ]
+  },
+  "links": [
+   "https://automattic.com/press/",
+   "https://www.peoplematters.in/news/strategic-hr/automattic-layoffs-hit-four-teams-as-wordpresscom-parent-braces-for-more-cuts-52877",
+   "https://techcrunch.com/2026/10/21/automattic-begins-layoffs-following-board-upheaval-and-executive-departures/",
+   "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/"
+  ],
+  "items": [
+   {
+    "item": "reason:cost_cutting",
+    "A": "not recorded",
+    "B": {
+     "code": "cost_cutting",
+     "summary": "TechCrunch, citing insiders, says staggered cuts aim to improve finances and Q4 revenue before a June debt renegotiation.",
+     "attribution": "press_reported",
+     "source_url": "https://techcrunch.com/2026/10/21/automattic-begins-layoffs-following-board-upheaval-and-executive-departures/"
+    }
+   },
+   {
+    "item": "reason:organizational_realignment",
+    "A": {
+     "code": "organizational_realignment",
+     "summary": "A spokesperson calls them organizational changes, staggered to offer better severance.",
+     "attribution": "company_stated",
+     "source_url": "https://techcrunch.com/2026/10/21/automattic-begins-layoffs-following-board-upheaval-and-executive-departures/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "functions",
+    "A": [
+     "corporate",
+     "marketing",
+     "product_design"
+    ],
+    "B": [
+     "marketing",
+     "product_design"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "K4049",
+  "company": "Wonder",
+  "event": {
+   "event_date": "2026-09-16",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 533,
+    "pct": null
+   },
+   "starting_link": "https://www.nrn.com/restaurant-technology/wonder-lays-off-more-than-500-as-it-consolidates-production-plants",
+   "other_events_same_company": [
+    {
+     "key": "K7174",
+     "date": "2026-09-01",
+     "laid_off": 150
+    }
+   ]
+  },
+  "links": [
+   "https://www.restaurantdive.com/news/wonder-cuts-533-jobs-production-facilities-new-jersey/830689/",
+   "https://njbiz.com/wonder-layoffs-new-jersey-533-workers/",
+   "https://www.nrn.com/restaurant-technology/wonder-lays-off-more-than-500-as-it-consolidates-production-plants"
+  ],
+  "items": [
+   {
+    "item": "reason:organizational_consolidation",
+    "A": "not recorded",
+    "B": {
+     "code": "organizational_consolidation",
+     "summary": "Production is consolidated in one higher-capacity facility.",
+     "attribution": "company_stated",
+     "source_url": "https://www.nrn.com/restaurant-technology/wonder-lays-off-more-than-500-as-it-consolidates-production-plants"
+    }
+   },
+   {
+    "item": "attribution:unit_closure",
+    "A": {
+     "code": "unit_closure",
+     "summary": "The Cranford and Fairfield production facilities are shut.",
+     "attribution": "press_reported",
+     "source_url": "https://www.nrn.com/restaurant-technology/wonder-lays-off-more-than-500-as-it-consolidates-production-plants"
+    },
+    "B": {
+     "code": "unit_closure",
+     "summary": "Company closes two New Jersey production facilities.",
+     "attribution": "company_stated",
+     "source_url": "https://www.nrn.com/restaurant-technology/wonder-lays-off-more-than-500-as-it-consolidates-production-plants"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K3410",
+  "company": "Lightspeed Commerce",
+  "event": {
+   "event_date": "2026-07-31",
+   "country": "Canada",
+   "figure_to_verify": {
+    "laid_off": 100,
+    "pct": 0.03
+   },
+   "starting_link": "https://betakit.com/lightspeed-narrows-net-loss-beats-revenue-expectations-in-fiscal-q1/",
+   "other_events_same_company": [
+    {
+     "key": "K1064",
+     "date": "2026-10-13",
+     "laid_off": 250
+    }
+   ]
+  },
+  "links": [
+   "https://thelogic.co/briefing/lightspeed-loss-narrows-as-ai-reduces-staffing/",
+   "https://longbridge.com/news/294510197.md",
+   "https://betakit.com/lightspeed-narrows-net-loss-beats-revenue-expectations-in-fiscal-q1/",
+   "https://www.ctvnews.ca/business/article/lightspeed-cuts-250-roles-by-laying-off-staff-not-filling-vacancies/"
+  ],
+  "items": [
+   {
+    "item": "reason:strategic_priorities",
+    "A": {
+     "code": "strategic_priorities",
+     "summary": "The CEO cited a more focused strategy alongside AI as reducing staffing needs.",
+     "attribution": "company_stated",
+     "source_url": "https://thelogic.co/briefing/lightspeed-loss-narrows-as-ai-reduces-staffing/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K8244",
+  "company": "LinkedIn",
+  "event": {
+   "event_date": "2026-05-13",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 875,
+    "pct": 0.05
+   },
+   "starting_link": "https://www.reuters.com/business/world-at-work/linkedin-is-planning-lay-off-5-staff-latest-tech-sector-cuts-source-says-2026-05-13/",
+   "other_events_same_company": [
+    {
+     "key": "K8499",
+     "date": "2026-08-11",
+     "laid_off": 50
+    },
+    {
+     "key": "K3661",
+     "date": "2026-12-01",
+     "laid_off": 70
+    }
+   ]
+  },
+  "links": [
+   "https://www.businesstoday.in/technology/story/linkedin-cuts-5-workforce-and-scales-back-investments-amid-restructuring-531446-2026-05-14",
+   "https://hr.economictimes.indiatimes.com/amp/news/workplace-4-0/talent-management/linkedin-cuts-350-jobs-in-india-amid-global-restructuring/131303309",
+   "https://www.hcamag.com/us/news/general/linkedin-cuts-5-of-staff-despite-record-revenue-reuters-reports/575160",
+   "https://siliconangle.com/2026/05/13/microsofts-linkedin-lay-off-5-staff/",
+   "https://www.zawya.com/en/business/technology-and-telecom/linkedin-planning-to-lay-off-5-of-staff-in-latest-tech-sector-cuts-source-says-dlkg50nr",
+   "https://www.geekwire.com/",
+   "https://www.reuters.com/business/world-at-work/linkedin-is-planning-lay-off-5-staff-latest-tech-sector-cuts-source-says-2026-05-13/",
+   "https://www.ibtimes.co.uk/linkedin-announces-major-layoffs-global-restructuring-1796682"
+  ],
+  "items": [
+   {
+    "item": "reason:unit_closure",
+    "A": {
+     "code": "unit_closure",
+     "summary": "The Graz, Austria office is reportedly closing as part of the downsizing.",
+     "attribution": "press_reported",
+     "source_url": "https://www.ibtimes.co.uk/linkedin-announces-major-layoffs-global-restructuring-1796682"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "ai_substitution",
+      "speaker": "anonymous_source",
+      "summary": "A person familiar said the rationale was not AI replacing jobs.",
+      "source_url": "https://www.zawya.com/en/business/technology-and-telecom/linkedin-planning-to-lay-off-5-of-staff-in-latest-tech-sector-cuts-source-says-dlkg50nr"
+     }
+    ],
+    "B": [
+     {
+      "target": "replacement",
+      "speaker": "anonymous_source",
+      "summary": "An anonymous source rejects AI automation as the cause; this is not an official denial.",
+      "source_url": "https://www.hcamag.com/us/news/general/linkedin-cuts-5-of-staff-despite-record-revenue-reuters-reports/575160"
+     }
+    ]
+   },
+   {
+    "item": "reason:ai_work_redesign",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_work_redesign",
+     "summary": "Internal communications reported by ET connect the May 13 restructuring with changing engineering work under AI-led development. Preserve the separate anonymous denial of replacing jobs with AI; redesign and replacement are different claims.",
+     "attribution": "company_stated",
+     "source_url": "https://hr.economictimes.indiatimes.com/amp/news/workplace-4-0/talent-management/linkedin-cuts-350-jobs-in-india-amid-global-restructuring/131303309"
+    }
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": {
+     "code": "strategic_priorities",
+     "summary": "Reuters source said employees are being focused on areas where the business is growing.",
+     "attribution": "press_reported",
+     "source_url": "https://www.zawya.com/en/business/technology-and-telecom/linkedin-planning-to-lay-off-5-of-staff-in-latest-tech-sector-cuts-source-says-dlkg50nr"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:cost_cutting",
+    "A": {
+     "code": "cost_cutting",
+     "summary": "CEO memo sets the aim of continuing to operate more profitably.",
+     "attribution": "company_stated",
+     "source_url": "https://www.ibtimes.co.uk/linkedin-announces-major-layoffs-global-restructuring-1796682"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K6036",
+  "company": "Deliveroo",
+  "event": {
+   "event_date": "2026-02-25",
+   "country": "United Kingdom",
+   "figure_to_verify": {
+    "laid_off": 187,
+    "pct": null
+   },
+   "starting_link": "https://in.investing.com/news/company-news/doordash-closes-deliveroo-operations-in-qatar-and-singapore-93CH-5256077",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://newswav.com/article/deliveroo-s-new-us-owner-to-pull-company-from-two-countries-A2602_eA0gSE",
+   "https://www.stockopedia.com/share-prices/door-dash-NSQ:DASH/news/update-to-post-offer-intention-statements-019e6a0f-df45-709b-a30e-e9a235a58f57/",
+   "https://in.investing.com/news/company-news/doordash-closes-deliveroo-operations-in-qatar-and-singapore-93CH-5256077",
+   "https://about.doordash.com/en-us/news",
+   "https://ir.doordash.com/news/default.aspx",
+   "https://layoffcheck.pages.dev/companies/deliveroo"
+  ],
+  "items": [
+   {
+    "item": "reason:unit_closure",
+    "A": "not recorded",
+    "B": {
+     "code": "unit_closure",
+     "summary": "The Bengaluru engineering hub is being closed.",
+     "attribution": "company_stated",
+     "source_url": "https://newswav.com/article/deliveroo-s-new-us-owner-to-pull-company-from-two-countries-A2602_eA0gSE"
+    }
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_priorities",
+     "summary": "Company: investment focused on areas with greater growth potential.",
+     "attribution": "company_stated",
+     "source_url": "https://newswav.com/article/deliveroo-s-new-us-owner-to-pull-company-from-two-countries-A2602_eA0gSE"
+    }
+   },
+   {
+    "item": "reason:m_and_a",
+    "A": "not recorded",
+    "B": {
+     "code": "m_and_a",
+     "summary": "Report recalls DoorDash's post-acquisition review of the merged group with a potential workforce reduction.",
+     "attribution": "reported_inference",
+     "source_url": "https://newswav.com/article/deliveroo-s-new-us-owner-to-pull-company-from-two-countries-A2602_eA0gSE"
+    }
+   },
+   {
+    "item": "functions",
+    "A": [],
+    "B": [
+     "engineering"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "K8623",
+  "company": "Amazon",
+  "event": {
+   "event_date": "2026-07-06",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 57,
+    "pct": null
+   },
+   "starting_link": "https://www.geekwire.com/2026/filing-shows-amazon-cut-57-tech-jobs-in-washington-state-in-recent-weeks/",
+   "other_events_same_company": [
+    {
+     "key": "K8411",
+     "date": "2026-01-28",
+     "laid_off": 16000
+    },
+    {
+     "key": "K4525",
+     "date": "2026-03-04",
+     "laid_off": 100
+    },
+    {
+     "key": "K6227",
+     "date": "2026-07-22",
+     "laid_off": null
+    },
+    {
+     "key": "K6378",
+     "date": "2026-07-22",
+     "laid_off": 1110
+    },
+    {
+     "key": "K2616",
+     "date": "2026-08-31",
+     "laid_off": 121
+    },
+    {
+     "key": "K3846",
+     "date": "2026-09-01",
+     "laid_off": 148
+    },
+    {
+     "key": "K7435",
+     "date": "2026-10-07",
+     "laid_off": null
+    },
+    {
+     "key": "K1777",
+     "date": "2026-10-28",
+     "laid_off": 250
+    },
+    {
+     "key": "K1671",
+     "date": "2026-12-01",
+     "laid_off": null
+    }
+   ]
+  },
+  "links": [
+   "https://www.geekwire.com/2026/filing-shows-amazon-cut-57-tech-jobs-in-washington-state-in-recent-weeks/",
+   "https://financefeeds.com/amazon-amzn-layoffs-121-seattle-warn-october/",
+   "https://www.aboutamazon.com/news/company-news",
+   "https://www.hrkatha.com/news/amazon-slashes-121-jobs-in-washington-india-spared-in-the-latest-round/",
+   "https://www.warntracker.com/layoff/amazon-2026-08-03"
+  ],
+  "items": [
+   {
+    "item": "date",
+    "A": "2026-07-02",
+    "B": "2026-07-06"
+   }
+  ]
+ },
+ {
+  "key": "K1404",
+  "company": "Sparkgeo",
+  "event": {
+   "event_date": "2026-08-01",
+   "country": "Canada",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://www.linkedin.com/posts/willcadell_geospatial-data-infrastructure-activity-7490899357085425664-YHkO",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://sparkgeo.com/blog/",
+   "https://www.linkedin.com/posts/willcadell_geospatial-data-infrastructure-activity-7490899357085425664-YHkO",
+   "https://mapscaping.com/podcast/data-is-the-moat-lessons-from-sparkgeos-hardest-year/"
+  ],
+  "items": [
+   {
+    "item": "reason:market_conditions",
+    "A": "not recorded",
+    "B": {
+     "code": "market_conditions",
+     "summary": "Geopolitical factors also reduced activity.",
+     "attribution": "company_stated",
+     "source_url": "https://mapscaping.com/podcast/data-is-the-moat-lessons-from-sparkgeos-hardest-year/"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K3050",
+  "company": "BitMEX",
+  "event": {
+   "event_date": "2026-07-23",
+   "country": "Seychelles",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://www.cnbc.com/2026/07/23/cryptocurrency-exchange-bitmex-shut-down.html",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.theblock.co/news/business/2026-07-23-bitmex-to-shut-down-permanently-409495",
+   "https://www.bitmex.com/blog",
+   "https://cryptojobslist.com/crypto-layoffs/bitmex-2026-07",
+   "https://www.cnbc.com/2026/07/23/cryptocurrency-exchange-bitmex-shut-down.html",
+   "https://cointelegraph.com/news/bitmex-crypto-derivatives-exchange-shut-down",
+   "https://cointelegraph.com/news/as-bitmex-exits-analysts-warn-crypto-consolidation-is-accelerating",
+   "https://www.trendingtopics.eu/more-than-7000-jobs-gone-layoffs-in-the-crypto-industry-are-picking-up/",
+   "https://protos.com/bitmex-to-close-but-what-about-its-270m-insurance-fund/"
+  ],
+  "items": [
+   {
+    "item": "reason:market_conditions",
+    "A": {
+     "code": "market_conditions",
+     "summary": "CNBC places the closure amid falling crypto prices and a struggling market.",
+     "attribution": "reported_inference",
+     "source_url": "https://www.cnbc.com/2026/07/23/cryptocurrency-exchange-bitmex-shut-down.html"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:demand_decline",
+    "A": {
+     "code": "demand_decline",
+     "summary": "Trending Topics says BitMEX had been losing significant derivatives market share.",
+     "attribution": "reported_inference",
+     "source_url": "https://www.trendingtopics.eu/more-than-7000-jobs-gone-layoffs-in-the-crypto-industry-are-picking-up/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": {
+     "code": "strategic_priorities",
+     "summary": "Owner HDR decided after a strategic review of the business and the broader crypto industry.",
+     "attribution": "company_stated",
+     "source_url": "https://www.trendingtopics.eu/more-than-7000-jobs-gone-layoffs-in-the-crypto-industry-are-picking-up/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K7221",
+  "company": "FranShares",
+  "event": {
+   "event_date": "2026-03-17",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://www.bizjournals.com/chicago/news/2026/03/17/franshares-chicago-startup-shuts-down.html",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.teamblind.com/layoffs/company/franshares",
+   "https://substack.com/@stefanvonimhof/note/c-224256355",
+   "https://www.bizjournals.com/chicago/news/2026/03/17/franshares-chicago-startup-shuts-down.html",
+   "https://www.franshares.com/"
+  ],
+  "items": [
+   {
+    "item": "date",
+    "A": "2026-03-17",
+    "B": "2026-03-07"
+   }
+  ]
+ },
+ {
+  "key": "K4313",
+  "company": "Vimeo",
+  "event": {
+   "event_date": "2026-01-21",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://www.businessinsider.com/vimeo-laying-off-staff-after-billion-sale-to-bending-spoons-2026-1",
+   "other_events_same_company": [
+    {
+     "key": "K6251",
+     "date": "2026-04-03",
+     "laid_off": null
+    }
+   ]
+  },
+  "links": [
+   "https://techcrunch.com/2026/01/22/vimeo-starts-layoffs-after-acquisition-by-bending-spoons/",
+   "https://www.businessinsider.com/vimeo-laying-off-staff-after-billion-sale-to-bending-spoons-2026-1",
+   "https://gizmodo.com/vimeo-lays-off-most-of-its-staff-allegedly-includes-the-entire-video-team-2000713416",
+   "https://vimeo.com/blog/post/what-comes-next-vimeo",
+   "https://www.cined.com/vimeo-layoffs-eliminate-majority-of-staff-just-four-months-after-1-38b-acquisition/",
+   "https://engadget.com/big-tech/vimeo-lays-off-most-of-its-staff-just-months-after-being-bought-by-private-equity-firm-184556023.html",
+   "https://techcrunch.com/2026/01/22/vimeo-starts-layoffs-after-acquisition-by-bending-spoons",
+   "https://www.webpronews.com/vimeos-post-acquisition-purge-bending-spoons-axes-jobs-in-israel-and-beyond/"
+  ],
+  "items": [
+   {
+    "item": "functions",
+    "A": [],
+    "B": [
+     "engineering"
+    ]
+   },
+   {
+    "item": "reason:m_and_a",
+    "A": "not recorded",
+    "B": {
+     "code": "m_and_a",
+     "summary": "Business Insider places the cuts after the Bending Spoons purchase and notes the owner's history of post-acquisition cuts.",
+     "attribution": "reported_inference",
+     "source_url": "https://www.businessinsider.com/vimeo-laying-off-staff-after-billion-sale-to-bending-spoons-2026-1"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K6692",
+  "company": "Oracle",
+  "event": {
+   "event_date": "2026-09-14",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://www.businessinsider.com/oracle-begins-new-round-of-layoffs-2026-9",
+   "other_events_same_company": [
+    {
+     "key": "K4859",
+     "date": "2026-03-31",
+     "laid_off": null
+    },
+    {
+     "key": "K2196",
+     "date": "2026-06-23",
+     "laid_off": 21000
+    }
+   ]
+  },
+  "links": [
+   "https://www.morningstar.com/news/dow-jones/202609117677/oracle-expected-spending-on-job-cuts-rises-to-28-billion",
+   "https://hrexecutive.com/oracle-layoffs-hit-via-a-6-a-m-email/",
+   "https://www.computing.co.uk/news/2026/ai/oracle-plans-more-job-cuts-as-ai-bill-rises",
+   "https://thenextweb.com/news/oracle-layoffs-march-2026",
+   "https://thenextweb.com/news/oracle-told-staff-on-monday-that-monday-was-their-last-working-day",
+   "https://www.peoplematters.in/news/strategic-hr/oracle-layoffs-continue-developers-and-managers-among-most-affected-in-latest-cuts-52256",
+   "https://www.cio.com/article/4222306/oracle-forecasts-33-increase-in-restructuring-costs-as-new-round-of-layoffs-hits.html",
+   "https://www.businessinsider.com/oracle-begins-new-round-of-layoffs-2026-9",
+   "https://capacityglobal.com/news/oracle-cuts-jobs-despite-ai-driven-hiring-surge/",
+   "https://investor.oracle.com/sec-filings/default.aspx",
+   "https://www.fox13seattle.com/news/oracle-lay-off-washington-workers",
+   "https://fastcompany.com/91607091/oracle-announces-new-layoffs-to-offset-ai-spending",
+   "https://www.gadgetreview.com/oracle-is-cutting-more-jobs-while-spending-90-billion-on-ai",
+   "https://www.computerweekly.com/news/366641177/Whats-driving-Oracles-latest-job-cuts",
+   "https://www.gadgetreview.com/oracle-cuts-546-cloud-engineers-while-spending-95-billion-on-ai-data-centers"
+  ],
+  "items": [
+   {
+    "item": "reason:operational_efficiency",
+    "A": "not recorded",
+    "B": {
+     "code": "operational_efficiency",
+     "summary": "CFO told staff the layoffs were part of optimising resources and operations.",
+     "attribution": "company_stated",
+     "source_url": "https://capacityglobal.com/news/oracle-cuts-jobs-despite-ai-driven-hiring-surge/"
+    }
+   },
+   {
+    "item": "reason:ai_transition",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_transition",
+     "summary": "SEC filing days earlier expands a restructuring plan aimed at adopting AI.",
+     "attribution": "company_stated",
+     "source_url": "https://www.morningstar.com/news/dow-jones/202609117677/oracle-expected-spending-on-job-cuts-rises-to-28-billion"
+    }
+   },
+   {
+    "item": "functions",
+    "A": [
+     "engineering",
+     "operations"
+    ],
+    "B": []
+   }
+  ]
+ },
+ {
+  "key": "K5949",
+  "company": "Snowflake",
+  "event": {
+   "event_date": "2026-03-19",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 70,
+    "pct": null
+   },
+   "starting_link": "https://www.businessinsider.com/snowflake-layoffs-strategy-ai-growth-2026-3",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.snowflake.com/en/blog/",
+   "https://www.snowflake.com/en/news/",
+   "https://www.businessinsider.com/snowflake-layoffs-strategy-ai-growth-2026-3",
+   "https://www.digitaltoday.co.kr/en/view/42353/snowflake-cuts-about-70-jobs-targeting-technical-documentation-team",
+   "https://www.webpronews.com/snowflakes-cio-turned-layoffs-into-a-blunt-ai-mandate/"
+  ],
+  "items": [
+   {
+    "item": "laid_off",
+    "A": null,
+    "B": 70
+   }
+  ]
+ },
+ {
+  "key": "K7469",
+  "company": "Elastic",
+  "event": {
+   "event_date": "2026-06-24",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.07
+   },
+   "starting_link": "https://www.elastic.co/blog/ceo-ash-kulkarni-announcement-to-elastic-employees",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.latestly.com/technology/elastic-layoffs-workforce-reduced-by-7-to-prioritise-ai-and-automation-7489627.html",
+   "https://www.elastic.co/blog/ceo-ash-kulkarni-announcement-to-elastic-employees",
+   "https://www.interviewpal.com/layoffs/elastic",
+   "https://layoffhedge.com/company/elastic",
+   "https://www.theregister.com/a/5261993",
+   "https://www.boardroomalpha.com/sec/estc-8-k-2026-06-24-0001707753-26-000024"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_work_redesign",
+    "A": {
+     "code": "ai_work_redesign",
+     "summary": "The filing says teams are being realigned to working in an age of AI automation, with engineering reorganised.",
+     "attribution": "company_stated",
+     "source_url": "https://www.boardroomalpha.com/sec/estc-8-k-2026-06-24-0001707753-26-000024"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": {
+     "code": "strategic_priorities",
+     "summary": "Align investments with strategic priorities and reallocate to growth areas.",
+     "attribution": "company_stated",
+     "source_url": "https://www.boardroomalpha.com/sec/estc-8-k-2026-06-24-0001707753-26-000024"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K3459",
+  "company": "Electronic Arts",
+  "event": {
+   "event_date": "2026-10-21",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 400,
+    "pct": 0.03
+   },
+   "starting_link": "https://www.bloomberg.com/news/articles/2026-10-21/electronic-arts-to-cut-400-jobs-shut-down-bioware",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.fastcompany.com/91628229/w_32",
+   "https://www.bloomberg.com/news/articles/2026-10-21/electronic-arts-to-cut-400-jobs-shut-down-bioware",
+   "https://www.ea.com/news/building-eas-next-chapter",
+   "https://au.variety.com/2026/digital/news/ea-layoffs-bioware-shutting-down-respawn-dice-star-wars-battlefront-3-41715/",
+   "https://news.bgov.com/daily-labor-report/electronic-arts-to-cut-400-jobs-shut-down-bioware",
+   "https://pcgamer.com/gaming-industry/saudi-acquired-ea-is-reportedly-planning-to-make-massive-cuts-after-taking-usd18-billion-of-debt-and-we-all-know-what-that-means/"
+  ],
+  "items": [
+   {
+    "item": "reason:strategic_priorities",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_priorities",
+     "summary": "Memo says teams and investment are concentrated behind three priorities and aligned to the best opportunities.",
+     "attribution": "company_stated",
+     "source_url": "https://www.ea.com/news/building-eas-next-chapter"
+    }
+   },
+   {
+    "item": "reason:cost_cutting",
+    "A": {
+     "code": "cost_cutting",
+     "summary": "Bloomberg reports the cuts and BioWare closure are to cut costs.",
+     "attribution": "reported_inference",
+     "source_url": "https://news.bgov.com/daily-labor-report/electronic-arts-to-cut-400-jobs-shut-down-bioware"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K8439",
+  "company": "Rec Room",
+  "event": {
+   "event_date": "2026-03-31",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://techcrunch.com/2026/03/31/social-gaming-platform-rec-room-once-valued-at-3-5b-is-shutting-down/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://techcrunch.com/2026/03/31/social-gaming-platform-rec-room-once-valued-at-3-5b-is-shutting-down/",
+   "https://blog.recroom.com/",
+   "https://www.techpowerup.com/347876/rec-room-shuts-down-following-early-2026-layoffs-despite-reaching-over-150-million-players",
+   "https://www.geekwire.com/2026/rec-room-shutting-down-seattles-3-5b-social-gaming-platform-says-it-cant-make-the-business-work/",
+   "https://gamedev.net/news/2551-vr-platform-rec-room-to-shut-down-in-june-2026/"
+  ],
+  "items": [
+   {
+    "item": "reason:market_conditions",
+    "A": "not recorded",
+    "B": {
+     "code": "market_conditions",
+     "summary": "Company cites the recent shift in the VR market and broader gaming headwinds.",
+     "attribution": "company_stated",
+     "source_url": "https://techcrunch.com/2026/03/31/social-gaming-platform-rec-room-once-valued-at-3-5b-is-shutting-down/"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K9912",
+  "company": "Zupee",
+  "event": {
+   "event_date": "2026-01-30",
+   "country": "India",
+   "figure_to_verify": {
+    "laid_off": 200,
+    "pct": null
+   },
+   "starting_link": "https://yourstory.com/2026/01/zupee-cuts-about-200-jobs-in-second-layoff-after-money-gaming-ban",
+   "other_events_same_company": [
+    {
+     "key": "K8354",
+     "date": "2026-11-13",
+     "laid_off": null
+    }
+   ]
+  },
+  "links": [
+   "https://yourstory.com/2026/01/zupee-cuts-about-200-jobs-in-second-layoff-after-money-gaming-ban",
+   "https://www.outlookbusiness.com/news/zupee-lays-off-200-employees-to-cut-costs-after-money-gaming-ban-disruption",
+   "https://inc42.com/buzz/zupee-lays-off-around-200-employees-to-focus-on-short-video-content/",
+   "https://zupee.com/blog",
+   "https://www.peoplematters.in/news/strategic-hr/zupee-cuts-200-jobs-as-real-money-gaming-bans-disrupt-its-core-business-48241",
+   "https://inc42.com/?p=546805",
+   "https://www.deccanherald.com/business/companies/zupee-to-lay-off-200-employees-amid-online-gaming-law-overhaul-3880684"
+  ],
+  "items": [
+   {
+    "item": "reason:strategic_pivot",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_pivot",
+     "summary": "Reporting links cuts to the real-money-gaming ban and lower costs; company describes moving toward other games and content.",
+     "attribution": "company_stated",
+     "source_url": "https://inc42.com/buzz/zupee-lays-off-around-200-employees-to-focus-on-short-video-content/"
+    }
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": {
+     "code": "strategic_priorities",
+     "summary": "Company says it is sharpening focus on social games and new content formats.",
+     "attribution": "company_stated",
+     "source_url": "https://inc42.com/?p=546805"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "functions",
+    "A": [
+     "engineering",
+     "marketing",
+     "operations",
+     "product_design",
+     "support"
+    ],
+    "B": []
+   },
+   {
+    "item": "pct",
+    "A": 0.4,
+    "B": null
+   }
+  ]
+ }
+]

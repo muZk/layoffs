@@ -1,0 +1,60 @@
+{
+ "K1339": {
+  "date": {
+   "item": "date",
+   "verdict": "set",
+   "value": "2026-04-30",
+   "source_url": "https://www.abc.net.au/news/2026-09-08/harrison-ai-lays-off-australian-staff-after-32m-investment/107110480",
+   "quote": null,
+   "why": "Owner decision: both versions and the sources place the notice in April; the day is unknown, so the previous approximate date stays instead of the tracker's September date."
+  }
+ },
+ "K2325": {
+  "laid_off": {
+   "item": "laid_off",
+   "verdict": "set",
+   "value": null,
+   "type": "unknown",
+   "coverage": "unknown",
+   "precision": "unknown",
+   "attribution": "unknown",
+   "source_url": "https://crypto.news/pump-fun-cut-staff-weeks-before-pump-tokens-vested/",
+   "quote": null,
+   "why": "Owner decision: the figure of about 40 comes from a former worker and describes a mid-July round, not this April one."
+  }
+ },
+ "K6459": {
+  "counted": {
+   "item": "counted",
+   "verdict": "set",
+   "value": false,
+   "decision": "part_of_another",
+   "counted_in": "layoff-2026-080",
+   "source_url": "https://thenextweb.com/news/meta-layoffs-may-2026-ai-restructuring-thousands",
+   "quote": null,
+   "why": "California site notices for the teams of the March 25 round. The adjudicator could not tell the March round from the May one; the filing date precedes the May announcement."
+  }
+ },
+ "K4020": {
+  "laid_off": {
+   "item": "laid_off",
+   "verdict": "set",
+   "value": null,
+   "type": "net_change",
+   "coverage": "company_wide",
+   "precision": "approximate",
+   "attribution": "company_stated",
+   "source_url": "https://www.asml.com/en/news/press-releases/2026/strengthening-focus-on-engineering-and-innovation",
+   "quote": null,
+   "why": "Owner decision: the company release says a net reduction of around 1,700 positions. Net figures are not layoffs (rule 6) and stay in alternatives. The adjudicator could not open the release; checked with one search."
+  },
+  "pct": {
+   "item": "pct",
+   "verdict": "set",
+   "value": null,
+   "source_url": "https://www.asml.com/en/news/press-releases/2026/strengthening-focus-on-engineering-and-innovation",
+   "quote": null,
+   "why": "Owner decision: the company release says a net reduction of around 1,700 positions. Net figures are not layoffs (rule 6) and stay in alternatives. The adjudicator could not open the release; checked with one search."
+  }
+ }
+}

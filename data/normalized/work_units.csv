@@ -1,67 +1,135 @@
 unit_id,record_id,name,summary,source_id
-layoff-2026-009_work_units_0,layoff-2026-009,Reality Labs / VR,Cuts concern the VR business; augmented-reality staff are reported outside the affected scope.,src_b13e19e4dea6a96dd401
-layoff-2026-020_work_units_0,layoff-2026-020,Loss-making units,Employees describe closing loss-making units; no occupation inventory recovered.,src_9f4bb4516c19da0fa0e9
-layoff-2026-037_work_units_0,layoff-2026-037,Agentforce / Heroku,Affected units also include Agentforce and Heroku; unit names are not additional occupations.,src_d21b69d2d71b0dfab628
-layoff-2026-038_work_units_0,layoff-2026-038,Consumer business,The cuts accompany the move away from the consumer business.,src_96fc3b725c56813ed44f
-layoff-2026-044_work_units_0,layoff-2026-044,Cloud / Toga Networks,The specific development center and cloud division are identified.,src_644bae172dd33ca77884
-layoff-2026-048_work_units_0,layoff-2026-048,Salaried workforce,"Hourly manufacturing, logistics and quality workers are expressly excluded; no positive occupation inventory recovered.",src_552fa56ec14458a4acb3
-layoff-2026-066_work_units_0,layoff-2026-066,Digital Wealth,CEO identifies Digital Wealth as the affected division; APL and Private Markets are excluded.,src_9d9eb1c9b4afa65c97e9
-layoff-2026-076_work_units_0,layoff-2026-076,The Ringer / Spotify Studios,Most cuts fall in these podcast units.,src_6cf274223009e3fd1c3e
-layoff-2026-112_work_units_0,layoff-2026-112,Poe,"Poe-focused teams are also identified, without an occupation inventory.",src_56c0b778351308d86dee
-layoff-2026-143_work_units_0,layoff-2026-143,Identity Manager,The affected product is Identity Manager.,src_65450c84608c0fc540c1
-layoff-2026-162_work_units_0,layoff-2026-162,Xbox,"Reductions across Activision, Bethesda/ZeniMax, Blizzard, King, Mojang and Xbox Game Studios.",src_f1495ad55adb34fe824d
-layoff-2026-181_work_units_0,layoff-2026-181,Offline store network,Store closures and a country-head departure are reported; shop-floor occupations are not individually identified.,src_e3ddd1803a49b0050846
-layoff-2026-189_work_units_0,layoff-2026-189,Public Cloud,"Public Cloud is the business unit, not an occupational category.",src_7bdfca1cc0dcf738164b
-layoff-2026-204_work_units_0,layoff-2026-204,Google Cloud / GTIG / Mandiant,Cybersecurity teams within Cloud are named in reporting.,src_a5a333d6339d2864f15c
-layoff-2026-222_work_units_0,layoff-2026-222,Google GBike service,"Accessible original reporting identifies the bike-service site; it does not establish whether workers are mechanics, drivers or other occupations.",src_e442fef5c3b7bb14baea
-layoff-2026-232_work_units_0,layoff-2026-232,2XKO development team,"Game-development team is identified but not an occupational split between code, art, production and other work.",src_531add8a2d93bce798f7
-layoff-2026-243_work_units_0,layoff-2026-243,Trust and Safety (AI data service and operations),Dublin team proposed for restructuring.,src_9a95e782f5ac918755bb
-layoff-2026-245_work_units_0,layoff-2026-245,Kerala operations (Kochi and Kozhikode),"About 600 in Kochi and 200 in Kozhikode, medical coding.",src_00b41463c4ef190d84cf
-layoff-2026-249_work_units_0,layoff-2026-249,YGG Play,"Crypto game publishing arm, shut down by 1 August 2026.",src_c1e8e140396b74c62c50
-layoff-2026-263_work_units_0,layoff-2026-263,Mobile division,Plano cuts include staff in the mobile division.,src_0194a53ac9d4cfcd6043
-layoff-2026-264_work_units_0,layoff-2026-264,"Samsung Electronics America (consumer electronics, mobile)",Unit affected; chips excluded.,src_0194a53ac9d4cfcd6043
-layoff-2026-265_work_units_0,layoff-2026-265,Data Center Group,Affected unit; number not disclosed.,src_e976b9de4dbeb1781a09
-layoff-2026-269_work_units_0,layoff-2026-269,AGI organization / AGI Lab,Roles eliminated; lab reportedly closed.,src_7e5d2434f758cbfc8a67
-layoff-2026-272_work_units_0,layoff-2026-272,Community Operations,Global customer support organisation; 10% of jobs cut.,src_44fad0a612231a459642
-layoff-2026-279_work_units_0,layoff-2026-279,"HuffPost, BuzzFeed, Tasty",Cuts span all three.,src_211b9df461377219b8dd
-layoff-2026-307_work_units_0,layoff-2026-307,Israel R&D center (LinkedIn Marketing Solutions measurement tools),Center integrating Oribi technology.,src_bb225b17f1913cdb2957
-layoff-2026-311_work_units_0,layoff-2026-311,Netflix Games,Night School Studio and Moonloot closed; further cuts in the in-house games team.,src_42864abc9d59455d0a8f
-layoff-2026-317_work_units_0,layoff-2026-317,TikTok Shop / Global E-Commerce,Many listed positions belong to global e-commerce.,src_9844c54d792d1a8dcb8f
-layoff-2026-319_work_units_0,layoff-2026-319,"Vision Pro (gaming, immersive video)",about 100 roles,src_51a3e19145d0dd7ab274
-layoff-2026-319_work_units_1,layoff-2026-319,Siri and software teams,about 100 roles,src_51a3e19145d0dd7ab274
-layoff-2026-319_work_units_2,layoff-2026-319,Intelligent Systems Experience,also affected,src_51a3e19145d0dd7ab274
-layoff-2026-323_work_units_0,layoff-2026-323,MonieWorld (Moniepoint GB),UK remittance product closed.,src_4d4b35a7bc3c8ee1047f
-layoff-2026-325_work_units_0,layoff-2026-325,Insurance business,Being phased down.,src_5d02640f8c4c3cb967c3
-layoff-2026-331_work_units_0,layoff-2026-331,Customer support (Hyderabad),Centre closed.,src_43af397cb84cabe66593
-layoff-2026-347_work_units_0,layoff-2026-347,TV and home appliance business,Target of the cuts; smartphones spared for now.,src_e1af77009bb85c373e82
-layoff-2026-350_work_units_0,layoff-2026-350,Copenhagen IT development site,To be closed.,src_77a874c124468c8db2e6
-layoff-2026-351_work_units_0,layoff-2026-351,America Cloud Infrastructure,"546 of 7,185 covered staff (7.6%) per internal document.",src_f6a82392285a90739eec
-layoff-2026-356_work_units_0,layoff-2026-356,Apple Fitness+,Audio content team.,src_7fcf5b26e7dca4e5005b
-layoff-2026-358_work_units_0,layoff-2026-358,"Xbox / XGS (Halo Studios, first-party studios, central functions)",268 roles named in the memo.,src_5b5c8cf768da4a7dffec
+layoff-2026-005_work_units_0,layoff-2026-005,go-to-market teams,Roles reduced to align go-to-market teams; account management reorganized.,src_011cc36042e70db29457
+layoff-2026-008_work_units_0,layoff-2026-008,User Experience (UX),Design and Content areas being integrated.,src_5c71f1789efb413aec86
+layoff-2026-009_work_units_0,layoff-2026-009,Reality Labs,About 10% of the division cut.,src_3c381df93c057b7dc19c
+layoff-2026-017_work_units_0,layoff-2026-017,video team,Reported by a former employee as entirely laid off.,src_168fad1acf475877f277
+layoff-2026-019_work_units_0,layoff-2026-019,Partnerships,Multiple positions and an agency team eliminated.,src_4a550d630484b187d80c
+layoff-2026-025_work_units_0,layoff-2026-025,Technology organization,Streamlined; leadership roles removed,src_278cf52f06de498d7ff7
+layoff-2026-025_work_units_1,layoff-2026-025,IT & Data organization,Streamlined,src_278cf52f06de498d7ff7
+layoff-2026-026_work_units_0,layoff-2026-026,"AWS, Prime Video, HR","Areas expected to be affected, per Reuters.",src_f11ebbd327d6c3f14598
+layoff-2026-036_work_units_0,layoff-2026-036,Global Customer Operations,Most cuts fall here.,src_3e73a3a62029148bd200
+layoff-2026-037_work_units_0,layoff-2026-037,Agentforce,Agentforce AI product roles affected.,src_46036ab4f5f0b1d34bf6
+layoff-2026-038_work_units_0,layoff-2026-038,consumer business,Moneycontrol headline: staff cut in the consumer business.,src_16c7640bd4c526efe631
+layoff-2026-044_work_units_0,layoff-2026-044,"Cloud division, Toga Networks",Where the cuts fall,src_644bae172dd33ca77884
+layoff-2026-046_work_units_0,layoff-2026-046,Codecademy curriculum team,Skillsoft laid off the whole team.,src_a8adb8d4c879bf194c33
+layoff-2026-050_work_units_0,layoff-2026-050,Dealer team,"CEO said it might be hit hardest, with almost half leaving.",src_14df818acc85a335118c
+layoff-2026-055_work_units_0,layoff-2026-055,research and development,"About half of the job losses, per CEO.",src_7fd0535742e46b0e3c96
+layoff-2026-055_work_units_1,layoff-2026-055,commercial and support,Part of realignment.,src_7218f02643deda5f0ff4
+layoff-2026-060_work_units_0,layoff-2026-060,Amazon Robotics,Unit designing warehouse robots; white-collar staff cut.,src_752617e203d710a1f5b0
+layoff-2026-063_work_units_0,layoff-2026-063,"Mojave test facility, Orange County, Fremont",Layoffs affected these sites.,src_9e3ac7dd01327183c6f6
+layoff-2026-064_work_units_0,layoff-2026-064,Saint-Laurent warehouse,169 laid off.,src_57b983c28b31b1c17a3e
+layoff-2026-064_work_units_1,layoff-2026-064,Chabanel Street office,46 laid off.,src_57b983c28b31b1c17a3e
+layoff-2026-066_work_units_0,layoff-2026-066,Digital wealth division,Cuts hit this division.,src_aacdfd703c2e62e23af4
+layoff-2026-066_work_units_1,layoff-2026-066,Marghera (Italy) office,37 dismissals.,src_f1a958258b408ceda05a
+layoff-2026-070_work_units_0,layoff-2026-070,Technology,Reported 20% reduction of the technology team.,src_2dbf05bcff2a0ab74017
+layoff-2026-074_work_units_0,layoff-2026-074,Technical writing and documentation,Affected team.,src_a80359751eea71d6a200
+layoff-2026-076_work_units_0,layoff-2026-076,The Ringer,Most cuts here.,src_1c819682f54b68702e2f
+layoff-2026-076_work_units_1,layoff-2026-076,Spotify Studios,Most cuts here and at The Ringer.,src_1c819682f54b68702e2f
+layoff-2026-080_work_units_0,layoff-2026-080,Reality Labs,Hit hardest.,src_30a62ee39bd923fdcea7
+layoff-2026-080_work_units_1,layoff-2026-080,Facebook,Affected.,src_fad205e63fcbbb9ff4ab
+layoff-2026-083_work_units_0,layoff-2026-083,Enpal Customer GmbH,Customer service entity,src_4faa72f4b051b0e7ad94
+layoff-2026-086_work_units_0,layoff-2026-086,Revenue and Health Sciences,Teams reported cut by at least 30%.,src_5d6427ad26987a823088
+layoff-2026-086_work_units_1,layoff-2026-086,SaaS and Virtual Operations Services,Teams reported cut by at least 30%.,src_5d6427ad26987a823088
+layoff-2026-091_work_units_0,layoff-2026-091,Reality Labs,Hardware group primarily affected.,src_68ec82a07b390ad6f92b
+layoff-2026-098_work_units_0,layoff-2026-098,IAC corporate,Holding company functions.,src_697c0bc1f9bfdd2b4d42
+layoff-2026-101_work_units_0,layoff-2026-101,technology organization,Capital Brief quotes the CEO saying the technology organization is being reshaped.,src_d316bfe3faf436749304
+layoff-2026-102_work_units_0,layoff-2026-102,eOS,Technology company of the Esh Group where cuts were made.,src_b723ef0d1f4e2a7d6c81
+layoff-2026-112_work_units_0,layoff-2026-112,Poe,Poe-focused teams are cut.,src_56c0b778351308d86dee
+layoff-2026-112_work_units_1,layoff-2026-112,SG&A,Shared SG&A functions across both products are cut.,src_56c0b778351308d86dee
+layoff-2026-113_work_units_0,layoff-2026-113,"Nairobi delivery centre, Meta engagement",Many affected staff are attached to the terminated Meta work.,src_e1b461cd05f9583e6ae3
+layoff-2026-121_work_units_0,layoff-2026-121,Operations,Operations team reorganized.,src_237fff67c60240c9353f
+layoff-2026-131_work_units_0,layoff-2026-131,"real estate, mortgage",Also affected per release.,src_30347c8851c9bbe79f68
+layoff-2026-149_work_units_0,layoff-2026-149,Global Business Organization (GBO),Roles reduced.,src_1635cb43821c598d770c
+layoff-2026-155_work_units_0,layoff-2026-155,Mailchimp,Investment reduced.,src_8beba13a4e6ee471a4d6
+layoff-2026-156_work_units_0,layoff-2026-156,Reality Labs,Affected.,src_69f677426657cb2c6b26
+layoff-2026-156_work_units_1,layoff-2026-156,Facebook social,Affected.,src_69f677426657cb2c6b26
+layoff-2026-161_work_units_0,layoff-2026-161,Destiny team,Most of it cut.,src_e6988a06a56c5d12abae
+layoff-2026-161_work_units_1,layoff-2026-161,Marathon team,Some members cut.,src_e6988a06a56c5d12abae
+layoff-2026-162_work_units_0,layoff-2026-162,Xbox,"Cuts across Activision, Bethesda/ZeniMax, Blizzard, King, Mojang and Xbox Game Studios.",src_f1495ad55adb34fe824d
+layoff-2026-163_work_units_0,layoff-2026-163,Commercial,Most changes fall in Commercial and Xbox.,src_582ec6ef346f71005e42
+layoff-2026-163_work_units_1,layoff-2026-163,Xbox,"1,600 roles cut on the day.",src_de4dd247df206d5ece06
+layoff-2026-173_work_units_0,layoff-2026-173,"user experience, product and design",Cuts concentrated there.,src_3d6becfd7cff987c498c
+layoff-2026-179_work_units_0,layoff-2026-179,Privacy and Scaling Explorations,Winding down as a unit.,src_3502ffc85860b1498b79
+layoff-2026-189_work_units_0,layoff-2026-189,Public Cloud,"Legacy service delivery functions deemphasized, primarily in this unit.",src_7b2570691523b5751beb
+layoff-2026-191_work_units_0,layoff-2026-191,Offering teams,"Product, tech, design and data.",src_59991296728e256cc344
+layoff-2026-198_work_units_0,layoff-2026-198,Agentforce,"Product teams affected, not the core ones.",src_8039f6966d5361fd7da5
+layoff-2026-198_work_units_1,layoff-2026-198,MuleSoft,Affected.,src_8039f6966d5361fd7da5
+layoff-2026-198_work_units_2,layoff-2026-198,Marketing Cloud,Affected.,src_8039f6966d5361fd7da5
+layoff-2026-201_work_units_0,layoff-2026-201,professional services,Also named among affected roles.,src_bb141036792f577bd771
+layoff-2026-202_work_units_0,layoff-2026-202,Sportsbook,Teams within Sportsbook lost colleagues.,src_26e9adbb01fd055158ba
+layoff-2026-204_work_units_0,layoff-2026-204,Google Threat Intelligence Group,Affected June 3,src_88888ece26fb39472cf7
+layoff-2026-204_work_units_1,layoff-2026-204,Mandiant,Affected,src_88888ece26fb39472cf7
+layoff-2026-205_work_units_0,layoff-2026-205,People and Places,"Includes HR, recruitment, workplace facilities and culture.",src_d555a78e9489df93b4a7
+layoff-2026-210_work_units_0,layoff-2026-210,Credit Karma / TurboTax,Overlapping roles eliminated.,src_8beba13a4e6ee471a4d6
+layoff-2026-232_work_units_0,layoff-2026-232,2XKO development team,About half the team.,src_531add8a2d93bce798f7
+layoff-2026-243_work_units_0,layoff-2026-243,AI data service and operations; trust and safety,May be restructured in Ireland.,src_f5b0b8b769bcf6ad7a97
+layoff-2026-243_work_units_1,layoff-2026-243,quality assurance,Consolidated into other hubs.,src_f5b0b8b769bcf6ad7a97
+layoff-2026-244_work_units_0,layoff-2026-244,R&D organisation,TikTok says it realigned R&D.,src_6c5d8863a266210ec7b7
+layoff-2026-245_work_units_0,layoff-2026-245,Kochi and Kozhikode offices,About 600 and 200 workers; company does medical coding.,src_00b41463c4ef190d84cf
+layoff-2026-249_work_units_0,layoff-2026-249,YGG Play,Publishing arm shut down.,src_f16d05a5ade349579eef
+layoff-2026-259_work_units_0,layoff-2026-259,R&D,Most affected area.,src_1a9a533fe47db46a34f2
+layoff-2026-263_work_units_0,layoff-2026-263,"Samsung Electronics America (display, phone, consumer electronics)","Unit affected, including mobile staff in Plano.",src_0194a53ac9d4cfcd6043
+layoff-2026-264_work_units_0,layoff-2026-264,"Samsung Electronics America (display, phone, consumer electronics)","Unit affected, including mobile staff in Plano.",src_0194a53ac9d4cfcd6043
+layoff-2026-265_work_units_0,layoff-2026-265,Data Center Group,Unit where the cuts fall.,src_5384c9c5b2025b73ffa4
+layoff-2026-269_work_units_0,layoff-2026-269,AGI organization,Roles within parts of the AGI organization eliminated.,src_c36438c5858ea04e8b6d
+layoff-2026-269_work_units_1,layoff-2026-269,AGI Data Services and AGI Information teams,"Reuters, via Business Today and The Register, says teams of these VPs were affected.",src_7e4d3e487412a86265cc
+layoff-2026-271_work_units_0,layoff-2026-271,sales and customer engagement,Restructuring includes changes to sales and customer engagement operations; cut numbers by team not stated.,src_81749c1fae5e83f5ec2d
+layoff-2026-272_work_units_0,layoff-2026-272,Community Operations,Uber's customer service arm.,src_ec49e32bd13dfe276001
+layoff-2026-279_work_units_0,layoff-2026-279,BuzzFeed,Cuts span the company.,src_42661b42676977be4b24
+layoff-2026-279_work_units_1,layoff-2026-279,HuffPost,Included in the cuts.,src_42661b42676977be4b24
+layoff-2026-279_work_units_2,layoff-2026-279,Tasty,Included in the cuts.,src_42661b42676977be4b24
+layoff-2026-294_work_units_0,layoff-2026-294,Product and Engineering,Majority of cuts.,src_77ee6eceb005d301712c
+layoff-2026-301_work_units_0,layoff-2026-301,Tableau,Washington notice covers Tableau staff.,src_0ffe71c97f56e5917754
+layoff-2026-301_work_units_1,layoff-2026-301,Trailhead,Reported affected.,src_3b8c258aec3dcc00b27e
+layoff-2026-307_work_units_0,layoff-2026-307,"Israel R&D center (Tel Aviv, former Oribi)",Ynet and Calcalist report the center is being shut.,src_bb225b17f1913cdb2957
+layoff-2026-311_work_units_0,layoff-2026-311,Night School Studio,Closed.,src_42864abc9d59455d0a8f
+layoff-2026-311_work_units_1,layoff-2026-311,Moonloot,Planned closure.,src_42864abc9d59455d0a8f
+layoff-2026-311_work_units_2,layoff-2026-311,internal games team,Undisclosed job cuts.,src_42864abc9d59455d0a8f
+layoff-2026-317_work_units_0,layoff-2026-317,TikTok Shop and global e-commerce,Several listed positions are in TikTok Shop and e-commerce.,src_9844c54d792d1a8dcb8f
+layoff-2026-319_work_units_0,layoff-2026-319,Vision Pro,About 100 cuts.,src_51a3e19145d0dd7ab274
+layoff-2026-319_work_units_1,layoff-2026-319,Siri and software,About 100 cuts.,src_51a3e19145d0dd7ab274
+layoff-2026-322_work_units_0,layoff-2026-322,Israel development centers,"Kfar Saba, Tefen, Omer.",src_8b6ba8dcb12d15ebc729
+layoff-2026-335_work_units_0,layoff-2026-335,Grubhub,NRN says the layoffs included Grubhub jobs.,src_ef1e4a061d4130e4b09f
+layoff-2026-339_work_units_0,layoff-2026-339,Delivery operations,"Restaurant, retail and direct delivery teams combined.",src_cffdf890f22406aa554b
+layoff-2026-347_work_units_0,layoff-2026-347,TV and home appliance businesses,"Directors, HQ team leads, branch and area managers affected.",src_585b73b1778fb14d4444
+layoff-2026-356_work_units_0,layoff-2026-356,Fitness+,Audio content side of the service.,src_2b116e84d4d661c4d247
+layoff-2026-357_work_units_0,layoff-2026-357,Global Finance,Company says the changes are mostly in this team.,src_b6018298cc7d3868b8ce
+layoff-2026-358_work_units_0,layoff-2026-358,Xbox,"Halo Studios, other first-party studios, XGS management and central functions.",src_5b5c8cf768da4a7dffec
 layoff-2026-358_work_units_1,layoff-2026-358,Cloud + AI,Small number of roles.,src_5b5c8cf768da4a7dffec
-layoff-2026-362_work_units_0,layoff-2026-362,Product and Technology,Primary unit affected.,src_9503f9bd80a63dc8982b
-layoff-2026-367_work_units_0,layoff-2026-367,Stores,"including customer service and selling partner services, per internal Slack",src_5f778613a118f076332d
-layoff-2026-368_work_units_0,layoff-2026-368,Hopper Technology Solutions,Several of the reported cuts were in the B2B unit.,src_2a661d5b76cd37258d9c
-layoff-2026-385_work_units_0,layoff-2026-385,WordPress.com,Affected.,src_454849b21b81ea80c0bd
-layoff-2026-385_work_units_1,layoff-2026-385,WordPress VIP,Affected.,src_454849b21b81ea80c0bd
-layoff-2026-386_work_units_0,layoff-2026-386,BioWare,Studio closed; about 50 of the 400.,src_4c61fb4b72bd77562865
-layoff-2026-390_work_units_0,layoff-2026-390,Caper Cart,Smart shopping cart business being wound down.,src_1a639c65ff1fa702a28c
-layoff-2026-393_work_units_0,layoff-2026-393,Devices and Services,Unit where the cuts fell.,src_9538d08b7fc245d738d1
-layoff-2026-404_work_units_0,layoff-2026-404,"Product, Growth and Platform",Merged into one Product Org.,src_ce3721a19712a9d47c7d
-layoff-2026-407_work_units_0,layoff-2026-407,Cash App and Square,affected per people familiar and worker posts,src_4762e65e1fa565b7b301
-layoff-2026-419_work_units_0,layoff-2026-419,Hotels & Other,"425 employee and contractor roles removed, about 150 moving to Viator.",src_e8fa42b9aa41a4c1f263
-layoff-2026-419_work_units_1,layoff-2026-419,Cruise Critic,Shrinking about 60% to around 20 people.,src_26cf507893a4deeaeb32
-layoff-2026-428_work_units_0,layoff-2026-428,"Blockchain, wallet, ecosystem support, communications",Teams where departures occurred.,src_46c436197c542b75d7f8
-layoff-2026-429_work_units_0,layoff-2026-429,"SpaceX Super Intelligence (xAI), Grok Imagine",Most of the video/image generation team cut.,src_b914ec1bc1fef390ee23
-layoff-2026-435_work_units_0,layoff-2026-435,Product and technology organization,Organization being changed.,src_63ca860e57b72351798b
-layoff-2026-440_work_units_0,layoff-2026-440,Global IT,Affected organization per Business Insider.,src_c839002c78c7c394bfae
-layoff-2026-449_work_units_0,layoff-2026-449,Google Cloud India,About 30 roles.,src_490405278c77a09ddcd9
-layoff-2026-453_work_units_0,layoff-2026-453,SBS,74Software's banking software business; sole scope of the plan.,src_931b4ef10ec8f9a431f1
-layoff-2026-455_work_units_0,layoff-2026-455,Instamart (quick commerce),All cuts are in this unit.,src_4f6bdae9c43cce75532c
-layoff-2026-460_work_units_0,layoff-2026-460,"Books, Kindle, Amazon Business, HR",Divisions reported affected.,src_d214207a46cd0d8f7263
-layoff-2026-470_work_units_0,layoff-2026-470,Dutch technology organization,Scope of the revised figure.,src_dabd20f767641eac29e4
-layoff-2026-472_work_units_0,layoff-2026-472,Frontier data team,Dozens affected.,src_f20ba47abab9f31b6a34
-layoff-2026-477_work_units_0,layoff-2026-477,Workforce Management (WFM),150,src_5867ca9ca2287960c616
-layoff-2026-477_work_units_1,layoff-2026-477,Global Administration (GA),80,src_5867ca9ca2287960c616
-layoff-2026-479_work_units_0,layoff-2026-479,Advertising and other units,"Changes across Global Units, Experience, Platform, Personalization, Markets, Subscriptions and Advertising.",src_936fdfc7ab8d18fa423f
-layoff-2026-488_work_units_0,layoff-2026-488,US operations,At risk of closure; warehouses reported closed.,src_0a44f0a71377543dfe5f
+layoff-2026-360_work_units_0,layoff-2026-360,Areas serving very small businesses,"Cuts concentrated there, per CEO.",src_99e62f8401ced0308019
+layoff-2026-362_work_units_0,layoff-2026-362,Product and Technology,Cuts fall primarily in this team.,src_9503f9bd80a63dc8982b
+layoff-2026-367_work_units_0,layoff-2026-367,Stores,Primary target of the cuts.,src_3e154e8eaf047e2c690e
+layoff-2026-368_work_units_0,layoff-2026-368,Hopper Technology Solutions,LinkedIn posts identify laid-off staff including several from the B2B unit.,src_2a661d5b76cd37258d9c
+layoff-2026-385_work_units_0,layoff-2026-385,WordPress.com,Cuts in marketing and product.,src_454849b21b81ea80c0bd
+layoff-2026-385_work_units_1,layoff-2026-385,WordPress VIP,VIP enterprise business affected.,src_454849b21b81ea80c0bd
+layoff-2026-386_work_units_0,layoff-2026-386,BioWare,"Studio closed, about 50 jobs.",src_4c61fb4b72bd77562865
+layoff-2026-386_work_units_1,layoff-2026-386,Skate team,Moves to a smaller team.,src_2c13ed34c774e6fda2d9
+layoff-2026-390_work_units_0,layoff-2026-390,Caper Cart,Smart-cart business being wound down.,src_3c16b5e666490c59e1cd
+layoff-2026-393_work_units_0,layoff-2026-393,Devices and services,Unit where the roles were cut.,src_9538d08b7fc245d738d1
+layoff-2026-407_work_units_0,layoff-2026-407,Cash App,Two people familiar said the cuts affected Cash App.,src_4762e65e1fa565b7b301
+layoff-2026-407_work_units_1,layoff-2026-407,Square,Some Square employees wrote that they had been let go.,src_4762e65e1fa565b7b301
+layoff-2026-415_work_units_0,layoff-2026-415,"CSM, Marketing, Media, Customer Excellence Group",Teams reportedly impacted.,src_353bf19749e83f71acfb
+layoff-2026-419_work_units_0,layoff-2026-419,Hotels and Other (hotel metasearch),Roles reduced; product engineering and data analytics roles move to experiences.,src_1267690ac16830bd6432
+layoff-2026-428_work_units_0,layoff-2026-428,"blockchain, wallet and ecosystem",Teams whose staff were affected.,src_46c436197c542b75d7f8
+layoff-2026-429_work_units_0,layoff-2026-429,Grok Imagine,Most of the video and image generation team in SpaceX Super Intelligence.,src_b914ec1bc1fef390ee23
+layoff-2026-435_work_units_0,layoff-2026-435,Product and Technology,Organization being simplified.,src_63ca860e57b72351798b
+layoff-2026-437_work_units_0,layoff-2026-437,Chicago headquarters,103 of 111 employees.,src_7c34a7a7ac2e16352c7b
+layoff-2026-440_work_units_0,layoff-2026-440,Global IT,Reported site of the cuts.,src_e9fcaecd98025475276a
+layoff-2026-453_work_units_0,layoff-2026-453,SBS (banking software),"Only SBS is concerned; R&D, deployment and support activities.",src_c1e7416f99ed2662f69b
+layoff-2026-455_work_units_0,layoff-2026-455,Instamart,Quick commerce division.,src_4f6bdae9c43cce75532c
+layoff-2026-460_work_units_0,layoff-2026-460,"Books, Kindle, Amazon Business, HR, retail",Divisions reported affected.,src_9ec2815eca2d3ce8b38d
+layoff-2026-464_work_units_0,layoff-2026-464,Newsroom,Restructured; share cut lower than other departments,src_037bc86bbd0adfc54fee
+layoff-2026-466_work_units_0,layoff-2026-466,Drones / Aerodome,Drones consolidated under one leader; Aerodome to operate as an independent brand and engineering team.,src_b42a9024403404b9fc3d
+layoff-2026-467_work_units_0,layoff-2026-467,corporate,Corporate headcount reduced; client-site security agents unaffected.,src_a69e73679a454a8be865
+layoff-2026-470_work_units_0,layoff-2026-470,Dutch technology unit,Unit where the 441 jobs are cut,src_dabd20f767641eac29e4
+layoff-2026-472_work_units_0,layoff-2026-472,frontier data team,Unit that helps improve models for AI companies.,src_f20ba47abab9f31b6a34
+layoff-2026-477_work_units_0,layoff-2026-477,Workforce Management,150 of the layoffs.,src_5867ca9ca2287960c616
+layoff-2026-477_work_units_1,layoff-2026-477,Global Administration,80 of the layoffs.,src_5867ca9ca2287960c616
+layoff-2026-479_work_units_0,layoff-2026-479,Global Units,Memo says changes reach this part of the company.,src_936fdfc7ab8d18fa423f
+layoff-2026-479_work_units_1,layoff-2026-479,Experience,Memo says changes reach this part of the company.,src_936fdfc7ab8d18fa423f
+layoff-2026-479_work_units_2,layoff-2026-479,Platform,Memo says changes reach this part of the company.,src_936fdfc7ab8d18fa423f
+layoff-2026-479_work_units_3,layoff-2026-479,Personalization,Memo says changes reach this part of the company.,src_936fdfc7ab8d18fa423f
+layoff-2026-479_work_units_4,layoff-2026-479,Markets,Memo says changes reach this part of the company.,src_936fdfc7ab8d18fa423f
+layoff-2026-479_work_units_5,layoff-2026-479,Subscriptions,Memo says changes reach this part of the company.,src_936fdfc7ab8d18fa423f
+layoff-2026-479_work_units_6,layoff-2026-479,Advertising,Memo says changes reach this part of the company.,src_936fdfc7ab8d18fa423f
+layoff-2026-482_work_units_0,layoff-2026-482,"GTM, G&A and EPD",Areas named as having overlap.,src_60b03b8ee730839db853

@@ -1,6 +1,6 @@
 # Methodology
 
-This repository describes a curated collection, not a census or a causal study of technological unemployment. It has two views: the January-June edition, whose coverage was reconciled on September 17, 2026 and whose evidence was reviewed through September 29, and the full year, reconciled on December 23 (see the last section). The AI tracker comparison covers the January-June edition with a September 28 snapshot.
+This repository describes a curated collection, not a census or a causal study of technological unemployment. The current labels are version 2, from the uniform review of December 25, 2026 (last section). Sections that give January-June results describe version 1, kept in `data/editions/v1-2026-12-23`. The collection has two views: the January-June edition, whose coverage was reconciled on September 17, 2026 and whose evidence was reviewed through September 29, and the full year, reconciled on December 23 (see "Full-year extension"). The AI tracker comparison covers the January-June edition with a September 28 snapshot.
 
 ## Collection and units
 
@@ -10,7 +10,7 @@ A company can appear more than once. Company labels are not a complete legal-ent
 
 ## Classification
 
-Each record retains its attributed explanations, supporting sources, attribution and scope. Classification and review were assisted by AI; inter-coder agreement was not measured. Company statements, press reporting, worker accounts and explicit inferences are distinguishable. Source access is not independent corroboration.
+Each record retains its attributed explanations, supporting sources, attribution and scope. Classification and review were assisted by AI; agreement between two models was measured in the uniform review. Company statements, press reporting, worker accounts and explicit inferences are distinguishable. Source access is not independent corroboration.
 
 Only an explanation connected to the staffing event is assigned as a reason. An acquisition, earlier hiring, a change in leadership or an AI product is not automatically a layoff reason. Context and scoped denials are stored separately. A missing denial does not imply acceptance of an AI explanation.
 
@@ -48,8 +48,14 @@ Two more AI models, from different developers, then reviewed the 260 new or revi
 
 Those three events (Vertex in April, ChargePoint in March and Wonder on September 16) were found while researching listed companies. They stay outside the total because other companies were not searched for missing events in the same way.
 
-The full-year view counts 459 announcements among 491 records: 175 with an AI reason, 241 with only other reasons and 43 without a classifiable explanation. The January-June edition keeps its 228 announcements and its September evidence.
+Version 1 of the full-year view counted 459 announcements: 175 with an AI reason, 241 with only other reasons and 43 without a classifiable explanation. First-half records had gone through more review rounds but were worse documented, so version 1 does not support a comparison between halves.
 
-Compare the halves with caution. First-half records went through several review rounds and second-half records through fewer. Recent tracker labels may still change. Differences in AI attribution between quarters therefore mix changes in what companies say with changes in review depth.
+Tracker headcounts were corrected when a source showed a different scope, for example a total workforce, a cumulative figure or a count that includes vacancies. Such figures remain in `headcount_accounts` and `headcount.alternatives`.
 
-Tracker headcounts were corrected when a source showed a different scope, for example a total workforce, a cumulative figure or a count that includes vacancies. Such figures remain in `headcount_accounts`.
+## Uniform review (version 2)
+
+On December 25, 2026 all 491 records were reviewed again under one written protocol, fixed before coding. Coders saw the company, one starting link and the tracker's date and figure, but not the earlier labels. Every record got the same three searches, plus a fourth when no number of people was supported, and the same closing criteria. A second model coded 72 records, 36 per half. Differences with version 1 were settled by adjudicators who saw both versions in random order. Tracker AI labels come from one snapshot and are stored apart in `tracker_label`; when no other source supports them, the reason is marked `tracker_only`.
+
+Version 2 counts 455 announcements: 189 with an AI reason, 240 with only other reasons and 26 without a classifiable explanation.
+
+The procedure was the same for all records. The evidence available was not: recent events have had less time to be reported, and `days_from_event_to_review` and the publication date of each source allow sensitivity checks. All readers were AI models; there was no human recoding. Results, agreement, limits and every change are in `coverage/uniform-review-2026-12-25/REPORT.md`.
