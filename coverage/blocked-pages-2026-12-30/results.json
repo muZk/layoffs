@@ -1,0 +1,1562 @@
+{
+  "date": "2026-12-30",
+  "credits": {
+    "trial": 22,
+    "batch_reader_test": 2,
+    "pages": 134,
+    "total": 158,
+    "limit": 250
+  },
+  "results": [
+    {
+      "page": 0,
+      "record_id": "layoff-2026-015",
+      "half": "H1",
+      "url": "https://en.globes.co.il/en/article-tipalti-laying-off-dozens-of-employees-1001532153",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "No reason given for this round."
+    },
+    {
+      "page": 1,
+      "record_id": "layoff-2026-015",
+      "half": "H1",
+      "url": "https://www.calcalist.co.il/article/b1iizpirgx",
+      "before": "blocked",
+      "after": "full",
+      "same_event": false,
+      "note": "About the 2026-11-18 round; no reasons or headcount recorded."
+    },
+    {
+      "page": 2,
+      "record_id": "layoff-2026-015",
+      "half": "H1",
+      "url": "https://www.geektime.co.il/tipalti-layoffs-jan-2026/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 3,
+      "record_id": "layoff-2026-015",
+      "half": "H1",
+      "url": "https://www.bizportal.co.il/BizTech/news/article/20026338",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Functions based on employee descriptions; company gave no official comment."
+    },
+    {
+      "page": 4,
+      "record_id": "layoff-2026-017",
+      "half": "H1",
+      "url": "https://gizmodo.com/vimeo-lays-off-most-of-its-staff-allegedly-includes-the-entire-video-team-2000713416",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Page dates the layoff January 20, which is the other listed Vimeo event; possible duplicate of 2026-01-21. m_and_a rests on a sequencing statement ('following')."
+    },
+    {
+      "page": 5,
+      "record_id": "layoff-2026-017",
+      "half": "H1",
+      "url": "https://www.webpronews.com/vimeos-post-acquisition-purge-bending-spoons-axes-jobs-in-israel-and-beyond/",
+      "before": "blocked",
+      "after": "dead",
+      "same_event": null,
+      "note": "HTTP 410 Gone."
+    },
+    {
+      "page": 6,
+      "record_id": "layoff-2026-020",
+      "half": "H1",
+      "url": "https://www.yenicaggazetesi.com/erdoganin-mektup-arkadasinin-sirketinde-skandal-olay-yuzlerce-kisi-isten-cikarildi-995293h.htm",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Event date taken from 'Friday' relative to the Saturday publication. Account relayed from Halk TV."
+    },
+    {
+      "page": 7,
+      "record_id": "layoff-2026-027",
+      "half": "H1",
+      "url": "https://www.bizjournals.com/denver/news/2026/01/29/ai-company-cuts-staff-reduces-executive-salaries.html",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Paywalled after the teaser. Page metadata also cites improving the stock price."
+    },
+    {
+      "page": 8,
+      "record_id": "layoff-2026-027",
+      "half": "H1",
+      "url": "https://investors.gloo.com/node/7051/html",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "No headcount given."
+    },
+    {
+      "page": 9,
+      "record_id": "layoff-2026-027",
+      "half": "H1",
+      "url": "https://bizwest.com/?p=1046752",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Article is mainly about a June acquisition and recalls the January cut."
+    },
+    {
+      "page": 10,
+      "record_id": "layoff-2026-027",
+      "half": "H1",
+      "url": "https://www-web.itiger.com/news/2607038504",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Login wall; only headline about executive salaries, dated 'Jan 29' without year."
+    },
+    {
+      "page": 11,
+      "record_id": "layoff-2026-027",
+      "half": "H1",
+      "url": "https://il.tipranks.com/news/the-fly/2855986",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Hebrew TheFly summary of the investor letter."
+    },
+    {
+      "page": 12,
+      "record_id": "layoff-2026-035",
+      "half": "H1",
+      "url": "https://www.geekwire.com/2026/smartsheet-layoffs-enterprise-software-giant-cuts-staff/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Functions come from affected workers' LinkedIn posts; project managers mapped to operations. No headcount."
+    },
+    {
+      "page": 13,
+      "record_id": "layoff-2026-035",
+      "half": "H1",
+      "url": "https://www.geekwire.com/tag/workforce-reductions/",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": false,
+      "note": ""
+    },
+    {
+      "page": 14,
+      "record_id": "layoff-2026-039",
+      "half": "H1",
+      "url": "https://www.glassdoor.ca/Reviews/Employee-Review-Dayforce-E179-RVW103412565.htm",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "HTTP 403 Forbidden."
+    },
+    {
+      "page": 15,
+      "record_id": "layoff-2026-039",
+      "half": "H1",
+      "url": "https://www.dayforce.com/who-we-are/newsroom",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Newsroom index; nothing on a job cut. Served from cache."
+    },
+    {
+      "page": 16,
+      "record_id": "layoff-2026-041",
+      "half": "H1",
+      "url": "https://www.bizjournals.com/sanjose/news/2026/02/12/clari-salesloft-merger-ai-investments-layoffs.html",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Paywalled; details come from the teaser and page metadata (description, highlights). Roles named: renewals managers and account executives; layoffs start April 11."
+    },
+    {
+      "page": 17,
+      "record_id": "layoff-2026-064",
+      "half": "H1",
+      "url": "https://www.ssense.com/en-us/press",
+      "before": "blocked",
+      "after": "dead",
+      "same_event": null,
+      "note": "HTTP 404 page not found."
+    },
+    {
+      "page": 18,
+      "record_id": "layoff-2026-066",
+      "half": "H1",
+      "url": "https://citywire.com/ria/news/investcloud-lays-off-150-sources/a2485606",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Scrape failed: all engines failed to retrieve the URL."
+    },
+    {
+      "page": 19,
+      "record_id": "layoff-2026-072",
+      "half": "H1",
+      "url": "https://www.bizjournals.com/chicago/news/2026/03/17/franshares-chicago-startup-shuts-down.html",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Paywalled; only teaser and page metadata readable. No headcount."
+    },
+    {
+      "page": 20,
+      "record_id": "layoff-2026-074",
+      "half": "H1",
+      "url": "https://www.webpronews.com/snowflakes-cio-turned-layoffs-into-a-blunt-ai-mandate/",
+      "before": "blocked",
+      "after": "dead",
+      "same_event": null,
+      "note": "410 Gone."
+    },
+    {
+      "page": 21,
+      "record_id": "layoff-2026-074",
+      "half": "H1",
+      "url": "https://www.snowflake.com/en/blog/",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Blog index; nothing on a job cut. Served from cache."
+    },
+    {
+      "page": 22,
+      "record_id": "layoff-2026-074",
+      "half": "H1",
+      "url": "https://www.snowflake.com/en/news/",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Newsroom index; nothing on a job cut. Served from cache."
+    },
+    {
+      "page": 23,
+      "record_id": "layoff-2026-089",
+      "half": "H1",
+      "url": "https://www.bloomberg.com/news/articles/2026-04-01/sonos-makes-marketing-cuts-as-new-cmo-reshapes-division",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Text ends after the memo quotes; subscription prompt. No figure visible."
+    },
+    {
+      "page": 24,
+      "record_id": "layoff-2026-091",
+      "half": "H1",
+      "url": "https://www.sfchronicle.com/tech/article/meta-layoffs-silicon-valley-22186184.php",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Basic mode was requested but the reader returned a stored copy obtained in stealth mode; not used."
+    },
+    {
+      "page": 25,
+      "record_id": "layoff-2026-093",
+      "half": "H1",
+      "url": "https://hoodline.com/2026/04/vimeo-axes-quarter-of-midtown-staff-after-billion-dollar-takeover/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": false,
+      "note": "About another round (April NYC), so no reasons recorded; it only refers back to the January event."
+    },
+    {
+      "page": 26,
+      "record_id": "layoff-2026-094",
+      "half": "H1",
+      "url": "https://dou.ua/lenta/news/new-layoffs-in-welltech/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "All departments affected; product teams and development most."
+    },
+    {
+      "page": 27,
+      "record_id": "layoff-2026-100",
+      "half": "H1",
+      "url": "https://www.crowdfundinsider.com/2026/04/271803-miami-fintech-pepper-pay-files-for-chapter-7-bankruptcy-with-3-4m-debt/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "No job cut or headcount mentioned. Filing date March 31."
+    },
+    {
+      "page": 28,
+      "record_id": "layoff-2026-119",
+      "half": "H1",
+      "url": "https://www.newsbytesapp.com/news/business/chennai-startup-superops-lays-off-about-60-to-become-ai-first/tldr",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Engineering comes from the page's metadata description ('laid off 60 engineers'), not the visible body."
+    },
+    {
+      "page": 29,
+      "record_id": "layoff-2026-119",
+      "half": "H1",
+      "url": "https://letsdatascience.com/news/superops-cuts-30-staff-to-pivot-to-ai-91f180ba",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Editorial-analysis sections ignored as general commentary."
+    },
+    {
+      "page": 30,
+      "record_id": "layoff-2026-123",
+      "half": "H1",
+      "url": "https://www.careem.com/en-AE/newsroom/",
+      "before": "blocked",
+      "after": "dead",
+      "same_event": null,
+      "note": "HTTP 404 'Page not found'."
+    },
+    {
+      "page": 31,
+      "record_id": "layoff-2026-127",
+      "half": "H1",
+      "url": "https://www.newsbytesapp.com/news/business/apna-mart-lays-off-10-employees-amid-relocation-ai-adoption/story",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "The AI sentence is the outlet's paraphrase of the company's reply to Economic Times. Some were let go because relocation was not possible."
+    },
+    {
+      "page": 32,
+      "record_id": "layoff-2026-129",
+      "half": "H1",
+      "url": "https://www.geektime.co.il/l-sports-lays-off-40-employees-in-israel/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": null,
+      "note": "read in the trial"
+    },
+    {
+      "page": 33,
+      "record_id": "layoff-2026-129",
+      "half": "H1",
+      "url": "https://www.geektime.co.il/tag/lsports/",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Tag index page; only headline and teaser of the LSports article. CEO Dotan Lazar is quoted on the difficulty of parting with staff."
+    },
+    {
+      "page": 34,
+      "record_id": "layoff-2026-139",
+      "half": "H1",
+      "url": "https://www.getparker.com",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Cloudflare error 1014 (HTTP 403)."
+    },
+    {
+      "page": 35,
+      "record_id": "layoff-2026-147",
+      "half": "H1",
+      "url": "https://www.geektime.co.il/guesty-lays-off-20-employees-in-israel/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Hebrew article; the company statement says the adjustments were made this week."
+    },
+    {
+      "page": 36,
+      "record_id": "layoff-2026-147",
+      "half": "H1",
+      "url": "https://trueup.io/co/guesty",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Sign-in wall."
+    },
+    {
+      "page": 37,
+      "record_id": "layoff-2026-148",
+      "half": "H1",
+      "url": "https://thekenyatimes.com/latest-kenya-times-news/jumia-announces-job-cuts-as-company-expands-ai-use/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 38,
+      "record_id": "layoff-2026-148",
+      "half": "H1",
+      "url": "https://investor.jumia.com/",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Investor relations index; nothing on the job cuts."
+    },
+    {
+      "page": 39,
+      "record_id": "layoff-2026-153",
+      "half": "H1",
+      "url": "https://www.bloomberg.com/news/articles/2026-05-15/kraken-cuts-150-workers-after-deploying-ai-ipo-may-slip-to-2027",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Metered/paywalled; only the opening two paragraphs visible."
+    },
+    {
+      "page": 40,
+      "record_id": "layoff-2026-167",
+      "half": "H1",
+      "url": "https://www.adp.com/about-adp/newsroom.aspx",
+      "before": "blocked",
+      "after": "dead",
+      "same_event": null,
+      "note": "Redirected to a 404."
+    },
+    {
+      "page": 41,
+      "record_id": "layoff-2026-169",
+      "half": "H1",
+      "url": "https://journalstar.com/news/local/business/article_8361d6df-899e-4843-a5ed-634232e5c917.html",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Functions from two posts: Senior Creative Director (mapped to marketing) and multimedia producer (content). No headcount."
+    },
+    {
+      "page": 42,
+      "record_id": "layoff-2026-172",
+      "half": "H1",
+      "url": "https://www.geekwire.com/2026/amperity-hit-with-layoffs-as-ai-changes-the-shape-of-the-customer-data-startup-and-how-it-operates/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 43,
+      "record_id": "layoff-2026-172",
+      "half": "H1",
+      "url": "https://techyorker.com/?p=360787",
+      "before": "blocked",
+      "after": "full",
+      "same_event": false,
+      "note": "Dated two months before the event, so it cannot report the June 25 cut. Claims a 13% cut; text reads as generic auto-generated content and is unreliable."
+    },
+    {
+      "page": 44,
+      "record_id": "layoff-2026-188",
+      "half": "H1",
+      "url": "https://citywire.com/new-model-adviser/news/exclusive-fnz-to-cut-jobs-in-turnaround-plan-after-1-4bn-loss/a2492053",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "trial: site did not answer"
+    },
+    {
+      "page": 45,
+      "record_id": "layoff-2026-188",
+      "half": "H1",
+      "url": "https://www.crowdfundinsider.com/?p=323275",
+      "before": "blocked",
+      "after": "full",
+      "same_event": false,
+      "note": "Covers a November 2026 memo on an intensified restructuring, not the June 16 event. Says the moves 'will trim roughly 7,000 employees' while calling the scale undisclosed; not recorded."
+    },
+    {
+      "page": 46,
+      "record_id": "layoff-2026-197",
+      "half": "H1",
+      "url": "https://www.bizjournals.com/sanfrancisco/news/2026/06/09/sfbt-digest-tuesday-salesforce-layoffs-ucsf-fine.html",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "One sentence on Verily in a daily digest; no reason given."
+    },
+    {
+      "page": 47,
+      "record_id": "layoff-2026-217",
+      "half": "H1",
+      "url": "https://hoodline.com/2026/05/san-jose-mainstay-netapp-axes-77-jobs-as-bay-area-tech-cuts-deepen/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Page says employees were told on Tuesday (May 26), later than the listed 2026-05-20; taken as the same round."
+    },
+    {
+      "page": 48,
+      "record_id": "layoff-2026-217",
+      "half": "H1",
+      "url": "https://www.netapp.com/newsroom/",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Newsroom index; nothing on the cut. Served from Firecrawl cache."
+    },
+    {
+      "page": 49,
+      "record_id": "layoff-2026-218",
+      "half": "H1",
+      "url": "https://www.bizjournals.com/seattle/news/2026/05/26/picnic-works-cmbg-advisors-abc-baer-inting-bridges.html",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Paywalled; only teaser and page metadata readable."
+    },
+    {
+      "page": 50,
+      "record_id": "layoff-2026-218",
+      "half": "H1",
+      "url": "https://www.geekwire.com/2026/robot-pizza-startup-runs-out-of-dough-picnic-shuts-down-sells-assets-to-mystery-buyer/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 51,
+      "record_id": "layoff-2026-218",
+      "half": "H1",
+      "url": "https://mynorthwest.com/lifestyle/seattle-robot-pizza/4242407",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 52,
+      "record_id": "layoff-2026-222",
+      "half": "H1",
+      "url": "https://www.bizjournals.com/sanjose/news/2026/04/22/noa-technologies-gbike-layoffs.html",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Paywalled; details come from the teaser and page metadata. Layoffs take effect in June; affected staff may apply to the successor."
+    },
+    {
+      "page": 53,
+      "record_id": "layoff-2026-223",
+      "half": "H1",
+      "url": "https://cryptojobslist.com/crypto-layoffs/zonadcrypto-2026-04",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Page spells the company 'Zonadcrypto'. Reason attribution is weak: no company statement."
+    },
+    {
+      "page": 54,
+      "record_id": "layoff-2026-225",
+      "half": "H1",
+      "url": "https://fourweekmba.com/ai-qualcomm-filed-for-517-california-layoffs-nearly-5x-april/",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Scrape tool returned 'All scraping engines failed'; no content. Credits and proxy not reported."
+    },
+    {
+      "page": 55,
+      "record_id": "layoff-2026-230",
+      "half": "H1",
+      "url": "https://www.bizjournals.com/atlanta/news/2026/03/05/sales-accelerator-to-lay-off-dozens.html",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Paywalled; details from page metadata highlights: majority of cuts in technology, internal recruiting and talent development. No reason visible."
+    },
+    {
+      "page": 56,
+      "record_id": "layoff-2026-230",
+      "half": "H1",
+      "url": "https://www.marketsource.com/news/",
+      "before": "blocked",
+      "after": "dead",
+      "same_event": null,
+      "note": "404 page not found."
+    },
+    {
+      "page": 57,
+      "record_id": "layoff-2026-233",
+      "half": "H1",
+      "url": "https://www.bizjournals.com/sanjose/news/2026/01/15/informatica-acquisition-layoffs-redwood-ity-salesf.html",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Paywalled; only headline, teaser and metadata highlights. The acquisition link is stated only as sequence."
+    },
+    {
+      "page": 58,
+      "record_id": "layoff-2026-234",
+      "half": "H1",
+      "url": "https://yourstory.com/2026/01/elevation-capital-backed-ai-stylist-alle-shuts-shop",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "No headcount. Announcement on LinkedIn Jan 12; decision taken October 2025."
+    },
+    {
+      "page": 59,
+      "record_id": "layoff-2026-235",
+      "half": "H1",
+      "url": "https://trueup.io/co/dandy",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Sign-in wall."
+    },
+    {
+      "page": 60,
+      "record_id": "layoff-2026-235",
+      "half": "H1",
+      "url": "https://static.glassdoor.com.au/Reviews/Employee-Review-Dandy-NY-E3321130-RVW104537391.htm",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "HTTP 403 Forbidden."
+    },
+    {
+      "page": 61,
+      "record_id": "layoff-2026-238",
+      "half": "H1",
+      "url": "https://investors.confluent.io/news-releases",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Returned the Confluent marketing homepage content, not a news release list; nothing on a job cut."
+    },
+    {
+      "page": 62,
+      "record_id": "layoff-2026-245",
+      "half": "H2",
+      "url": "https://www.corrohealth.com/news/",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Company news index; nothing on job cuts. Served from cache."
+    },
+    {
+      "page": 63,
+      "record_id": "layoff-2026-246",
+      "half": "H2",
+      "url": "https://www.geekwire.com/2026/filing-shows-amazon-cut-57-tech-jobs-in-washington-state-in-recent-weeks/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Assumed to be the listed 2026-07-02 event (WARN batch published 2026-07-06). Corporate covers risk managers; investigation specialists were not mapped."
+    },
+    {
+      "page": 64,
+      "record_id": "layoff-2026-254",
+      "half": "H2",
+      "url": "https://en.globes.co.il/en/article-myheritage-to-lay-off-15-of-workforce-1001548761",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "No reason given."
+    },
+    {
+      "page": 65,
+      "record_id": "layoff-2026-260",
+      "half": "H2",
+      "url": "https://investors.rapid7.com/news/",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Press release index for 2026; no release about a job cut."
+    },
+    {
+      "page": 66,
+      "record_id": "layoff-2026-261",
+      "half": "H2",
+      "url": "https://www.marketwatch.com/story/sprout-social-to-cut-20-of-workforce-as-ai-fueled-tech-layoffs-continue-7e2b1b17",
+      "before": "blocked",
+      "after": "dead",
+      "same_event": null,
+      "note": "HTTP 404 'Page Not Found'."
+    },
+    {
+      "page": 67,
+      "record_id": "layoff-2026-261",
+      "half": "H2",
+      "url": "https://americanbazaaronline.com/2026/07/15/sprout-social-to-cut-260-jobs-as-ai-reshapes-software-industry-484641/",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "HTTP 403 browser check."
+    },
+    {
+      "page": 68,
+      "record_id": "layoff-2026-261",
+      "half": "H2",
+      "url": "https://investors.sproutsocial.com/news/default.aspx",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Investor news index; the visible items (Nov-Dec 2026) say nothing about the cut."
+    },
+    {
+      "page": 69,
+      "record_id": "layoff-2026-261",
+      "half": "H2",
+      "url": "https://app.edgar.tools/filing/1517375/0001517375-26-000052/prw_ceoletterexternal.htm",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "CEO letter filed as an exhibit; undated on the page. The letter does not mention AI."
+    },
+    {
+      "page": 70,
+      "record_id": "layoff-2026-267",
+      "half": "H2",
+      "url": "https://www.coindesk.com/policy/2026/07/21/movement-labs-files-for-chapter-11-months-after-token-scandal-and-strategic-overhaul",
+      "before": "blocked",
+      "after": "full",
+      "same_event": null,
+      "note": "No job cut or headcount mentioned, so no reasons coded."
+    },
+    {
+      "page": 71,
+      "record_id": "layoff-2026-267",
+      "half": "H2",
+      "url": "https://thedefiant.io/news/blockchains/movement-labs-files-for-chapter-11-bankruptcy",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": null,
+      "note": "Sign-in wall after the standfirst. No job cut mentioned."
+    },
+    {
+      "page": 72,
+      "record_id": "layoff-2026-275",
+      "half": "H2",
+      "url": "https://dutch.com/blogs",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Pet health blog index; nothing on layoffs. Served from cache."
+    },
+    {
+      "page": 73,
+      "record_id": "layoff-2026-288",
+      "half": "H2",
+      "url": "https://sparkgeo.com/blog/",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Blog index; nothing on job cuts."
+    },
+    {
+      "page": 74,
+      "record_id": "layoff-2026-289",
+      "half": "H2",
+      "url": "https://cryptobriefing.com/falconx-cuts-workforce-market-downturn/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 75,
+      "record_id": "layoff-2026-289",
+      "half": "H2",
+      "url": "https://www.cryptotimes.io/2026/08/03/falconx-reportedly-cuts-10-of-workforce-in-restructuring-effort/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Functions: sales, accounting and senior management. The July 15 11% figure may be an earlier announcement of the same restructuring."
+    },
+    {
+      "page": 76,
+      "record_id": "layoff-2026-289",
+      "half": "H2",
+      "url": "https://cryptojobslist.com/crypto-layoffs/falconx-2026-07",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Lists the announcement date as Jul 15 while its only source is an Aug 3 Bloomberg article."
+    },
+    {
+      "page": 77,
+      "record_id": "layoff-2026-293",
+      "half": "H2",
+      "url": "https://peerlist.io/layoffs",
+      "before": "blocked",
+      "after": "dead",
+      "same_event": null,
+      "note": "404 page not found."
+    },
+    {
+      "page": 78,
+      "record_id": "layoff-2026-295",
+      "half": "H2",
+      "url": "https://www.geekwire.com/2026/google-to-cut-52-employees-in-washington-state/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 79,
+      "record_id": "layoff-2026-295",
+      "half": "H2",
+      "url": "https://mynorthwest.com/local/google-layoff-wa/4263490",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Employees notified between July 8 and Aug. 4; separations Sept. 6 to Oct. 4. No reason given."
+    },
+    {
+      "page": 80,
+      "record_id": "layoff-2026-296",
+      "half": "H2",
+      "url": "https://investors.legalzoom.com/node/10396/pdf",
+      "before": "blocked",
+      "after": "full",
+      "same_event": null,
+      "note": "read in the test of the batch reader"
+    },
+    {
+      "page": 81,
+      "record_id": "layoff-2026-296",
+      "half": "H2",
+      "url": "https://investors.legalzoom.com/node/10406/html",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "8-K with Exhibit 99.1 earnings release."
+    },
+    {
+      "page": 82,
+      "record_id": "layoff-2026-296",
+      "half": "H2",
+      "url": "https://www.marketbeat.com/instant-alerts/legalzoomcom-q2-earnings-call-highlights-2026-08-05/",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Redirected to MarketBeat's generic alerts index; nothing on LegalZoom."
+    },
+    {
+      "page": 83,
+      "record_id": "layoff-2026-296",
+      "half": "H2",
+      "url": "https://www.barchart.com/story/news/3673047/legalzoom-reports-second-quarter-2026-financial-results",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "GlobeNewswire copy of the company release."
+    },
+    {
+      "page": 84,
+      "record_id": "layoff-2026-297",
+      "half": "H2",
+      "url": "https://cryptojobslist.com/crypto-layoffs/proof-of-play-2026-08",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Aggregator summary citing crypto.news."
+    },
+    {
+      "page": 85,
+      "record_id": "layoff-2026-315",
+      "half": "H2",
+      "url": "https://propakistani.pk/?p=620183",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": false,
+      "note": "Different round (2022)."
+    },
+    {
+      "page": 86,
+      "record_id": "layoff-2026-322",
+      "half": "H2",
+      "url": "https://en.globes.co.il/en/article-1001553211",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "No SanDisk response."
+    },
+    {
+      "page": 87,
+      "record_id": "layoff-2026-322",
+      "half": "H2",
+      "url": "https://www.barchart.com/story/news/4337205/sandisk-reported-layoffs-at-its-israel-locations-this-is-an-efficiency-push-not-a-warning-sign-for-sndk-stock",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Page wrongly says the layoffs 'affect about 700 people'; 700 is the sites' headcount."
+    },
+    {
+      "page": 88,
+      "record_id": "layoff-2026-323",
+      "half": "H2",
+      "url": "https://www.moniepoint.com/blog",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Moniepoint blog index; nothing on MonieWorld or a job cut."
+    },
+    {
+      "page": 89,
+      "record_id": "layoff-2026-326",
+      "half": "H2",
+      "url": "https://www.cubic3.com/news",
+      "before": "blocked",
+      "after": "dead",
+      "same_event": null,
+      "note": "HTTP 404."
+    },
+    {
+      "page": 90,
+      "record_id": "layoff-2026-332",
+      "half": "H2",
+      "url": "https://www.sfchronicle.com/tech/article/amazon-synopsys-tech-layoffs-22413103.php",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Scrape tool returned 'All scraping engines failed'; no content. Credits and proxy not reported."
+    },
+    {
+      "page": 91,
+      "record_id": "layoff-2026-336",
+      "half": "H2",
+      "url": "https://bitvavo.com/en/news/bitvavo-restructures",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "No headcount or functions. Served from cache."
+    },
+    {
+      "page": 92,
+      "record_id": "layoff-2026-341",
+      "half": "H2",
+      "url": "https://cryptobriefing.com/orionx-shuts-down-7m-custody-gap/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Page does not mention employees or job cuts."
+    },
+    {
+      "page": 93,
+      "record_id": "layoff-2026-342",
+      "half": "H2",
+      "url": "https://www.sfchronicle.com/tech/article/paypal-san-jose-layoffs-tech-jobs-22416617.php",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Scrape failed: all engines could not retrieve the URL."
+    },
+    {
+      "page": 94,
+      "record_id": "layoff-2026-342",
+      "half": "H2",
+      "url": "https://americanbazaaronline.com/2026/09/05/paypal-layoffs-expand-employees-in-san-jose-set-to-lose-jobs-487640/",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "HTTP 403 'Checking your browser' bot check."
+    },
+    {
+      "page": 95,
+      "record_id": "layoff-2026-342",
+      "half": "H2",
+      "url": "https://cryptobriefing.com/paypal-bay-area-job-cuts-restructuring/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "No direct company quote; company attribution of the savings target is the outlet's paraphrase. Effective date 2026-10-30."
+    },
+    {
+      "page": 96,
+      "record_id": "layoff-2026-347",
+      "half": "H2",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/samsung-india-cuts-80-100-jobs-as-chip-prices-more-than-double-and-smartphone-volumes-fall-11-12-another-round-may-come-after-diwali-up-to-25-of-electronics-sales-and-marketing-staff-at-risk/articleshow/133911104.cms",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Source executives call it 'manpower rationalisation'. Functions rest on branch/area managers and the electronics sales and marketing statement, which is worded 'could be affected'."
+    },
+    {
+      "page": 97,
+      "record_id": "layoff-2026-349",
+      "half": "H2",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/ipo-bound-phonepe-shuts-us-engineering-office-after-four-years/articleshow/134012160.cms",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "performance_cull is office-level. Destination of the work not stated outright, so work_relocation not coded. No company response."
+    },
+    {
+      "page": 98,
+      "record_id": "layoff-2026-352",
+      "half": "H2",
+      "url": "https://thekenyatimes.com/latest-kenya-times-news/job-losses-scare-as-twiga-foods-announces-restructuring/",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": false,
+      "note": ""
+    },
+    {
+      "page": 99,
+      "record_id": "layoff-2026-354",
+      "half": "H2",
+      "url": "https://www.ndtv.com/offbeat/team-of-80-indian-employees-laid-off-in-brutal-5-minute-google-meet-call-by-us-firm-12059279",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Single anonymous Reddit post; company named by the poster in a comment. Performance is team-level. No company response."
+    },
+    {
+      "page": 100,
+      "record_id": "layoff-2026-356",
+      "half": "H2",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-09-20/apple-s-home-ai-hub-details-apple-fitness-layoffs-and-iphone-duo-apple-pencil-mu9vv9k0",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Subscriber-only newsletter; only the teaser is visible. No headcount or stated reason."
+    },
+    {
+      "page": 101,
+      "record_id": "layoff-2026-361",
+      "half": "H2",
+      "url": "https://www.bizjournals.com/boston/news/2026/10/01/klaviyo-cuts-roles-in-design-product.html",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Paywalled. Reason quote and functions (design, product, brand strategy) come from the page's description and highlight metadata, not the visible body."
+    },
+    {
+      "page": 102,
+      "record_id": "layoff-2026-361",
+      "half": "H2",
+      "url": "https://www.trueup.io/co/klaviyo",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Sign-in wall."
+    },
+    {
+      "page": 103,
+      "record_id": "layoff-2026-365",
+      "half": "H2",
+      "url": "https://cryptobriefing.com/anchorage-digital-lays-off-17-percent-staff/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "No direct company quote or named source for the statement."
+    },
+    {
+      "page": 104,
+      "record_id": "layoff-2026-365",
+      "half": "H2",
+      "url": "https://beincrypto.com/anchorage-digital-layoffs-17-percent-staff/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 105,
+      "record_id": "layoff-2026-365",
+      "half": "H2",
+      "url": "https://www.cryptotimes.io/2026/10/03/anchorage-digital-lays-off-17-of-staff-amid-crypto-slump/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Attribution of the reason to the company conflicts with BeInCrypto, which attributes it to the report and says Anchorage has not commented publicly."
+    },
+    {
+      "page": 106,
+      "record_id": "layoff-2026-373",
+      "half": "H2",
+      "url": "https://fourweekmba.com/ai-character-ai-staff-fell-13-in-3-months-before-its-app-sale/",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Scrape failed: all engines could not retrieve the URL."
+    },
+    {
+      "page": 107,
+      "record_id": "layoff-2026-381",
+      "half": "H2",
+      "url": "https://www.mediapost.com/publications/article/382752/basis-technologies-lays-off-about-40-employees-as.html",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": false,
+      "note": "Served page is from 2023 despite the URL."
+    },
+    {
+      "page": 108,
+      "record_id": "layoff-2026-383",
+      "half": "H2",
+      "url": "https://dou.ua/lenta/news/layoffs-in-pandadoc-company/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Cites a Telegram channel and a LinkedIn post by co-founder Serhiy Barysiuk; employees anonymously confirmed the Ukraine impact."
+    },
+    {
+      "page": 109,
+      "record_id": "layoff-2026-383",
+      "half": "H2",
+      "url": "https://news.zerkalo.io/economics/55749.html",
+      "before": "blocked",
+      "after": "full",
+      "same_event": false,
+      "note": "About a December 2023 round (about 25 QA and Scrum Master roles), not this event."
+    },
+    {
+      "page": 110,
+      "record_id": "layoff-2026-390",
+      "half": "H2",
+      "url": "https://www.bloomberg.com/news/articles/2026-10-26/instacart-to-wind-down-smart-cart-business-amid-sale-talks",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Visible text is cut off and mentions no job cuts, so no reason is recorded."
+    },
+    {
+      "page": 111,
+      "record_id": "layoff-2026-390",
+      "half": "H2",
+      "url": "https://investors.instacart.com/",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Firecrawl returned 'site not supported'; no page retrieved."
+    },
+    {
+      "page": 112,
+      "record_id": "layoff-2026-391",
+      "half": "H2",
+      "url": "https://investors.solaredge.com/news-releases",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Press release index; nothing on a job cut. Served from cache."
+    },
+    {
+      "page": 113,
+      "record_id": "layoff-2026-403",
+      "half": "H2",
+      "url": "https://ir.angi.com/node/13486/html",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "8-K with Q3 earnings release. 'Support functions' not mapped to a function key (ambiguous)."
+    },
+    {
+      "page": 114,
+      "record_id": "layoff-2026-403",
+      "half": "H2",
+      "url": "https://fastcompany.com/91637302/tech-layoffs-nov-2026-update-amazon-canva-block-inc-more",
+      "before": "blocked",
+      "after": "full",
+      "same_event": null,
+      "note": "read in the trial"
+    },
+    {
+      "page": 115,
+      "record_id": "layoff-2026-403",
+      "half": "H2",
+      "url": "https://www.ibj.com/articles/angi-to-eliminate-300-jobs",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Body scrambled behind subscription; only headline and date readable."
+    },
+    {
+      "page": 116,
+      "record_id": "layoff-2026-403",
+      "half": "H2",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-angi-q3-earnings-call-highlights-2026-11-04/",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Returned MarketBeat's general news alerts index instead of the transcript; no mention of Angi."
+    },
+    {
+      "page": 117,
+      "record_id": "layoff-2026-403",
+      "half": "H2",
+      "url": "https://www.denvergazette.com/?p=364223",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": false,
+      "note": ""
+    },
+    {
+      "page": 118,
+      "record_id": "layoff-2026-411",
+      "half": "H2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526455414/phun-20261104.htm",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 119,
+      "record_id": "layoff-2026-413",
+      "half": "H2",
+      "url": "https://cryptobriefing.com/soundhound-ai-cuts-27-percent-workforce/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 120,
+      "record_id": "layoff-2026-413",
+      "half": "H2",
+      "url": "https://fourweekmba.com/ai-soundhound-cuts-27-of-staff-guides-to-profit-in-2h-2027/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Plan implemented 4 November, filed 5 November."
+    },
+    {
+      "page": 121,
+      "record_id": "layoff-2026-413",
+      "half": "H2",
+      "url": "https://investors.soundhound.com/news-releases",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "News release index; no mention of the job cut."
+    },
+    {
+      "page": 122,
+      "record_id": "layoff-2026-417",
+      "half": "H2",
+      "url": "https://ca.investing.com/news/stock-market-news/faa-orders-nationwide-ground-stop-citing-extraordinary-safety-concerns-4957787",
+      "before": "blocked",
+      "after": "not_tried",
+      "same_event": null,
+      "note": "unrelated article recorded by mistake"
+    },
+    {
+      "page": 123,
+      "record_id": "layoff-2026-417",
+      "half": "H2",
+      "url": "https://www.streetinsider.com/SEC+Filings/Form+8-K+Coursera%2C+Inc.+For%3A+Nov+09/27319255.html",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Copy of the 8-K on StreetInsider."
+    },
+    {
+      "page": 124,
+      "record_id": "layoff-2026-417",
+      "half": "H2",
+      "url": "https://stlawyers.ca/?p=129767",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Law firm marketing page; its paraphrase mentions overlap, which the 8-K text does not."
+    },
+    {
+      "page": 125,
+      "record_id": "layoff-2026-417",
+      "half": "H2",
+      "url": "https://tipranks.com/news/the-fly/coursera-announces-plans-to-reduce-global-workforce-by-10",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": false,
+      "note": "Different round (2024)."
+    },
+    {
+      "page": 126,
+      "record_id": "layoff-2026-417",
+      "half": "H2",
+      "url": "https://investor.coursera.com/news/default.aspx",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "News index; no layoff item. Served from cache."
+    },
+    {
+      "page": 127,
+      "record_id": "layoff-2026-421",
+      "half": "H2",
+      "url": "https://zeli.app/ko/story/50443427",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Korean machine-style summary of the company blog; quotes are translations. No headcount."
+    },
+    {
+      "page": 128,
+      "record_id": "layoff-2026-429",
+      "half": "H2",
+      "url": "https://cryptobriefing.com/spacex-ai-layoffs-grok-imagine-video/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Date is that of the report cited. No reason recorded."
+    },
+    {
+      "page": 129,
+      "record_id": "layoff-2026-429",
+      "half": "H2",
+      "url": "https://x.ai/news",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "x.ai/news redirects to spacexsi.com/news; product index only. Served from cache."
+    },
+    {
+      "page": 130,
+      "record_id": "layoff-2026-434",
+      "half": "H2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1666071/000162828026074161/cdlx-20261116.htm",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 131,
+      "record_id": "layoff-2026-434",
+      "half": "H2",
+      "url": "https://ir.cardlytics.com/news/default.aspx",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Press release index; nothing on the job cut."
+    },
+    {
+      "page": 132,
+      "record_id": "layoff-2026-445",
+      "half": "H2",
+      "url": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Scrape failed: all engines failed to retrieve the URL."
+    },
+    {
+      "page": 133,
+      "record_id": "layoff-2026-445",
+      "half": "H2",
+      "url": "https://inkl.com/news/five-months-ago-crunchbase-vowed-to-try-and-avoid-layoffs-since-then-a-i-has-changed-everything",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": false,
+      "note": "Also cut off by a subscription wall."
+    },
+    {
+      "page": 134,
+      "record_id": "layoff-2026-447",
+      "half": "H2",
+      "url": "Internal memo",
+      "before": "blocked",
+      "after": "not_tried",
+      "same_event": null,
+      "note": "not a link"
+    },
+    {
+      "page": 135,
+      "record_id": "layoff-2026-450",
+      "half": "H2",
+      "url": "https://technical.ly/entrepreneurship/gopuff-lays-off-it-and-people-ops-workers/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 136,
+      "record_id": "layoff-2026-450",
+      "half": "H2",
+      "url": "https://www.metaintro.com/layoffs/gopuff",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Tracker entry sourced from the Technical.ly article; no reason given; page shows 'Updated Nov 19, 2026' only."
+    },
+    {
+      "page": 137,
+      "record_id": "layoff-2026-450",
+      "half": "H2",
+      "url": "https://www.gopuff.com/go/press",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "CAPTCHA denial page."
+    },
+    {
+      "page": 138,
+      "record_id": "layoff-2026-452",
+      "half": "H2",
+      "url": "https://data.usatoday.com/see-which-companies-announced-mass-layoffs-closings/ecam-technologies-corp/tx-2026-00113/",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "HTTP 403 Forbidden."
+    },
+    {
+      "page": 139,
+      "record_id": "layoff-2026-454",
+      "half": "H2",
+      "url": "https://www.cio.com/article/4253973/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios.html",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "pct is 'about 9%'. Functions are 'expected' per Bloomberg."
+    },
+    {
+      "page": 140,
+      "record_id": "layoff-2026-455",
+      "half": "H2",
+      "url": "https://yourstory.com/2026/11/swiggy-instamart-let-go-over-300-employees-ai-led-restructuring-move",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "'support functions' is ambiguous (back office vs customer support), so only corporate is coded."
+    },
+    {
+      "page": 141,
+      "record_id": "layoff-2026-459",
+      "half": "H2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1454938/000145493826000081/tead-20261130.htm",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 142,
+      "record_id": "layoff-2026-459",
+      "half": "H2",
+      "url": "https://investors.teads.com/",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": null,
+      "note": "Investor relations home page; nothing on the cut."
+    },
+    {
+      "page": 143,
+      "record_id": "layoff-2026-462",
+      "half": "H2",
+      "url": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php",
+      "before": "blocked",
+      "after": "blocked",
+      "same_event": null,
+      "note": "Scrape tool returned 'All scraping engines failed'; no content. Credits and proxy not reported."
+    },
+    {
+      "page": 144,
+      "record_id": "layoff-2026-462",
+      "half": "H2",
+      "url": "https://fourweekmba.com/ai-linkedin-filed-for-70-california-layoffs-after-606-in-may/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Page date is the WARN filing (19 November), before the listed 2026-12-01; taken as the same round."
+    },
+    {
+      "page": 145,
+      "record_id": "layoff-2026-465",
+      "half": "H2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/d200007d8k.htm",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 146,
+      "record_id": "layoff-2026-465",
+      "half": "H2",
+      "url": "https://fiscalnote.com/newsroom/fiscalnote-reports-first-quarter-2026-financial-results",
+      "before": "blocked",
+      "after": "irrelevant",
+      "same_event": false,
+      "note": ""
+    },
+    {
+      "page": 147,
+      "record_id": "layoff-2026-471",
+      "half": "H2",
+      "url": "https://www.exchange4media.com/media-others-news/business-insider-to-cut-25-of-workforce-techcrunch-hit-by-fresh-layoffs-160918.html",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": ""
+    },
+    {
+      "page": 148,
+      "record_id": "layoff-2026-473",
+      "half": "H2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm",
+      "before": "blocked",
+      "after": "full",
+      "same_event": null,
+      "note": "read in the test of the batch reader"
+    },
+    {
+      "page": 149,
+      "record_id": "layoff-2026-473",
+      "half": "H2",
+      "url": "https://ir.vertexinc.com/sec-filings",
+      "before": "blocked",
+      "after": "dead",
+      "same_event": null,
+      "note": "HTTP 404 'Page Not Found'."
+    },
+    {
+      "page": 150,
+      "record_id": "layoff-2026-475",
+      "half": "H2",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters",
+      "before": "blocked",
+      "after": "partial",
+      "same_event": true,
+      "note": "Paywalled; only the AI-generated 'Takeaways' and opening text visible. Figures are cumulative and may include the July round."
+    },
+    {
+      "page": 151,
+      "record_id": "layoff-2026-476",
+      "half": "H2",
+      "url": "https://yespress.io/miro",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Only says general manager Federico Passalacqua announced another round in December; no headcount or reason."
+    },
+    {
+      "page": 152,
+      "record_id": "layoff-2026-489",
+      "half": "H1",
+      "url": "https://vista.today/2026/05/vertex-ai-shift/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Rewrite of a Philadelphia Business Journal article; vista.today and montco.today carry the same text."
+    },
+    {
+      "page": 153,
+      "record_id": "layoff-2026-489",
+      "half": "H1",
+      "url": "https://www.barchart.com/story/news/1834766/vertex-q1-earnings-call-highlights",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "MarketBeat automated summary of the Q1 call; its 'About' box describes a different company (Vertex Energy)."
+    },
+    {
+      "page": 154,
+      "record_id": "layoff-2026-489",
+      "half": "H1",
+      "url": "https://montco.today/2026/05/vertex-ai-shift/",
+      "before": "blocked",
+      "after": "full",
+      "same_event": true,
+      "note": "Rewrite of a Philadelphia Business Journal article; vista.today and montco.today carry the same text."
+    }
+  ]
+}

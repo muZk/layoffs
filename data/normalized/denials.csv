@@ -1,10 +1,109 @@
 denial_id,record_id,target,speaker,summary,source_id
-layoff-2026-018_denials_0,layoff-2026-018,replacement,company,Denies replacing people with AI while describing AI-related reinvestment.,src_4828391f332e6f02a96d
-layoff-2026-067_denials_0,layoff-2026-067,replacement,company,Rejects direct replacement framing while funding AI and enterprise sales.,src_bbefc935918809022f3d
-layoff-2026-077_denials_0,layoff-2026-077,all_ai,company,Company explicitly says the layoffs are unrelated to AI.,src_9513906047389ea1d637
-layoff-2026-149_denials_0,layoff-2026-149,replacement,anonymous_source,An anonymous source rejects AI automation as the cause; this is not an official denial.,src_10964fc555ea7a4fcb0f
-layoff-2026-155_denials_0,layoff-2026-155,all_ai,company,CEO denies an AI cause.,src_f2b6fb6ddc60a115002a
-layoff-2026-159_denials_0,layoff-2026-159,ai_optimization,company,"CEO denies AI optimization or cost cutting as the purpose, while naming AI reinvestment.",src_64ae35e88aaefe95db70
-layoff-2026-163_denials_0,layoff-2026-163,replacement,company,Company denies AI replacement.,src_432c3ecf1f6e1a7c65fc
-layoff-2026-205_denials_0,layoff-2026-205,ai_cause_broadly,company,Company says these cuts did not result from AI.,src_b344c4c6792b172edfe5
-layoff-2026-221_denials_0,layoff-2026-221,ai_cause_broadly,anonymous_source,Unnamed TrendAI source says the R&D closure is not due to AI.,src_5333ae047537a0071339
+layoff-2026-004_denials_0,layoff-2026-004,financial_distress,company,"Hailo said the layoffs are a deliberate reallocation, not a retrenchment driven by financial distress.",src_21678cbe75c11f754beb
+layoff-2026-008_denials_0,layoff-2026-008,ai_substitution,company,"Company statement, as reported by Brazil Stock Guide, says the decision was not a direct substitution of employees by automated systems.",src_7bd1fbd2290a87ff68c9
+layoff-2026-011_denials_0,layoff-2026-011,financial_distress,company,CEO says the company has never been financially stronger and is acting from strength.,src_f6493ebccf6cc8908f6d
+layoff-2026-016_denials_0,layoff-2026-016,performance_cull,company,"CEO Marc Boiron says the cut comes from a change in business structure, not employee performance.",src_3a91b3336d374db80afd
+layoff-2026-018_denials_0,layoff-2026-018,ai_substitution,company,The changes are not an effort to replace people with AI.,src_4828391f332e6f02a96d
+layoff-2026-018_denials_1,layoff-2026-018,market_conditions,company,The changes are not driven by the external environment.,src_4828391f332e6f02a96d
+layoff-2026-025_denials_0,layoff-2026-025,financial_distress,company,ASML says it is making the changes at a moment of strength.,src_278cf52f06de498d7ff7
+layoff-2026-032_denials_0,layoff-2026-032,market_conditions,company,Company says the decision is not connected to market conditions or recent business developments.,src_9182037b102917e0e8a5
+layoff-2026-047_denials_0,layoff-2026-047,cost_cutting,company,The company says it was not a reactive cost-cutting measure.,src_742535d001dc0091b706
+layoff-2026-054_denials_0,layoff-2026-054,financial_distress,company,Dorsey says the decision was not made because Block is in trouble.,src_6fe36657b11a87e89d1e
+layoff-2026-067_denials_0,layoff-2026-067,ai_substitution,company,The CEO says the approach is not AI replacing people.,src_bbefc935918809022f3d
+layoff-2026-076_denials_0,layoff-2026-076,cost_cutting,unidentified,A source says the layoffs are not about cost-cutting.,src_1c819682f54b68702e2f
+layoff-2026-077_denials_0,layoff-2026-077,ai,company,The memo says the job cuts are not related to AI.,src_8642203f64a09ac83835
+layoff-2026-089_denials_0,layoff-2026-089,performance_cull,company,The memo says the layoffs were structural and not linked to individual performance.,src_0d0bc781a373e2d179d5
+layoff-2026-097_denials_0,layoff-2026-097,financial_distress,company,CEO says the cut does not reflect the strength of the business.,src_c51a83d1956b72dc1b20
+layoff-2026-101_denials_0,layoff-2026-101,cost_cutting,company,CEO says the change is not about reducing headcount.,src_aa71dc0f628b95761010
+layoff-2026-115_denials_0,layoff-2026-115,cost_cutting,anonymous_source,A source told Inc42 it is not a cost-cutting exercise.,src_371b5a14eceac8dafcf4
+layoff-2026-116_denials_0,layoff-2026-116,financial_distress,company,"Interim CEO told Di the measure is not financially driven (covers financial reasons, including cost cutting).",src_03a454c46656e29deb45
+layoff-2026-119_denials_0,layoff-2026-119,financial_distress,company,The company says the move is not about money troubles.,src_2cbf086b67bb2c467ea5
+layoff-2026-133_denials_0,layoff-2026-133,cost_cutting,company,Founders say this is not a cost-cutting exercise.,src_9afd8fa54c15d59ec2ed
+layoff-2026-133_denials_1,layoff-2026-133,performance_cull,company,Founders say it is not an assessment of individual performance.,src_9afd8fa54c15d59ec2ed
+layoff-2026-142_denials_0,layoff-2026-142,financial_distress,company,CEO says the decision is not about whether the business is healthy.,src_fcf08257ae19de6866c6
+layoff-2026-142_denials_1,layoff-2026-142,performance_cull,company,CEO says the cut does not reflect the performance of those leaving.,src_fcf08257ae19de6866c6
+layoff-2026-143_denials_0,layoff-2026-143,unit_closure,company,Spokeswoman says no complete product teams were dissolved.,src_65450c84608c0fc540c1
+layoff-2026-146_denials_0,layoff-2026-146,cost_cutting,company,CFO Mark Patterson said the restructure was not savings-driven.,src_f4f160e59e9fca775bda
+layoff-2026-149_denials_0,layoff-2026-149,ai_substitution,anonymous_source,A person familiar said the rationale was not AI replacing jobs.,src_78e00b3c06dcea12adbd
+layoff-2026-150_denials_0,layoff-2026-150,financial_distress,company,CEO says Dune remains well capitalised.,src_393eb9174a155629194b
+layoff-2026-155_denials_0,layoff-2026-155,all_ai,company,CEO told analysts none of it had to do with AI.,src_79a132c5e49157b3b915
+layoff-2026-155_denials_1,layoff-2026-155,ai_substitution,company,Spokesperson says the decisions were not driven by AI replacing employees.,src_dbd1bfcb1fda9bc60fc7
+layoff-2026-156_denials_0,layoff-2026-156,performance_cull,company,"The memo presents the May round as structural, not performance-based.",src_f053a93567eb188674d0
+layoff-2026-157_denials_0,layoff-2026-157,cost_cutting,company,The CEO says the cut was not about reducing costs.,src_ac419730773ca03c7814
+layoff-2026-159_denials_0,layoff-2026-159,cost_cutting and AI optimisation,company,The letter says the restructuring is not an AI optimization or cost cutting exercise.,src_64ae35e88aaefe95db70
+layoff-2026-162_denials_0,layoff-2026-162,ai_substitution,company,Microsoft Chief People Officer Amy Coleman says the roles eliminated are not being replaced by AI.,src_de4dd247df206d5ece06
+layoff-2026-163_denials_0,layoff-2026-163,ai_substitution,company,Chief People Officer Amy Coleman says the eliminated roles are not being replaced by AI.,src_582ec6ef346f71005e42
+layoff-2026-165_denials_0,layoff-2026-165,financial_distress,company,"CEO says Elementor is a healthy, profitable and independent company.",src_de2da7c2afaac063b6de
+layoff-2026-173_denials_0,layoff-2026-173,ai,company,Spokesperson says the structural change is not a result of AI.,src_3d6becfd7cff987c498c
+layoff-2026-178_denials_0,layoff-2026-178,ai_transition,unidentified,BT reported the cuts are not related to AI initiatives; no speaker is named.,src_ae1f5a85cd91b94b7ca1
+layoff-2026-181_denials_0,layoff-2026-181,headcount (nearly 70%),company,CEO says the restructuring affected only about 30% of the workforce.,src_e3ddd1803a49b0050846
+layoff-2026-184_denials_0,layoff-2026-184,financial_distress,company,"CEO says Optimove is financially healthy, growing and acting from strength.",src_bd6e36f12c7da7054299
+layoff-2026-186_denials_0,layoff-2026-186,performance_cull,company,CEO says the cuts are unrelated to individual performance or capabilities.,src_ba2f77fd9a5ea597f242
+layoff-2026-202_denials_0,layoff-2026-202,financial_distress,company,Internal executive emails say the layoffs do not reflect current financial concerns.,src_26e9adbb01fd055158ba
+layoff-2026-205_denials_0,layoff-2026-205,ai_transition,company,Uber said the cuts did not result from AI.,src_b344c4c6792b172edfe5
+layoff-2026-210_denials_0,layoff-2026-210,ai,company,Intuit CEO said none of the cut had to do with AI.,src_79a132c5e49157b3b915
+layoff-2026-211_denials_0,layoff-2026-211,demand_decline,company,Cofounder Mehta rejected the claimed enrollment decline.,src_9f492205427844806603
+layoff-2026-221_denials_0,layoff-2026-221,ai_transition,anonymous_source,A TrendAI source says the loss is not due to AI.,src_5333ae047537a0071339
+layoff-2026-221_denials_1,layoff-2026-221,market_conditions,anonymous_source,The same source says it is not due to the economic crisis.,src_5333ae047537a0071339
+layoff-2026-223_denials_0,layoff-2026-223,financial_distress,company,CEO Przemysław Kral denied liquidity reports.,src_e30480c2e37510e2c3f9
+layoff-2026-229_denials_0,layoff-2026-229,financial_distress,company,CEO says the cut is not about finances and the company has years of runway.,src_8f7a81fc162fd3f2d582
+layoff-2026-242_denials_0,layoff-2026-242,financial_distress,company,"Founders say the cut was part of growth strategy, not cash flow concerns.",src_4e99b6ba8ec173748534
+layoff-2026-244_denials_0,layoff-2026-244,layoffs,company,"Tokopedia executive director says there are no terminations, only workforce rearrangement and internal mobility.",src_b75536ae29197ac3a235
+layoff-2026-245_denials_0,layoff-2026-245,financial_distress,anonymous_source,"A named dismissed manager, Vishnu, says financial losses did not drive the layoffs.",src_00b41463c4ef190d84cf
+layoff-2026-245_denials_1,layoff-2026-245,financial_distress,anonymous_source,The labour minister and MP Hibi Eden said the company had been operating profitably in Kerala.,src_f1de8fecbd82532a16ba
+layoff-2026-249_denials_0,layoff-2026-249,product_failure,company,"Cofounder Gabby Dizon says closing YGG Play is a market decision, not a product decision.",src_f16d05a5ade349579eef
+layoff-2026-251_denials_0,layoff-2026-251,cost_cutting,company,Spokesperson says the restructuring is not cost cutting.,src_9dd6de492f664e393e84
+layoff-2026-251_denials_1,layoff-2026-251,financial_distress,company,Spokesperson says it is not a reflection of funding pressures; company profitable for three years.,src_9dd6de492f664e393e84
+layoff-2026-252_denials_0,layoff-2026-252,financial_distress,company,"The spokesperson says the decision is proactive, not a reaction to financial pressure.",src_f2a1388bddd6a5b95302
+layoff-2026-261_denials_0,layoff-2026-261,performance_cull,company,CEO letter: the decision does not reflect talent or commitment.,src_34058ec0d30c2f6c6e7c
+layoff-2026-261_denials_1,layoff-2026-261,financial_distress,company,CEO letter: the company acts from a position of strength.,src_34058ec0d30c2f6c6e7c
+layoff-2026-262_denials_0,layoff-2026-262,performance_cull,company,CEO says the changes are not about the quality of the people leaving.,src_e4163e46bde571f8e2a1
+layoff-2026-263_denials_0,layoff-2026-263,global_restructuring,company,Samsung says there is no broad global restructuring in its consumer product business.,src_0194a53ac9d4cfcd6043
+layoff-2026-264_denials_0,layoff-2026-264,global_restructuring,company,Samsung says there is no broad global restructuring in its consumer product business.,src_0194a53ac9d4cfcd6043
+layoff-2026-271_denials_0,layoff-2026-271,cost_cutting,company,The company says the cut was not made to reduce costs or improve margins.,src_59565e2a70ac973f7483
+layoff-2026-271_denials_1,layoff-2026-271,ai_substitution,company,The company says the cut was not made to replace people with AI.,src_59565e2a70ac973f7483
+layoff-2026-274_denials_0,layoff-2026-274,ai_substitution,company,CEO Jack Conte says the changes are not made because the company believes AI replaces humans.,src_edb0805ab3d2c277ab1a
+layoff-2026-276_denials_0,layoff-2026-276,market exit and reported scale,company,Co-founder denies market exits and says reported numbers are overblown.,src_de275b6fac537fe7c1fa
+layoff-2026-277_denials_0,layoff-2026-277,single_event_cause,company,Papaya says the restructuring is not a response to a single event.,src_ea8be48e4908ab5e40ab
+layoff-2026-292_denials_0,layoff-2026-292,all_ai,company,Spokesperson says the cuts were not connected to AI adoption.,src_f465fbbf30e39e40f417
+layoff-2026-294_denials_0,layoff-2026-294,all_ai,company,CEO says AI did not drive the cuts.,src_2d50b5a1f2c37f7632cf
+layoff-2026-294_denials_1,layoff-2026-294,cost_cutting,company,Company says the layoffs are not a cost-cutting effort.,src_77ee6eceb005d301712c
+layoff-2026-295_denials_0,layoff-2026-295,work_relocation,company,The WARN letter says the cuts are not the result of relocating or contracting work out of the state.,src_2dc6c29c214eeef1d448
+layoff-2026-298_denials_0,layoff-2026-298,financial_distress,company,CEO says Dinii is not cutting staff because of management trouble; sales are growing.,src_7a8087d73b200121bcf4
+layoff-2026-301_denials_0,layoff-2026-301,work_relocation,company,Washington WARN notice says the job losses do not stem from relocation or contracting out.,src_0ffe71c97f56e5917754
+layoff-2026-316_denials_0,layoff-2026-316,broader_strategy_shift,company,The company says the cuts reflect overlap between the merged businesses rather than a broader shift in strategy.,src_4c3aec4726dbc5a9e2d5
+layoff-2026-317_denials_0,layoff-2026-317,work_relocation,company,The notice says the layoffs do not result from relocating or contracting out operations or positions.,src_9844c54d792d1a8dcb8f
+layoff-2026-318_denials_0,layoff-2026-318,performance_cull,unidentified,Two unnamed affected employees said no issues had been raised about their work.,src_b5af04076e7ab324d51a
+layoff-2026-328_denials_0,layoff-2026-328,all_ai,company,CEO Nafees Khundker says AI was not a factor in the decision.,src_8144a71079672d629cda
+layoff-2026-331_denials_0,layoff-2026-331,performance_cull,company,"Zomato said the decision was linked to its operating model, not employee performance.",src_d07f3e7db2871ba16412
+layoff-2026-339_denials_0,layoff-2026-339,demand_decline,company,CEO says the cuts are not due to an economic downturn.,src_cffdf890f22406aa554b
+layoff-2026-343_denials_0,layoff-2026-343,financial_distress,company,"CEO stresses the company is very healthy, with about $1.5 billion in cash and no debt.",src_ace97104e63697a23da5
+layoff-2026-346_denials_0,layoff-2026-346,overhiring_correction,company,Company was not characterising the decision as a reaction to overhiring.,src_7e51fa6218484b0c400c
+layoff-2026-346_denials_1,layoff-2026-346,ai_substitution,company,Company was not characterising the decision as a reaction to AI-related automation.,src_7e51fa6218484b0c400c
+layoff-2026-350_denials_0,layoff-2026-350,market_conditions (crypto market weakness),company,Spokesperson: not a reaction to Bitcoin market weakness.,src_3c73ae3ce7ff9efc1d39
+layoff-2026-360_denials_0,layoff-2026-360,all_ai,company,The cut was not about AI.,src_99e62f8401ced0308019
+layoff-2026-360_denials_1,layoff-2026-360,cost_cutting,company,"The financial benefit is an outcome of the strategy, not the reason for it.",src_99e62f8401ced0308019
+layoff-2026-366_denials_0,layoff-2026-366,ai_productivity,company,CEO says the cut is not driven by AI-related efficiencies.,src_82830c62b96c83a2fd65
+layoff-2026-366_denials_1,layoff-2026-366,cost_cutting,company,CEO says it is not simply a cost-cutting exercise.,src_82830c62b96c83a2fd65
+layoff-2026-369_denials_0,layoff-2026-369,lost_contract,company,The company says new partnerships far outpaced nonrenewals.,src_9d9a8ec0c0343a67e638
+layoff-2026-370_denials_0,layoff-2026-370,financial_distress,company,Company says the move is driven by financial strength.,src_df49611bbfbbd89f4f7a
+layoff-2026-371_denials_0,layoff-2026-371,performance_cull,company,The company says the cuts do not reflect the team's work.,src_9cd96c3c0345629ac15a
+layoff-2026-376_denials_0,layoff-2026-376,headcount,company,XM Cyber says it continues with about 150 employees and other workforce claims are wrong.,src_69d7860fb71b2fc7c818
+layoff-2026-381_denials_0,layoff-2026-381,ai_substitution,company,CEO says AI is not and will not soon be replacing knowledge workers in the industry.,src_8e3dd23b3ab13b225a50
+layoff-2026-385_denials_0,layoff-2026-385,unusual_layoffs,company,CEO said terminations were not above normal numbers.,src_454849b21b81ea80c0bd
+layoff-2026-389_denials_0,layoff-2026-389,financial_distress,company,CEO says the company is financially strong.,src_43c41840fe675f6b29e2
+layoff-2026-396_denials_0,layoff-2026-396,ai_substitution,company,CEO says this is not an exercise in using AI to reduce costs or replacing people with AI.,src_cd560dd5a317ecc86dd4
+layoff-2026-401_denials_0,layoff-2026-401,ai_investment_reallocation,company,Company would not characterise the restructuring as linked to plans to increase AI infrastructure investment.,src_ea7cc62407c417308ff6
+layoff-2026-410_denials_0,layoff-2026-410,ai_substitution,company,Chief medical officer Simon Kos says the restructure was not about AI taking jobs.,src_51eca927023e79586bc7
+layoff-2026-414_denials_0,layoff-2026-414,financial_distress,company,Company says it is realigning from strength and remains very well capitalized.,src_ed1c2c967a7ec57c29f3
+layoff-2026-420_denials_0,layoff-2026-420,market_conditions,company,"Company characterized the layoffs as operational, not a response to freight market conditions.",src_afc8d3319fd9923b0008
+layoff-2026-424_denials_0,layoff-2026-424,performance_cull,anonymous_source,"Employees posting online say they were dismissed despite strong reviews, some told it was business requirements.",src_7663e0894504cf869f21
+layoff-2026-430_denials_0,layoff-2026-430,strategic_pivot,anonymous_source,A source says there was no AI plan and the announcement covered a wind-down.,src_e63b2944d6576ed87e41
+layoff-2026-449_denials_0,layoff-2026-449,large_scale_layoffs,company,Google Cloud India calls the rumours of huge layoffs inaccurate.,src_490405278c77a09ddcd9
+layoff-2026-451_denials_0,layoff-2026-451,replacement,company,Spokesperson says the work did not start from a headcount target or a belief that AI means fewer people are needed.,src_267b8e6bbf035e78fbbf
+layoff-2026-456_denials_0,layoff-2026-456,revenue_discrepancies,company,Rocket says there was no mismatch in reported revenue.,src_6b99468b971a3e02dec1
+layoff-2026-458_denials_0,layoff-2026-458,cost_cutting,company,CEO: no cost-saving or headcount target.,src_749b751734a80ecbf6a7
+layoff-2026-458_denials_1,layoff-2026-458,ai_substitution,company,CEO: no decision to replace people with AI.,src_749b751734a80ecbf6a7
+layoff-2026-464_denials_0,layoff-2026-464,performance_cull,company,Memo says the decisions do not reflect the value of those leaving.,src_ed8c18ef5acecdff8770
+layoff-2026-481_denials_0,layoff-2026-481,financial_distress,company,CEO said the layoffs were not driven by company finances.,src_ccf1a54a80f49343df22
+layoff-2026-482_denials_0,layoff-2026-482,ai_substitution,company,Vanta told Investing.com it is not replacing the cut roles with AI tools.,src_01ed56b19e5a21840690

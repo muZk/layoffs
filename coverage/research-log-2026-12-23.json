@@ -1,0 +1,2141 @@
+{
+  "date": "2026-12-23",
+  "method": "Ten AI agents (Claude Sonnet) read the sources; every quote was compared with the retrieved page; disputed cases were adjudicated together.",
+  "records": [
+    {
+      "record_id": "layoff-2026-236",
+      "confidence": "high",
+      "judgment_call": "Tracker AI=No; AI and automation is named as part of the restructuring, so ai_productivity was added.",
+      "searches": [
+        "Enphase Energy layoffs January 2026 160 employees 6% workforce restructuring 8-K"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-237",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "FiscalNote March 2026 layoffs AI workforce reduction 25% 8-K restructuring",
+        "FiscalNote fourth quarter 2025 results workforce reduction 25% AI offshore"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-238",
+      "confidence": "low",
+      "judgment_call": "Kept with m_and_a on weak secondary sourcing (SaaSocalypse, forum-derived numbers); owner may prefer to mark the figure unconfirmed or drop it. The site frames it as AI-era consolidation, but no source says AI did the work, so no ai_ cause.",
+      "searches": [
+        "Confluent layoffs 800 IBM acquisition close March 2026",
+        "IBM completes Confluent acquisition March 17 2026 employees laid off Confluent"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-239",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Balancer Labs shutting down March 2026 exploit Fernando Martinelli"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-240",
+      "confidence": "medium",
+      "judgment_call": "Used overhiring_correction (previously unassigned) on a co-founder quote relayed by Sandmark via Cointelegraph. Reclassified as historical_report, which removes the 40 from announcement counts; vesting-avoidance allegation kept as context only.",
+      "searches": [
+        "Pump.fun layoffs employees token vesting 2026 Alon statement"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-241",
+      "confidence": "high",
+      "judgment_call": "Real date is 2026-04-21 (H1); move it to April rather than counting in Q3, and do not count twice. strategic_pivot rests on the direction wording plus TechCrunch headline framing.",
+      "searches": [
+        "Redwood Materials layoffs September 2026 135 employees"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-242",
+      "confidence": "medium",
+      "judgment_call": "Date should probably be April 2026; tracker AI=No but ABC links an AI-agent restructure.",
+      "searches": [
+        "Harrison.ai redundancies September 2026 statement AI agents restructure"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-243",
+      "confidence": "medium",
+      "judgment_call": "ai_substitution rests on trade-press analysis (TNW) applied to this round; an owner could prefer only ai_work_redesign.",
+      "searches": [
+        "TikTok July 2026 Dublin Trust and Safety layoffs 300 jobs Ireland AI moderation"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-244",
+      "confidence": "medium",
+      "judgment_call": "Set pct to null and laid_off to ~200 (packages accepted, described as voluntary). Owner may prefer null/null.",
+      "searches": [
+        "Tokopedia layoffs July 2026 TikTok confirms Indonesia 90% employees reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-245",
+      "confidence": "medium",
+      "judgment_call": "AI cause rests on worker claims only (tracker says No). US-policy claim left in context rather than coded as regulatory.",
+      "searches": [
+        "CorroHealth layoffs Kerala Kochi employees July 2026 company statement AI reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-246",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Amazon layoffs Washington WARN July 2026 57 tech jobs"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-247",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Coursera job cuts July 2026 Udemy merger restructuring 8-K",
+        "Coursera November 2026 workforce reduction 10% 8-K AI integration CEO Greg Hart"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-248",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Hotmart layoff julho 2026 demissões reestruturação inteligência artificial",
+        "Hotmart demissões 2026 inteligência artificial ex-funcionários CEO João Pedro Resende corte julho IA substituição"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-249",
+      "confidence": "high",
+      "judgment_call": "Tracker AI=No, but resources are explicitly redirected to an AI data business; ai_investment_reallocation added.",
+      "searches": [
+        "Yield Guild Games YGG Play shutdown layoffs 35 announcement July 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-250",
+      "confidence": "high",
+      "judgment_call": "Coded shutdown with pct=1 although Billion Hearts may continue as a venture studio; the closed thing is its only product, PicSee.",
+      "searches": [
+        "PicSee Billion Hearts shut down Bidawatka 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-251",
+      "confidence": "medium",
+      "judgment_call": "ai_transition rests on the company linking technical milestones and agentic infrastructure to the rebalancing; tracker says No. Function could also be read as corporate (legal).",
+      "searches": [
+        "Darrow legaltech layoffs July 2026 legal analysts AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-252",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Mews layoffs July 2026 Richard Valtr AI roles 15%"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-253",
+      "confidence": "medium",
+      "judgment_call": "Flutter's October 2026 UK/Ireland cut (up to 1,400, tax-driven) is a separate event. A regulatory cause was not assigned: only one low-quality rewrite mentions it.",
+      "searches": [
+        "PokerStars layoffs July 2026 Leeds FanDuel restructure Flutter jobs",
+        "\"PokerStars\" layoffs July 2026 statement \"regional\" model Flutter confirmed Leeds FanDuel technology platform"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-254",
+      "confidence": "low",
+      "judgment_call": null,
+      "searches": [
+        "MyHeritage layoffs July 2026 75 employees 15% reason AI Francisco Partners",
+        "MyHeritage פיטורים יולי 2026 מיי הריטג' AI גלובס"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-255",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "OpenText layoffs July 2026 cuts 2% workforce reason",
+        "OpenText fiscal 2027 business optimization plan August 2026 earnings headcount Ayman Antoun restructuring"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-256",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "GoKwik layoffs July 2026 AI restructuring"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-257",
+      "confidence": "high",
+      "judgment_call": "laid_off=30 are people called to pre-dismissal hearings (not confirmed terminations); pct left null because the one-third figure includes unpaid leave.",
+      "searches": [
+        "Alarum NetNut layoffs July 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-258",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Gigbanc Nigeria fintech winds down 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-259",
+      "confidence": "high",
+      "judgment_call": "Tracker AI=No although the company links the change to AI ways of working; ai_work_redesign added.",
+      "searches": [
+        "Redis layoffs July 2026 200 roles Trollope AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-260",
+      "confidence": "low",
+      "judgment_call": "ai_market_disruption rests only on a journalist's framing covering two companies; owner may prefer to leave causes empty (tracker AI=No).",
+      "searches": [
+        "Rapid7 layoffs July 2026 cuts employees 8-K restructuring",
+        "Snyk OR Rapid7 Wael Mohamed July 2026 layoffs 21 employees reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-261",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Sprout Social layoffs 20% July 2026 Barretto memo AI restructuring 8-K",
+        "Sprout Social Q2 2026 earnings call Barretto restructuring AI margin seat growth analyst"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-262",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Polygon Labs layoffs July 2026 second round payments pivot Boiron"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-263",
+      "confidence": "medium",
+      "judgment_call": "work_relocation is assigned although Plano is the destination of the move; the link is 'related to the HQ shift'.",
+      "searches": [
+        "Samsung Electronics America layoffs July 2026 Texas headquarters move relocation cuts"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-264",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Samsung Electronics America layoffs July 2026 headquarters Texas 739 WARN New Jersey statement",
+        "Samsung July 2026 consumer electronics layoffs Plano mobile division cost cuts chip prices SEA \"reduction in force\""
+      ]
+    },
+    {
+      "record_id": "layoff-2026-265",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Intel Data Center Group layoffs July 2026 Oregon",
+        "Intel spokesperson statement July 2026 \"Data Center\" layoffs \"more focused\" Oregonian"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-266",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Magic Leap layoffs July 2026 193 employees waveguide pivot",
+        "Magic Leap December 2026 Bloomberg cuts jobs Saudi PIF waveguide July layoffs funding"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-267",
+      "confidence": "low",
+      "judgment_call": "Tracker records 100% layoff but sources only report a Chapter 11 filing (reorganization, not proven closure). Owner may drop it or assign financial_distress.",
+      "searches": [
+        "Movement Labs Chapter 11 July 2026 layoffs"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-268",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "WSC Sports layoffs 70 employees July 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-269",
+      "confidence": "medium",
+      "judgment_call": "Cuts are inside an AI research org; no AI cause coded because the company gives a prioritization reason only.",
+      "searches": [
+        "Amazon layoffs AGI group July 22 2026 cuts artificial general intelligence organization"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-270",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Amazon Port St. Lucie fulfillment center renovation 1,100 jobs WARN July 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-271",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "monday.com 630 layoffs July 2026 founders letter AI replace CTech"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-272",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Uber customer service job cuts 10% AI July 2026 memo",
+        "Uber July 2026 community operations Yethadka memo layoffs \"layer AI on\" remote hubs"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-273",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "BitMEX shut down July 2026 announcement employees why",
+        "BitMEX closure staff layoffs employees HDR Global Trading July 2026 lost market share volume"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-274",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Patreon layoffs July 2026 Jack Conte memo AI flattening 93 employees cost structure",
+        "Patreon \"team update\" Jack Conte July 23 2026 full memo"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-275",
+      "confidence": "high",
+      "judgment_call": "Tracker AI=Yes omitted: the AI replacement concerns an outside agency, not a Dutch layoff. Recommend removing the event. The Fortune URL slug says 'fired entire marketing team' while the headline and body say agency.",
+      "searches": [
+        "Dutch pet telehealth Joe Spector replaced marketing team with AI 2026 layoffs",
+        "Fortune Joe Spector Dutch AI marketing team Spector fired agency laid off marketing employees July 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-276",
+      "confidence": "medium",
+      "judgment_call": "ai_transition rests only on the AI-native business unit named in the restructuring statement (tracker says No). overhiring_correction not assigned although City AM points to rapid hiring.",
+      "searches": [
+        "Nothing layoffs July 2026 around 100 jobs Carl Pei memo",
+        "Nothing Carl Pei layoffs memory chip costs July 2026 restructuring comment phones"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-277",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Papaya Gaming layoffs July 2026 AI Skillz lawsuit"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-278",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "BitMart shut down July 2026 announcement layoffs employees reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-279",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "BuzzFeed HuffPost layoffs July 2026 180 Byron Allen 8-K savings"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-280",
+      "confidence": "medium",
+      "judgment_call": "ai_substitution (internal automation) is a loose link in press relaying anonymous sources; tracker AI=No.",
+      "searches": [
+        "Krutrim lays off nearly half workforce July 2026 Ola"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-281",
+      "confidence": "high",
+      "judgment_call": "Automation is cited as a driver but never called AI; schema ai_substitution mentions \"AI/automation\", so the owner could tag it. Left without an ai_ cause.",
+      "searches": [
+        "Luno to cut 20% of staff July 2026 crypto exchange"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-282",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "ServiceNow layoffs July 2026 restructuring AI spokesperson"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-283",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "GoLemon Lagos shuts down July 2026 33 jobs founder statement"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-284",
+      "confidence": "high",
+      "judgment_call": "Added AI causes (tracker says No): CEO links AI to lower opex and flatter structure around the late-July initiative but not to 'layoffs' by name.",
+      "searches": [
+        "ChargePoint July 2026 8-K workforce reduction 10% restructuring AI efficiency",
+        "ChargePoint 10% layoffs CEO Rick Wilmer statement efficiency AI earnings call September 2026",
+        "ChargePoint July 31 2026 layoffs reorganization spokesperson",
+        "ChargePoint second quarter fiscal 2027 financial results reorganization operating expenses"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-285",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Chime layoffs July 2026 Chris Britt memo 10% workforce AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-286",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Lightspeed Commerce layoffs July 2026 fiscal Q1 restructuring 3% AI",
+        "Lightspeed fiscal 2027 first quarter earnings call transcript Dasilva AI headcount",
+        "Lightspeed Dax Dasilva says AI means fewer employees needed product development July 2026 BetaKit layoffs"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-287",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Reforged Labs winds down AI ad startup 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-288",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Sparkgeo layoffs August 2026 Will Cadell AI pivot data infrastructure"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-289",
+      "confidence": "medium",
+      "judgment_call": "Some relays list 'growing use of artificial intelligence' next to the downturn as background; not coded because it reads as sector context.",
+      "searches": [
+        "FalconX layoffs August 2026 10% workforce crypto"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-290",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "80 Acres Farms cease operations August 2026 layoffs WARN"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-291",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Nutanix 5% layoffs August 2026 8-K restructuring"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-292",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Zillow August 2026 layoffs more than 500 employees CEO memo Wacksman"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-293",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "jalebi.io shutting down August 2026 founder announcement reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-294",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Etsy layoffs August 2026 Kruti Patel Goyal memo 220 employees AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-295",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Google to cut 52 employees Washington state August 2026 WARN"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-296",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "LegalZoom layoffs August 2026 restructuring plan 8-K Q2 2026 workforce reduction AI",
+        "LegalZoom Q2 2026 earnings call transcript 13% workforce reduction AI CEO Jeff Stibel simplify"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-297",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Proof of Play shuts down 2026 Pirate Nation Amitt Mahajan"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-298",
+      "confidence": "high",
+      "judgment_call": "Tracker dates it 2026-08-06; evidence says mid-2025. Recommend exclusion from 2026.",
+      "searches": [
+        "ダイニー 人員削減 2026年8月 レイオフ 山田真央",
+        "ダイニー 退職勧奨 2026年 人員削減 AI 新たに"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-299",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Infineon Mesa fab closure 2026 98 layoffs spokesperson transfer production",
+        "Infineon Mesa foundry partners epitaxy spokesperson layoffs August 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-300",
+      "confidence": "medium",
+      "judgment_call": "AI retained from tracker only; the quote is the tracker text as given in the batch input. Company neither confirmed nor denied AI.",
+      "searches": [
+        "TikTok Nashville layoffs August 2026 content moderators AI WARN office closing",
+        "TikTok Nashville moderators replaced by AI New York Times August 2026 employees said"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-301",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Salesforce layoffs August 2026 WARN Washington California 133 jobs AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-302",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "VideoAmp August 2026 layoffs AI agents memo staff cut"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-303",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "ClimateAi winds down operations August 2026 Himanshu Gupta",
+        "ClimateAi Himanshu Gupta post headwinds return capital shutting down reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-304",
+      "confidence": "high",
+      "judgment_call": "ai_productivity: AI gains are stated alongside the explanation of the cut, not as 'these roles are no longer needed'.",
+      "searches": [
+        "N-able Q2 2026 earnings call workforce reduction 6% restructuring CEO John Pagliuca AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-305",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Rapid7 layoffs August 2026 new CEO 12% workforce AI restructuring 8-K",
+        "Rapid7 layoffs Belfast August 2026 spokesperson AI jobs at risk"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-306",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Validient AML compliance startup Sydney Ieuan closed 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-307",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "LinkedIn Israel layoffs August 2026 Tel Aviv R&D 50 employees"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-308",
+      "confidence": "medium",
+      "judgment_call": "Downturn link is press framing, not a company statement.",
+      "searches": [
+        "Bitwise layoffs August 2026 14% staff Horsley"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-309",
+      "confidence": "high",
+      "judgment_call": "Not tagged ai_market_disruption or demand_decline: the AI thesis motivated the product, and the failure described is weak traction.",
+      "searches": [
+        "Convictional shutting down August 2026 Roger Kirkness blog return money investors"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-310",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Anaconda layoffs 14% August 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-311",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Netflix shutting down game studios August 2026 layoffs statement"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-312",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Pentera layoffs August 2026 60 employees AI-native restructuring"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-313",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Relay.app shutting down Jacob Bank announcement July 2026 why we're closing"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-314",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "BlocPower shutting down 2026 Donnel Baird reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-315",
+      "confidence": "low",
+      "judgment_call": null,
+      "searches": [
+        "Motive layoffs August 2026 memo Shoaib Makani 5%",
+        "Motive fleet company layoffs August 2026 251 employees laid off IPO filing S-1"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-316",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Qualtrics layoffs August 2026 Seattle WARN 117 employees Press Ganey Forsta"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-317",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "TikTok cuts 75 jobs Seattle area e-commerce August 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-318",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Vast space station layoffs August 2026 46 employees performance"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-319",
+      "confidence": "medium",
+      "judgment_call": "AI mechanisms added despite tracker AI=No; they apply to the Siri half (~100) only.",
+      "searches": [
+        "Apple layoffs August 2026 Siri Vision Pro immersive video gaming teams 200 jobs reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-320",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Wi-Charge shutting down Ori Mor 2026 employees"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-321",
+      "confidence": "high",
+      "judgment_call": "Tracker names this 'Laybuy' but source, location, sector and $51M raised all match Minimus. Rename to Minimus before publishing.",
+      "searches": [
+        "Laybuy Israel cybersecurity startup shuts down OR layoffs August 2026 calcalist",
+        "Minimus shuts down August 2026 Twistlock founders why AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-322",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "SanDisk Israel layoffs August 2026 reason company statement"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-323",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "MonieWorld shutdown Moniepoint statement UK remittance August 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-324",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "PagerDuty August 2026 restructuring 15% workforce second quarter fiscal 2027 CEO AI",
+        "PagerDuty Q2 fiscal 2027 earnings call transcript DiLullo 15% support automation reduction"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-325",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Even Healthcare layoffs 350 employees August 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-326",
+      "confidence": "high",
+      "judgment_call": "Tracker says AI=No but TheJournal reports AI as a minor factor; added ai_transition (worker_reported).",
+      "searches": [
+        "Cubic3 70 jobs redundancies Dublin August 2026",
+        "Cubic3 cutting 70 jobs pricing pressure Silicon Republic OR TheJournal 2026",
+        "\"Cubic3\" OR \"Cubic Telecom\" redundancies 2026 Dublin pricing competitors AI",
+        "Cubic3 jobs Cabinteely redundancies August 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-327",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Amazon lays off 121 workers Washington state corporate fulfillment August 2026 WARN",
+        "Amazon corporate layoffs August 2026 Washington WARN AGI devices reason spokesperson statement October 1 separations"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-328",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Bitsmedia Muslim Pro lays off 21 employees 2026",
+        "techinasia Gobi-backed Bitsmedia lays off 21 employees Muslim Pro Khundker restructuring cost"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-329",
+      "confidence": "high",
+      "judgment_call": "AI not coded for this tranche although the parent plan has ai_work_redesign; decide whether tranches inherit plan causes. Summing this with the May plan (4,760) double counts.",
+      "searches": [
+        "PayPal Ireland 164 jobs redundancies August 2026 spokesperson statement transformation AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-330",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Satvacart shuts down August 2026 Saxena funding"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-331",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Zomato Hyderabad customer support centre shut 250 employees 2026 statement AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-332",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Amazon WARN September 2026 California 148 employees layoffs Sunnyvale San Francisco"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-333",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Ascent Funding San Diego layoffs September 2026 workforce reduction reason Goal Structured Solutions"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-334",
+      "confidence": "low",
+      "judgment_call": "Could be coded m_and_a as inference from the Ansys plan; left empty because no source links this filing to it.",
+      "searches": [
+        "Synopsys layoffs 2026 Sunnyvale WARN 128 employees September Ansys integration",
+        "Synopsys third quarter fiscal 2026 restructuring plan update Sassine Ghazi workforce reduction August 2026",
+        "Synopsys lays off 128 Sunnyvale December 2026 restructuring Ansys WARN notice news"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-335",
+      "confidence": "medium",
+      "judgment_call": "ipo_prep is the trade reporter's framing, not the spokesperson's. The separate 533-job NJ production cut is not in the batch; owner should decide whether it belongs in the dataset.",
+      "searches": [
+        "Wonder lays off 7% of staff September 2026 Marc Lore",
+        "Wonder layoffs September 2026 The Information Lore delivery ambitions IPO spokesperson losses automation"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-336",
+      "confidence": "low",
+      "judgment_call": null,
+      "searches": [
+        "Bitvavo restructures layoffs September 2026 employees",
+        "Bitvavo ontslaat medewerkers reorganisatie september 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-337",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Bizzabo layoffs September 2026",
+        "Bizzabo מפטרת עשרות עובדים 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-338",
+      "confidence": "high",
+      "judgment_call": "Plan-level AI redesign (coded for the May record) not carried to this tranche.",
+      "searches": [
+        "PayPal India layoffs 220 Bengaluru September 2026 restructuring"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-339",
+      "confidence": "high",
+      "judgment_call": "Not coded as AI: Bloomberg's line about wanting to use more technology is an unattributed aside, and autonomous-vehicle investment is not stated as AI reallocation.",
+      "searches": [
+        "Uber 3,300 job cuts September 2026 Khosrowshahi memo management layers AI",
+        "Uber CEO memo September 2 2026 AI layers 3,300 full text"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-340",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Hale pelvic pain startup closing 2026 Salizzoni LinkedIn"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-341",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Orionx cierre exchange chileno septiembre 2026 despidos déficit custodia CMF",
+        "Orionx cierre despidos trabajadores auditoría STM custodia 2026 quiebra causa"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-342",
+      "confidence": "medium",
+      "judgment_call": "Tracker says no AI. Added ai_investment_reallocation because Star-Advertiser ties this round to a plan that invests more in AI; it is plan-level. Relation of E092/E101/E108 inferred from the plan, not checked here.",
+      "searches": [
+        "PayPal WARN September 2026 San Jose 251 employees layoffs"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-343",
+      "confidence": "high",
+      "judgment_call": "ai_investment_reallocation added (tracker No) from the Q3 call, where AI is one of several reinvestment areas.",
+      "searches": [
+        "The Trade Desk layoffs 15% Jeff Green memo September 2026 AI Publicis 8-K",
+        "Trade Desk Q2 2026 earnings Green restructuring AI agents",
+        "The Trade Desk Q3 2026 earnings call restructuring layoffs AI efficiency"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-344",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Zscaler September 2026 layoffs 3% workforce fiscal 2026 fourth quarter call AI headcount",
+        "Zscaler restructuring plan September 2026 approximately 3% AI filing reallocate Chaudhry employees"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-345",
+      "confidence": "medium",
+      "judgment_call": "ai_transition comes from press framing of the global plan applied to the Israel tranche (tracker says No).",
+      "searches": [
+        "PayPal Israel layoffs September 2026 70 employees Tel Aviv",
+        "PayPal 2026 restructuring 20% workforce AI Enrique Lores cuts Israel Ireland September"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-346",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Neo Financial layoffs September 2026 Calgary 102 employees AI Andrew Chau"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-347",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Samsung India cuts 80-100 jobs chip prices smartphone volumes September 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-348",
+      "confidence": "high",
+      "judgment_call": "ai_transition rather than ai_work_redesign: the memo names no specific role or workflow change.",
+      "searches": [
+        "Booksy layoffs September 2026 Batory 200 people AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-349",
+      "confidence": "medium",
+      "judgment_call": "work_relocation inferred from \"consolidating the work\"; destination is not explicitly stated.",
+      "searches": [
+        "PhonePe shuts US engineering office 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-350",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Bitcoin Suisse cut up to half of jobs Switzerland September 2026",
+        "Bitcoin Suisse consultation result job cuts October 2026 Zug Copenhagen"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-351",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Oracle September 2026 new round of layoffs AI data center spending",
+        "Oracle layoffs September 14 2026 AI cited internal document teams cut reduce payroll data centers"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-352",
+      "confidence": "medium",
+      "judgment_call": "Administration without announced job cuts; consider excluding. No shutdown cause assigned.",
+      "searches": [
+        "Twiga Foods administration September 2026 layoffs staff GT Flow reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-353",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Pulley shuts down Carta transition cap table startup 2026 Yin Wu reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-354",
+      "confidence": "low",
+      "judgment_call": "Worker reports a performance-of-team rationale. Not coded as performance_cull (no performance-review selection) or anything else.",
+      "searches": [
+        "Bluevine India layoffs 80 employees Google Meet September 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-355",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Trustly cut 200 jobs September 2026 CEO statement AI Sweden"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-356",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Apple Fitness+ layoffs September 2026 Gurman"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-357",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Expedia Group laying off 58 employees Washington September 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-358",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Microsoft layoffs September 22 2026 Xbox 268 roles Booty memo Cloud + AI 500"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-359",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Intel layoffs September 2026 Folsom WARN 52 employees",
+        "Intel Santa Clara layoffs September 2026 52 jobs notice Intel statement"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-360",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "\"Thinkific\" September 2026 layoffs 96 employees CEO AI BetaKit"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-361",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Klaviyo layoffs September 2026 design product roles AI statement",
+        "Klaviyo layoffs October 2026 design product roles BostInno spokesperson",
+        "Klaviyo Q3 2026 earnings call transcript reorganization AI efficiency headcount"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-362",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Workday September 2026 layoffs 2.5% product and technology 8-K Aneel Bhusri AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-363",
+      "confidence": "high",
+      "judgment_call": "Redirected resources go to AI areas, but Blaize is an AI chip company, so no AI cause assigned. financial_distress not coded: sources tie the cut to cost reduction, not solvency. December disclosure of >60% total headcount reduction suggests a missing later event.",
+      "searches": [
+        "Blaize 26% workforce restructuring September 2026 8-K",
+        "Blaize Q2 2026 earnings guidance cut reduce operating expenses revenue shortfall securities investigation"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-364",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Workday Dublin 80 jobs October 2026 cuts collective redundancy"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-365",
+      "confidence": "low",
+      "judgment_call": null,
+      "searches": [
+        "Anchorage Digital lays off 17% staff October 2026",
+        "Anchorage Digital The Information layoffs McCauley memo employees told October 2026 stablecoin costs"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-366",
+      "confidence": "high",
+      "judgment_call": "Tracker AI=No; ai_transition added from the memo. cost_cutting not coded despite 'not simply' cost cutting.",
+      "searches": [
+        "HubSpot layoffs October 2026 660 employees SEC filing restructuring analysts"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-367",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Amazon stores division layoffs hundreds October 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-368",
+      "confidence": "low",
+      "judgment_call": "market_conditions rests on a hedged \"may have been a factor\" from Skift; drop if only firm attributions should count.",
+      "searches": [
+        "Hopper layoffs October 2026 HTS Lalonde Dakota Smith",
+        "Hopper layoffs 2026 Booking.com HTS partnership cuts staff BetaKit Lalonde"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-369",
+      "confidence": "medium",
+      "judgment_call": "Voluntary buyout, not a layoff per the company: decide whether it counts. Cause is only generic company language; backlash deliberately left in context.",
+      "searches": [
+        "Flock Safety layoffs October 2026 270 employees CEO Langley memo",
+        "Reuters Flock Safety 270 jobs October 2026 buyout reason company said growth costs"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-370",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "HoneyBook layoffs October 2026 AI restructuring Israel"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-371",
+      "confidence": "high",
+      "judgment_call": "ai_transition rests on press framing; the company post lists AI as one of three roadmap areas and does not say it caused the cuts.",
+      "searches": [
+        "Airtable layoffs October 2026 Bending Spoons acquisition employees laid off",
+        "Airtable Savarese announcement smaller teams AI statement October 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-372",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "YoLa Fresh Morocco shuts down 2026 founder statement funding"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-373",
+      "confidence": "low",
+      "judgment_call": "Owner should decide whether to keep this record: no layoff is announced. shutdown not coded.",
+      "searches": [
+        "Character.AI Chapter 11 bankruptcy October 2026 Disney bid employees layoffs",
+        "Character.AI layoffs employees October 2026 bankruptcy declaration headcount remaining employees"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-374",
+      "confidence": "high",
+      "judgment_call": "laid_off set to null (was 250) because the figure mixes layoffs and closed vacancies.",
+      "searches": [
+        "Lightspeed Commerce 250 job cuts October 2026 AI CEO Dax Dasilva"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-375",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "ShipHero laid off about 30 people October 2026 Aaron Rubin AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-376",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "XM Cyber layoffs CrowdStrike deal October 2026 reorganization employees"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-377",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Netflix layoffs October 2026 1,000 employees memo reason Sarandos Peters",
+        "why Netflix cut 1,000 jobs engagement slowdown AI reporting October 2026 (extended)"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-378",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "TomTom 200 roles October 2026 layoffs automotive revenue AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-379",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Headspace layoffs October 2026 Sword Health acquisition"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-380",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Carbon Robotics layoffs October 2026 Seattle LaserWeeder economic conditions",
+        "\"Carbon Robotics\" layoffs IPO revenue $100 million AgFunderNews Goodwin statement tariffs farmers October 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-381",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Basis Technologies layoffs October 2026 79 employees Riegsecker AI Chicago adtech"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-382",
+      "confidence": "low",
+      "judgment_call": null,
+      "searches": [
+        "Dialpad layoffs October 2026 memo employees AI Craig Walker",
+        "Dialpad Ada merger layoffs 2026 Dialpad employees cut October"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-383",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "PandaDoc layoffs October 2026 Siarhei Barysiuk difficult day",
+        "PandaDoc увольнения октябрь 2026 причина devby AI сотрудники поддержки"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-384",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Qualcomm performance-focused layoffs internal memo October 2026 worldwide"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-385",
+      "confidence": "medium",
+      "judgment_call": "cost_cutting is inferred from anonymous insiders wording about improving financials before debt renegotiation; financial_distress deliberately not assigned. Company disputes that this is an unusual round.",
+      "searches": [
+        "Automattic layoffs October 2026 Mullenweg reason debt revenue"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-386",
+      "confidence": "high",
+      "judgment_call": "Buyout debt is the likely pressure but kept as context, not m_and_a or financial_distress.",
+      "searches": [
+        "Electronic Arts layoffs 400 BioWare shut down October 2026 PIF acquisition debt memo",
+        "Electronic Arts $700 million cost cuts buyout $20 billion debt investors layoffs 2026",
+        "EA layoffs October 2026 Bloomberg Schreier cost cuts debt BioWare closure \"$700 million\" links layoffs to buyout"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-387",
+      "confidence": "medium",
+      "judgment_call": "AI coded from an anonymous employee's account; m_and_a not coded (timing only). Location is Colchester, not Burlington.",
+      "searches": [
+        "Vermont Information Processing layoffs Colchester AI October 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-388",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "eBay layoffs October 2026 9% workforce Iannone memo AI Depop",
+        "eBay Q3 2026 earnings call Iannone layoffs AI reinvest 9% workforce statement spokesperson October 28"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-389",
+      "confidence": "medium",
+      "judgment_call": "AI reallocation rests on in-house AI being one of the listed focus areas in the layoff post; tracker says AI=No.",
+      "searches": [
+        "Loop returns layoffs October 2026 reorganized Hannah Bravo 63 employees"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-390",
+      "confidence": "high",
+      "judgment_call": "Slow adoption could be coded demand_decline; left out because it is below-expectation uptake, not falling demand. Software/AI is the stated future focus but no source says cut resources go to AI, so no AI cause.",
+      "searches": [
+        "Instacart wind down Caper smart cart business layoffs October 2026",
+        "Instacart 8-K October 2026 Caper wind-down employee termination costs reinvest savings DoorDash"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-391",
+      "confidence": "high",
+      "judgment_call": "Data-center investment could be read as ai_investment_reallocation; not assigned because the company passage does not mention AI. Call restructuring is assumed to be the Oct 26 round.",
+      "searches": [
+        "SolarEdge 200 layoffs October 2026 Nir statement efficiency AI data center restructuring",
+        "SolarEdge Q3 2026 earnings call workforce reduction operating expenses"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-392",
+      "confidence": "high",
+      "judgment_call": "'Sustainable business' could be read as cost_cutting; left as generic strategic_priorities.",
+      "searches": [
+        "Front layoffs October 2026 Dan O'Connell customer support software workforce reduction"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-393",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Amazon cuts jobs devices unit October 2026 250",
+        "Amazon devices layoffs October 28 2026 spokesperson roadmap statement Alexa"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-394",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Dropbox layoffs October 2026 CEO Ashraf Alkarmi memo 9% reduction blog"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-395",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Innodata layoffs 550 India employees October 2026 statement",
+        "Innodata India layoffs client ramp-down Meta OR Google project October 2026 Innodata Q3 earnings call customer",
+        "Innodata Q3 2026 earnings call largest customer decided to end program mid-October layoffs Abuhoff"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-396",
+      "confidence": "high",
+      "judgment_call": "Kept 267; owner may prefer the 236 formal notice. Tracker AI=No but AI market disruption is explicit.",
+      "searches": [
+        "Pipedrive layoffs October 2026 267 Cunha Vista Equity restructuring",
+        "\"Pipedrive\" 236 Estonia redundancies Unemployment Insurance Fund November 2026 ERR"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-397",
+      "confidence": "high",
+      "judgment_call": "Not tagged ai_market_disruption: the pressure described is competition among AI products, and selling AI products is insufficient under the schema.",
+      "searches": [
+        "Ollie privacy AI assistant shutting down October 2026 founder reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-398",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Atera layoffs November 2026 Robin AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-399",
+      "confidence": "high",
+      "judgment_call": "Recommend excluding from counts as part of E142.",
+      "searches": [
+        "Netflix UK layoffs November 2026 Anna Mallett London redundancies",
+        "Netflix October 14 2026 layoffs memo Sarandos Peters reason product tech AI \"1,000\""
+      ]
+    },
+    {
+      "record_id": "layoff-2026-400",
+      "confidence": "high",
+      "judgment_call": "ai_substitution rests on 'requirement for some existing roles has greatly diminished' in an AI/automation memo; an owner could keep only ai_work_redesign.",
+      "searches": [
+        "SUSE layoffs November 2026 automation AI statement EQT sale cost",
+        "SUSE \"voluntary separation\" September 2026 The Register"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-401",
+      "confidence": "medium",
+      "judgment_call": "ai_transition added (tracker No) on press framing only; CEO speaks of industry/technology change without naming AI in the quoted text.",
+      "searches": [
+        "Squarespace layoffs November 2026 300 employees memo AI Permira debt",
+        "Squarespace Casalena memo AI player coaches layoffs",
+        "Squarespace would not characterize restructuring AI investment"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-402",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Xtend drone company layoffs November 2026 10% employees Nasdaq"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-403",
+      "confidence": "medium",
+      "judgment_call": "No AI cause: January's AI rationale not carried over to November.",
+      "searches": [
+        "Angi layoffs November 2026 AI 8-K workforce reduction",
+        "Angi announces cutting 300 roles November 2026 new CEO middle management support shareholder letter"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-404",
+      "confidence": "high",
+      "judgment_call": "laid_off/pct set to null. ai_transition added from press framing although The Register notes the memo does not mention AI.",
+      "searches": [
+        "Canva team update November 2026 job cuts 22% Melanie Perkins AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-405",
+      "confidence": "high",
+      "judgment_call": "Classed as historical_report (cumulative since June), so 3,000 leaves announcement counts; switch to announcement/multi_round_period if the owner counts first disclosures. AI not coded despite AI-everywhere framing (aggregator headlines call it an AI cut).",
+      "searches": [
+        "Fiserv cuts 3,000 jobs November 2026 new CEO restructuring earnings",
+        "Fiserv third quarter 2026 earnings call Georgakopoulos 3,000 employees contractors AI transcript Project Elevate"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-406",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "NICE layoffs November 2026 500 employees Scott Russell AI restructuring Q3 earnings call",
+        "NiCE third quarter 2026 earnings call Russell restructuring \"headcount\" AI efficiency margins November 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-407",
+      "confidence": "medium",
+      "judgment_call": "AI not coded: the 'using better tools to handle routine tasks' line could be read as ai_substitution given Block's February framing.",
+      "searches": [
+        "Block second round layoffs November 2026 Cash App Dorsey"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-408",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Circle Q3 2026 earnings call 5% workforce reduction Allaire AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-409",
+      "confidence": "medium",
+      "judgment_call": "ai_market_disruption rests on Calcalist framing and founders' \"market undergoing real turmoil\"; not a direct \"AI killed our business\" statement. Tracker says AI=No.",
+      "searches": [
+        "Explorium shuts down November 2026 layoffs Israel data startup"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-410",
+      "confidence": "medium",
+      "judgment_call": "overhiring_correction not assigned: Kos cited sevenfold growth and imperfect decisions and Forbes says he implied overexpansion. Owner may code it as reported_inference.",
+      "searches": [
+        "Heidi AI scribe layoffs November 2026 108 jobs AFR co-founders markets"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-411",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Phunware November 2026 8-K reduction in force 8 employees cost savings AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-412",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Bria AI Israel layoffs November 2026 third of employees"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-413",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "SoundHound cuts 27% workforce November 2026 LivePerson integration",
+        "SoundHound Q3 2026 earnings press release restructuring synergies headcount",
+        "SoundHound Q3 2026 earnings call transcript headcount reduction LivePerson AI productivity"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-414",
+      "confidence": "medium",
+      "judgment_call": "Tracker AI=No; ai_transition rests on the spokesperson's 'rare moment in health care and AI' framing.",
+      "searches": [
+        "Abridge layoffs November 2026 realignment AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-415",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "ServiceNow layoffs November 2026 AI efficiencies restructuring"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-416",
+      "confidence": "high",
+      "judgment_call": "Tracker AI=No but the CEO links the cut to AI; ai_work_redesign added.",
+      "searches": [
+        "Axonius layoffs November 2026 engineering AI 66 employees"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-417",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Coursera November 2026 workforce reduction 10% 8-K restructuring Udemy"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-418",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Tastewise layoffs November 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-419",
+      "confidence": "high",
+      "judgment_call": "Could add ai_market_disruption: AI-driven search traffic losses hit the hotel segment being cut, but no source explicitly links AI to the layoff. Left in context.",
+      "searches": [
+        "Tripadvisor layoffs November 2026 17% 275 CEO Matt Goldberg 8-K restructuring",
+        "Tripadvisor Q3 2026 earnings call Goldberg restructuring hotels AI traffic decline experiences reallocate"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-420",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Uber Freight layoffs November 2026 80 jobs memo Tinucci"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-421",
+      "confidence": "high",
+      "judgment_call": "Competitive failure coded as financial_distress (viability); market_conditions is the alternative.",
+      "searches": [
+        "Val Town winding down November 2026 Steve Krouse why"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-422",
+      "confidence": "high",
+      "judgment_call": "demand_decline for a customer programme delay (timing, not lost volume).",
+      "searches": [
+        "Innoviz layoffs November 2026 20% workforce Q3 results restructuring lidar"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-423",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Polymarket layoffs November 2026 contractors jobs cuts Kalshi"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-424",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Qualcomm India layoffs 1500 employees Bengaluru November 2026 restructuring Apple modem AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-425",
+      "confidence": "high",
+      "judgment_call": "ai_investment_reallocation: the annual report says \"new technologies\", not AI by name (context is agentic-first strategy). Drop it if too loose; ai_transition stands. Record is historical_report to avoid double counting May.",
+      "searches": [
+        "Amdocs fiscal 2026 fourth quarter restructuring 3,000 positions T-Mobile AI layoffs November 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-426",
+      "confidence": "high",
+      "judgment_call": "ai_productivity rests on a general how-we-work sentence in the same letter; owner may drop it.",
+      "searches": [
+        "Gainsight layoffs November 2026 Ganapathi refounding AI agents 270",
+        "Gainsight open letter Ganapathi \"refounding\" Gainsight retention as an outcome \"sustainable\" \"valuation\" layoffs",
+        "Gainsight layoffs \"valuation\" \"without raising\" Ganapathi spending sustainable Blind post November 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-427",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Marvell layoffs Israel November 2026 employees cut"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-428",
+      "confidence": "medium",
+      "judgment_call": "ai_transition is press framing; company did not directly link cuts to AI. Tracker says No.",
+      "searches": [
+        "MegaETH MEGA layoffs 20% November 2026 Shuyao Kong AI inference pivot"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-429",
+      "confidence": "medium",
+      "judgment_call": "AI reallocation within an AI company (video to coding/agents); tracker says AI=No.",
+      "searches": [
+        "SpaceX xAI Grok video generation team layoffs November 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-430",
+      "confidence": "medium",
+      "judgment_call": "Exchange4media (blocked; seen only as search summary) says remaining staff were laid off 'as it pivots' to AI. No ai_transition added because Inc42 calls the pivot a smokescreen.",
+      "searches": [
+        "Zupee shutdown November 2026 lays off entire workforce Online Gaming Act real money ban AI pivot"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-431",
+      "confidence": "medium",
+      "judgment_call": "Statement applied to the WARN subset; if E205 is counted, E196 should not be added on top.",
+      "searches": [
+        "Intel layoffs November 2026 57 employees Santa Clara WARN",
+        "Intel Q3 2026 earnings call headcount reductions November layoffs spokesperson"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-432",
+      "confidence": "low",
+      "judgment_call": null,
+      "searches": [
+        "eToro layoffs November 2026 AI Yoni Assia Q3 workforce reduction",
+        "eToro layoffs December 2026 employees cut confirmed"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-433",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "athenahealth layoffs November 2026 4% Bain Capital",
+        "Athenahealth AI is changing how work gets done layoffs email Segert November 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-434",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Cardlytics November 2026 reduction in force 8-K 15%",
+        "Cardlytics announces reduction about 30 employees November 2026 Q3 results bank partner CEO"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-435",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Cellebrite layoffs November 2026 1,200 employees acquisition take-private",
+        "Cellebrite announces restructuring 85 employees 6-K November 16 2026 press release Ramji statement AI-native"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-436",
+      "confidence": "high",
+      "judgment_call": "Tracker AI=No; company ties the model to AI-native work, so ai_work_redesign added.",
+      "searches": [
+        "F-Secure change negotiations November 2026 reduction 108 roles restructuring announcement"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-437",
+      "confidence": "high",
+      "judgment_call": "Coded shutdown although the notice covers 'the majority' of operations, not the whole company.",
+      "searches": [
+        "GoHealth 103 layoffs Chicago November 2026 WARN reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-438",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Mem note-taking app shutting down November 2026 why Kevin Moody"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-439",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Bubble no-code layoffs November 2026 Emmanuel Straschnov Josh Haas"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-440",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Intel layoffs November 2026 IT workforce efficiency Tan"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-441",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Salesforce layoffs November 2026 spokesperson statement job cuts Agentforce"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-442",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Tipalti layoffs November 2026 AI employees statement"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-443",
+      "confidence": "high",
+      "judgment_call": "ai_productivity not coded: the velocity statement predates the cut and is not tied to it.",
+      "searches": [
+        "Yelp layoffs November 2026 5% workforce restructuring 8-K AI",
+        "Yelp Q3 2026 shareholder letter AI velocity headcount traffic decline November 2026 layoffs Stoppelman"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-444",
+      "confidence": "high",
+      "judgment_call": "Tracker AI=No; company ties the round to the AI era, so ai_transition added.",
+      "searches": [
+        "Cisco more layoffs November 2026 sdxcentral employees"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-445",
+      "confidence": "low",
+      "judgment_call": null,
+      "searches": [
+        "Crunchbase layoffs November 2026 67 employees",
+        "\"Crunchbase\" layoffs 2026 CEO Jager McConnell statement cuts AI restructuring",
+        "Crunchbase 67 layoffs San Francisco Business Times November 2026 spokesperson"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-446",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Kuda cuts 40 jobs November 2026 rising costs Nigeria fintech layoffs"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-447",
+      "confidence": "low",
+      "judgment_call": null,
+      "searches": [
+        "Calendly layoffs November 2026 77 employees 23% memo CEO",
+        "Calendly November 2026 layoffs Atlanta Awotona 23% employees AI (extended)"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-448",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Enphase Energy layoffs November 2026 320 employees restructuring 8-K demand tax credit",
+        "Enphase Q3 2026 revenue guidance Q4 2026 25D tax credit expiration residential solar demand decline Enphase layoffs November",
+        "Enphase 8-K November 20 2026 \"lower-cost regions\" AI automation workforce 12% restructuring plan pv-magazine",
+        "\"Enphase\" \"320\" layoffs \"AI\" \"cost-efficient regions\" \"market conditions\" November 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-449",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Google Cloud India Bengaluru layoffs 30 employees November 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-450",
+      "confidence": "low",
+      "judgment_call": "Cost cause rests on a single worker account seen only in a search summary; owner may prefer to leave causes empty.",
+      "searches": [
+        "Gopuff layoffs November 2026 IT and people operations workers Philadelphia",
+        "Gopuff layoffs November 2026 spokesperson statement \"Gopuff\" technology team cuts AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-451",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Skyscanner 150 redundancies November 2026 AI software organisation statement CEO Bryan Batista",
+        "Skyscanner spokesperson AI means we need fewer people job cuts"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-452",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "ECAM Technologies layoffs San Antonio 89 employees WARN 2026",
+        "ECAM GardaWorld San Antonio escalation specialists layoffs November 2026 work moving"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-453",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "74Software SBS plan optimisation 350 postes novembre 2026",
+        "74Software OR SBS suppression 350 postes IA syndicats décembre 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-454",
+      "confidence": "medium",
+      "judgment_call": "Owner should decide whether an unconfirmed press-reported plan belongs in the dataset; laid_off set to null (was 10000).",
+      "searches": [
+        "SAP job cuts November 2026 restructuring 10,000 AI statement works council",
+        "SAP December 2026 job cuts Klein confirms program AI works council Stellenabbau"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-455",
+      "confidence": "medium",
+      "judgment_call": "Added ai_transition against tracker AI=No, based on the IANS-quoted internal note. 'support' function means support functions, which may not be customer support.",
+      "searches": [
+        "Swiggy Instamart 340 layoffs November 2026 statement AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-456",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Rocket vibe coding startup DhiWise shutting down Moneycontrol due diligence Virani"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-457",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Automattic more layoffs November 2026 30 employees board upheaval Mullenweg"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-458",
+      "confidence": "high",
+      "judgment_call": "ai_transition rests on a secondary paraphrase of the deleted post; company denies AI replacement. Tracker says No.",
+      "searches": [
+        "PortSwigger redundancies November 2026 Stuttard 25% Burp AI",
+        "\"PortSwigger\" layoffs OR redundancy 2026 Manchester Knutsford staff Stuttard announcement AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-459",
+      "confidence": "high",
+      "judgment_call": "Not tagged financial_distress or ai_market_disruption: debt and AI-answer traffic loss are reported backdrop without an explicit causal link to this programme. Owner may disagree on financial_distress.",
+      "searches": [
+        "Teads workforce reduction 17% November 30 2026 8-K restructuring",
+        "Teads November 2026 cost reduction program press release CEO David Kostman AI automation efficiencies layoffs"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-460",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "Amazon layoffs December 1 2026 white-collar jobs across units AWS re:Invent Reuters"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-461",
+      "confidence": "medium",
+      "judgment_call": "ai_transition added (tracker No) from the spokesperson's AI-era framing.",
+      "searches": [
+        "Cisco layoffs December 2026 182 employees WARN San Jose",
+        "Cisco November 2026 restructuring layoffs less than 1% statement spokesperson sdxcentral"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-462",
+      "confidence": "medium",
+      "judgment_call": null,
+      "searches": [
+        "LinkedIn December 2026 layoffs 70 employees WARN reason"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-463",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Proposify layoffs December 2026 Kyle Racki",
+        "Proposify today is a sad day December 2026 laid off Halifax AI Kyle Racki team"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-464",
+      "confidence": "high",
+      "judgment_call": "Tracker AI=No but the CEO memo links AI answers to the cut.",
+      "searches": [
+        "Business Insider layoffs December 2026 Baesler memo 25% AI traffic"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-465",
+      "confidence": "medium",
+      "judgment_call": "financial_distress not coded despite default and going-concern disclosure because no source links it to this cut.",
+      "searches": [
+        "FiscalNote 8-K December 2026 workforce reduction 17%",
+        "FiscalNote third quarter 2026 results revenue decline restructuring AI December layoffs statement CEO Josh Resnik"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-466",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Flock Safety layoffs December 2026 350 employees CEO memo",
+        "flocksafety.com blog message to employees Langley Todd \"slower growth in 2026\" reduce the size of our team"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-467",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Knightscope December 2026 workforce reduction 35% announcement robots cost"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-468",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Playtika 375 layoffs December 2026 AI restructuring 8-K"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-469",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Spinny lays off 50 employees automation December 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-470",
+      "confidence": "high",
+      "judgment_call": "Recorded as announcement, but it is a downward revision of layoff-2026-025 and should probably be merged, not counted as a new event.",
+      "searches": [
+        "ASML December 2026 job cuts 441 works council unions Netherlands reason revised reorganisation"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-471",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "TechCrunch layoffs December 2026 Regent owner staff cut reason union statement"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-472",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Scale AI December 2026 layoffs generalist data contractors frontier data reasons"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-473",
+      "confidence": "medium",
+      "judgment_call": "No AI cause despite the company's AI-first direction. Owner should check whether the April 2026 Vertex round is missing from the dataset.",
+      "searches": [
+        "Vertex Inc VERX December 2026 workforce reduction 8% 8-K",
+        "Vertex tax technology 2026 voluntary separation program AI Q3 2026 earnings call Chris Young headcount December"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-474",
+      "confidence": "medium",
+      "judgment_call": "Tracker says 100% laid off; unsupported. Did not tag ai_market_disruption (analyst inference only).",
+      "searches": [
+        "Anything vibe coding startup shuts down app builder December 2026 layoffs team"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-475",
+      "confidence": "high",
+      "judgment_call": "Historical_report: owner may prefer to add only the residual beyond E028 (about 157), which is not a dated announced round.",
+      "searches": [
+        "Magic Leap layoffs December 2026 Saudi PIF 350 jobs",
+        "Magic Leap cuts jobs as Saudi bet on augmented reality falters Bloomberg December 2026 new layoffs round"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-476",
+      "confidence": "medium",
+      "judgment_call": "m_and_a is inferred; no source states outright that the acquisition caused the cuts.",
+      "searches": [
+        "Miro layoffs December 2026 Bending Spoons acquisition employees cut",
+        "Miro layoffs December 7 2026 Bending Spoons confirms staff cut after acquisition report percent of workforce"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-477",
+      "confidence": "medium",
+      "judgment_call": "ai_substitution added from two workers' claim (tracker AI=No).",
+      "searches": [
+        "IBM despidos Costa Rica diciembre 2026 230 personas IBM comunicado"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-478",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Moon Active layoffs December 2026 200 employees AI Coin Master"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-479",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Spotify cuts 5% jobs December 9 2026 AI co-CEOs memo",
+        "Spotify newsroom December 2026 \"an update on our organization\" Alex Gustav memo"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-480",
+      "confidence": "high",
+      "judgment_call": "'As we grew, we solved most problems by adding people' could be read as overhiring_correction; not assigned since no explicit excess-hiring claim.",
+      "searches": [
+        "PushPress layoffs December 2026 refounding Uyemura AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-481",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Radial layoffs December 2026 Mindful Health Solutions 80 employees care navigation"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-482",
+      "confidence": "high",
+      "judgment_call": "First use of overhiring_correction (CEO says headcount doubling was counterproductive). The memo never says 'AI' in the productivity sentence. Functions inferred from the overlap description.",
+      "searches": [
+        "Vanta layoffs December 2026 Christina Cacioppo 16% AI"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-483",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "PowerSchool layoffs December 2026 Bain Capital restructuring AI offshoring India"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-484",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Sitch AI matchmaking app shutting down December 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-485",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Beyond Meat cuts 7% workforce Ethan Brown steps down CEO December 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-486",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Flash AI Bengaluru Boyanapalli shut down employees December 2026"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-487",
+      "confidence": "high",
+      "judgment_call": null,
+      "searches": [
+        "Rail Vision layoffs December 2026 Israel employees cost reduction"
+      ]
+    },
+    {
+      "record_id": "layoff-2026-488",
+      "confidence": "medium",
+      "judgment_call": "Not yet a confirmed closure or layoff (status two days old); recheck before counting. unit_closure reflects \"verge of\" shutting US operations.",
+      "searches": [
+        "UniUni US shutdown December 2026 layoffs creditors financing",
+        "UniUni SPAC terminated MAK December 2026 UniUni layoffs warehouse WARN financing"
+      ]
+    }
+  ]
+}

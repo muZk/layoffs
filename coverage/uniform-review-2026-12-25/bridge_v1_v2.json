@@ -1,0 +1,5382 @@
+{
+ "entries": [
+  {
+   "record_id": "layoff-2026-226",
+   "company": "SoundThinking",
+   "date_v1": "2026-03-31",
+   "date_v2": "2026-03-31",
+   "excluded_before": "historical_report",
+   "reason": "The company executed the reduction effective April 1, 2026 and nothing shows it was communicated before 2026."
+  }
+ ],
+ "exits": [
+  {
+   "record_id": "layoff-2026-031",
+   "company": "Expedia",
+   "date_v1": "2026-02-01",
+   "date_v2": "2026-01-28",
+   "exclusion": "part_of_another_announcement",
+   "counted_in": "layoff-2026-022",
+   "laid_off_v1": 100,
+   "reason": "The Austin notice is the local share of the listed late-January round."
+  },
+  {
+   "record_id": "layoff-2026-091",
+   "company": "Meta",
+   "date_v1": "2026-04-02",
+   "date_v2": "2026-04-02",
+   "exclusion": "part_of_another_announcement",
+   "counted_in": "layoff-2026-080",
+   "laid_off_v1": 200,
+   "reason": "California site notices for the teams of the March 25 round. The adjudicator could not tell the March round from the May one; the filing date precedes the May announcement."
+  },
+  {
+   "record_id": "layoff-2026-093",
+   "company": "Vimeo",
+   "date_v1": "2026-04-03",
+   "date_v2": "2026-01-20",
+   "exclusion": "part_of_another_announcement",
+   "counted_in": "layoff-2026-017",
+   "laid_off_v1": 132,
+   "reason": "The WARN notice is the New York share of the January layoff listed separately."
+  },
+  {
+   "record_id": "layoff-2026-162",
+   "company": "Microsoft (Xbox)",
+   "date_v1": "2026-07-06",
+   "date_v2": "2026-07-06",
+   "exclusion": "part_of_another_announcement",
+   "counted_in": "layoff-2026-163",
+   "laid_off_v1": 3200,
+   "reason": "The Xbox cut is the local share of the company-wide July 6 announcement listed separately with 4,800."
+  },
+  {
+   "record_id": "layoff-2026-432",
+   "company": "eToro",
+   "date_v1": "2026-11-15",
+   "date_v2": "2026-11-15",
+   "exclusion": "unconfirmed_plan",
+   "counted_in": null,
+   "laid_off_v1": null,
+   "reason": "Only a report of a round being prepared, without company comment or later confirmation."
+  }
+ ],
+ "date_moves_between_halves": [
+  {
+   "record_id": "layoff-2026-270",
+   "company": "Amazon",
+   "date_v1": "2026-07-22",
+   "date_v2": "2026-03-05",
+   "counted_v2": true,
+   "reason": "The event covers both Florida warehouses and the Homestead layoff was the first announced."
+  },
+  {
+   "record_id": "layoff-2026-298",
+   "company": "Dinii",
+   "date_v1": "2026-08-06",
+   "date_v2": "2025-06-30",
+   "counted_v2": false,
+   "reason": "The retirement offers were made in June 2025; the CEO note and coverage are dated August 2025, so 2026 is wrong."
+  }
+ ],
+ "label_changes": [
+  {
+   "record_id": "layoff-2026-001",
+   "company": "Multiverse",
+   "date_v1": "2026-01-05",
+   "date_v2": "2026-01-05",
+   "counted_v2": false,
+   "added": [
+    "ai_transition"
+   ],
+   "removed": [
+    "ai_productivity",
+    "cost_cutting"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": true
+  },
+  {
+   "record_id": "layoff-2026-002",
+   "company": "Angi",
+   "date_v1": "2026-01-07",
+   "date_v2": "2026-01-07",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-003",
+   "company": "Foretellix",
+   "date_v1": "2026-01-08",
+   "date_v2": "2026-01-08",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-005",
+   "company": "Kaseya",
+   "date_v1": "2026-01-08",
+   "date_v2": "2026-01-08",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency",
+    "organizational_realignment",
+    "strategic_priorities"
+   ],
+   "removed": [
+    "organizational_consolidation"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-006",
+   "company": "Tailwind Labs",
+   "date_v1": "2026-01-08",
+   "date_v2": "2026-01-08",
+   "counted_v2": true,
+   "added": [
+    "demand_decline"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-007",
+   "company": "FormFactor",
+   "date_v1": "2026-01-09",
+   "date_v2": "2026-01-09",
+   "counted_v2": true,
+   "added": [
+    "market_conditions",
+    "unit_closure"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-008",
+   "company": "MercadoLibre",
+   "date_v1": "2026-01-12",
+   "date_v2": "2026-01-08",
+   "counted_v2": true,
+   "added": [
+    "ai_substitution"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-010",
+   "company": "StoreDot",
+   "date_v1": "2026-01-13",
+   "date_v2": "2026-01-13",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity",
+    "financial_distress"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-011",
+   "company": "eToro",
+   "date_v1": "2026-01-13",
+   "date_v2": "2026-01-13",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity",
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-013",
+   "company": "Playtika",
+   "date_v1": "2026-01-14",
+   "date_v2": "2026-01-14",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting",
+    "organizational_consolidation"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-014",
+   "company": "Ericsson",
+   "date_v1": "2026-01-15",
+   "date_v2": "2026-01-15",
+   "counted_v2": true,
+   "added": [
+    "demand_decline"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-016",
+   "company": "Polygon",
+   "date_v1": "2026-01-16",
+   "date_v2": "2026-01-16",
+   "counted_v2": true,
+   "added": [
+    "strategic_pivot"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-017",
+   "company": "Vimeo",
+   "date_v1": "2026-01-21",
+   "date_v2": "2026-01-21",
+   "counted_v2": true,
+   "added": [
+    "m_and_a"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-018",
+   "company": "Autodesk",
+   "date_v1": "2026-01-22",
+   "date_v2": "2026-01-22",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment",
+    "strategic_pivot"
+   ],
+   "removed": [
+    "organizational_consolidation"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-020",
+   "company": "Roof Stacks",
+   "date_v1": "2026-01-24",
+   "date_v2": "2026-01-24",
+   "counted_v2": true,
+   "added": [
+    "regulatory"
+   ],
+   "removed": [
+    "unit_closure"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-021",
+   "company": "Entropy",
+   "date_v1": "2026-01-25",
+   "date_v2": "2026-01-25",
+   "counted_v2": true,
+   "added": [
+    "financial_distress"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-022",
+   "company": "Expedia",
+   "date_v1": "2026-01-26",
+   "date_v2": "2026-01-26",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-023",
+   "company": "Moon Active",
+   "date_v1": "2026-01-27",
+   "date_v2": "2026-01-27",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-024",
+   "company": "Pinterest",
+   "date_v1": "2026-01-27",
+   "date_v2": "2026-01-27",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-026",
+   "company": "Amazon",
+   "date_v1": "2026-01-28",
+   "date_v2": "2026-01-28",
+   "counted_v2": true,
+   "added": [
+    "ai_investment_reallocation"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": true,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-028",
+   "company": "Kiwi.com",
+   "date_v1": "2026-01-29",
+   "date_v2": "2026-01-29",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity",
+    "cost_cutting",
+    "market_conditions",
+    "organizational_realignment"
+   ],
+   "removed": [
+    "operational_efficiency"
+   ],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-029",
+   "company": "Peloton",
+   "date_v1": "2026-01-30",
+   "date_v2": "2026-01-30",
+   "counted_v2": true,
+   "added": [
+    "demand_decline",
+    "work_relocation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-031",
+   "company": "Expedia",
+   "date_v1": "2026-02-01",
+   "date_v2": "2026-01-28",
+   "counted_v2": false,
+   "added": [
+    "organizational_consolidation",
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-033",
+   "company": "Zipcar",
+   "date_v1": "2026-02-02",
+   "date_v2": "2026-01-29",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting",
+    "unit_closure",
+    "work_relocation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-034",
+   "company": "Rewire",
+   "date_v1": "2026-02-04",
+   "date_v2": "2026-02-04",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency",
+    "strategic_priorities",
+    "unit_closure"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-035",
+   "company": "Smartsheet",
+   "date_v1": "2026-02-04",
+   "date_v2": "2026-02-04",
+   "counted_v2": true,
+   "added": [],
+   "removed": [
+    "strategic_priorities"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-037",
+   "company": "Salesforce",
+   "date_v1": "2026-02-09",
+   "date_v2": "2026-02-09",
+   "counted_v2": true,
+   "added": [
+    "ai_transition"
+   ],
+   "removed": [
+    "ai_substitution"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-038",
+   "company": "Fi.Money",
+   "date_v1": "2026-02-10",
+   "date_v2": "2026-02-10",
+   "counted_v2": true,
+   "added": [
+    "ai_investment_reallocation",
+    "financial_distress"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-040",
+   "company": "Glossier",
+   "date_v1": "2026-02-11",
+   "date_v2": "2026-02-11",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment",
+    "strategic_priorities"
+   ],
+   "removed": [
+    "operational_efficiency"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-042",
+   "company": "Axonius",
+   "date_v1": "2026-02-15",
+   "date_v2": "2026-02-15",
+   "counted_v2": true,
+   "added": [
+    "ipo_prep",
+    "operational_efficiency",
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-043",
+   "company": "Firebolt",
+   "date_v1": "2026-02-15",
+   "date_v2": "2026-02-20",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-044",
+   "company": "Huawei",
+   "date_v1": "2026-02-15",
+   "date_v2": "2026-02-15",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency",
+    "strategic_priorities"
+   ],
+   "removed": [
+    "organizational_consolidation"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-045",
+   "company": "Cyberark",
+   "date_v1": "2026-02-17",
+   "date_v2": "2026-02-12",
+   "counted_v2": true,
+   "added": [
+    "organizational_consolidation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-047",
+   "company": "Livspace",
+   "date_v1": "2026-02-20",
+   "date_v2": "2026-02-20",
+   "counted_v2": true,
+   "added": [
+    "ai_investment_reallocation",
+    "ai_productivity"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-048",
+   "company": "Lucid Motors",
+   "date_v1": "2026-02-20",
+   "date_v2": "2026-02-20",
+   "counted_v2": true,
+   "added": [
+    "demand_decline",
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-049",
+   "company": "DraftKings",
+   "date_v1": "2026-02-24",
+   "date_v2": "2026-02-24",
+   "counted_v2": true,
+   "added": [
+    "market_conditions",
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": true
+  },
+  {
+   "record_id": "layoff-2026-050",
+   "company": "TrueCar",
+   "date_v1": "2026-02-24",
+   "date_v2": "2026-02-24",
+   "counted_v2": true,
+   "added": [
+    "strategic_pivot"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-051",
+   "company": "WiseTech",
+   "date_v1": "2026-02-24",
+   "date_v2": "2026-02-24",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity",
+    "ai_work_redesign",
+    "cost_cutting"
+   ],
+   "removed": [
+    "m_and_a"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-052",
+   "company": "C3.ai",
+   "date_v1": "2026-02-25",
+   "date_v2": "2026-02-25",
+   "counted_v2": true,
+   "added": [
+    "organizational_consolidation"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-053",
+   "company": "Deliveroo",
+   "date_v1": "2026-02-25",
+   "date_v2": "2026-02-25",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities",
+    "unit_closure"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-054",
+   "company": "Block",
+   "date_v1": "2026-02-26",
+   "date_v2": "2026-02-26",
+   "counted_v2": true,
+   "added": [
+    "ai_substitution",
+    "ai_work_redesign"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-055",
+   "company": "Ocado",
+   "date_v1": "2026-02-26",
+   "date_v2": "2026-02-26",
+   "counted_v2": true,
+   "added": [
+    "strategic_pivot"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-056",
+   "company": "eBay",
+   "date_v1": "2026-02-26",
+   "date_v2": "2026-02-26",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting",
+    "strategic_priorities",
+    "work_relocation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-058",
+   "company": "Verint Systems",
+   "date_v1": "2026-03-02",
+   "date_v2": "2026-03-02",
+   "counted_v2": true,
+   "added": [
+    "organizational_consolidation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-059",
+   "company": "MicroVision",
+   "date_v1": "2026-03-03",
+   "date_v2": "2026-03-03",
+   "counted_v2": true,
+   "added": [
+    "m_and_a",
+    "work_relocation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-062",
+   "company": "Envato",
+   "date_v1": "2026-03-04",
+   "date_v2": "2026-03-04",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-063",
+   "company": "Supernal",
+   "date_v1": "2026-03-04",
+   "date_v2": "2026-02-27",
+   "counted_v2": true,
+   "added": [
+    "strategic_pivot"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-066",
+   "company": "InvestCloud",
+   "date_v1": "2026-03-10",
+   "date_v2": "2026-03-10",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting",
+    "work_relocation"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-067",
+   "company": "Atlassian",
+   "date_v1": "2026-03-11",
+   "date_v2": "2026-03-11",
+   "counted_v2": true,
+   "added": [
+    "ai_work_redesign",
+    "market_conditions",
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-068",
+   "company": "Digg",
+   "date_v1": "2026-03-13",
+   "date_v2": "2026-03-13",
+   "counted_v2": true,
+   "added": [
+    "market_conditions",
+    "unit_closure"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-069",
+   "company": "Loopio",
+   "date_v1": "2026-03-13",
+   "date_v2": "2026-03-13",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-071",
+   "company": "Dell",
+   "date_v1": "2026-03-16",
+   "date_v2": "2026-03-16",
+   "counted_v2": false,
+   "added": [
+    "ai_transition",
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": true
+  },
+  {
+   "record_id": "layoff-2026-073",
+   "company": "Crypto.com",
+   "date_v1": "2026-03-19",
+   "date_v2": "2026-03-19",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-076",
+   "company": "Spotify",
+   "date_v1": "2026-03-23",
+   "date_v2": "2026-03-23",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-077",
+   "company": "Epic Games",
+   "date_v1": "2026-03-24",
+   "date_v2": "2026-03-24",
+   "counted_v2": true,
+   "added": [
+    "financial_distress",
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-080",
+   "company": "Meta",
+   "date_v1": "2026-03-25",
+   "date_v2": "2026-03-25",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity",
+    "strategic_pivot"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-081",
+   "company": "Monte Carlo",
+   "date_v1": "2026-03-26",
+   "date_v2": "2026-03-17",
+   "counted_v2": true,
+   "added": [
+    "ai_investment_reallocation",
+    "ai_work_redesign"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-082",
+   "company": "Quandoo",
+   "date_v1": "2026-03-26",
+   "date_v2": "2026-03-26",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-083",
+   "company": "Enpal",
+   "date_v1": "2026-03-27",
+   "date_v2": "2026-03-27",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-086",
+   "company": "Oracle",
+   "date_v1": "2026-03-31",
+   "date_v2": "2026-03-31",
+   "counted_v2": true,
+   "added": [
+    "ai_substitution"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-087",
+   "company": "Rec Room",
+   "date_v1": "2026-03-31",
+   "date_v2": "2026-03-31",
+   "counted_v2": true,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-089",
+   "company": "Sonos",
+   "date_v1": "2026-04-01",
+   "date_v2": "2026-04-01",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [
+    "organizational_consolidation"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-090",
+   "company": "MARA",
+   "date_v1": "2026-04-02",
+   "date_v2": "2026-04-02",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-091",
+   "company": "Meta",
+   "date_v1": "2026-04-02",
+   "date_v2": "2026-04-02",
+   "counted_v2": false,
+   "added": [
+    "ai_investment_reallocation"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": true,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-092",
+   "company": "NeuroPixel.AI",
+   "date_v1": "2026-04-03",
+   "date_v2": "2026-04-03",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-093",
+   "company": "Vimeo",
+   "date_v1": "2026-04-03",
+   "date_v2": "2026-01-20",
+   "counted_v2": false,
+   "added": [
+    "m_and_a"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-094",
+   "company": "Welltech",
+   "date_v1": "2026-04-03",
+   "date_v2": "2026-04-03",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-095",
+   "company": "Bolt",
+   "date_v1": "2026-04-05",
+   "date_v2": "2026-04-05",
+   "counted_v2": true,
+   "added": [
+    "financial_distress"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-097",
+   "company": "Pendo",
+   "date_v1": "2026-04-07",
+   "date_v2": "2026-04-07",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [
+    "strategic_pivot"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-099",
+   "company": "Cars.com",
+   "date_v1": "2026-04-09",
+   "date_v2": "2026-04-09",
+   "counted_v2": true,
+   "added": [
+    "ai_investment_reallocation",
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-101",
+   "company": "Life360",
+   "date_v1": "2026-04-10",
+   "date_v2": "2026-04-10",
+   "counted_v2": true,
+   "added": [
+    "ai_work_redesign"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-102",
+   "company": "Esh Group",
+   "date_v1": "2026-04-12",
+   "date_v2": "2026-04-12",
+   "counted_v2": true,
+   "added": [
+    "m_and_a"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-103",
+   "company": "Eventbrite",
+   "date_v1": "2026-04-13",
+   "date_v2": "2026-04-13",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-104",
+   "company": "StarkWare",
+   "date_v1": "2026-04-13",
+   "date_v2": "2026-04-13",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-106",
+   "company": "Nayax",
+   "date_v1": "2026-04-15",
+   "date_v2": "2026-04-15",
+   "counted_v2": true,
+   "added": [
+    "market_conditions",
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-107",
+   "company": "Productboard",
+   "date_v1": "2026-04-15",
+   "date_v2": "2026-04-15",
+   "counted_v2": true,
+   "added": [
+    "ai_work_redesign"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-108",
+   "company": "Snap",
+   "date_v1": "2026-04-15",
+   "date_v2": "2026-04-15",
+   "counted_v2": true,
+   "added": [
+    "ai_work_redesign",
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-109",
+   "company": "Swyftx",
+   "date_v1": "2026-04-15",
+   "date_v2": "2026-04-09",
+   "counted_v2": true,
+   "added": [
+    "organizational_consolidation",
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-110",
+   "company": "Taboola",
+   "date_v1": "2026-04-15",
+   "date_v2": "2026-04-15",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-111",
+   "company": "UKG",
+   "date_v1": "2026-04-15",
+   "date_v2": "2026-04-15",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption",
+    "organizational_realignment"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-112",
+   "company": "Quora",
+   "date_v1": "2026-04-16",
+   "date_v2": "2026-04-16",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-114",
+   "company": "Shutterfly",
+   "date_v1": "2026-04-16",
+   "date_v2": "2026-04-16",
+   "counted_v2": true,
+   "added": [
+    "organizational_consolidation",
+    "work_relocation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-116",
+   "company": "Epidemic Sound",
+   "date_v1": "2026-04-21",
+   "date_v2": "2026-04-21",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-117",
+   "company": "GeoComply",
+   "date_v1": "2026-04-21",
+   "date_v2": "2026-04-15",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity",
+    "market_conditions",
+    "organizational_realignment",
+    "regulatory"
+   ],
+   "removed": [
+    "ai_transition",
+    "operational_efficiency"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-118",
+   "company": "Remarkable",
+   "date_v1": "2026-04-22",
+   "date_v2": "2026-04-22",
+   "counted_v2": true,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-119",
+   "company": "SuperOps",
+   "date_v1": "2026-04-24",
+   "date_v2": "2026-04-24",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency"
+   ],
+   "removed": [
+    "strategic_pivot"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-120",
+   "company": "Pentera",
+   "date_v1": "2026-04-27",
+   "date_v2": "2026-04-27",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-121",
+   "company": "Shopify",
+   "date_v1": "2026-05-04",
+   "date_v2": "2026-05-04",
+   "counted_v2": true,
+   "added": [
+    "organizational_consolidation",
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": true,
+   "ai_only_from_tracker_v2": true
+  },
+  {
+   "record_id": "layoff-2026-122",
+   "company": "0G",
+   "date_v1": "2026-05-05",
+   "date_v2": "2026-05-05",
+   "counted_v2": true,
+   "added": [
+    "ai_substitution"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-123",
+   "company": "Careem",
+   "date_v1": "2026-05-05",
+   "date_v2": "2026-05-05",
+   "counted_v2": true,
+   "added": [
+    "unit_closure"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-124",
+   "company": "Coinbase",
+   "date_v1": "2026-05-05",
+   "date_v2": "2026-05-05",
+   "counted_v2": true,
+   "added": [
+    "ai_work_redesign",
+    "market_conditions"
+   ],
+   "removed": [
+    "demand_decline"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-125",
+   "company": "Freshworks",
+   "date_v1": "2026-05-05",
+   "date_v2": "2026-05-05",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity",
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-128",
+   "company": "Arctic Wolf",
+   "date_v1": "2026-05-06",
+   "date_v2": "2026-05-06",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-129",
+   "company": "LSports",
+   "date_v1": "2026-05-06",
+   "date_v2": "2026-05-06",
+   "counted_v2": true,
+   "added": [
+    "ai_transition"
+   ],
+   "removed": [
+    "ai_productivity",
+    "cost_cutting"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": true
+  },
+  {
+   "record_id": "layoff-2026-132",
+   "company": "Bill.com",
+   "date_v1": "2026-05-07",
+   "date_v2": "2026-05-07",
+   "counted_v2": true,
+   "added": [
+    "ai_investment_reallocation",
+    "ai_productivity",
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-133",
+   "company": "Cloudflare",
+   "date_v1": "2026-05-07",
+   "date_v2": "2026-05-07",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-134",
+   "company": "DeepL",
+   "date_v1": "2026-05-07",
+   "date_v2": "2026-05-07",
+   "counted_v2": true,
+   "added": [
+    "ai_investment_reallocation",
+    "ai_work_redesign"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-135",
+   "company": "Ticketmaster",
+   "date_v1": "2026-05-07",
+   "date_v2": "2026-05-07",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": true
+  },
+  {
+   "record_id": "layoff-2026-137",
+   "company": "Upwork",
+   "date_v1": "2026-05-07",
+   "date_v2": "2026-05-07",
+   "counted_v2": true,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-138",
+   "company": "Staffbase",
+   "date_v1": "2026-05-08",
+   "date_v2": "2026-05-08",
+   "counted_v2": true,
+   "added": [
+    "m_and_a"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-140",
+   "company": "Adda247",
+   "date_v1": "2026-05-10",
+   "date_v2": "2026-04-30",
+   "counted_v2": true,
+   "added": [
+    "ipo_prep",
+    "organizational_realignment",
+    "performance_cull"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-142",
+   "company": "MessageBird",
+   "date_v1": "2026-05-11",
+   "date_v2": "2026-05-11",
+   "counted_v2": true,
+   "added": [
+    "regulatory"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-143",
+   "company": "One Identity",
+   "date_v1": "2026-05-11",
+   "date_v2": "2026-05-11",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity",
+    "unit_closure"
+   ],
+   "removed": [
+    "ai_work_redesign"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-144",
+   "company": "ZoomInfo",
+   "date_v1": "2026-05-11",
+   "date_v2": "2026-05-11",
+   "counted_v2": true,
+   "added": [
+    "demand_decline",
+    "unit_closure"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-146",
+   "company": "Cisco",
+   "date_v1": "2026-05-13",
+   "date_v2": "2026-05-13",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-149",
+   "company": "LinkedIn",
+   "date_v1": "2026-05-13",
+   "date_v2": "2026-05-13",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting",
+    "strategic_priorities",
+    "unit_closure"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-152",
+   "company": "Innovaccer",
+   "date_v1": "2026-05-14",
+   "date_v2": "2026-05-14",
+   "counted_v2": true,
+   "added": [
+    "ai_substitution",
+    "operational_efficiency"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-153",
+   "company": "Kraken",
+   "date_v1": "2026-05-15",
+   "date_v2": "2026-05-15",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-155",
+   "company": "Intuit",
+   "date_v1": "2026-05-20",
+   "date_v2": "2026-05-20",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting",
+    "m_and_a",
+    "strategic_pivot",
+    "unit_closure"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-156",
+   "company": "Meta",
+   "date_v1": "2026-05-20",
+   "date_v2": "2026-04-23",
+   "counted_v2": true,
+   "added": [
+    "ai_work_redesign",
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-157",
+   "company": "ClickUp",
+   "date_v1": "2026-05-21",
+   "date_v2": "2026-05-21",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-158",
+   "company": "Wix",
+   "date_v1": "2026-05-25",
+   "date_v2": "2026-05-25",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption",
+    "ai_substitution",
+    "ai_work_redesign",
+    "organizational_consolidation"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-159",
+   "company": "GitLab",
+   "date_v1": "2026-06-03",
+   "date_v2": "2026-05-11",
+   "counted_v2": true,
+   "added": [
+    "ai_substitution",
+    "organizational_realignment"
+   ],
+   "removed": [
+    "work_relocation"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-161",
+   "company": "Bungie",
+   "date_v1": "2026-06-25",
+   "date_v2": "2026-06-25",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-162",
+   "company": "Microsoft (Xbox)",
+   "date_v1": "2026-07-06",
+   "date_v2": "2026-07-06",
+   "counted_v2": false,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-163",
+   "company": "Microsoft (corporate)",
+   "date_v1": "2026-07-06",
+   "date_v2": "2026-07-06",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting",
+    "organizational_consolidation",
+    "strategic_pivot"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-164",
+   "company": "PlaxidityX",
+   "date_v1": "2026-06-30",
+   "date_v2": "2026-06-30",
+   "counted_v2": true,
+   "added": [
+    "market_conditions",
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-165",
+   "company": "Elementor",
+   "date_v1": "2026-06-29",
+   "date_v2": "2026-06-29",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-166",
+   "company": "Equip Health",
+   "date_v1": "2026-06-29",
+   "date_v2": "2026-06-29",
+   "counted_v2": true,
+   "added": [
+    "market_conditions",
+    "operational_efficiency",
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-170",
+   "company": "JiviAI",
+   "date_v1": "2026-06-26",
+   "date_v2": "2026-06-26",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-171",
+   "company": "Culture Amp",
+   "date_v1": "2026-06-26",
+   "date_v2": "2026-06-26",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting",
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": true,
+   "ai_only_from_tracker_v2": true
+  },
+  {
+   "record_id": "layoff-2026-173",
+   "company": "Sonos",
+   "date_v1": "2026-06-25",
+   "date_v2": "2026-06-25",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-174",
+   "company": "BitGo",
+   "date_v1": "2026-06-25",
+   "date_v2": "2026-06-25",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [
+    "strategic_pivot"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-175",
+   "company": "Snyk",
+   "date_v1": "2026-06-24",
+   "date_v2": "2026-06-24",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-176",
+   "company": "Elastic",
+   "date_v1": "2026-06-24",
+   "date_v2": "2026-06-24",
+   "counted_v2": true,
+   "added": [
+    "ai_work_redesign",
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-179",
+   "company": "Ethereum Foundation",
+   "date_v1": "2026-06-23",
+   "date_v2": "2026-06-23",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity",
+    "cost_cutting",
+    "strategic_priorities",
+    "unit_closure"
+   ],
+   "removed": [
+    "organizational_consolidation"
+   ],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-180",
+   "company": "Oracle",
+   "date_v1": "2026-06-23",
+   "date_v2": "2026-06-23",
+   "counted_v2": false,
+   "added": [
+    "ai_investment_reallocation",
+    "ai_substitution",
+    "m_and_a",
+    "performance_cull"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-182",
+   "company": "Tractive",
+   "date_v1": "2026-06-22",
+   "date_v2": "2026-06-22",
+   "counted_v2": true,
+   "added": [
+    "m_and_a",
+    "organizational_realignment"
+   ],
+   "removed": [
+    "operational_efficiency"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-183",
+   "company": "Lucid Motors",
+   "date_v1": "2026-06-22",
+   "date_v2": "2026-06-22",
+   "counted_v2": true,
+   "added": [
+    "demand_decline"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-185",
+   "company": "Lastminute",
+   "date_v1": "2026-06-17",
+   "date_v2": "2026-06-17",
+   "counted_v2": true,
+   "added": [
+    "ai_substitution"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-187",
+   "company": "Artlist",
+   "date_v1": "2026-06-16",
+   "date_v2": "2026-06-16",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption",
+    "ai_work_redesign"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-191",
+   "company": "Pleo",
+   "date_v1": "2026-06-12",
+   "date_v2": "2026-06-05",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-192",
+   "company": "ServiceNow",
+   "date_v1": "2026-06-11",
+   "date_v2": "2026-06-11",
+   "counted_v2": true,
+   "added": [
+    "ai_investment_reallocation",
+    "ai_productivity"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": true,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-193",
+   "company": "Shopee",
+   "date_v1": "2026-06-10",
+   "date_v2": "2026-06-10",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [
+    "organizational_realignment"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": true,
+   "ai_only_from_tracker_v2": true
+  },
+  {
+   "record_id": "layoff-2026-194",
+   "company": "Opendoor",
+   "date_v1": "2026-06-10",
+   "date_v2": "2026-06-10",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-195",
+   "company": "Veritone",
+   "date_v1": "2026-06-10",
+   "date_v2": "2026-06-10",
+   "counted_v2": true,
+   "added": [
+    "financial_distress"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-197",
+   "company": "Verily",
+   "date_v1": "2026-06-09",
+   "date_v2": "2026-06-09",
+   "counted_v2": true,
+   "added": [
+    "ai_transition"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": true
+  },
+  {
+   "record_id": "layoff-2026-199",
+   "company": "Hailo",
+   "date_v1": "2026-06-08",
+   "date_v2": "2026-06-08",
+   "counted_v2": true,
+   "added": [
+    "financial_distress",
+    "operational_efficiency"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-202",
+   "company": "FanDuel",
+   "date_v1": "2026-06-05",
+   "date_v2": "2026-06-05",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [
+    "operational_efficiency"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-204",
+   "company": "Google",
+   "date_v1": "2026-06-04",
+   "date_v2": "2026-06-04",
+   "counted_v2": true,
+   "added": [
+    "ai_investment_reallocation",
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-206",
+   "company": "Skai",
+   "date_v1": "2026-06-03",
+   "date_v2": "2026-06-03",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-207",
+   "company": "Aleph Farms",
+   "date_v1": "2026-06-02",
+   "date_v2": "2026-06-02",
+   "counted_v2": true,
+   "added": [
+    "financial_distress",
+    "work_relocation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-208",
+   "company": "Manhattan Associates",
+   "date_v1": "2026-06-02",
+   "date_v2": "2026-06-02",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-209",
+   "company": "Lightricks",
+   "date_v1": "2026-06-01",
+   "date_v2": "2026-06-01",
+   "counted_v2": true,
+   "added": [
+    "ai_investment_reallocation"
+   ],
+   "removed": [
+    "ai_work_redesign"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-211",
+   "company": "Interview Kickstart",
+   "date_v1": "2026-05-29",
+   "date_v2": "2026-05-29",
+   "counted_v2": true,
+   "added": [
+    "ai_substitution"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-212",
+   "company": "SentinelOne",
+   "date_v1": "2026-05-29",
+   "date_v2": "2026-05-29",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity",
+    "cost_cutting",
+    "performance_cull"
+   ],
+   "removed": [
+    "strategic_pivot"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-213",
+   "company": "Rapyd",
+   "date_v1": "2026-05-28",
+   "date_v2": "2026-05-28",
+   "counted_v2": true,
+   "added": [
+    "ai_work_redesign"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-214",
+   "company": "Amdocs",
+   "date_v1": "2026-05-28",
+   "date_v2": "2026-05-28",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting",
+    "market_conditions",
+    "organizational_realignment"
+   ],
+   "removed": [
+    "organizational_consolidation"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-217",
+   "company": "NetApp",
+   "date_v1": "2026-05-27",
+   "date_v2": "2026-05-20",
+   "counted_v2": true,
+   "added": [],
+   "removed": [
+    "strategic_pivot"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-218",
+   "company": "Picnic",
+   "date_v1": "2026-05-26",
+   "date_v2": "2026-05-11",
+   "counted_v2": true,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-219",
+   "company": "Groupon",
+   "date_v1": "2026-05-26",
+   "date_v2": "2026-05-26",
+   "counted_v2": true,
+   "added": [
+    "ai_work_redesign"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-223",
+   "company": "Zondacrypto",
+   "date_v1": "2026-04-21",
+   "date_v2": "2026-04-21",
+   "counted_v2": true,
+   "added": [
+    "financial_distress"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-224",
+   "company": "Qt Company",
+   "date_v1": "2026-04-20",
+   "date_v2": "2026-04-20",
+   "counted_v2": true,
+   "added": [
+    "demand_decline",
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-227",
+   "company": "Flex AI",
+   "date_v1": "2026-03-24",
+   "date_v2": "2026-03-24",
+   "counted_v2": true,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-228",
+   "company": "Algorand Foundation",
+   "date_v1": "2026-03-18",
+   "date_v2": "2026-03-18",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-229",
+   "company": "OP Labs",
+   "date_v1": "2026-03-12",
+   "date_v2": "2026-03-12",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency",
+    "strategic_priorities"
+   ],
+   "removed": [
+    "strategic_pivot"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-231",
+   "company": "Xero",
+   "date_v1": "2026-02-18",
+   "date_v2": "2026-02-18",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-233",
+   "company": "Informatica",
+   "date_v1": "2026-01-15",
+   "date_v2": "2026-01-15",
+   "counted_v2": true,
+   "added": [
+    "m_and_a"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-236",
+   "company": "Enphase Energy",
+   "date_v1": "2026-01-23",
+   "date_v2": "2026-01-23",
+   "counted_v2": true,
+   "added": [
+    "strategic_pivot"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-238",
+   "company": "Confluent",
+   "date_v1": "2026-03-20",
+   "date_v2": "2026-03-20",
+   "counted_v2": true,
+   "added": [
+    "m_and_a"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-239",
+   "company": "Balancer Labs",
+   "date_v1": "2026-03-24",
+   "date_v2": "2026-03-24",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-244",
+   "company": "Tokopedia",
+   "date_v1": "2026-07-01",
+   "date_v2": "2026-07-01",
+   "counted_v2": true,
+   "added": [
+    "m_and_a",
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-245",
+   "company": "CorroHealth",
+   "date_v1": "2026-07-03",
+   "date_v2": "2026-07-03",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting",
+    "regulatory"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-249",
+   "company": "Yield Guild Games",
+   "date_v1": "2026-07-06",
+   "date_v2": "2026-07-06",
+   "counted_v2": true,
+   "added": [
+    "market_conditions",
+    "strategic_pivot"
+   ],
+   "removed": [
+    "demand_decline"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-250",
+   "company": "Billion Hearts",
+   "date_v1": "2026-07-07",
+   "date_v2": "2026-07-07",
+   "counted_v2": true,
+   "added": [
+    "financial_distress"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-251",
+   "company": "Darrow",
+   "date_v1": "2026-07-07",
+   "date_v2": "2026-07-07",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-253",
+   "company": "PokerStars",
+   "date_v1": "2026-07-07",
+   "date_v2": "2026-07-07",
+   "counted_v2": true,
+   "added": [
+    "market_conditions",
+    "regulatory"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-255",
+   "company": "OpenText",
+   "date_v1": "2026-07-08",
+   "date_v2": "2026-07-08",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-257",
+   "company": "Alarum",
+   "date_v1": "2026-07-12",
+   "date_v2": "2026-07-12",
+   "counted_v2": true,
+   "added": [
+    "regulatory"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-259",
+   "company": "Redis",
+   "date_v1": "2026-07-13",
+   "date_v2": "2026-07-13",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [
+    "strategic_pivot"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-260",
+   "company": "Rapid7",
+   "date_v1": "2026-07-14",
+   "date_v2": "2026-07-14",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-261",
+   "company": "Sprout Social",
+   "date_v1": "2026-07-15",
+   "date_v2": "2026-07-15",
+   "counted_v2": true,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-263",
+   "company": "Samsung",
+   "date_v1": "2026-07-19",
+   "date_v2": "2026-07-19",
+   "counted_v2": false,
+   "added": [
+    "organizational_consolidation",
+    "strategic_priorities"
+   ],
+   "removed": [
+    "organizational_realignment"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-264",
+   "company": "Samsung",
+   "date_v1": "2026-07-19",
+   "date_v2": "2026-07-19",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-265",
+   "company": "Intel",
+   "date_v1": "2026-07-20",
+   "date_v2": "2026-07-20",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-270",
+   "company": "Amazon",
+   "date_v1": "2026-07-22",
+   "date_v2": "2026-03-05",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-273",
+   "company": "BitMEX",
+   "date_v1": "2026-07-23",
+   "date_v2": "2026-07-23",
+   "counted_v2": true,
+   "added": [
+    "demand_decline",
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-274",
+   "company": "Patreon",
+   "date_v1": "2026-07-23",
+   "date_v2": "2026-07-23",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-275",
+   "company": "Dutch",
+   "date_v1": "2026-07-26",
+   "date_v2": "2026-07-26",
+   "counted_v2": false,
+   "added": [
+    "ai_transition"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": true
+  },
+  {
+   "record_id": "layoff-2026-276",
+   "company": "Nothing",
+   "date_v1": "2026-07-26",
+   "date_v2": "2026-07-26",
+   "counted_v2": true,
+   "added": [
+    "ai_transition",
+    "demand_decline"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-277",
+   "company": "Papaya Gaming",
+   "date_v1": "2026-07-26",
+   "date_v2": "2026-07-26",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity",
+    "cost_cutting",
+    "strategic_priorities"
+   ],
+   "removed": [
+    "ai_transition",
+    "organizational_realignment"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-278",
+   "company": "BitMart",
+   "date_v1": "2026-07-27",
+   "date_v2": "2026-07-27",
+   "counted_v2": true,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-279",
+   "company": "BuzzFeed",
+   "date_v1": "2026-07-27",
+   "date_v2": "2026-07-27",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-280",
+   "company": "Krutrim",
+   "date_v1": "2026-07-28",
+   "date_v2": "2026-07-28",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [
+    "strategic_priorities"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-281",
+   "company": "Luno",
+   "date_v1": "2026-07-28",
+   "date_v2": "2026-07-28",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-282",
+   "company": "ServiceNow",
+   "date_v1": "2026-07-28",
+   "date_v2": "2026-07-28",
+   "counted_v2": true,
+   "added": [
+    "m_and_a"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-284",
+   "company": "ChargePoint",
+   "date_v1": "2026-07-31",
+   "date_v2": "2026-07-31",
+   "counted_v2": true,
+   "added": [],
+   "removed": [
+    "ai_work_redesign",
+    "organizational_consolidation"
+   ],
+   "ai_v1": true,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-287",
+   "company": "Reforged Labs",
+   "date_v1": "2026-07-31",
+   "date_v2": "2026-07-31",
+   "counted_v2": true,
+   "added": [
+    "financial_distress"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-288",
+   "company": "Sparkgeo",
+   "date_v1": "2026-08-01",
+   "date_v2": "2026-08-01",
+   "counted_v2": true,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-292",
+   "company": "Zillow",
+   "date_v1": "2026-08-04",
+   "date_v2": "2026-08-04",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment",
+    "performance_cull"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-294",
+   "company": "Etsy",
+   "date_v1": "2026-08-05",
+   "date_v2": "2026-08-05",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-296",
+   "company": "LegalZoom",
+   "date_v1": "2026-08-05",
+   "date_v2": "2026-08-05",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption",
+    "organizational_realignment"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-300",
+   "company": "TikTok",
+   "date_v1": "2026-08-06",
+   "date_v2": "2026-08-06",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": true,
+   "ai_only_from_tracker_v2": true
+  },
+  {
+   "record_id": "layoff-2026-302",
+   "company": "VideoAmp",
+   "date_v1": "2026-08-07",
+   "date_v2": "2026-08-07",
+   "counted_v2": true,
+   "added": [
+    "ai_substitution"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-305",
+   "company": "Rapid7",
+   "date_v1": "2026-08-10",
+   "date_v2": "2026-08-10",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-309",
+   "company": "Convictional",
+   "date_v1": "2026-08-12",
+   "date_v2": "2026-08-12",
+   "counted_v2": true,
+   "added": [
+    "financial_distress"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-312",
+   "company": "Pentera",
+   "date_v1": "2026-08-17",
+   "date_v2": "2026-08-17",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-314",
+   "company": "BlocPower",
+   "date_v1": "2026-08-19",
+   "date_v2": "2026-08-19",
+   "counted_v2": true,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-319",
+   "company": "Apple",
+   "date_v1": "2026-08-21",
+   "date_v2": "2026-08-21",
+   "counted_v2": true,
+   "added": [
+    "demand_decline",
+    "organizational_realignment",
+    "unit_closure"
+   ],
+   "removed": [
+    "strategic_priorities"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-320",
+   "company": "Wi-Charge",
+   "date_v1": "2026-08-23",
+   "date_v2": "2026-08-23",
+   "counted_v2": true,
+   "added": [
+    "demand_decline"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-321",
+   "company": "Minimus",
+   "date_v1": "2026-08-24",
+   "date_v2": "2026-08-24",
+   "counted_v2": true,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-324",
+   "company": "PagerDuty",
+   "date_v1": "2026-08-26",
+   "date_v2": "2026-08-26",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-328",
+   "company": "Bitsmedia",
+   "date_v1": "2026-08-31",
+   "date_v2": "2026-08-31",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting",
+    "operational_efficiency"
+   ],
+   "removed": [
+    "organizational_realignment"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-334",
+   "company": "Synopsys",
+   "date_v1": "2026-09-01",
+   "date_v2": "2026-09-01",
+   "counted_v2": true,
+   "added": [
+    "m_and_a"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-336",
+   "company": "Bitvavo",
+   "date_v1": "2026-09-02",
+   "date_v2": "2026-09-02",
+   "counted_v2": true,
+   "added": [],
+   "removed": [
+    "organizational_realignment"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-342",
+   "company": "PayPal",
+   "date_v1": "2026-09-03",
+   "date_v2": "2026-09-03",
+   "counted_v2": false,
+   "added": [
+    "ai_transition"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-343",
+   "company": "The Trade Desk",
+   "date_v1": "2026-09-03",
+   "date_v2": "2026-09-03",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-344",
+   "company": "Zscaler",
+   "date_v1": "2026-09-03",
+   "date_v2": "2026-09-03",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-345",
+   "company": "PayPal",
+   "date_v1": "2026-09-06",
+   "date_v2": "2026-09-02",
+   "counted_v2": false,
+   "added": [
+    "ai_transition",
+    "organizational_consolidation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-349",
+   "company": "PhonePe",
+   "date_v1": "2026-09-10",
+   "date_v2": "2026-09-10",
+   "counted_v2": true,
+   "added": [
+    "organizational_consolidation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-350",
+   "company": "Bitcoin Suisse",
+   "date_v1": "2026-09-11",
+   "date_v2": "2026-09-11",
+   "counted_v2": true,
+   "added": [
+    "unit_closure"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-351",
+   "company": "Oracle",
+   "date_v1": "2026-09-14",
+   "date_v2": "2026-09-14",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-354",
+   "company": "Bluevine",
+   "date_v1": "2026-09-17",
+   "date_v2": "2026-09-17",
+   "counted_v2": true,
+   "added": [
+    "performance_cull"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-355",
+   "company": "Trustly",
+   "date_v1": "2026-09-17",
+   "date_v2": "2026-09-17",
+   "counted_v2": true,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-356",
+   "company": "Apple",
+   "date_v1": "2026-09-21",
+   "date_v2": "2026-09-21",
+   "counted_v2": true,
+   "added": [
+    "strategic_pivot"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-357",
+   "company": "Expedia",
+   "date_v1": "2026-09-22",
+   "date_v2": "2026-09-22",
+   "counted_v2": true,
+   "added": [
+    "work_relocation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-358",
+   "company": "Microsoft",
+   "date_v1": "2026-09-22",
+   "date_v2": "2026-09-22",
+   "counted_v2": false,
+   "added": [
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-359",
+   "company": "Intel",
+   "date_v1": "2026-09-23",
+   "date_v2": "2026-09-18",
+   "counted_v2": true,
+   "added": [
+    "organizational_consolidation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-360",
+   "company": "Thinkific",
+   "date_v1": "2026-09-23",
+   "date_v2": "2026-09-23",
+   "counted_v2": true,
+   "added": [
+    "market_exit"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-365",
+   "company": "Anchorage Digital",
+   "date_v1": "2026-10-02",
+   "date_v2": "2026-10-02",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-366",
+   "company": "Hubspot",
+   "date_v1": "2026-10-06",
+   "date_v2": "2026-10-06",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-367",
+   "company": "Amazon",
+   "date_v1": "2026-10-07",
+   "date_v2": "2026-10-07",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-368",
+   "company": "Hopper",
+   "date_v1": "2026-10-07",
+   "date_v2": "2026-10-07",
+   "counted_v2": true,
+   "added": [],
+   "removed": [
+    "market_conditions"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-369",
+   "company": "Flock Safety",
+   "date_v1": "2026-10-08",
+   "date_v2": "2026-09-18",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting",
+    "lost_contract"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-370",
+   "company": "HoneyBook",
+   "date_v1": "2026-10-08",
+   "date_v2": "2026-10-08",
+   "counted_v2": true,
+   "added": [
+    "ai_work_redesign",
+    "organizational_realignment"
+   ],
+   "removed": [
+    "ai_transition"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-374",
+   "company": "Lightspeed Commerce",
+   "date_v1": "2026-10-13",
+   "date_v2": "2026-10-13",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-378",
+   "company": "TomTom",
+   "date_v1": "2026-10-15",
+   "date_v2": "2026-10-15",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-384",
+   "company": "Qualcomm",
+   "date_v1": "2026-10-20",
+   "date_v2": "2026-10-20",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-386",
+   "company": "Electronic Arts",
+   "date_v1": "2026-10-21",
+   "date_v2": "2026-10-21",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-387",
+   "company": "Vermont Information Processing",
+   "date_v1": "2026-10-21",
+   "date_v2": "2026-10-21",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-388",
+   "company": "eBay",
+   "date_v1": "2026-10-21",
+   "date_v2": "2026-10-21",
+   "counted_v2": true,
+   "added": [],
+   "removed": [
+    "cost_cutting"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-397",
+   "company": "Ollie",
+   "date_v1": "2026-10-30",
+   "date_v2": "2026-10-30",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-398",
+   "company": "Atera",
+   "date_v1": "2026-11-02",
+   "date_v2": "2026-11-02",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-400",
+   "company": "SUSE",
+   "date_v1": "2026-11-02",
+   "date_v2": "2026-11-02",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-401",
+   "company": "Squarespace",
+   "date_v1": "2026-11-02",
+   "date_v2": "2026-11-02",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment",
+    "strategic_priorities"
+   ],
+   "removed": [
+    "organizational_consolidation"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-403",
+   "company": "Angi",
+   "date_v1": "2026-11-03",
+   "date_v2": "2026-11-03",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [
+    "organizational_consolidation"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-406",
+   "company": "Nice",
+   "date_v1": "2026-11-03",
+   "date_v2": "2026-11-03",
+   "counted_v2": true,
+   "added": [
+    "ai_productivity",
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-407",
+   "company": "Block",
+   "date_v1": "2026-11-04",
+   "date_v2": "2026-11-04",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-409",
+   "company": "Explorium",
+   "date_v1": "2026-11-04",
+   "date_v2": "2026-11-04",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-410",
+   "company": "Heidi Health",
+   "date_v1": "2026-11-04",
+   "date_v2": "2026-11-04",
+   "counted_v2": true,
+   "added": [
+    "organizational_consolidation",
+    "overhiring_correction"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-412",
+   "company": "Bria",
+   "date_v1": "2026-11-05",
+   "date_v2": "2026-11-05",
+   "counted_v2": true,
+   "added": [
+    "operational_efficiency",
+    "work_relocation"
+   ],
+   "removed": [
+    "ai_productivity"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-420",
+   "company": "Uber Freight",
+   "date_v1": "2026-11-10",
+   "date_v2": "2026-11-10",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-421",
+   "company": "Val Town",
+   "date_v1": "2026-11-10",
+   "date_v2": "2026-11-10",
+   "counted_v2": true,
+   "added": [
+    "financial_distress"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-424",
+   "company": "Qualcomm",
+   "date_v1": "2026-11-11",
+   "date_v2": "2026-11-11",
+   "counted_v2": false,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-425",
+   "company": "Amdocs",
+   "date_v1": "2026-11-12",
+   "date_v2": "2026-11-12",
+   "counted_v2": false,
+   "added": [
+    "cost_cutting",
+    "organizational_realignment"
+   ],
+   "removed": [
+    "ai_transition",
+    "operational_efficiency"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-427",
+   "company": "Marvell Technology",
+   "date_v1": "2026-11-12",
+   "date_v2": "2026-11-12",
+   "counted_v2": true,
+   "added": [
+    "organizational_realignment"
+   ],
+   "removed": [
+    "strategic_priorities"
+   ],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-430",
+   "company": "Zupee",
+   "date_v1": "2026-11-13",
+   "date_v2": "2026-10-16",
+   "counted_v2": true,
+   "added": [
+    "strategic_pivot"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-436",
+   "company": "F-Secure",
+   "date_v1": "2026-11-16",
+   "date_v2": "2026-10-01",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption",
+    "strategic_priorities"
+   ],
+   "removed": [
+    "strategic_pivot"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-437",
+   "company": "GoHealth",
+   "date_v1": "2026-09-03",
+   "date_v2": "2026-09-03",
+   "counted_v2": true,
+   "added": [
+    "unit_closure"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-439",
+   "company": "Bubble",
+   "date_v1": "2026-11-17",
+   "date_v2": "2026-11-17",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-440",
+   "company": "Intel",
+   "date_v1": "2026-11-17",
+   "date_v2": "2026-11-17",
+   "counted_v2": true,
+   "added": [
+    "organizational_consolidation"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-442",
+   "company": "Tipalti",
+   "date_v1": "2026-11-18",
+   "date_v2": "2026-11-18",
+   "counted_v2": true,
+   "added": [],
+   "removed": [
+    "strategic_pivot"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-443",
+   "company": "Yelp",
+   "date_v1": "2026-11-18",
+   "date_v2": "2026-11-18",
+   "counted_v2": true,
+   "added": [
+    "demand_decline"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-451",
+   "company": "Skyscanner",
+   "date_v1": "2026-11-23",
+   "date_v2": "2026-11-23",
+   "counted_v2": true,
+   "added": [
+    "market_conditions",
+    "operational_efficiency"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-457",
+   "company": "Automattic",
+   "date_v1": "2026-11-30",
+   "date_v2": "2026-11-30",
+   "counted_v2": true,
+   "added": [
+    "cost_cutting"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-458",
+   "company": "PortSwigger",
+   "date_v1": "2026-11-30",
+   "date_v2": "2026-11-30",
+   "counted_v2": true,
+   "added": [
+    "ai_transition"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-459",
+   "company": "Teads",
+   "date_v1": "2026-11-30",
+   "date_v2": "2026-12-04",
+   "counted_v2": true,
+   "added": [
+    "ai_market_disruption",
+    "demand_decline",
+    "financial_distress"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-460",
+   "company": "Amazon",
+   "date_v1": "2026-12-01",
+   "date_v2": "2026-12-01",
+   "counted_v2": true,
+   "added": [
+    "strategic_priorities"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-463",
+   "company": "Proposify",
+   "date_v1": "2026-12-01",
+   "date_v2": "2026-12-01",
+   "counted_v2": true,
+   "added": [
+    "financial_distress",
+    "market_conditions"
+   ],
+   "removed": [
+    "cost_cutting"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-464",
+   "company": "Business Insider",
+   "date_v1": "2026-12-02",
+   "date_v2": "2026-12-02",
+   "counted_v2": true,
+   "added": [
+    "demand_decline"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-467",
+   "company": "Knightscope",
+   "date_v1": "2026-12-02",
+   "date_v2": "2026-12-02",
+   "counted_v2": true,
+   "added": [
+    "financial_distress"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-476",
+   "company": "Miro",
+   "date_v1": "2026-12-07",
+   "date_v2": "2026-12-07",
+   "counted_v2": true,
+   "added": [
+    "m_and_a",
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-479",
+   "company": "Spotify",
+   "date_v1": "2026-12-09",
+   "date_v2": "2026-12-09",
+   "counted_v2": true,
+   "added": [
+    "market_conditions",
+    "organizational_realignment"
+   ],
+   "removed": [],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-483",
+   "company": "PowerSchool",
+   "date_v1": "2026-12-16",
+   "date_v2": "2026-12-16",
+   "counted_v2": true,
+   "added": [
+    "market_conditions"
+   ],
+   "removed": [],
+   "ai_v1": false,
+   "ai_v2": false,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  },
+  {
+   "record_id": "layoff-2026-489",
+   "company": "Vertex",
+   "date_v1": "2026-04-28",
+   "date_v2": "2026-04-28",
+   "counted_v2": false,
+   "added": [
+    "ai_investment_reallocation",
+    "cost_cutting",
+    "market_conditions"
+   ],
+   "removed": [
+    "ai_transition",
+    "strategic_priorities"
+   ],
+   "ai_v1": true,
+   "ai_v2": true,
+   "ai_only_from_tracker_v1": false,
+   "ai_only_from_tracker_v2": false
+  }
+ ],
+ "headcount_changes": [
+  {
+   "record_id": "layoff-2026-007",
+   "company": "FormFactor",
+   "date_v1": "2026-01-09",
+   "date_v2": "2026-01-09",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 200,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "'More than 200' is recorded as 200; the company's 200-300 range includes retention, and the 113 and 107 notice figures are not summed by us."
+  },
+  {
+   "record_id": "layoff-2026-009",
+   "company": "Meta",
+   "date_v1": "2026-01-13",
+   "date_v2": "2026-01-13",
+   "counted_v2": true,
+   "laid_off_v1": 1500,
+   "laid_off_v2": 1000,
+   "pct_v1": 0.02,
+   "pct_v2": 0.02,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "division_or_site",
+   "reason": "The figure reported as the cuts began is more than 1,000; 1,500 is pre-announcement journalist arithmetic."
+  },
+  {
+   "record_id": "layoff-2026-012",
+   "company": "Aleph Alpha",
+   "date_v1": "2026-01-14",
+   "date_v2": "2026-01-14",
+   "counted_v2": true,
+   "laid_off_v1": 50,
+   "laid_off_v2": 50,
+   "pct_v1": 0.16,
+   "pct_v2": 0.17,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "Wirtschaftswoche, relayed by Heidelberg24, gives about 17%, and a sourced figure replaces the supplied 16%."
+  },
+  {
+   "record_id": "layoff-2026-019",
+   "company": "Shopify",
+   "date_v1": "2026-01-22",
+   "date_v2": "2026-01-22",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 53,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "division_or_site",
+   "reason": "The Logic later reported at least 53 people cut in the January partnerships round."
+  },
+  {
+   "record_id": "layoff-2026-024",
+   "company": "Pinterest",
+   "date_v1": "2026-01-27",
+   "date_v2": "2026-01-27",
+   "counted_v2": true,
+   "laid_off_v1": 700,
+   "laid_off_v2": 700,
+   "pct_v1": 0.15,
+   "pct_v2": null,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "Journalists' arithmetic is accepted as approximate press figure."
+  },
+  {
+   "record_id": "layoff-2026-028",
+   "company": "Kiwi.com",
+   "date_v1": "2026-01-29",
+   "date_v2": "2026-01-29",
+   "counted_v2": true,
+   "laid_off_v1": 250,
+   "laid_off_v2": 250,
+   "pct_v1": 0.36,
+   "pct_v2": 0.33,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "CzechCrunch says a third of staff are leaving; no read source states 36%."
+  },
+  {
+   "record_id": "layoff-2026-030",
+   "company": "Zupee",
+   "date_v1": "2026-01-30",
+   "date_v2": "2026-01-30",
+   "counted_v2": true,
+   "laid_off_v1": 200,
+   "laid_off_v2": 200,
+   "pct_v1": null,
+   "pct_v2": 0.4,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "Sources give almost 40% of the company."
+  },
+  {
+   "record_id": "layoff-2026-032",
+   "company": "Zillow",
+   "date_v1": "2026-02-02",
+   "date_v2": "2026-02-02",
+   "counted_v2": true,
+   "laid_off_v1": 200,
+   "laid_off_v2": 200,
+   "pct_v1": null,
+   "pct_v2": 0.02,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "The company share is given as about 2%, although the page standfirst says about 3%."
+  },
+  {
+   "record_id": "layoff-2026-045",
+   "company": "Cyberark",
+   "date_v1": "2026-02-17",
+   "date_v2": "2026-02-12",
+   "counted_v2": true,
+   "laid_off_v1": 500,
+   "laid_off_v2": 500,
+   "pct_v1": 0.12,
+   "pct_v2": 0.1,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "The first report gives over 10% of CyberArk employees."
+  },
+  {
+   "record_id": "layoff-2026-048",
+   "company": "Lucid Motors",
+   "date_v1": "2026-02-20",
+   "date_v2": "2026-02-20",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": null,
+   "pct_v1": 0.12,
+   "pct_v2": null,
+   "attribution_v2": "unknown",
+   "coverage_v2": "country_or_region",
+   "reason": "The 12% is a share of the US workforce, excluding hourly production staff, not of the whole company."
+  },
+  {
+   "record_id": "layoff-2026-050",
+   "company": "TrueCar",
+   "date_v1": "2026-02-24",
+   "date_v2": "2026-02-24",
+   "counted_v2": true,
+   "laid_off_v1": 100,
+   "laid_off_v2": null,
+   "pct_v1": 0.3,
+   "pct_v2": 0.3,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "Reports say only 'under 100' or 'fewer than 100', which the protocol records as null."
+  },
+  {
+   "record_id": "layoff-2026-051",
+   "company": "WiseTech",
+   "date_v1": "2026-02-24",
+   "date_v2": "2026-02-24",
+   "counted_v2": true,
+   "laid_off_v1": 2000,
+   "laid_off_v2": 2000,
+   "pct_v1": 0.3,
+   "pct_v2": 0.29,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "The most precise company-confirmed share reported."
+  },
+  {
+   "record_id": "layoff-2026-055",
+   "company": "Ocado",
+   "date_v1": "2026-02-26",
+   "date_v2": "2026-02-26",
+   "counted_v2": true,
+   "laid_off_v1": 1000,
+   "laid_off_v2": 1000,
+   "pct_v1": 0.05,
+   "pct_v2": null,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "The CEO says \"less than 5%\", which the protocol records as null."
+  },
+  {
+   "record_id": "layoff-2026-065",
+   "company": "Flipkart",
+   "date_v1": "2026-03-06",
+   "date_v2": "2026-03-06",
+   "counted_v2": true,
+   "laid_off_v1": 500,
+   "laid_off_v2": 500,
+   "pct_v1": null,
+   "pct_v2": 0.04,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "Outlook Business gives roughly 4% citing Economic Times; Inc42 gives a 3-4% range and Business Standard's 2% goes with a lower headcount estimate."
+  },
+  {
+   "record_id": "layoff-2026-070",
+   "company": "Stone",
+   "date_v1": "2026-03-13",
+   "date_v2": "2026-03-13",
+   "counted_v2": true,
+   "laid_off_v1": 400,
+   "laid_off_v2": 370,
+   "pct_v1": 0.03,
+   "pct_v2": 0.03,
+   "attribution_v2": "worker_reported",
+   "coverage_v2": "company_wide",
+   "reason": "First published count; the later 400 is the top of a 300 to 400 range."
+  },
+  {
+   "record_id": "layoff-2026-073",
+   "company": "Crypto.com",
+   "date_v1": "2026-03-19",
+   "date_v2": "2026-03-19",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 180,
+   "pct_v1": 0.12,
+   "pct_v2": 0.12,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "The Block computes about 180 from the disclosed headcount."
+  },
+  {
+   "record_id": "layoff-2026-074",
+   "company": "Snowflake",
+   "date_v1": "2026-03-19",
+   "date_v2": "2026-03-19",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 70,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "division_or_site",
+   "reason": "A sourced press figure for this cut."
+  },
+  {
+   "record_id": "layoff-2026-075",
+   "company": "Gemini",
+   "date_v1": "2026-03-20",
+   "date_v2": "2026-02-05",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 200,
+   "pct_v1": 0.3,
+   "pct_v2": 0.25,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "The first announced figure stands; the later 30% is a revision."
+  },
+  {
+   "record_id": "layoff-2026-077",
+   "company": "Epic Games",
+   "date_v1": "2026-03-24",
+   "date_v2": "2026-03-24",
+   "counted_v2": true,
+   "laid_off_v1": 1000,
+   "laid_off_v2": 1000,
+   "pct_v1": null,
+   "pct_v2": 0.2,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "PBS/AP reports about 20 percent."
+  },
+  {
+   "record_id": "layoff-2026-078",
+   "company": "OpenText",
+   "date_v1": "2026-03-24",
+   "date_v2": "2026-03-24",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 880,
+   "pct_v1": null,
+   "pct_v2": 0.04,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "BetaKit derives about 880 from the 4% the company gave and 22,000 staff."
+  },
+  {
+   "record_id": "layoff-2026-083",
+   "company": "Enpal",
+   "date_v1": "2026-03-27",
+   "date_v2": "2026-03-27",
+   "counted_v2": true,
+   "laid_off_v1": 100,
+   "laid_off_v2": 97,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "division_or_site",
+   "reason": "Both reports give the exact count of 97; 100 is the rounded headline."
+  },
+  {
+   "record_id": "layoff-2026-084",
+   "company": "Covrzy",
+   "date_v1": "2026-03-31",
+   "date_v2": "2026-03-31",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 13,
+   "pct_v1": 1,
+   "pct_v2": 1,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "The closure ends the jobs of the 13 remaining employees the CEO cites."
+  },
+  {
+   "record_id": "layoff-2026-111",
+   "company": "UKG",
+   "date_v1": "2026-04-15",
+   "date_v2": "2026-04-15",
+   "counted_v2": true,
+   "laid_off_v1": 950,
+   "laid_off_v2": 950,
+   "pct_v1": null,
+   "pct_v2": 0.06,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "The company's statement gives 6% of the workforce."
+  },
+  {
+   "record_id": "layoff-2026-117",
+   "company": "GeoComply",
+   "date_v1": "2026-04-21",
+   "date_v2": "2026-04-15",
+   "counted_v2": true,
+   "laid_off_v1": 68,
+   "laid_off_v2": 80,
+   "pct_v1": 0.15,
+   "pct_v2": 0.15,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "The CEO's figure is preferred over a journalist's 15%-of-450 arithmetic (68); the company's 'fewer than 80' to Sportico stays as an alternative."
+  },
+  {
+   "record_id": "layoff-2026-127",
+   "company": "ApnaMart",
+   "date_v1": "2026-05-06",
+   "date_v2": "2026-05-06",
+   "counted_v2": true,
+   "laid_off_v1": 35,
+   "laid_off_v2": null,
+   "pct_v1": 0.1,
+   "pct_v2": 0.1,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "Sources give only a range of 35 to 40, which the protocol records as null."
+  },
+  {
+   "record_id": "layoff-2026-128",
+   "company": "Arctic Wolf",
+   "date_v1": "2026-05-06",
+   "date_v2": "2026-05-06",
+   "counted_v2": true,
+   "laid_off_v1": 250,
+   "laid_off_v2": 250,
+   "pct_v1": 0.1,
+   "pct_v2": 0.074,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "Journalist arithmetic on a third-party headcount; it replaces the tracker's 10%, which conflicts with 'less than 10 percent'."
+  },
+  {
+   "record_id": "layoff-2026-134",
+   "company": "DeepL",
+   "date_v1": "2026-05-07",
+   "date_v2": "2026-05-07",
+   "counted_v2": true,
+   "laid_off_v1": 250,
+   "laid_off_v2": 250,
+   "pct_v1": 0.21,
+   "pct_v2": 0.25,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "Press puts the cut at about a quarter; no read source gives 21%."
+  },
+  {
+   "record_id": "layoff-2026-136",
+   "company": "Truecaller",
+   "date_v1": "2026-05-07",
+   "date_v2": "2026-05-07",
+   "counted_v2": true,
+   "laid_off_v1": 70,
+   "laid_off_v2": 70,
+   "pct_v1": null,
+   "pct_v2": 0.15,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "A read report gives the share of the whole company."
+  },
+  {
+   "record_id": "layoff-2026-146",
+   "company": "Cisco",
+   "date_v1": "2026-05-13",
+   "date_v2": "2026-05-13",
+   "counted_v2": true,
+   "laid_off_v1": 4000,
+   "laid_off_v2": null,
+   "pct_v1": 0.05,
+   "pct_v2": null,
+   "attribution_v2": "unknown",
+   "coverage_v2": "company_wide",
+   "reason": "The company said fewer than 4,000, which the protocol records as null with the wording in alternatives."
+  },
+  {
+   "record_id": "layoff-2026-148",
+   "company": "Jumia",
+   "date_v1": "2026-05-13",
+   "date_v2": "2026-05-07",
+   "counted_v2": true,
+   "laid_off_v1": 200,
+   "laid_off_v2": 200,
+   "pct_v1": null,
+   "pct_v2": 0.1,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "About 10% is reported and the CEO gives the same share."
+  },
+  {
+   "record_id": "layoff-2026-150",
+   "company": "Dune",
+   "date_v1": "2026-05-14",
+   "date_v2": "2026-05-14",
+   "counted_v2": true,
+   "laid_off_v1": 35,
+   "laid_off_v2": null,
+   "pct_v1": 0.25,
+   "pct_v2": 0.25,
+   "attribution_v2": "unknown",
+   "coverage_v2": "unknown",
+   "reason": "No source gives a number of people; only the 25% share."
+  },
+  {
+   "record_id": "layoff-2026-151",
+   "company": "Gambling.com Group",
+   "date_v1": "2026-05-14",
+   "date_v2": "2026-05-14",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": null,
+   "pct_v1": null,
+   "pct_v2": 0.25,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "The company release states the restructure is expected to cut the workforce by 25%."
+  },
+  {
+   "record_id": "layoff-2026-154",
+   "company": "AI21 Labs",
+   "date_v1": "2026-05-18",
+   "date_v2": "2026-05-18",
+   "counted_v2": true,
+   "laid_off_v1": 110,
+   "laid_off_v2": 110,
+   "pct_v1": 0.61,
+   "pct_v2": 0.6,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "Sources give more than or over 60%, recorded as 0.6; the tracker's 0.61 is confirmed by none."
+  },
+  {
+   "record_id": "layoff-2026-157",
+   "company": "ClickUp",
+   "date_v1": "2026-05-21",
+   "date_v2": "2026-05-21",
+   "counted_v2": true,
+   "laid_off_v1": 290,
+   "laid_off_v2": null,
+   "pct_v1": 0.22,
+   "pct_v2": 0.22,
+   "attribution_v2": "unknown",
+   "coverage_v2": "unknown",
+   "reason": "No readable page gives a number of people, only 22%."
+  },
+  {
+   "record_id": "layoff-2026-161",
+   "company": "Bungie",
+   "date_v1": "2026-06-25",
+   "date_v2": "2026-06-25",
+   "counted_v2": true,
+   "laid_off_v1": 400,
+   "laid_off_v2": 400,
+   "pct_v1": 0.5,
+   "pct_v2": null,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "A press company-wide figure exists, so the Washington-only WARN count of 292 does not fill the field."
+  },
+  {
+   "record_id": "layoff-2026-163",
+   "company": "Microsoft (corporate)",
+   "date_v1": "2026-07-06",
+   "date_v2": "2026-07-06",
+   "counted_v2": true,
+   "laid_off_v1": 3200,
+   "laid_off_v2": 4800,
+   "pct_v1": null,
+   "pct_v2": 0.021,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "This is the company-wide record; 3,200 is the Xbox multi-year plan."
+  },
+  {
+   "record_id": "layoff-2026-181",
+   "company": "91Trucks",
+   "date_v1": "2026-06-22",
+   "date_v2": "2026-06-22",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 100,
+   "pct_v1": null,
+   "pct_v2": 0.3,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "Sources give around 100 departures and the CEO confirmed a reduction without a number."
+  },
+  {
+   "record_id": "layoff-2026-182",
+   "company": "Tractive",
+   "date_v1": "2026-06-22",
+   "date_v2": "2026-06-22",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 160,
+   "pct_v1": null,
+   "pct_v2": 0.5,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "Sources give about 160 positions; the company did not comment on the number."
+  },
+  {
+   "record_id": "layoff-2026-183",
+   "company": "Lucid Motors",
+   "date_v1": "2026-06-22",
+   "date_v2": "2026-06-22",
+   "counted_v2": true,
+   "laid_off_v1": 1500,
+   "laid_off_v2": 1500,
+   "pct_v1": 0.18,
+   "pct_v2": null,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "country_or_region",
+   "reason": "The 18% is of the US workforce, not the whole company."
+  },
+  {
+   "record_id": "layoff-2026-189",
+   "company": "Rackspace",
+   "date_v1": "2026-06-16",
+   "date_v2": "2026-06-16",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 750,
+   "pct_v1": 0.15,
+   "pct_v2": 0.15,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "The only readable report gives roughly 750 alongside the filing's 15%, apparently the outlet's own figure."
+  },
+  {
+   "record_id": "layoff-2026-192",
+   "company": "ServiceNow",
+   "date_v1": "2026-06-11",
+   "date_v2": "2026-06-11",
+   "counted_v2": true,
+   "laid_off_v1": 54,
+   "laid_off_v2": 117,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "official_notice",
+   "coverage_v2": "country_or_region",
+   "reason": "The 10 June California notices cover 54 in Santa Clara and 63 in San Diego, 117 in total; no company-wide number exists."
+  },
+  {
+   "record_id": "layoff-2026-201",
+   "company": "Zencity",
+   "date_v1": "2026-06-07",
+   "date_v2": "2026-06-07",
+   "counted_v2": true,
+   "laid_off_v1": 15,
+   "laid_off_v2": null,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "unknown",
+   "coverage_v2": "company_wide",
+   "reason": "The only figure is a range, recorded as null with 15-20 as alternative."
+  },
+  {
+   "record_id": "layoff-2026-214",
+   "company": "Amdocs",
+   "date_v1": "2026-05-28",
+   "date_v2": "2026-05-28",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": null,
+   "pct_v1": 0.07,
+   "pct_v2": null,
+   "attribution_v2": "unknown",
+   "coverage_v2": "company_wide",
+   "reason": "Readable sources give ranges (7%-10%) or 10% from Globes estimates; no source gives 7% alone, and ranges are null."
+  },
+  {
+   "record_id": "layoff-2026-216",
+   "company": "Webflow",
+   "date_v1": "2026-05-27",
+   "date_v2": "2026-05-27",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 140,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "A trade outlet gives about 140; it also says the company disclosed no exact figure."
+  },
+  {
+   "record_id": "layoff-2026-220",
+   "company": "BigID",
+   "date_v1": "2026-05-26",
+   "date_v2": "2026-05-26",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 150,
+   "pct_v1": 0.2,
+   "pct_v2": 0.2,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "A readable report citing Globes gives about 150."
+  },
+  {
+   "record_id": "layoff-2026-225",
+   "company": "Qualcomm",
+   "date_v1": "2026-04-09",
+   "date_v2": "2026-04-02",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 66,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "official_notice",
+   "coverage_v2": "country_or_region",
+   "reason": "The WARN notice count for San Diego is the only sourced figure for this cut."
+  },
+  {
+   "record_id": "layoff-2026-226",
+   "company": "SoundThinking",
+   "date_v1": "2026-03-31",
+   "date_v2": "2026-03-31",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 20,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "The CFO says about 20 people on the call; the 15 in a machine summary could not be checked against a filing."
+  },
+  {
+   "record_id": "layoff-2026-229",
+   "company": "OP Labs",
+   "date_v1": "2026-03-12",
+   "date_v2": "2026-03-12",
+   "counted_v2": true,
+   "laid_off_v1": 20,
+   "laid_off_v2": 20,
+   "pct_v1": null,
+   "pct_v2": 0.2,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "The Block reports 20% of staff, computed by the outlet from 20 people and a 102-member channel."
+  },
+  {
+   "record_id": "layoff-2026-238",
+   "company": "Confluent",
+   "date_v1": "2026-03-20",
+   "date_v2": "2026-03-20",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 800,
+   "pct_v1": null,
+   "pct_v2": 0.2,
+   "attribution_v2": "tracker_only",
+   "coverage_v2": "company_wide",
+   "reason": "Only unsourced blogs repeat the supplied figure and no company, filing or news report confirms it."
+  },
+  {
+   "record_id": "layoff-2026-242",
+   "company": "Harrison.ai",
+   "date_v1": "2026-04-30",
+   "date_v2": "2026-04-30",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": null,
+   "pct_v1": null,
+   "pct_v2": 0.15,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "Forbes Australia gives the company-wide share."
+  },
+  {
+   "record_id": "layoff-2026-247",
+   "company": "Coursera",
+   "date_v1": "2026-07-06",
+   "date_v2": "2026-07-06",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 31,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "official_notice",
+   "coverage_v2": "division_or_site",
+   "reason": "A WARN filing for this plan gives 31 in Mountain View and no company-wide count exists."
+  },
+  {
+   "record_id": "layoff-2026-256",
+   "company": "GoKwik",
+   "date_v1": "2026-07-11",
+   "date_v2": "2026-07-11",
+   "counted_v2": true,
+   "laid_off_v1": 100,
+   "laid_off_v2": null,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "unknown",
+   "coverage_v2": "company_wide",
+   "reason": "The report gives a range of 100 to 120, which the protocol leaves null (range goes to alternatives)."
+  },
+  {
+   "record_id": "layoff-2026-260",
+   "company": "Rapid7",
+   "date_v1": "2026-07-14",
+   "date_v2": "2026-07-14",
+   "counted_v2": true,
+   "laid_off_v1": 21,
+   "laid_off_v2": 21,
+   "pct_v1": 0.01,
+   "pct_v2": null,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "'Less than one percent' gives no point value."
+  },
+  {
+   "record_id": "layoff-2026-271",
+   "company": "Monday.com",
+   "date_v1": "2026-07-22",
+   "date_v2": "2026-07-22",
+   "counted_v2": true,
+   "laid_off_v1": 630,
+   "laid_off_v2": 620,
+   "pct_v1": 0.2,
+   "pct_v2": 0.2,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "The company letter, quoted by several outlets, gives about 620; 630 appears only in press."
+  },
+  {
+   "record_id": "layoff-2026-277",
+   "company": "Papaya Gaming",
+   "date_v1": "2026-07-26",
+   "date_v2": "2026-07-26",
+   "counted_v2": true,
+   "laid_off_v1": 30,
+   "laid_off_v2": 30,
+   "pct_v1": 0.07,
+   "pct_v2": 0.08,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "ice gives nearly 8% of the company's whole workforce; no source states 7%."
+  },
+  {
+   "record_id": "layoff-2026-280",
+   "company": "Krutrim",
+   "date_v1": "2026-07-28",
+   "date_v2": "2026-07-28",
+   "counted_v2": true,
+   "laid_off_v1": 20,
+   "laid_off_v2": null,
+   "pct_v1": 0.5,
+   "pct_v2": 0.5,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "Every source gives a range of 20 to 25, which the protocol records as null."
+  },
+  {
+   "record_id": "layoff-2026-282",
+   "company": "ServiceNow",
+   "date_v1": "2026-07-28",
+   "date_v2": "2026-07-28",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 287,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "official_notice",
+   "coverage_v2": "country_or_region",
+   "reason": "California WARN notices dated July 28 total 287; no company-wide number is given."
+  },
+  {
+   "record_id": "layoff-2026-290",
+   "company": "80 Acres Farms",
+   "date_v1": "2026-08-04",
+   "date_v2": "2026-08-04",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 300,
+   "pct_v1": 1,
+   "pct_v2": 1,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "A press report states the number affected by the company-wide closure."
+  },
+  {
+   "record_id": "layoff-2026-305",
+   "company": "Rapid7",
+   "date_v1": "2026-08-10",
+   "date_v2": "2026-08-10",
+   "counted_v2": true,
+   "laid_off_v1": 313,
+   "laid_off_v2": 300,
+   "pct_v1": 0.12,
+   "pct_v2": 0.12,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "No read page confirms the tracker's 313; the first sourced figure is about 300."
+  },
+  {
+   "record_id": "layoff-2026-325",
+   "company": "Even Healthcare",
+   "date_v1": "2026-08-27",
+   "date_v2": "2026-08-27",
+   "counted_v2": true,
+   "laid_off_v1": 350,
+   "laid_off_v2": 350,
+   "pct_v1": 0.3,
+   "pct_v2": null,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "Every source gives a range of 30 to 35 percent, which is recorded as null."
+  },
+  {
+   "record_id": "layoff-2026-347",
+   "company": "Samsung",
+   "date_v1": "2026-09-08",
+   "date_v2": "2026-09-08",
+   "counted_v2": true,
+   "laid_off_v1": 80,
+   "laid_off_v2": null,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "unknown",
+   "coverage_v2": "division_or_site",
+   "reason": "The source figure is a range, which the protocol records as null (80-100 as alternative)."
+  },
+  {
+   "record_id": "layoff-2026-349",
+   "company": "PhonePe",
+   "date_v1": "2026-09-10",
+   "date_v2": "2026-09-10",
+   "counted_v2": true,
+   "laid_off_v1": 7,
+   "laid_off_v2": null,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "unknown",
+   "coverage_v2": "division_or_site",
+   "reason": "The only readable count is a range of seven to eight engineers, so no number is recorded."
+  },
+  {
+   "record_id": "layoff-2026-371",
+   "company": "Airtable",
+   "date_v1": "2026-10-12",
+   "date_v2": "2026-10-12",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 190,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "official_notice",
+   "coverage_v2": "division_or_site",
+   "reason": "A WARN notice filed three days after the announcement covers 190 people in San Francisco and no company-wide figure exists."
+  },
+  {
+   "record_id": "layoff-2026-383",
+   "company": "PandaDoc",
+   "date_v1": "2026-10-20",
+   "date_v2": "2026-10-20",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 103,
+   "pct_v1": null,
+   "pct_v2": 0.12,
+   "attribution_v2": "worker_reported",
+   "coverage_v2": "company_wide",
+   "reason": "A former employee gives 103, also cited to a source by delo.ua; the company has not confirmed it."
+  },
+  {
+   "record_id": "layoff-2026-391",
+   "company": "SolarEdge",
+   "date_v1": "2026-10-26",
+   "date_v2": "2026-10-26",
+   "counted_v2": true,
+   "laid_off_v1": 200,
+   "laid_off_v2": 200,
+   "pct_v1": null,
+   "pct_v2": 0.1,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "A read report states the cut is about 10% of the whole workforce."
+  },
+  {
+   "record_id": "layoff-2026-392",
+   "company": "Front",
+   "date_v1": "2026-10-27",
+   "date_v2": "2026-10-27",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 53,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "official_notice",
+   "coverage_v2": "division_or_site",
+   "reason": "The WARN filing gives 53 for San Francisco and no company-wide number exists."
+  },
+  {
+   "record_id": "layoff-2026-415",
+   "company": "ServiceNow",
+   "date_v1": "2026-11-06",
+   "date_v2": "2026-11-06",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 62,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "official_notice",
+   "coverage_v2": "country_or_region",
+   "reason": "A California WARN notice of November 4 matches this round and no company-wide figure exists."
+  },
+  {
+   "record_id": "layoff-2026-420",
+   "company": "Uber Freight",
+   "date_v1": "2026-11-10",
+   "date_v2": "2026-11-10",
+   "counted_v2": true,
+   "laid_off_v1": 80,
+   "laid_off_v2": 80,
+   "pct_v1": 0.016,
+   "pct_v2": null,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "Only a range is given, so no single share is recorded."
+  },
+  {
+   "record_id": "layoff-2026-436",
+   "company": "F-Secure",
+   "date_v1": "2026-11-16",
+   "date_v2": "2026-10-01",
+   "counted_v2": true,
+   "laid_off_v1": 108,
+   "laid_off_v2": 145,
+   "pct_v1": 0.18,
+   "pct_v2": null,
+   "attribution_v2": "company_stated",
+   "coverage_v2": "company_wide",
+   "reason": "The first announcement on October 1 set a maximum of 145 roles; the 108 of November 16 is a later revision."
+  },
+  {
+   "record_id": "layoff-2026-454",
+   "company": "SAP",
+   "date_v1": "2026-11-27",
+   "date_v2": "2026-11-27",
+   "counted_v2": false,
+   "laid_off_v1": null,
+   "laid_off_v2": 10000,
+   "pct_v1": null,
+   "pct_v2": null,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "Bloomberg reporting gives at least 10,000 positions in the plan."
+  },
+  {
+   "record_id": "layoff-2026-459",
+   "company": "Teads",
+   "date_v1": "2026-11-30",
+   "date_v2": "2026-12-04",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": 260,
+   "pct_v1": 0.17,
+   "pct_v2": 0.17,
+   "attribution_v2": "press_reported",
+   "coverage_v2": "company_wide",
+   "reason": "CTech gives an approximate head count for this cut, apparently its own arithmetic."
+  },
+  {
+   "record_id": "layoff-2026-467",
+   "company": "Knightscope",
+   "date_v1": "2026-12-02",
+   "date_v2": "2026-12-02",
+   "counted_v2": true,
+   "laid_off_v1": null,
+   "laid_off_v2": null,
+   "pct_v1": 0.35,
+   "pct_v2": null,
+   "attribution_v2": "unknown",
+   "coverage_v2": "division_or_site",
+   "reason": "The more than 35% applies to corporate headcount only, excluding security agents, so it is not a company-wide share."
+  }
+ ],
+ "overlap_changes": [
+  {
+   "record_id": "layoff-2026-031",
+   "company": "Expedia",
+   "date_v1": "2026-02-01",
+   "date_v2": "2026-01-28",
+   "counted_in_v1": null,
+   "counted_in_v2": "layoff-2026-022",
+   "reason": "The Austin notice is the local share of the listed late-January round."
+  },
+  {
+   "record_id": "layoff-2026-091",
+   "company": "Meta",
+   "date_v1": "2026-04-02",
+   "date_v2": "2026-04-02",
+   "counted_in_v1": null,
+   "counted_in_v2": "layoff-2026-080",
+   "reason": "California site notices for the teams of the March 25 round. The adjudicator could not tell the March round from the May one; the filing date precedes the May announcement."
+  },
+  {
+   "record_id": "layoff-2026-093",
+   "company": "Vimeo",
+   "date_v1": "2026-04-03",
+   "date_v2": "2026-01-20",
+   "counted_in_v1": null,
+   "counted_in_v2": "layoff-2026-017",
+   "reason": "The WARN notice is the New York share of the January layoff listed separately."
+  },
+  {
+   "record_id": "layoff-2026-162",
+   "company": "Microsoft (Xbox)",
+   "date_v1": "2026-07-06",
+   "date_v2": "2026-07-06",
+   "counted_in_v1": null,
+   "counted_in_v2": "layoff-2026-163",
+   "reason": "The Xbox cut is the local share of the company-wide July 6 announcement listed separately with 4,800."
+  },
+  {
+   "record_id": "layoff-2026-358",
+   "company": "Microsoft",
+   "date_v1": "2026-09-22",
+   "date_v2": "2026-09-22",
+   "counted_in_v1": "layoff-2026-162",
+   "counted_in_v2": "layoff-2026-163",
+   "reason": "The record it pointed to is now counted inside another one."
+  }
+ ],
+ "controls": [
+  {
+   "record_id": "layoff-2026-197",
+   "control": "Verily: separate round",
+   "counted_v1": true,
+   "counted_v2": true,
+   "counted_in_v1": null,
+   "counted_in_v2": null
+  },
+  {
+   "record_id": "layoff-2026-210",
+   "control": "Credit Karma: share of the Intuit plan",
+   "counted_v1": false,
+   "counted_v2": false,
+   "counted_in_v1": "layoff-2026-155",
+   "counted_in_v2": "layoff-2026-155"
+  },
+  {
+   "record_id": "layoff-2026-155",
+   "control": "Intuit",
+   "counted_v1": true,
+   "counted_v2": true,
+   "counted_in_v1": null,
+   "counted_in_v2": null
+  }
+ ]
+}

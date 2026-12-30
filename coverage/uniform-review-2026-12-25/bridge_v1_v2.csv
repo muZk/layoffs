@@ -1,0 +1,492 @@
+record_id,company,date_v1,date_v2,half_v1,half_v2,counted_v1,counted_v2,laid_off_v1,laid_off_v2,pct_v1,pct_v2,reasons_v1,reasons_v2,ai_v1,ai_v2,ai_v2_without_tracker_only,counted_in_v2,closure_v2,fields_adjudicated
+layoff-2026-001,Multiverse,2026-01-05,2026-01-05,H1,H1,0,0,,,,,ai_productivity;cost_cutting,ai_transition,1,1,0,,complete,4
+layoff-2026-002,Angi,2026-01-07,2026-01-07,H1,H1,1,1,350,350,,,ai_productivity;cost_cutting,ai_productivity;cost_cutting;organizational_realignment,1,1,1,,complete,1
+layoff-2026-003,Foretellix,2026-01-08,2026-01-08,H1,H1,1,1,29,29,0.18,0.18,ai_productivity,ai_productivity;operational_efficiency,1,1,1,,complete,1
+layoff-2026-004,Hailo,2026-01-08,2026-01-08,H1,H1,1,1,30,30,0.1,0.1,ai_investment_reallocation;strategic_pivot,ai_investment_reallocation;strategic_pivot,1,1,1,,complete,1
+layoff-2026-005,Kaseya,2026-01-08,2026-01-08,H1,H1,1,1,250,250,0.05,0.05,organizational_consolidation,operational_efficiency;organizational_realignment;strategic_priorities,0,0,0,,complete,5
+layoff-2026-006,Tailwind Labs,2026-01-08,2026-01-08,H1,H1,1,1,3,3,,,ai_market_disruption;financial_distress,ai_market_disruption;demand_decline;financial_distress,1,1,1,,complete,1
+layoff-2026-007,FormFactor,2026-01-09,2026-01-09,H1,H1,1,1,,200,,,cost_cutting;organizational_consolidation,cost_cutting;market_conditions;organizational_consolidation;unit_closure,0,0,0,,complete,4
+layoff-2026-008,MercadoLibre,2026-01-12,2026-01-08,H1,H1,1,1,119,119,,,ai_work_redesign;organizational_consolidation,ai_substitution;ai_work_redesign;organizational_consolidation,1,1,1,,complete,4
+layoff-2026-009,Meta,2026-01-13,2026-01-13,H1,H1,1,1,1500,1000,0.02,0.02,ai_investment_reallocation;cost_cutting;strategic_pivot,ai_investment_reallocation;cost_cutting;strategic_pivot,1,1,1,,complete,3
+layoff-2026-010,StoreDot,2026-01-13,2026-01-13,H1,H1,1,1,,,,,,ai_productivity;financial_distress,0,1,1,,complete,2
+layoff-2026-011,eToro,2026-01-13,2026-01-13,H1,H1,1,1,105,105,0.07,0.07,organizational_realignment,ai_productivity;organizational_realignment;strategic_priorities,0,1,1,,complete,3
+layoff-2026-012,Aleph Alpha,2026-01-14,2026-01-14,H1,H1,1,1,50,50,0.16,0.17,strategic_priorities,strategic_priorities,0,0,0,,complete,2
+layoff-2026-013,Playtika,2026-01-14,2026-01-14,H1,H1,1,1,500,500,0.15,0.15,ai_productivity;strategic_pivot,ai_productivity;cost_cutting;organizational_consolidation;strategic_pivot,1,1,1,,complete,2
+layoff-2026-014,Ericsson,2026-01-15,2026-01-15,H1,H1,1,1,1600,1600,,,cost_cutting,cost_cutting;demand_decline,0,0,0,,complete,1
+layoff-2026-015,Tipalti,2026-01-15,2026-01-15,H1,H1,1,1,100,100,,,strategic_pivot,strategic_pivot,0,0,0,,partial,2
+layoff-2026-016,Polygon,2026-01-16,2026-01-16,H1,H1,1,1,60,60,,,m_and_a,m_and_a;strategic_pivot,0,0,0,,complete,2
+layoff-2026-017,Vimeo,2026-01-21,2026-01-21,H1,H1,1,1,,,,,,m_and_a,0,0,0,,partial,2
+layoff-2026-018,Autodesk,2026-01-22,2026-01-22,H1,H1,1,1,1000,1000,0.07,0.07,ai_investment_reallocation;organizational_consolidation,ai_investment_reallocation;organizational_realignment;strategic_pivot,1,1,1,,complete,4
+layoff-2026-019,Shopify,2026-01-22,2026-01-22,H1,H1,1,1,,53,,,ai_transition;strategic_pivot,ai_transition;strategic_pivot,1,1,1,,complete,5
+layoff-2026-020,Roof Stacks,2026-01-24,2026-01-24,H1,H1,1,1,220,220,,,unit_closure,regulatory,0,0,0,,partial,2
+layoff-2026-021,Entropy,2026-01-25,2026-01-25,H1,H1,1,1,,,1,1,shutdown,financial_distress;shutdown,0,0,0,,complete,1
+layoff-2026-022,Expedia,2026-01-26,2026-01-26,H1,H1,1,1,162,162,,,organizational_consolidation,organizational_consolidation;strategic_priorities,0,0,0,,complete,3
+layoff-2026-023,Moon Active,2026-01-27,2026-01-27,H1,H1,1,1,110,110,0.05,0.05,operational_efficiency,operational_efficiency;organizational_realignment,0,0,0,,complete,1
+layoff-2026-024,Pinterest,2026-01-27,2026-01-27,H1,H1,1,1,700,700,0.15,,ai_investment_reallocation,ai_investment_reallocation;organizational_realignment,1,1,1,,complete,3
+layoff-2026-025,ASML,2026-01-28,2026-01-28,H1,H1,1,1,,,,,organizational_consolidation,organizational_consolidation,0,0,0,,complete,4
+layoff-2026-026,Amazon,2026-01-28,2026-01-28,H1,H1,1,1,16000,16000,,,ai_transition;organizational_consolidation,ai_investment_reallocation;organizational_consolidation,1,1,1,,complete,2
+layoff-2026-027,Gloo,2026-01-29,2026-01-29,H1,H1,1,1,,,,,ai_productivity;cost_cutting;m_and_a;organizational_consolidation,ai_productivity;cost_cutting;m_and_a;organizational_consolidation,1,1,1,,partial,0
+layoff-2026-028,Kiwi.com,2026-01-29,2026-01-29,H1,H1,1,1,250,250,0.36,0.33,operational_efficiency,ai_productivity;cost_cutting;market_conditions;organizational_realignment,0,1,1,,complete,6
+layoff-2026-029,Peloton,2026-01-30,2026-01-30,H1,H1,1,1,,,0.11,0.11,cost_cutting,cost_cutting;demand_decline;work_relocation,0,0,0,,complete,3
+layoff-2026-030,Zupee,2026-01-30,2026-01-30,H1,H1,1,1,200,200,,0.4,cost_cutting;regulatory;strategic_pivot,cost_cutting;regulatory;strategic_pivot,0,0,0,,complete,4
+layoff-2026-031,Expedia,2026-02-01,2026-01-28,H1,H1,1,0,100,100,,,,organizational_consolidation;strategic_priorities,0,0,0,layoff-2026-022,complete,4
+layoff-2026-032,Zillow,2026-02-02,2026-02-02,H1,H1,1,1,200,200,,0.02,performance_cull,performance_cull,0,0,0,,complete,2
+layoff-2026-033,Zipcar,2026-02-02,2026-01-29,H1,H1,1,1,126,126,,,organizational_consolidation,cost_cutting;organizational_consolidation;unit_closure;work_relocation,0,0,0,,complete,4
+layoff-2026-034,Rewire,2026-02-04,2026-02-04,H1,H1,1,1,110,110,,,work_relocation,operational_efficiency;strategic_priorities;unit_closure;work_relocation,0,0,0,,complete,3
+layoff-2026-035,Smartsheet,2026-02-04,2026-02-04,H1,H1,1,1,,,,,strategic_priorities,,0,0,0,,insufficient,1
+layoff-2026-036,Workday,2026-02-04,2026-02-04,H1,H1,1,1,400,400,0.02,0.02,strategic_priorities,strategic_priorities,0,0,0,,complete,1
+layoff-2026-037,Salesforce,2026-02-09,2026-02-09,H1,H1,1,1,,,,,ai_substitution,ai_transition,1,1,1,,partial,2
+layoff-2026-038,Fi.Money,2026-02-10,2026-02-10,H1,H1,1,1,,,0.4,0.4,strategic_pivot,ai_investment_reallocation;financial_distress;strategic_pivot,0,1,1,,complete,2
+layoff-2026-039,Dayforce,2026-02-11,2026-02-11,H1,H1,1,1,,,0.05,0.05,,,0,0,0,,insufficient,0
+layoff-2026-040,Glossier,2026-02-11,2026-02-11,H1,H1,1,1,54,54,0.33,0.33,cost_cutting;operational_efficiency,cost_cutting;organizational_realignment;strategic_priorities,0,0,0,,complete,5
+layoff-2026-041,Clari,2026-02-12,2026-02-12,H1,H1,1,1,76,76,,,ai_transition,ai_transition,1,1,0,,insufficient,0
+layoff-2026-042,Axonius,2026-02-15,2026-02-15,H1,H1,1,1,40,40,0.04,0.04,,ipo_prep;operational_efficiency;organizational_realignment,0,0,0,,complete,4
+layoff-2026-043,Firebolt,2026-02-15,2026-02-20,H1,H1,1,1,,,,,ai_productivity,ai_productivity;operational_efficiency,1,1,1,,partial,2
+layoff-2026-044,Huawei,2026-02-15,2026-02-15,H1,H1,1,1,50,50,,,organizational_consolidation,operational_efficiency;strategic_priorities,0,0,0,,complete,5
+layoff-2026-045,Cyberark,2026-02-17,2026-02-12,H1,H1,1,1,500,500,0.12,0.1,m_and_a,m_and_a;organizational_consolidation,0,0,0,,complete,4
+layoff-2026-046,Codecademy,2026-02-19,2026-02-19,H1,H1,1,1,,,,,,,0,0,0,,partial,0
+layoff-2026-047,Livspace,2026-02-20,2026-02-20,H1,H1,1,1,1000,1000,0.12,0.12,ai_substitution,ai_investment_reallocation;ai_productivity;ai_substitution,1,1,1,,complete,3
+layoff-2026-048,Lucid Motors,2026-02-20,2026-02-20,H1,H1,1,1,,,0.12,,cost_cutting,cost_cutting;demand_decline;strategic_priorities,0,0,0,,complete,3
+layoff-2026-049,DraftKings,2026-02-24,2026-02-24,H1,H1,1,1,,,,,ai_transition;strategic_priorities,ai_transition;market_conditions;organizational_realignment;strategic_priorities,1,1,0,,complete,3
+layoff-2026-050,TrueCar,2026-02-24,2026-02-24,H1,H1,1,1,100,,0.3,0.3,cost_cutting,cost_cutting;strategic_pivot,0,0,0,,complete,2
+layoff-2026-051,WiseTech,2026-02-24,2026-02-24,H1,H1,1,1,2000,2000,0.3,0.29,ai_substitution;m_and_a,ai_productivity;ai_substitution;ai_work_redesign;cost_cutting,1,1,1,,complete,7
+layoff-2026-052,C3.ai,2026-02-25,2026-02-25,H1,H1,1,1,280,280,0.26,0.26,ai_productivity;cost_cutting,ai_productivity;cost_cutting;organizational_consolidation,1,1,1,,complete,5
+layoff-2026-053,Deliveroo,2026-02-25,2026-02-25,H1,H1,1,1,187,187,,,market_exit,market_exit;strategic_priorities;unit_closure,0,0,0,,complete,4
+layoff-2026-054,Block,2026-02-26,2026-02-26,H1,H1,1,1,4000,4000,0.4,0.4,ai_productivity,ai_productivity;ai_substitution;ai_work_redesign,1,1,1,,complete,3
+layoff-2026-055,Ocado,2026-02-26,2026-02-26,H1,H1,1,1,1000,1000,0.05,,ai_productivity;cost_cutting;organizational_consolidation,ai_productivity;cost_cutting;organizational_consolidation;strategic_pivot,1,1,1,,complete,3
+layoff-2026-056,eBay,2026-02-26,2026-02-26,H1,H1,1,1,800,800,0.06,0.06,organizational_consolidation,cost_cutting;organizational_consolidation;strategic_priorities;work_relocation,0,0,0,,complete,4
+layoff-2026-057,Zap Africa,2026-02-28,2026-02-28,H1,H1,1,1,8,8,0.44,0.44,ai_productivity;ai_substitution;cost_cutting,ai_productivity;ai_substitution;cost_cutting,1,1,1,,complete,0
+layoff-2026-058,Verint Systems,2026-03-02,2026-03-02,H1,H1,1,1,,,,,m_and_a,m_and_a;organizational_consolidation,0,0,0,,partial,1
+layoff-2026-059,MicroVision,2026-03-03,2026-03-03,H1,H1,1,1,49,49,,,cost_cutting;organizational_consolidation,cost_cutting;m_and_a;organizational_consolidation;work_relocation,0,0,0,,complete,3
+layoff-2026-060,Amazon,2026-03-04,2026-03-04,H1,H1,1,1,100,100,,,organizational_realignment,organizational_realignment,0,0,0,,complete,0
+layoff-2026-061,At-Bay,2026-03-04,2026-03-04,H1,H1,1,1,25,25,,,cost_cutting,cost_cutting,0,0,0,,complete,0
+layoff-2026-062,Envato,2026-03-04,2026-03-04,H1,H1,1,1,200,200,0.3,0.3,ai_investment_reallocation;cost_cutting;organizational_consolidation,ai_investment_reallocation;cost_cutting;organizational_consolidation;strategic_priorities,1,1,1,,complete,3
+layoff-2026-063,Supernal,2026-03-04,2026-02-27,H1,H1,1,1,296,296,0.8,0.8,cost_cutting;organizational_consolidation,cost_cutting;organizational_consolidation;strategic_pivot,0,0,0,,complete,4
+layoff-2026-064,SSense,2026-03-05,2026-02-06,H1,H1,1,1,215,215,,,ai_transition;market_conditions,ai_transition;market_conditions,1,1,0,,partial,1
+layoff-2026-065,Flipkart,2026-03-06,2026-03-06,H1,H1,1,1,500,500,,0.04,performance_cull,performance_cull,0,0,0,,complete,1
+layoff-2026-066,InvestCloud,2026-03-10,2026-03-10,H1,H1,1,1,150,150,,,ai_productivity;organizational_consolidation;strategic_pivot,ai_productivity;cost_cutting;organizational_consolidation;strategic_pivot;work_relocation,1,1,1,,partial,7
+layoff-2026-067,Atlassian,2026-03-11,2026-03-11,H1,H1,1,1,1600,1600,0.1,0.1,ai_investment_reallocation;cost_cutting,ai_investment_reallocation;ai_work_redesign;cost_cutting;market_conditions;organizational_realignment,1,1,1,,complete,5
+layoff-2026-068,Digg,2026-03-13,2026-03-13,H1,H1,1,1,,,,,ai_market_disruption;strategic_pivot,ai_market_disruption;market_conditions;strategic_pivot;unit_closure,1,1,1,,complete,3
+layoff-2026-069,Loopio,2026-03-13,2026-03-13,H1,H1,1,1,36,36,0.12,0.12,market_conditions;strategic_priorities,market_conditions;organizational_realignment;strategic_priorities,0,0,0,,complete,2
+layoff-2026-070,Stone,2026-03-13,2026-03-13,H1,H1,1,1,400,370,0.03,0.03,ai_transition;operational_efficiency,ai_transition;operational_efficiency,1,1,1,,complete,2
+layoff-2026-071,Dell,2026-03-16,2026-03-16,H1,H1,0,0,,,,,cost_cutting,ai_transition;cost_cutting;strategic_priorities,0,1,0,,complete,2
+layoff-2026-072,FranShares,2026-03-17,2026-03-07,H1,H1,1,1,,,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,partial,1
+layoff-2026-073,Crypto.com,2026-03-19,2026-03-19,H1,H1,1,1,,180,0.12,0.12,ai_work_redesign,ai_productivity;ai_work_redesign,1,1,1,,complete,3
+layoff-2026-074,Snowflake,2026-03-19,2026-03-19,H1,H1,1,1,,70,,,ai_transition;strategic_priorities,ai_transition;strategic_priorities,1,1,0,,partial,1
+layoff-2026-075,Gemini,2026-03-20,2026-02-05,H1,H1,1,1,,200,0.3,0.25,ai_productivity;cost_cutting;market_exit,ai_productivity;cost_cutting;market_exit,1,1,1,,complete,5
+layoff-2026-076,Spotify,2026-03-23,2026-03-23,H1,H1,1,1,15,15,,,organizational_consolidation,organizational_consolidation;organizational_realignment,0,0,0,,partial,2
+layoff-2026-077,Epic Games,2026-03-24,2026-03-24,H1,H1,1,1,1000,1000,,0.2,cost_cutting;demand_decline,cost_cutting;demand_decline;financial_distress;market_conditions,0,0,0,,complete,4
+layoff-2026-078,OpenText,2026-03-24,2026-03-24,H1,H1,1,1,,880,,0.04,strategic_priorities,strategic_priorities,0,0,0,,complete,3
+layoff-2026-079,Zendesk,2026-03-24,2026-03-24,H1,H1,1,1,100,100,,,ai_investment_reallocation;unit_closure,ai_investment_reallocation;unit_closure,1,1,1,,insufficient,2
+layoff-2026-080,Meta,2026-03-25,2026-03-25,H1,H1,1,1,700,700,0.01,0.01,ai_investment_reallocation;organizational_realignment,ai_investment_reallocation;ai_productivity;organizational_realignment;strategic_pivot,1,1,1,,complete,6
+layoff-2026-081,Monte Carlo,2026-03-26,2026-03-17,H1,H1,1,1,,,0.3,0.3,ai_productivity;organizational_consolidation,ai_investment_reallocation;ai_productivity;ai_work_redesign;organizational_consolidation,1,1,1,,partial,4
+layoff-2026-082,Quandoo,2026-03-26,2026-03-26,H1,H1,1,1,,,1,1,shutdown,shutdown;strategic_priorities,0,0,0,,complete,1
+layoff-2026-083,Enpal,2026-03-27,2026-03-27,H1,H1,1,1,100,97,,,unit_closure,organizational_realignment;unit_closure,0,0,0,,complete,4
+layoff-2026-084,Covrzy,2026-03-31,2026-03-31,H1,H1,1,1,,13,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,complete,1
+layoff-2026-085,Monzo,2026-03-31,2026-03-31,H1,H1,1,1,50,50,,,market_exit,market_exit,0,0,0,,complete,0
+layoff-2026-086,Oracle,2026-03-31,2026-03-31,H1,H1,1,1,,,,,ai_investment_reallocation;organizational_realignment,ai_investment_reallocation;ai_substitution;organizational_realignment,1,1,1,,complete,3
+layoff-2026-087,Rec Room,2026-03-31,2026-03-31,H1,H1,1,1,,,1,1,financial_distress;shutdown,financial_distress;market_conditions;shutdown,0,0,0,,complete,1
+layoff-2026-088,Yupp,2026-03-31,2026-03-31,H1,H1,1,1,,,1,1,ai_market_disruption;shutdown,ai_market_disruption;shutdown,1,1,1,,complete,0
+layoff-2026-089,Sonos,2026-04-01,2026-04-01,H1,H1,1,1,,,,,organizational_consolidation,organizational_realignment,0,0,0,,partial,3
+layoff-2026-090,MARA,2026-04-02,2026-04-02,H1,H1,1,1,,,0.15,0.15,ai_investment_reallocation;strategic_pivot,ai_investment_reallocation;cost_cutting;strategic_pivot,1,1,1,,complete,3
+layoff-2026-091,Meta,2026-04-02,2026-04-02,H1,H1,1,0,200,200,,,ai_transition;organizational_realignment,ai_investment_reallocation;organizational_realignment,1,1,1,layoff-2026-080,partial,5
+layoff-2026-092,NeuroPixel.AI,2026-04-03,2026-04-03,H1,H1,1,1,,,1,1,financial_distress;lost_contract;shutdown,ai_market_disruption;financial_distress;lost_contract;shutdown,0,1,1,,complete,1
+layoff-2026-093,Vimeo,2026-04-03,2026-01-20,H1,H1,1,0,132,132,,,,m_and_a,0,0,0,layoff-2026-017,partial,3
+layoff-2026-094,Welltech,2026-04-03,2026-04-03,H1,H1,1,1,225,225,0.3,0.3,organizational_realignment,organizational_realignment;strategic_priorities,0,0,0,,partial,2
+layoff-2026-095,Bolt,2026-04-05,2026-04-05,H1,H1,1,1,,,0.33,0.33,ai_transition,ai_transition;financial_distress,1,1,1,,complete,2
+layoff-2026-096,GoPro,2026-04-07,2026-04-07,H1,H1,1,1,145,145,0.23,0.23,cost_cutting,cost_cutting,0,0,0,,complete,0
+layoff-2026-097,Pendo,2026-04-07,2026-04-07,H1,H1,1,1,90,90,0.1,0.1,ai_transition;strategic_pivot,ai_transition;organizational_realignment,1,1,1,,complete,3
+layoff-2026-098,IAC,2026-04-28,2026-04-28,H1,H1,1,1,77,77,0.02,0.02,cost_cutting;organizational_consolidation,cost_cutting;organizational_consolidation,0,0,0,,complete,0
+layoff-2026-099,Cars.com,2026-04-09,2026-04-09,H1,H1,1,1,,,0.11,0.11,cost_cutting;organizational_consolidation,ai_investment_reallocation;cost_cutting;market_conditions;organizational_consolidation,0,1,1,,complete,2
+layoff-2026-100,Pepper Pay,2026-04-09,2026-04-09,H1,H1,1,1,,,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,partial,2
+layoff-2026-101,Life360,2026-04-10,2026-04-10,H1,H1,1,1,,,,,ai_investment_reallocation,ai_investment_reallocation;ai_work_redesign,1,1,1,,complete,2
+layoff-2026-102,Esh Group,2026-04-12,2026-04-12,H1,H1,1,1,,,,,organizational_realignment,m_and_a;organizational_realignment,0,0,0,,complete,1
+layoff-2026-103,Eventbrite,2026-04-13,2026-04-13,H1,H1,1,1,,,,,m_and_a,m_and_a;operational_efficiency,0,0,0,,complete,1
+layoff-2026-104,StarkWare,2026-04-13,2026-04-13,H1,H1,1,1,,,,,strategic_pivot,operational_efficiency;strategic_pivot,0,0,0,,complete,1
+layoff-2026-105,GoCardless,2026-04-14,2026-04-13,H1,H1,0,0,,,,,cost_cutting,cost_cutting,0,0,0,,complete,3
+layoff-2026-106,Nayax,2026-04-15,2026-04-15,H1,H1,1,1,32,32,0.03,0.03,organizational_realignment,market_conditions;operational_efficiency;organizational_realignment,0,0,0,,complete,2
+layoff-2026-107,Productboard,2026-04-15,2026-04-15,H1,H1,1,1,,,0.3,0.3,ai_market_disruption;ai_productivity;strategic_pivot,ai_market_disruption;ai_productivity;ai_work_redesign;strategic_pivot,1,1,1,,complete,1
+layoff-2026-108,Snap,2026-04-15,2026-04-15,H1,H1,1,1,1000,1000,0.16,0.16,ai_productivity;cost_cutting,ai_productivity;ai_work_redesign;cost_cutting;strategic_priorities,1,1,1,,complete,3
+layoff-2026-109,Swyftx,2026-04-15,2026-04-09,H1,H1,1,1,37,37,0.15,0.15,m_and_a,m_and_a;organizational_consolidation;strategic_priorities,0,0,0,,complete,3
+layoff-2026-110,Taboola,2026-04-15,2026-04-15,H1,H1,1,1,100,100,0.05,0.05,,organizational_realignment,0,0,0,,complete,2
+layoff-2026-111,UKG,2026-04-15,2026-04-15,H1,H1,1,1,950,950,,0.06,ai_transition;market_conditions,ai_market_disruption;market_conditions;organizational_realignment,1,1,1,,complete,5
+layoff-2026-112,Quora,2026-04-16,2026-04-16,H1,H1,1,1,,,,,cost_cutting,cost_cutting;organizational_realignment,0,0,0,,complete,2
+layoff-2026-113,Sama,2026-04-16,2026-04-16,H1,H1,1,1,1108,1108,,,lost_contract,lost_contract,0,0,0,,complete,0
+layoff-2026-114,Shutterfly,2026-04-16,2026-04-16,H1,H1,1,1,80,80,,,unit_closure,organizational_consolidation;unit_closure;work_relocation,0,0,0,,complete,5
+layoff-2026-115,Acko,2026-04-20,2026-04-20,H1,H1,1,1,60,60,0.05,0.05,ai_work_redesign,ai_work_redesign,1,1,1,,partial,1
+layoff-2026-116,Epidemic Sound,2026-04-21,2026-04-21,H1,H1,1,1,150,150,0.33,0.33,ai_transition;strategic_pivot,ai_market_disruption;strategic_pivot,1,1,1,,complete,3
+layoff-2026-117,GeoComply,2026-04-21,2026-04-15,H1,H1,1,1,68,80,0.15,0.15,ai_transition;operational_efficiency,ai_productivity;market_conditions;organizational_realignment;regulatory,1,1,1,,complete,9
+layoff-2026-118,Remarkable,2026-04-22,2026-04-22,H1,H1,1,1,200,200,,,demand_decline,demand_decline;market_conditions,0,0,0,,complete,1
+layoff-2026-119,SuperOps,2026-04-24,2026-04-24,H1,H1,1,1,60,60,0.3,0.3,ai_transition;strategic_pivot,ai_transition;operational_efficiency,1,1,1,,partial,3
+layoff-2026-120,Pentera,2026-04-27,2026-04-27,H1,H1,1,1,40,40,0.08,0.08,ai_investment_reallocation,ai_investment_reallocation;strategic_priorities,1,1,1,,complete,2
+layoff-2026-121,Shopify,2026-05-04,2026-05-04,H1,H1,1,1,30,30,,,ai_transition,ai_transition;organizational_consolidation;strategic_priorities,1,1,0,,complete,3
+layoff-2026-122,0G,2026-05-05,2026-05-05,H1,H1,1,1,,,0.25,0.25,ai_productivity,ai_productivity;ai_substitution,1,1,1,,complete,2
+layoff-2026-123,Careem,2026-05-05,2026-05-05,H1,H1,1,1,,,,,cost_cutting,cost_cutting;unit_closure,0,0,0,,partial,1
+layoff-2026-124,Coinbase,2026-05-05,2026-05-05,H1,H1,1,1,700,700,0.14,0.14,ai_productivity;cost_cutting;demand_decline;organizational_consolidation,ai_productivity;ai_work_redesign;cost_cutting;market_conditions;organizational_consolidation,1,1,1,,complete,4
+layoff-2026-125,Freshworks,2026-05-05,2026-05-05,H1,H1,1,1,500,500,0.11,0.11,ai_substitution;organizational_consolidation,ai_productivity;ai_substitution;organizational_consolidation;strategic_priorities,1,1,1,,complete,3
+layoff-2026-126,PayPal,2026-05-05,2026-05-05,H1,H1,1,1,4760,4760,0.2,0.2,ai_work_redesign;cost_cutting;organizational_consolidation,ai_work_redesign;cost_cutting;organizational_consolidation,1,1,1,,complete,0
+layoff-2026-127,ApnaMart,2026-05-06,2026-05-06,H1,H1,1,1,35,,0.1,0.1,ai_substitution;work_relocation,ai_substitution;work_relocation,1,1,1,,partial,2
+layoff-2026-128,Arctic Wolf,2026-05-06,2026-05-06,H1,H1,1,1,250,250,0.1,0.074,ai_investment_reallocation,ai_investment_reallocation;operational_efficiency,1,1,1,,complete,3
+layoff-2026-129,LSports,2026-05-06,2026-05-06,H1,H1,1,1,40,40,0.2,0.2,ai_productivity;cost_cutting,ai_transition,1,1,0,,insufficient,2
+layoff-2026-130,Pocket FM,2026-05-06,2026-05-06,H1,H1,1,1,100,100,0.1,0.1,performance_cull,performance_cull,0,0,0,,complete,2
+layoff-2026-131,reAlpha,2026-05-06,2026-05-06,H1,H1,1,1,,,0.25,0.25,ai_productivity;cost_cutting;work_relocation,ai_productivity;cost_cutting;work_relocation,1,1,1,,complete,2
+layoff-2026-132,Bill.com,2026-05-07,2026-05-07,H1,H1,1,1,709,709,0.3,0.3,cost_cutting,ai_investment_reallocation;ai_productivity;cost_cutting;strategic_priorities,0,1,1,,complete,3
+layoff-2026-133,Cloudflare,2026-05-07,2026-05-07,H1,H1,1,1,1100,1100,0.2,0.2,ai_work_redesign,ai_productivity;ai_work_redesign,1,1,1,,complete,2
+layoff-2026-134,DeepL,2026-05-07,2026-05-07,H1,H1,1,1,250,250,0.21,0.25,ai_productivity;organizational_consolidation,ai_investment_reallocation;ai_productivity;ai_work_redesign;organizational_consolidation,1,1,1,,complete,3
+layoff-2026-135,Ticketmaster,2026-05-07,2026-05-07,H1,H1,1,1,350,350,0.08,0.08,ai_transition;organizational_consolidation,ai_transition;organizational_consolidation;strategic_priorities,1,1,0,,complete,2
+layoff-2026-136,Truecaller,2026-05-07,2026-05-07,H1,H1,1,1,70,70,,0.15,cost_cutting;demand_decline;organizational_consolidation,cost_cutting;demand_decline;organizational_consolidation,0,0,0,,complete,2
+layoff-2026-137,Upwork,2026-05-07,2026-05-07,H1,H1,1,1,151,151,0.24,0.24,ai_productivity;cost_cutting;organizational_consolidation,ai_productivity;cost_cutting;market_conditions;organizational_consolidation,1,1,1,,complete,6
+layoff-2026-138,Staffbase,2026-05-08,2026-05-08,H1,H1,1,1,176,176,0.22,0.22,,m_and_a,0,0,0,,partial,1
+layoff-2026-139,Parker,2026-05-09,2026-05-09,H1,H1,1,1,,,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,partial,2
+layoff-2026-140,Adda247,2026-05-10,2026-04-30,H1,H1,1,1,200,200,0.2,0.2,cost_cutting;unit_closure,cost_cutting;ipo_prep;organizational_realignment;performance_cull;unit_closure,0,0,0,,complete,6
+layoff-2026-141,MRI Software,2026-05-11,2026-05-11,H1,H1,1,1,200,200,,,ai_transition,ai_transition,1,1,1,,partial,0
+layoff-2026-142,MessageBird,2026-05-11,2026-05-11,H1,H1,1,1,,,0.2,0.2,ai_substitution;work_relocation,ai_substitution;regulatory;work_relocation,1,1,1,,complete,2
+layoff-2026-143,One Identity,2026-05-11,2026-05-11,H1,H1,1,1,41,41,,,ai_work_redesign;work_relocation,ai_productivity;unit_closure;work_relocation,1,1,1,,complete,5
+layoff-2026-144,ZoomInfo,2026-05-11,2026-05-11,H1,H1,1,1,600,600,0.2,0.2,ai_market_disruption;ai_productivity;cost_cutting;strategic_pivot;work_relocation,ai_market_disruption;ai_productivity;cost_cutting;demand_decline;strategic_pivot;unit_closure;work_relocation,1,1,1,,complete,4
+layoff-2026-145,Breadfast,2026-05-12,2026-05-12,H1,H1,1,1,58,58,,,,,0,0,0,,complete,0
+layoff-2026-146,Cisco,2026-05-13,2026-05-13,H1,H1,1,1,4000,,0.05,,ai_investment_reallocation,ai_investment_reallocation;strategic_priorities,1,1,1,,complete,4
+layoff-2026-147,Guesty,2026-05-13,2026-05-13,H1,H1,1,1,20,20,0.02,0.02,ai_transition,ai_transition,1,1,0,,insufficient,1
+layoff-2026-148,Jumia,2026-05-13,2026-05-07,H1,H1,1,1,200,200,,0.1,ai_productivity;cost_cutting,ai_productivity;cost_cutting,1,1,1,,partial,3
+layoff-2026-149,LinkedIn,2026-05-13,2026-05-13,H1,H1,1,1,875,875,0.05,0.05,ai_work_redesign;organizational_realignment,ai_work_redesign;cost_cutting;organizational_realignment;strategic_priorities;unit_closure,1,1,1,,complete,5
+layoff-2026-150,Dune,2026-05-14,2026-05-14,H1,H1,1,1,35,,0.25,0.25,ai_investment_reallocation;strategic_pivot,ai_investment_reallocation;strategic_pivot,1,1,1,,complete,5
+layoff-2026-151,Gambling.com Group,2026-05-14,2026-05-14,H1,H1,1,1,,,,0.25,ai_work_redesign;cost_cutting,ai_work_redesign;cost_cutting,1,1,1,,complete,1
+layoff-2026-152,Innovaccer,2026-05-14,2026-05-14,H1,H1,1,1,340,340,,,ai_transition;strategic_priorities,ai_substitution;operational_efficiency;strategic_priorities,1,1,1,,complete,3
+layoff-2026-153,Kraken,2026-05-15,2026-05-15,H1,H1,1,1,150,150,,,ai_productivity;ipo_prep,ai_productivity;cost_cutting;ipo_prep,1,1,1,,partial,2
+layoff-2026-154,AI21 Labs,2026-05-18,2026-05-18,H1,H1,1,1,110,110,0.61,0.6,ai_market_disruption;strategic_pivot,ai_market_disruption;strategic_pivot,1,1,1,,complete,2
+layoff-2026-155,Intuit,2026-05-20,2026-05-20,H1,H1,1,1,3000,3000,0.17,0.17,ai_investment_reallocation;organizational_consolidation,ai_investment_reallocation;cost_cutting;m_and_a;organizational_consolidation;strategic_pivot;unit_closure,1,1,1,,complete,7
+layoff-2026-156,Meta,2026-05-20,2026-04-23,H1,H1,1,1,8000,8000,0.1,0.1,ai_investment_reallocation,ai_investment_reallocation;ai_work_redesign;cost_cutting,1,1,1,,complete,6
+layoff-2026-157,ClickUp,2026-05-21,2026-05-21,H1,H1,1,1,290,,0.22,0.22,ai_work_redesign,ai_productivity;ai_work_redesign,1,1,1,,complete,3
+layoff-2026-158,Wix,2026-05-25,2026-05-25,H1,H1,1,1,1000,1000,0.2,0.2,ai_transition;cost_cutting,ai_market_disruption;ai_substitution;ai_work_redesign;cost_cutting;organizational_consolidation,1,1,1,,complete,6
+layoff-2026-159,GitLab,2026-06-03,2026-05-11,H1,H1,1,1,350,350,0.14,0.14,ai_investment_reallocation;organizational_consolidation;work_relocation,ai_investment_reallocation;ai_substitution;organizational_consolidation;organizational_realignment,1,1,1,,complete,4
+layoff-2026-160,Robinhood,2026-06-16,2026-06-16,H1,H1,1,1,290,290,0.1,0.1,organizational_consolidation,organizational_consolidation,0,0,0,,complete,0
+layoff-2026-161,Bungie,2026-06-25,2026-06-25,H1,H1,1,1,400,400,0.5,,demand_decline;strategic_pivot,demand_decline;organizational_realignment;strategic_pivot,0,0,0,,complete,4
+layoff-2026-162,Microsoft (Xbox),2026-07-06,2026-07-06,H2,H2,1,0,3200,3200,,,cost_cutting;demand_decline;organizational_consolidation;strategic_pivot,cost_cutting;demand_decline;market_conditions;organizational_consolidation;strategic_pivot,0,0,0,layoff-2026-163,complete,5
+layoff-2026-163,Microsoft (corporate),2026-07-06,2026-07-06,H2,H2,1,1,3200,4800,,0.021,strategic_priorities,cost_cutting;organizational_consolidation;strategic_pivot;strategic_priorities,0,0,0,,complete,7
+layoff-2026-164,PlaxidityX,2026-06-30,2026-06-30,H1,H1,1,1,80,80,,,demand_decline;shutdown,demand_decline;market_conditions;shutdown;strategic_priorities,0,0,0,,complete,2
+layoff-2026-165,Elementor,2026-06-29,2026-06-29,H1,H1,1,1,100,100,0.3,0.3,ai_market_disruption;organizational_consolidation,ai_market_disruption;organizational_consolidation;strategic_priorities,1,1,1,,complete,2
+layoff-2026-166,Equip Health,2026-06-29,2026-06-29,H1,H1,1,1,,,0.04,0.04,,market_conditions;operational_efficiency;strategic_priorities,0,0,0,,complete,3
+layoff-2026-167,ADP,2026-06-26,2026-06-26,H1,H1,1,1,76,76,,,,,0,0,0,,partial,0
+layoff-2026-168,SAS,2026-06-26,2026-06-26,H1,H1,1,1,300,300,,,strategic_priorities,strategic_priorities,0,0,0,,complete,1
+layoff-2026-169,CompanyCam,2026-06-26,2026-06-26,H1,H1,1,1,,,,,organizational_realignment,organizational_realignment,0,0,0,,partial,1
+layoff-2026-170,JiviAI,2026-06-26,2026-06-26,H1,H1,1,1,,,1,1,financial_distress;shutdown,ai_market_disruption;financial_distress;shutdown,0,1,1,,partial,1
+layoff-2026-171,Culture Amp,2026-06-26,2026-06-26,H1,H1,1,1,70,70,0.09,0.09,ai_transition;strategic_priorities,ai_transition;cost_cutting;operational_efficiency;strategic_priorities,1,1,0,,complete,2
+layoff-2026-172,Amperity,2026-06-25,2026-06-25,H1,H1,1,1,,,,,ai_transition,ai_transition,1,1,1,,insufficient,1
+layoff-2026-173,Sonos,2026-06-25,2026-06-25,H1,H1,1,1,,,0.03,0.03,organizational_consolidation,cost_cutting;organizational_consolidation,0,0,0,,complete,2
+layoff-2026-174,BitGo,2026-06-25,2026-06-25,H1,H1,1,1,90,90,0.15,0.15,ai_investment_reallocation;strategic_pivot,ai_investment_reallocation;strategic_priorities,1,1,1,,complete,3
+layoff-2026-175,Snyk,2026-06-24,2026-06-24,H1,H1,1,1,203,203,0.2,0.2,ai_transition;organizational_consolidation,ai_transition;cost_cutting;organizational_consolidation,1,1,1,,complete,1
+layoff-2026-176,Elastic,2026-06-24,2026-06-24,H1,H1,1,1,,,0.07,0.07,ai_productivity;organizational_consolidation,ai_productivity;ai_work_redesign;organizational_consolidation;strategic_priorities,1,1,1,,complete,2
+layoff-2026-177,Cyberbit,2026-06-24,2026-06-24,H1,H1,1,1,,,,,unit_closure,unit_closure,0,0,0,,partial,1
+layoff-2026-178,Lazada Group,2026-06-23,2026-06-23,H1,H1,1,1,,,0.05,0.05,operational_efficiency,operational_efficiency,0,0,0,,complete,1
+layoff-2026-179,Ethereum Foundation,2026-06-23,2026-06-23,H1,H1,1,1,54,54,0.2,0.2,organizational_consolidation,ai_productivity;cost_cutting;strategic_priorities;unit_closure,0,1,1,,complete,6
+layoff-2026-180,Oracle,2026-06-23,2026-06-23,H1,H1,0,0,,,,,,ai_investment_reallocation;ai_substitution;m_and_a;performance_cull,0,1,1,,complete,8
+layoff-2026-181,91Trucks,2026-06-22,2026-06-22,H1,H1,1,1,,100,,0.3,demand_decline;market_exit;unit_closure,demand_decline;market_exit;unit_closure,0,0,0,,complete,3
+layoff-2026-182,Tractive,2026-06-22,2026-06-22,H1,H1,1,1,,160,,0.5,operational_efficiency,m_and_a;organizational_realignment,0,0,0,,complete,5
+layoff-2026-183,Lucid Motors,2026-06-22,2026-06-22,H1,H1,1,1,1500,1500,0.18,,cost_cutting;organizational_consolidation,cost_cutting;demand_decline;organizational_consolidation,0,0,0,,complete,4
+layoff-2026-184,Optimove,2026-06-17,2026-06-17,H1,H1,1,1,,,0.1,0.1,ai_transition,ai_transition,1,1,1,,complete,3
+layoff-2026-185,Lastminute,2026-06-17,2026-06-17,H1,H1,1,1,400,400,0.25,0.25,ai_investment_reallocation;ai_work_redesign;cost_cutting,ai_investment_reallocation;ai_substitution;ai_work_redesign;cost_cutting,1,1,1,,complete,1
+layoff-2026-186,Matter Labs,2026-06-16,2026-06-16,H1,H1,1,1,,,,,strategic_pivot,strategic_pivot,0,0,0,,complete,2
+layoff-2026-187,Artlist,2026-06-16,2026-06-16,H1,H1,1,1,200,200,0.4,0.4,ai_substitution;organizational_consolidation,ai_market_disruption;ai_substitution;ai_work_redesign;organizational_consolidation,1,1,1,,complete,2
+layoff-2026-188,FNZ,2026-06-16,2026-06-16,H1,H1,1,1,,,,,,,0,0,0,,partial,1
+layoff-2026-189,Rackspace,2026-06-16,2026-06-16,H1,H1,1,1,,750,0.15,0.15,ai_investment_reallocation;cost_cutting;strategic_pivot,ai_investment_reallocation;cost_cutting;strategic_pivot,1,1,1,,complete,2
+layoff-2026-190,Rivian,2026-06-16,2026-06-16,H1,H1,1,1,,,0.02,0.02,cost_cutting,cost_cutting,0,0,0,,complete,2
+layoff-2026-191,Pleo,2026-06-12,2026-06-05,H1,H1,1,1,50,50,,,operational_efficiency,operational_efficiency;organizational_realignment,0,0,0,,complete,2
+layoff-2026-192,ServiceNow,2026-06-11,2026-06-11,H1,H1,1,1,54,117,,,ai_transition,ai_investment_reallocation;ai_productivity,1,1,1,,complete,4
+layoff-2026-193,Shopee,2026-06-10,2026-06-10,H1,H1,1,1,,,,,ai_transition;organizational_realignment,ai_transition;strategic_priorities,1,1,0,,complete,3
+layoff-2026-194,Opendoor,2026-06-10,2026-06-10,H1,H1,1,1,,,,,ai_work_redesign;unit_closure;work_relocation,ai_productivity;ai_work_redesign;unit_closure;work_relocation,1,1,1,,complete,3
+layoff-2026-195,Veritone,2026-06-10,2026-06-10,H1,H1,1,1,,,0.25,0.25,cost_cutting,cost_cutting;financial_distress,0,0,0,,complete,1
+layoff-2026-196,Paytm,2026-06-09,2026-06-09,H1,H1,1,1,400,400,0.01,0.01,ai_transition;performance_cull,ai_transition;performance_cull,1,1,0,,complete,0
+layoff-2026-197,Verily,2026-06-09,2026-06-09,H1,H1,1,1,58,58,,,,ai_transition,0,1,0,,insufficient,1
+layoff-2026-198,Salesforce,2026-06-09,2026-06-09,H1,H1,1,1,86,86,,,ai_transition,ai_transition,1,1,0,,partial,1
+layoff-2026-199,Hailo,2026-06-08,2026-06-08,H1,H1,1,1,110,110,0.5,0.5,ai_transition;strategic_pivot,financial_distress;operational_efficiency;strategic_pivot,1,0,0,,complete,4
+layoff-2026-200,Tools for Humanity,2026-06-08,2026-06-08,H1,H1,1,1,,,,,strategic_priorities,strategic_priorities,0,0,0,,complete,0
+layoff-2026-201,Zencity,2026-06-07,2026-06-07,H1,H1,1,1,15,,,,operational_efficiency,operational_efficiency,0,0,0,,partial,3
+layoff-2026-202,FanDuel,2026-06-05,2026-06-05,H1,H1,1,1,,,,,ai_transition;market_conditions;operational_efficiency,ai_transition;market_conditions;organizational_realignment,1,1,1,,complete,4
+layoff-2026-203,Quizlet,2026-06-05,2026-06-05,H1,H1,1,1,79,79,,,,,0,0,0,,complete,0
+layoff-2026-204,Google,2026-06-04,2026-06-04,H1,H1,1,1,,,,,,ai_investment_reallocation;organizational_realignment,0,1,1,,complete,2
+layoff-2026-205,Uber,2026-06-03,2026-06-03,H1,H1,1,1,,,,,organizational_consolidation,organizational_consolidation,0,0,0,,complete,0
+layoff-2026-206,Skai,2026-06-03,2026-06-03,H1,H1,1,1,100,100,0.2,0.2,ai_transition,ai_market_disruption,1,1,1,,complete,4
+layoff-2026-207,Aleph Farms,2026-06-02,2026-06-02,H1,H1,1,1,10,10,,,cost_cutting;strategic_pivot,cost_cutting;financial_distress;strategic_pivot;work_relocation,0,0,0,,complete,3
+layoff-2026-208,Manhattan Associates,2026-06-02,2026-06-02,H1,H1,1,1,,,0.06,0.06,operational_efficiency,operational_efficiency;strategic_priorities,0,0,0,,complete,1
+layoff-2026-209,Lightricks,2026-06-01,2026-06-01,H1,H1,1,1,75,75,0.17,0.17,ai_work_redesign;strategic_pivot,ai_investment_reallocation;strategic_pivot,1,1,1,,complete,3
+layoff-2026-210,Credit Karma,2026-05-30,2026-05-20,H1,H1,0,0,117,117,,,ai_investment_reallocation;organizational_consolidation,ai_investment_reallocation;organizational_consolidation,1,1,1,layoff-2026-155,complete,5
+layoff-2026-211,Interview Kickstart,2026-05-29,2026-05-29,H1,H1,1,1,,,,,ai_transition;demand_decline,ai_substitution;demand_decline,1,1,1,,complete,5
+layoff-2026-212,SentinelOne,2026-05-29,2026-05-29,H1,H1,1,1,230,230,0.08,0.08,ai_investment_reallocation;strategic_pivot,ai_investment_reallocation;ai_productivity;cost_cutting;performance_cull,1,1,1,,complete,6
+layoff-2026-213,Rapyd,2026-05-28,2026-05-28,H1,H1,1,1,,,,,ai_investment_reallocation;ai_productivity;unit_closure,ai_investment_reallocation;ai_productivity;ai_work_redesign;unit_closure,1,1,1,,complete,1
+layoff-2026-214,Amdocs,2026-05-28,2026-05-28,H1,H1,1,1,,,0.07,,ai_transition;organizational_consolidation,ai_transition;cost_cutting;market_conditions;organizational_realignment,1,1,1,,complete,5
+layoff-2026-215,BenchSci,2026-05-28,2026-05-28,H1,H1,1,1,68,68,0.3,0.3,ai_work_redesign,ai_work_redesign,1,1,1,,complete,0
+layoff-2026-216,Webflow,2026-05-27,2026-05-27,H1,H1,1,1,,140,,,ai_market_disruption;organizational_consolidation;strategic_pivot,ai_market_disruption;organizational_consolidation;strategic_pivot,1,1,1,,complete,1
+layoff-2026-217,NetApp,2026-05-27,2026-05-20,H1,H1,1,1,77,77,,,strategic_pivot;strategic_priorities,strategic_priorities,0,0,0,,partial,4
+layoff-2026-218,Picnic,2026-05-26,2026-05-11,H1,H1,1,1,,,1,1,financial_distress;shutdown,financial_distress;market_conditions;shutdown,0,0,0,,partial,3
+layoff-2026-219,Groupon,2026-05-26,2026-05-26,H1,H1,1,1,400,400,0.25,0.25,ai_investment_reallocation;cost_cutting,ai_investment_reallocation;ai_work_redesign;cost_cutting,1,1,1,,complete,2
+layoff-2026-220,BigID,2026-05-26,2026-05-26,H1,H1,1,1,,150,0.2,0.2,ai_transition,ai_transition,1,1,1,,complete,1
+layoff-2026-221,Trend Micro,2026-05-12,2026-05-07,H1,H1,1,1,45,45,,,organizational_consolidation;unit_closure;work_relocation,organizational_consolidation;unit_closure;work_relocation,0,0,0,,complete,3
+layoff-2026-222,Noa Technologies,2026-04-22,2026-04-07,H1,H1,1,1,69,69,,,,,0,0,0,,insufficient,1
+layoff-2026-223,Zondacrypto,2026-04-21,2026-04-21,H1,H1,1,1,,,,,unit_closure,financial_distress;unit_closure,0,0,0,,partial,3
+layoff-2026-224,Qt Company,2026-04-20,2026-04-20,H1,H1,1,1,200,200,,,cost_cutting;m_and_a,cost_cutting;demand_decline;m_and_a;market_conditions,0,0,0,,complete,3
+layoff-2026-225,Qualcomm,2026-04-09,2026-04-02,H1,H1,1,1,,66,,,,,0,0,0,,partial,3
+layoff-2026-226,SoundThinking,2026-03-31,2026-03-31,H1,H1,0,1,,20,,,cost_cutting,cost_cutting,0,0,0,,complete,2
+layoff-2026-227,Flex AI,2026-03-24,2026-03-24,H1,H1,1,1,,,1,1,financial_distress;shutdown,financial_distress;market_conditions;shutdown,0,0,0,,complete,1
+layoff-2026-228,Algorand Foundation,2026-03-18,2026-03-18,H1,H1,1,1,,,0.25,0.25,market_conditions,market_conditions;strategic_priorities,0,0,0,,complete,1
+layoff-2026-229,OP Labs,2026-03-12,2026-03-12,H1,H1,1,1,20,20,,0.2,strategic_pivot,operational_efficiency;strategic_priorities,0,0,0,,complete,5
+layoff-2026-230,Marketsource,2026-03-05,2026-02-26,H1,H1,1,1,57,57,0.11,0.11,,,0,0,0,,insufficient,2
+layoff-2026-231,Xero,2026-02-18,2026-02-18,H1,H1,1,1,250,250,,,,organizational_realignment,0,0,0,,partial,2
+layoff-2026-232,Riot Games,2026-02-09,2026-02-09,H1,H1,1,1,80,80,,,demand_decline,demand_decline,0,0,0,,complete,0
+layoff-2026-233,Informatica,2026-01-15,2026-01-15,H1,H1,1,1,35,35,,,,m_and_a,0,0,0,,partial,2
+layoff-2026-234,Alle,2026-01-13,2026-01-13,H1,H1,1,1,,,1,1,shutdown,shutdown,0,0,0,,insufficient,2
+layoff-2026-235,Dandy,2026-06-03,2026-06-03,H1,H1,1,1,160,160,,,,,0,0,0,,insufficient,0
+layoff-2026-236,Enphase Energy,2026-01-23,2026-01-23,H1,H1,1,1,160,160,0.06,0.06,ai_productivity;cost_cutting;demand_decline;regulatory;work_relocation,ai_productivity;cost_cutting;demand_decline;regulatory;strategic_pivot;work_relocation,1,1,1,,complete,2
+layoff-2026-237,FiscalNote,2026-03-06,2026-03-19,H1,H1,1,1,110,110,0.25,0.25,ai_substitution;cost_cutting;work_relocation,ai_substitution;cost_cutting;work_relocation,1,1,1,,complete,4
+layoff-2026-238,Confluent,2026-03-20,2026-03-20,H1,H1,1,1,,800,,0.2,,m_and_a,0,0,0,,partial,3
+layoff-2026-239,Balancer Labs,2026-03-24,2026-03-24,H1,H1,1,1,,,1,1,financial_distress;shutdown,cost_cutting;financial_distress;shutdown,0,0,0,,complete,1
+layoff-2026-240,Pump.fun,2026-04-01,2026-04-01,H1,H1,1,1,,,,,overhiring_correction,overhiring_correction,0,0,0,,complete,1
+layoff-2026-241,Redwood Materials,2026-04-21,2026-04-21,H1,H1,1,1,135,135,0.1,0.1,overhiring_correction;strategic_pivot,overhiring_correction;strategic_pivot,0,0,0,,complete,1
+layoff-2026-242,Harrison.ai,2026-04-30,2026-04-30,H1,H1,1,1,,,,0.15,ai_work_redesign;strategic_pivot,ai_work_redesign;strategic_pivot,1,1,1,,complete,5
+layoff-2026-243,TikTok,2026-07-01,2026-07-01,H2,H2,1,1,300,300,,,ai_substitution;organizational_realignment;work_relocation,ai_substitution;organizational_realignment;work_relocation,1,1,1,,complete,1
+layoff-2026-244,Tokopedia,2026-07-01,2026-07-01,H2,H2,1,1,200,200,,,organizational_realignment,m_and_a;operational_efficiency;organizational_realignment,0,0,0,,complete,3
+layoff-2026-245,CorroHealth,2026-07-03,2026-07-03,H2,H2,1,1,800,800,,,ai_substitution;demand_decline;unit_closure;work_relocation,ai_substitution;cost_cutting;demand_decline;regulatory;unit_closure;work_relocation,1,1,1,,partial,7
+layoff-2026-246,Amazon,2026-07-06,2026-07-02,H2,H2,1,1,57,57,,,,,0,0,0,,partial,1
+layoff-2026-247,Coursera,2026-07-06,2026-07-06,H2,H2,1,1,,31,,,cost_cutting;m_and_a,cost_cutting;m_and_a,0,0,0,,complete,1
+layoff-2026-248,Hotmart,2026-07-06,2026-07-06,H2,H2,1,1,,,0.1,0.1,organizational_realignment;strategic_priorities,organizational_realignment;strategic_priorities,0,0,0,,complete,0
+layoff-2026-249,Yield Guild Games,2026-07-06,2026-07-06,H2,H2,1,1,35,35,,,ai_investment_reallocation;cost_cutting;demand_decline;unit_closure,ai_investment_reallocation;cost_cutting;market_conditions;strategic_pivot;unit_closure,1,1,1,,complete,4
+layoff-2026-250,Billion Hearts,2026-07-07,2026-07-07,H2,H2,1,1,,,,,unit_closure,financial_distress;unit_closure,0,0,0,,complete,4
+layoff-2026-251,Darrow,2026-07-07,2026-07-07,H2,H2,1,1,60,60,0.33,0.33,ai_transition;organizational_realignment,ai_transition;organizational_realignment;strategic_priorities,1,1,1,,complete,3
+layoff-2026-252,Mews,2026-07-07,2026-07-07,H2,H2,1,1,200,200,0.15,0.15,ai_productivity;ai_substitution;ai_work_redesign,ai_productivity;ai_substitution;ai_work_redesign,1,1,1,,complete,1
+layoff-2026-253,PokerStars,2026-07-07,2026-07-07,H2,H2,1,1,,,,,organizational_consolidation,market_conditions;organizational_consolidation;regulatory,0,0,0,,complete,3
+layoff-2026-254,MyHeritage,2026-07-08,2026-07-08,H2,H2,1,1,75,75,0.15,0.15,operational_efficiency,operational_efficiency,0,0,0,,partial,2
+layoff-2026-255,OpenText,2026-07-08,2026-07-08,H2,H2,1,1,400,400,0.02,0.02,organizational_realignment,cost_cutting;organizational_realignment,0,0,0,,insufficient,1
+layoff-2026-256,GoKwik,2026-07-11,2026-07-11,H2,H2,1,1,100,,,,ai_substitution,ai_substitution,1,1,1,,partial,2
+layoff-2026-257,Alarum,2026-07-12,2026-07-12,H2,H2,1,1,30,30,,,cost_cutting,cost_cutting;regulatory,0,0,0,,complete,2
+layoff-2026-258,Gigbanc,2026-07-13,2026-07-13,H2,H2,1,1,,,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,complete,0
+layoff-2026-259,Redis,2026-07-13,2026-07-13,H2,H2,1,1,200,200,,,ai_work_redesign;organizational_realignment;strategic_pivot,ai_work_redesign;organizational_realignment;strategic_priorities,1,1,1,,complete,4
+layoff-2026-260,Rapid7,2026-07-14,2026-07-14,H2,H2,1,1,21,21,0.01,,,ai_market_disruption,0,1,1,,partial,2
+layoff-2026-261,Sprout Social,2026-07-15,2026-07-15,H2,H2,1,1,260,260,0.2,0.2,ai_investment_reallocation;cost_cutting;organizational_consolidation,ai_investment_reallocation;cost_cutting;market_conditions;organizational_consolidation,1,1,1,,partial,4
+layoff-2026-262,Polygon,2026-07-16,2026-07-16,H2,H2,1,1,,,,,cost_cutting;m_and_a;strategic_pivot,cost_cutting;m_and_a;strategic_pivot,0,0,0,,complete,1
+layoff-2026-263,Samsung,2026-07-19,2026-07-19,H2,H2,0,0,100,100,,,organizational_realignment;work_relocation,organizational_consolidation;strategic_priorities;work_relocation,0,0,0,layoff-2026-264,complete,5
+layoff-2026-264,Samsung,2026-07-19,2026-07-19,H2,H2,1,1,,,,,organizational_consolidation;work_relocation,organizational_consolidation;strategic_priorities;work_relocation,0,0,0,,complete,1
+layoff-2026-265,Intel,2026-07-20,2026-07-20,H2,H2,1,1,,,,,organizational_realignment,cost_cutting;organizational_realignment,0,0,0,,complete,2
+layoff-2026-266,Magic Leap,2026-07-20,2026-07-20,H2,H2,1,1,193,193,,,strategic_pivot,strategic_pivot,0,0,0,,complete,2
+layoff-2026-267,Movement Labs,2026-07-21,2026-07-15,H2,H2,0,0,,,,,,,0,0,0,,partial,1
+layoff-2026-268,WSC,2026-07-21,2026-07-21,H2,H2,1,1,70,70,0.1,0.1,market_conditions;operational_efficiency;strategic_priorities,market_conditions;operational_efficiency;strategic_priorities,0,0,0,,complete,1
+layoff-2026-269,Amazon,2026-07-22,2026-07-22,H2,H2,1,1,,,,,strategic_priorities;unit_closure,strategic_priorities;unit_closure,0,0,0,,complete,2
+layoff-2026-270,Amazon,2026-07-22,2026-03-05,H2,H1,1,1,1110,1110,,,unit_closure,organizational_realignment;unit_closure,0,0,0,,complete,3
+layoff-2026-271,Monday.com,2026-07-22,2026-07-22,H2,H2,1,1,630,620,0.2,0.2,ai_investment_reallocation;ai_work_redesign;organizational_consolidation;strategic_pivot,ai_investment_reallocation;ai_work_redesign;organizational_consolidation;strategic_pivot,1,1,1,,complete,2
+layoff-2026-272,Uber,2026-07-22,2026-07-22,H2,H2,1,1,,,,,ai_work_redesign;organizational_realignment,ai_work_redesign;organizational_realignment,1,1,1,,complete,2
+layoff-2026-273,BitMEX,2026-07-23,2026-07-23,H2,H2,1,1,,,1,1,shutdown,demand_decline;market_conditions;shutdown,0,0,0,,complete,3
+layoff-2026-274,Patreon,2026-07-23,2026-07-23,H2,H2,1,1,93,93,0.2,0.2,ai_transition;cost_cutting;market_conditions;organizational_consolidation,ai_transition;cost_cutting;market_conditions;organizational_consolidation;strategic_priorities,1,1,1,,complete,2
+layoff-2026-275,Dutch,2026-07-26,2026-07-26,H2,H2,0,0,,,,,,ai_transition,0,1,0,,partial,0
+layoff-2026-276,Nothing,2026-07-26,2026-07-26,H2,H2,1,1,100,100,0.12,0.12,cost_cutting;organizational_consolidation;overhiring_correction;work_relocation,ai_transition;cost_cutting;demand_decline;organizational_consolidation;overhiring_correction;work_relocation,0,1,1,,complete,4
+layoff-2026-277,Papaya Gaming,2026-07-26,2026-07-26,H2,H2,1,1,30,30,0.07,0.08,ai_transition;market_conditions;organizational_realignment,ai_productivity;cost_cutting;market_conditions;strategic_priorities,1,1,1,,complete,6
+layoff-2026-278,BitMart,2026-07-27,2026-07-27,H2,H2,1,1,,,1,1,shutdown,market_conditions;shutdown,0,0,0,,complete,1
+layoff-2026-279,BuzzFeed,2026-07-27,2026-07-27,H2,H2,1,1,180,180,0.35,0.35,cost_cutting;financial_distress,cost_cutting;financial_distress;organizational_realignment,0,0,0,,complete,2
+layoff-2026-280,Krutrim,2026-07-28,2026-07-28,H2,H2,1,1,20,,0.5,0.5,ai_substitution;strategic_pivot;strategic_priorities,ai_substitution;organizational_realignment;strategic_pivot,1,1,1,,complete,5
+layoff-2026-281,Luno,2026-07-28,2026-07-28,H2,H2,1,1,,,0.2,0.2,demand_decline;operational_efficiency;strategic_pivot,cost_cutting;demand_decline;operational_efficiency;strategic_pivot,0,0,0,,complete,3
+layoff-2026-282,ServiceNow,2026-07-28,2026-07-28,H2,H2,1,1,,287,,,ai_investment_reallocation;ai_productivity;operational_efficiency;organizational_realignment,ai_investment_reallocation;ai_productivity;m_and_a;operational_efficiency;organizational_realignment,1,1,1,,complete,4
+layoff-2026-283,GoLemon,2026-07-30,2026-07-30,H2,H2,1,1,33,33,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,complete,0
+layoff-2026-284,ChargePoint,2026-07-31,2026-07-31,H2,H2,1,1,144,144,0.1,0.1,ai_work_redesign;cost_cutting;organizational_consolidation,cost_cutting,1,0,0,,complete,3
+layoff-2026-285,Chime,2026-07-31,2026-07-31,H2,H2,1,1,150,150,0.1,0.1,ai_work_redesign;cost_cutting;organizational_consolidation,ai_work_redesign;cost_cutting;organizational_consolidation,1,1,1,,complete,0
+layoff-2026-286,Lightspeed Commerce,2026-07-31,2026-07-31,H2,H2,1,1,100,100,0.03,0.03,ai_productivity;operational_efficiency;strategic_priorities,ai_productivity;operational_efficiency;strategic_priorities,1,1,1,,complete,1
+layoff-2026-287,Reforged Labs,2026-07-31,2026-07-31,H2,H2,1,1,,,1,1,ai_market_disruption;shutdown,ai_market_disruption;financial_distress;shutdown,1,1,1,,complete,1
+layoff-2026-288,Sparkgeo,2026-08-01,2026-08-01,H2,H2,1,1,,,,,ai_market_disruption;demand_decline;strategic_pivot,ai_market_disruption;demand_decline;market_conditions;strategic_pivot,1,1,1,,partial,1
+layoff-2026-289,FalconX,2026-08-03,2026-08-03,H2,H2,1,1,,,0.1,0.1,market_conditions;strategic_pivot;strategic_priorities,market_conditions;strategic_pivot;strategic_priorities,0,0,0,,partial,3
+layoff-2026-290,80 Acres Farms,2026-08-04,2026-08-04,H2,H2,1,1,,300,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,complete,2
+layoff-2026-291,Nutanix,2026-08-04,2026-08-04,H2,H2,1,1,,,0.05,0.05,ai_investment_reallocation;operational_efficiency;organizational_realignment,ai_investment_reallocation;operational_efficiency;organizational_realignment,1,1,1,,complete,0
+layoff-2026-292,Zillow,2026-08-04,2026-08-04,H2,H2,1,1,500,500,0.07,0.07,cost_cutting,cost_cutting;organizational_realignment;performance_cull,0,0,0,,complete,4
+layoff-2026-293,jalebi.io,2026-08-04,2026-08-04,H2,H2,1,1,,,1,1,shutdown,shutdown,0,0,0,,partial,0
+layoff-2026-294,Etsy,2026-08-05,2026-08-05,H2,H2,1,1,220,220,0.12,0.12,organizational_consolidation,organizational_consolidation;strategic_priorities,0,0,0,,complete,2
+layoff-2026-295,Google,2026-08-05,2026-07-08,H2,H2,1,1,52,52,,,,,0,0,0,,partial,2
+layoff-2026-296,LegalZoom,2026-08-05,2026-08-05,H2,H2,1,1,,,0.13,0.13,ai_transition;cost_cutting,ai_market_disruption;cost_cutting;organizational_realignment,1,1,1,,partial,5
+layoff-2026-297,Proof of Play,2026-08-05,2026-08-05,H2,H2,1,1,,,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,partial,1
+layoff-2026-298,Dinii,2026-08-06,2025-06-30,H2,H1,0,0,,,,,ai_productivity;ai_work_redesign,ai_productivity;ai_work_redesign,1,1,1,,partial,3
+layoff-2026-299,Infineon,2026-08-06,2026-08-06,H2,H2,1,1,98,98,,,unit_closure;work_relocation,unit_closure;work_relocation,0,0,0,,partial,0
+layoff-2026-300,TikTok,2026-08-06,2026-08-06,H2,H2,1,1,250,250,,,ai_transition;operational_efficiency;unit_closure,ai_transition;operational_efficiency;organizational_realignment;unit_closure,1,1,0,,complete,3
+layoff-2026-301,Salesforce,2026-08-07,2026-08-07,H2,H2,1,1,133,133,,,,,0,0,0,,partial,2
+layoff-2026-302,VideoAmp,2026-08-07,2026-08-07,H2,H2,1,1,50,50,0.2,0.2,ai_investment_reallocation;organizational_consolidation,ai_investment_reallocation;ai_substitution;organizational_consolidation,1,1,1,,complete,2
+layoff-2026-303,ClimateAI,2026-08-08,2026-08-08,H2,H2,1,1,,,1,1,market_conditions;shutdown,market_conditions;shutdown,0,0,0,,complete,0
+layoff-2026-304,N-able Technologies,2026-08-10,2026-08-10,H2,H2,1,1,120,120,0.06,0.06,ai_productivity;cost_cutting;strategic_priorities,ai_productivity;cost_cutting;strategic_priorities,1,1,1,,complete,3
+layoff-2026-305,Rapid7,2026-08-10,2026-08-10,H2,H2,1,1,313,300,0.12,0.12,ai_investment_reallocation;cost_cutting;strategic_priorities,ai_investment_reallocation;cost_cutting;operational_efficiency;strategic_priorities,1,1,1,,complete,4
+layoff-2026-306,Validient,2026-08-10,2026-08-10,H2,H2,1,1,,,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,partial,0
+layoff-2026-307,LinkedIn,2026-08-11,2026-08-11,H2,H2,1,1,50,50,,,strategic_priorities;unit_closure,strategic_priorities;unit_closure,0,0,0,,complete,2
+layoff-2026-308,Bitwise,2026-08-12,2026-08-12,H2,H2,1,1,25,25,0.14,0.14,market_conditions,market_conditions,0,0,0,,complete,0
+layoff-2026-309,Convictional,2026-08-12,2026-08-12,H2,H2,1,1,14,14,1,1,shutdown,financial_distress;shutdown,0,0,0,,complete,1
+layoff-2026-310,Anaconda,2026-08-13,2026-08-13,H2,H2,1,1,,,0.14,0.14,ai_productivity;organizational_consolidation;strategic_priorities,ai_productivity;organizational_consolidation;strategic_priorities,1,1,1,,partial,0
+layoff-2026-311,Netflix,2026-08-13,2026-08-13,H2,H2,1,1,,,,,strategic_pivot;unit_closure,strategic_pivot;unit_closure,0,0,0,,complete,0
+layoff-2026-312,Pentera,2026-08-17,2026-08-17,H2,H2,1,1,60,60,0.14,0.14,ai_transition;strategic_pivot,ai_market_disruption;strategic_pivot,1,1,1,,complete,2
+layoff-2026-313,Relay,2026-08-17,2026-07-17,H2,H2,1,1,,,1,1,shutdown,shutdown,0,0,0,,complete,2
+layoff-2026-314,BlocPower,2026-08-19,2026-08-19,H2,H2,1,1,,,1,1,financial_distress;shutdown,financial_distress;market_conditions;shutdown,0,0,0,,complete,1
+layoff-2026-315,Motive,2026-08-19,2026-08-19,H2,H2,1,1,251,251,0.05,0.05,,,0,0,0,,insufficient,0
+layoff-2026-316,Qualtrics,2026-08-19,2026-08-19,H2,H2,1,1,117,117,,,m_and_a;organizational_consolidation,m_and_a;organizational_consolidation,0,0,0,,complete,1
+layoff-2026-317,TikTok,2026-08-19,2026-08-19,H2,H2,1,1,75,75,,,organizational_realignment,organizational_realignment,0,0,0,,complete,1
+layoff-2026-318,Vast,2026-08-19,2026-08-19,H2,H2,1,1,46,46,0.04,0.04,performance_cull,performance_cull,0,0,0,,complete,1
+layoff-2026-319,Apple,2026-08-21,2026-08-21,H2,H2,1,1,200,200,,,ai_investment_reallocation;ai_work_redesign;cost_cutting;strategic_pivot;strategic_priorities,ai_investment_reallocation;ai_work_redesign;cost_cutting;demand_decline;organizational_realignment;strategic_pivot;unit_closure,1,1,1,,complete,6
+layoff-2026-320,Wi-Charge,2026-08-23,2026-08-23,H2,H2,1,1,,,1,1,financial_distress;shutdown,demand_decline;financial_distress;shutdown,0,0,0,,complete,1
+layoff-2026-321,Minimus,2026-08-24,2026-08-24,H2,H2,1,1,,,1,1,financial_distress;shutdown,financial_distress;market_conditions;shutdown,0,0,0,,complete,1
+layoff-2026-322,SanDisk,2026-08-24,2026-08-24,H2,H2,1,1,,,,,work_relocation,work_relocation,0,0,0,,partial,1
+layoff-2026-323,MonieWorld,2026-08-26,2026-08-26,H2,H2,0,0,,,,,market_exit;strategic_pivot;unit_closure,market_exit;strategic_pivot;unit_closure,0,0,0,,partial,3
+layoff-2026-324,PagerDuty,2026-08-26,2026-08-26,H2,H2,1,1,,,0.15,0.15,ai_substitution;cost_cutting;strategic_priorities,ai_substitution;cost_cutting;organizational_realignment;strategic_priorities,1,1,1,,complete,2
+layoff-2026-325,Even Healthcare,2026-08-27,2026-08-27,H2,H2,1,1,350,350,0.3,,cost_cutting;strategic_pivot,cost_cutting;strategic_pivot,0,0,0,,partial,1
+layoff-2026-326,Cubic3,2026-08-28,2026-08-28,H2,H2,1,1,70,70,,,ai_transition;market_conditions,ai_transition;market_conditions,1,1,1,,partial,3
+layoff-2026-327,Amazon,2026-08-31,2026-08-31,H2,H2,1,1,121,121,,,,,0,0,0,,complete,1
+layoff-2026-328,Bitsmedia,2026-08-31,2026-08-31,H2,H2,1,1,21,21,,,organizational_realignment;strategic_priorities,cost_cutting;operational_efficiency;strategic_priorities,0,0,0,,partial,5
+layoff-2026-329,PayPal,2026-08-31,2026-08-31,H2,H2,0,0,164,164,,,cost_cutting;organizational_consolidation;organizational_realignment,cost_cutting;organizational_consolidation;organizational_realignment,0,0,0,layoff-2026-126,complete,0
+layoff-2026-330,Satvacart,2026-08-31,2026-08-31,H2,H2,1,1,,,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,complete,0
+layoff-2026-331,Zomato,2026-08-31,2026-08-31,H2,H2,1,1,250,250,,,organizational_consolidation;unit_closure;work_relocation,organizational_consolidation;unit_closure;work_relocation,0,0,0,,complete,2
+layoff-2026-332,Amazon,2026-09-01,2026-08-28,H2,H2,1,1,148,148,,,,,0,0,0,,partial,1
+layoff-2026-333,Ascent Funding,2026-09-01,2026-09-01,H2,H2,1,1,,,0.17,0.17,,,0,0,0,,complete,0
+layoff-2026-334,Synopsys,2026-09-01,2026-09-01,H2,H2,1,1,128,128,,,,m_and_a,0,0,0,,complete,3
+layoff-2026-335,Wonder,2026-09-01,2026-09-01,H2,H2,1,1,150,150,0.07,0.07,ipo_prep;strategic_priorities,ipo_prep;strategic_priorities,0,0,0,,complete,0
+layoff-2026-336,Bitvavo,2026-09-02,2026-09-02,H2,H2,1,1,,,,,organizational_realignment,,0,0,0,,insufficient,2
+layoff-2026-337,Bizzabo,2026-09-02,2026-09-02,H2,H2,1,1,,,,,organizational_realignment,organizational_realignment,0,0,0,,complete,0
+layoff-2026-338,PayPal,2026-09-02,2026-09-02,H2,H2,0,0,220,220,,,cost_cutting;organizational_realignment,cost_cutting;organizational_realignment,0,0,0,layoff-2026-126,complete,0
+layoff-2026-339,Uber,2026-09-02,2026-09-02,H2,H2,1,1,3300,3300,0.1,0.1,cost_cutting;organizational_consolidation;strategic_priorities,cost_cutting;organizational_consolidation;strategic_priorities,0,0,0,,complete,3
+layoff-2026-340,Hale,2026-09-03,2026-09-03,H2,H2,1,1,,,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,complete,0
+layoff-2026-341,Orionx,2026-09-03,2026-09-03,H2,H2,1,1,,,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,insufficient,3
+layoff-2026-342,PayPal,2026-09-03,2026-09-03,H2,H2,0,0,251,251,,,cost_cutting,ai_transition;cost_cutting,0,1,1,layoff-2026-126,partial,1
+layoff-2026-343,The Trade Desk,2026-09-03,2026-09-03,H2,H2,1,1,585,585,0.15,0.15,ai_investment_reallocation;cost_cutting;organizational_realignment,ai_investment_reallocation;cost_cutting;organizational_realignment;strategic_priorities,1,1,1,,complete,4
+layoff-2026-344,Zscaler,2026-09-03,2026-09-03,H2,H2,1,1,,,0.03,0.03,ai_investment_reallocation,ai_investment_reallocation;strategic_priorities,1,1,1,,complete,1
+layoff-2026-345,PayPal,2026-09-06,2026-09-02,H2,H2,0,0,70,70,,,cost_cutting;organizational_realignment,ai_transition;cost_cutting;organizational_consolidation;organizational_realignment,0,1,1,layoff-2026-126,complete,3
+layoff-2026-346,Neo Financial,2026-09-08,2026-09-08,H2,H2,1,1,102,102,0.1,0.1,operational_efficiency;strategic_priorities,operational_efficiency;strategic_priorities,0,0,0,,complete,2
+layoff-2026-347,Samsung,2026-09-08,2026-09-08,H2,H2,1,1,80,,,,cost_cutting;demand_decline;organizational_consolidation,cost_cutting;demand_decline;organizational_consolidation,0,0,0,,partial,3
+layoff-2026-348,Booksy,2026-09-10,2026-09-10,H2,H2,1,1,200,200,0.2,0.2,ai_transition;operational_efficiency;strategic_priorities,ai_transition;operational_efficiency;strategic_priorities,1,1,1,,complete,0
+layoff-2026-349,PhonePe,2026-09-10,2026-09-10,H2,H2,1,1,7,,,,cost_cutting;unit_closure;work_relocation,cost_cutting;organizational_consolidation;unit_closure;work_relocation,0,0,0,,partial,3
+layoff-2026-350,Bitcoin Suisse,2026-09-11,2026-09-11,H2,H2,1,1,60,60,,,ai_productivity;cost_cutting;strategic_pivot;work_relocation,ai_productivity;cost_cutting;strategic_pivot;unit_closure;work_relocation,1,1,1,,complete,2
+layoff-2026-351,Oracle,2026-09-14,2026-09-14,H2,H2,1,1,,,,,ai_investment_reallocation;cost_cutting;organizational_realignment,ai_investment_reallocation;cost_cutting;operational_efficiency;organizational_realignment,1,1,1,,complete,4
+layoff-2026-352,Twiga,2026-09-14,2026-09-14,H2,H2,0,0,,,,,financial_distress,financial_distress,0,0,0,,partial,1
+layoff-2026-353,Pulley,2026-09-15,2026-09-15,H2,H2,1,1,,,1,1,shutdown,shutdown,0,0,0,,partial,0
+layoff-2026-354,Bluevine,2026-09-17,2026-09-17,H2,H2,1,1,80,80,,,,performance_cull,0,0,0,,partial,1
+layoff-2026-355,Trustly,2026-09-17,2026-09-17,H2,H2,1,1,200,200,0.25,0.25,organizational_consolidation;strategic_priorities,market_conditions;organizational_consolidation;strategic_priorities,0,0,0,,complete,1
+layoff-2026-356,Apple,2026-09-21,2026-09-21,H2,H2,1,1,,,,,cost_cutting,cost_cutting;strategic_pivot,0,0,0,,partial,1
+layoff-2026-357,Expedia,2026-09-22,2026-09-22,H2,H2,1,1,58,58,,,organizational_realignment,organizational_realignment;work_relocation,0,0,0,,complete,2
+layoff-2026-358,Microsoft,2026-09-22,2026-09-22,H2,H2,0,0,500,500,,,organizational_consolidation;strategic_pivot,cost_cutting;organizational_consolidation;strategic_pivot,0,0,0,layoff-2026-163,complete,3
+layoff-2026-359,Intel,2026-09-23,2026-09-18,H2,H2,1,1,52,52,,,,organizational_consolidation,0,0,0,,complete,3
+layoff-2026-360,Thinkific,2026-09-23,2026-09-23,H2,H2,1,1,96,96,0.3,0.3,cost_cutting;strategic_pivot,cost_cutting;market_exit;strategic_pivot,0,0,0,,complete,3
+layoff-2026-361,Klaviyo,2026-09-28,2026-09-28,H2,H2,1,1,,,,,organizational_realignment,organizational_realignment,0,0,0,,insufficient,2
+layoff-2026-362,Workday,2026-09-29,2026-09-29,H2,H2,1,1,525,525,0.025,0.025,strategic_priorities,strategic_priorities,0,0,0,,complete,3
+layoff-2026-363,Blaize,2026-09-30,2026-09-30,H2,H2,1,1,,,0.26,0.26,cost_cutting;strategic_priorities,cost_cutting;strategic_priorities,0,0,0,,complete,0
+layoff-2026-364,Workday,2026-10-01,2026-10-01,H2,H2,0,0,80,80,,,strategic_priorities,strategic_priorities,0,0,0,layoff-2026-362,complete,0
+layoff-2026-365,Anchorage Digital,2026-10-02,2026-10-02,H2,H2,1,1,,,0.17,0.17,market_conditions,cost_cutting;market_conditions,0,0,0,,partial,1
+layoff-2026-366,Hubspot,2026-10-06,2026-10-06,H2,H2,1,1,660,660,0.07,0.07,ai_transition;organizational_consolidation;strategic_pivot,ai_transition;organizational_consolidation;strategic_pivot;strategic_priorities,1,1,1,,complete,1
+layoff-2026-367,Amazon,2026-10-07,2026-10-07,H2,H2,1,1,,,,,organizational_realignment,organizational_realignment;strategic_priorities,0,0,0,,complete,2
+layoff-2026-368,Hopper,2026-10-07,2026-10-07,H2,H2,1,1,,,,,market_conditions;organizational_realignment,organizational_realignment,0,0,0,,partial,2
+layoff-2026-369,Flock Safety,2026-10-08,2026-09-18,H2,H2,1,1,270,270,0.18,0.18,strategic_priorities,cost_cutting;lost_contract;strategic_priorities,0,0,0,,complete,4
+layoff-2026-370,HoneyBook,2026-10-08,2026-10-08,H2,H2,1,1,35,35,0.14,0.14,ai_transition,ai_work_redesign;organizational_realignment,1,1,1,,complete,5
+layoff-2026-371,Airtable,2026-10-12,2026-10-12,H2,H2,1,1,,190,,,m_and_a;organizational_realignment,m_and_a;organizational_realignment,0,0,0,,complete,2
+layoff-2026-372,YoLa Fresh,2026-10-12,2026-10-12,H2,H2,1,1,,,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,partial,0
+layoff-2026-373,Character.AI,2026-10-13,2026-10-13,H2,H2,0,0,,,,,financial_distress,financial_distress,0,0,0,,partial,1
+layoff-2026-374,Lightspeed Commerce,2026-10-13,2026-10-13,H2,H2,1,1,,,,,cost_cutting;operational_efficiency,cost_cutting;operational_efficiency;strategic_priorities,0,0,0,,complete,4
+layoff-2026-375,ShipHero,2026-10-13,2026-10-13,H2,H2,1,1,30,30,,,organizational_consolidation;strategic_priorities,organizational_consolidation;strategic_priorities,0,0,0,,complete,2
+layoff-2026-376,XM Cyber,2026-10-13,2026-10-13,H2,H2,1,1,250,250,0.62,0.62,m_and_a,m_and_a,0,0,0,,complete,3
+layoff-2026-377,Netflix,2026-10-14,2026-10-14,H2,H2,1,1,1000,1000,0.06,0.06,organizational_realignment;strategic_priorities,organizational_realignment;strategic_priorities,0,0,0,,complete,1
+layoff-2026-378,TomTom,2026-10-15,2026-10-15,H2,H2,1,1,200,200,,,cost_cutting;organizational_consolidation,cost_cutting;organizational_consolidation;strategic_priorities,0,0,0,,complete,2
+layoff-2026-379,Headspace,2026-10-16,2026-10-16,H2,H2,1,1,,,,,m_and_a;organizational_consolidation,m_and_a;organizational_consolidation,0,0,0,,complete,1
+layoff-2026-380,Carbon Robotics,2026-10-19,2026-10-19,H2,H2,1,1,,,,,cost_cutting;market_conditions,cost_cutting;market_conditions,0,0,0,,complete,0
+layoff-2026-381,Basis Technologies,2026-10-20,2026-10-20,H2,H2,1,1,79,79,0.1,0.1,ai_work_redesign,ai_work_redesign,1,1,1,,partial,1
+layoff-2026-382,Dialpad,2026-10-20,2026-10-20,H2,H2,1,1,200,200,,,,,0,0,0,,insufficient,0
+layoff-2026-383,PandaDoc,2026-10-20,2026-10-20,H2,H2,1,1,,103,,0.12,strategic_priorities,strategic_priorities,0,0,0,,partial,2
+layoff-2026-384,Qualcomm,2026-10-20,2026-10-20,H2,H2,1,1,,,,,performance_cull,organizational_realignment;performance_cull,0,0,0,,complete,2
+layoff-2026-385,Automattic,2026-10-21,2026-10-21,H2,H2,1,1,,,,,organizational_realignment,organizational_realignment,0,0,0,,partial,3
+layoff-2026-386,Electronic Arts,2026-10-21,2026-10-21,H2,H2,1,1,400,400,0.03,0.03,cost_cutting;strategic_pivot;unit_closure,cost_cutting;strategic_pivot;strategic_priorities;unit_closure,0,0,0,,complete,2
+layoff-2026-387,Vermont Information Processing,2026-10-21,2026-10-21,H2,H2,1,1,66,66,,,ai_transition;organizational_realignment,ai_transition;operational_efficiency;organizational_realignment,1,1,1,,complete,1
+layoff-2026-388,eBay,2026-10-21,2026-10-21,H2,H2,1,1,1000,1000,0.09,0.09,cost_cutting;operational_efficiency;strategic_priorities,operational_efficiency;strategic_priorities,0,0,0,,complete,2
+layoff-2026-389,Loop,2026-10-22,2026-10-22,H2,H2,1,1,63,63,,,organizational_consolidation;strategic_priorities,organizational_consolidation;strategic_priorities,0,0,0,,partial,0
+layoff-2026-390,Instacart,2026-10-26,2026-10-26,H2,H2,1,1,,,,,strategic_pivot;unit_closure,strategic_pivot;unit_closure,0,0,0,,partial,2
+layoff-2026-391,SolarEdge,2026-10-26,2026-10-26,H2,H2,1,1,200,200,,0.1,cost_cutting;demand_decline;market_exit;strategic_pivot,cost_cutting;demand_decline;market_exit;strategic_pivot,0,0,0,,partial,3
+layoff-2026-392,Front,2026-10-27,2026-10-27,H2,H2,1,1,,53,,,strategic_priorities,strategic_priorities,0,0,0,,complete,2
+layoff-2026-393,Amazon,2026-10-28,2026-10-28,H2,H2,1,1,250,250,,,operational_efficiency;strategic_priorities,operational_efficiency;strategic_priorities,0,0,0,,complete,0
+layoff-2026-394,Dropbox,2026-10-28,2026-10-28,H2,H2,1,1,200,200,0.09,0.09,organizational_realignment;strategic_priorities,organizational_realignment;strategic_priorities,0,0,0,,complete,1
+layoff-2026-395,Innodata,2026-10-29,2026-10-29,H2,H2,1,1,550,550,,,lost_contract,lost_contract,0,0,0,,complete,1
+layoff-2026-396,Pipedrive,2026-10-29,2026-10-29,H2,H2,1,1,267,267,,,ai_market_disruption;demand_decline;organizational_consolidation;strategic_pivot;unit_closure,ai_market_disruption;demand_decline;organizational_consolidation;strategic_pivot;unit_closure,1,1,1,,complete,2
+layoff-2026-397,Ollie,2026-10-30,2026-10-30,H2,H2,1,1,,,1,1,financial_distress;shutdown,ai_market_disruption;financial_distress;shutdown,0,1,1,,complete,1
+layoff-2026-398,Atera,2026-11-02,2026-11-02,H2,H2,1,1,30,30,0.1,0.1,ai_investment_reallocation;operational_efficiency,ai_investment_reallocation;cost_cutting;operational_efficiency,1,1,1,,complete,3
+layoff-2026-399,Netflix,2026-11-02,2026-11-02,H2,H2,0,0,,,,,organizational_realignment;strategic_priorities,organizational_realignment;strategic_priorities,0,0,0,layoff-2026-377,complete,0
+layoff-2026-400,SUSE,2026-11-02,2026-11-02,H2,H2,1,1,190,190,0.1,0.1,ai_substitution;ai_work_redesign;cost_cutting,ai_substitution;ai_work_redesign;cost_cutting;strategic_priorities,1,1,1,,complete,2
+layoff-2026-401,Squarespace,2026-11-02,2026-11-02,H2,H2,1,1,300,300,0.19,0.19,organizational_consolidation,organizational_realignment;strategic_priorities,0,0,0,,complete,4
+layoff-2026-402,Xtend,2026-11-02,2026-11-02,H2,H2,1,1,,,0.1,0.1,cost_cutting,cost_cutting,0,0,0,,complete,1
+layoff-2026-403,Angi,2026-11-03,2026-11-03,H2,H2,1,1,300,300,,,cost_cutting;organizational_consolidation,cost_cutting;organizational_realignment,0,0,0,,partial,3
+layoff-2026-404,Canva,2026-11-03,2026-11-03,H2,H2,1,1,,,,,organizational_consolidation;work_relocation,organizational_consolidation;work_relocation,0,0,0,,complete,1
+layoff-2026-405,Fiserv,2026-11-03,2026-11-03,H2,H2,1,1,3000,3000,,,cost_cutting,cost_cutting,0,0,0,,complete,1
+layoff-2026-406,Nice,2026-11-03,2026-11-03,H2,H2,1,1,500,500,0.05,0.05,ai_investment_reallocation;ai_market_disruption;organizational_consolidation,ai_investment_reallocation;ai_market_disruption;ai_productivity;operational_efficiency;organizational_consolidation,1,1,1,,complete,2
+layoff-2026-407,Block,2026-11-04,2026-11-04,H2,H2,1,1,,,,,organizational_realignment,operational_efficiency;organizational_realignment,0,0,0,,complete,3
+layoff-2026-408,Circle,2026-11-04,2026-11-04,H2,H2,1,1,,,0.05,0.05,organizational_realignment,organizational_realignment,0,0,0,,complete,0
+layoff-2026-409,Explorium,2026-11-04,2026-11-04,H2,H2,1,1,,,1,1,financial_distress;shutdown,ai_market_disruption;financial_distress;shutdown,0,1,1,,complete,1
+layoff-2026-410,Heidi Health,2026-11-04,2026-11-04,H2,H2,1,1,108,108,0.18,0.18,strategic_priorities,organizational_consolidation;overhiring_correction;strategic_priorities,0,0,0,,complete,3
+layoff-2026-411,Phunware,2026-11-04,2026-11-04,H2,H2,1,1,8,8,0.26,0.26,cost_cutting,cost_cutting,0,0,0,,partial,0
+layoff-2026-412,Bria,2026-11-05,2026-11-05,H2,H2,1,1,20,20,0.33,0.33,ai_productivity;ai_substitution;organizational_consolidation;strategic_pivot,ai_substitution;operational_efficiency;organizational_consolidation;strategic_pivot;work_relocation,1,1,1,,complete,5
+layoff-2026-413,SoundHound,2026-11-05,2026-11-05,H2,H2,1,1,,,0.27,0.27,cost_cutting;m_and_a,cost_cutting;m_and_a,0,0,0,,partial,1
+layoff-2026-414,Abridge,2026-11-06,2026-11-06,H2,H2,1,1,,,,,organizational_consolidation,organizational_consolidation,0,0,0,,complete,0
+layoff-2026-415,ServiceNow,2026-11-06,2026-11-06,H2,H2,1,1,,62,,,ai_investment_reallocation;ai_productivity;operational_efficiency,ai_investment_reallocation;ai_productivity;operational_efficiency,1,1,1,,complete,2
+layoff-2026-416,Axonius,2026-11-09,2026-11-09,H2,H2,1,1,66,66,0.09,0.09,ai_work_redesign,ai_work_redesign,1,1,1,,complete,0
+layoff-2026-417,Coursera,2026-11-09,2026-11-09,H2,H2,1,1,,,0.1,0.1,cost_cutting;m_and_a,cost_cutting;m_and_a,0,0,0,,partial,1
+layoff-2026-418,Tastewise,2026-11-09,2026-11-09,H2,H2,1,1,,,,,organizational_realignment,organizational_realignment,0,0,0,,complete,0
+layoff-2026-419,Tripadvisor,2026-11-09,2026-11-04,H2,H2,1,1,275,275,0.17,0.17,cost_cutting;organizational_realignment;strategic_pivot,cost_cutting;organizational_realignment;strategic_pivot,0,0,0,,complete,5
+layoff-2026-420,Uber Freight,2026-11-10,2026-11-10,H2,H2,1,1,80,80,0.016,,organizational_consolidation,organizational_consolidation;strategic_priorities,0,0,0,,complete,3
+layoff-2026-421,Val Town,2026-11-10,2026-11-10,H2,H2,1,1,,,1,1,shutdown,financial_distress;shutdown,0,0,0,,partial,1
+layoff-2026-422,Innoviz,2026-11-11,2026-11-11,H2,H2,1,1,80,80,0.2,0.2,cost_cutting;demand_decline,cost_cutting;demand_decline,0,0,0,,complete,1
+layoff-2026-423,Polymarket,2026-11-11,2026-11-04,H2,H2,1,1,,,,,organizational_realignment,organizational_realignment,0,0,0,,complete,2
+layoff-2026-424,Qualcomm,2026-11-11,2026-11-11,H2,H2,0,0,1500,1500,,,operational_efficiency;performance_cull,operational_efficiency;organizational_realignment;performance_cull,0,0,0,layoff-2026-384,complete,3
+layoff-2026-425,Amdocs,2026-11-12,2026-11-12,H2,H2,0,0,,,0.1,0.1,ai_investment_reallocation;ai_transition;operational_efficiency,ai_investment_reallocation;cost_cutting;organizational_realignment,1,1,1,,complete,6
+layoff-2026-426,Gainsight,2026-11-12,2026-11-12,H2,H2,1,1,270,270,,,ai_productivity;ai_substitution;ai_work_redesign;strategic_pivot,ai_productivity;ai_substitution;ai_work_redesign;strategic_pivot,1,1,1,,complete,2
+layoff-2026-427,Marvell Technology,2026-11-12,2026-11-12,H2,H2,1,1,,,,,strategic_priorities,organizational_realignment,0,0,0,,complete,2
+layoff-2026-428,MegaETH,2026-11-13,2026-11-13,H2,H2,1,1,,,0.2,0.2,strategic_pivot,strategic_pivot,0,0,0,,complete,2
+layoff-2026-429,SpaceX,2026-11-13,2026-11-13,H2,H2,1,1,60,60,,,ai_investment_reallocation;strategic_pivot,ai_investment_reallocation;strategic_pivot,1,1,1,,partial,1
+layoff-2026-430,Zupee,2026-11-13,2026-10-16,H2,H2,1,1,,,1,1,financial_distress;regulatory;shutdown,financial_distress;regulatory;shutdown;strategic_pivot,0,0,0,,partial,5
+layoff-2026-431,Intel,2026-11-15,2026-11-15,H2,H2,0,0,57,57,,,operational_efficiency;strategic_priorities,operational_efficiency;strategic_priorities,0,0,0,layoff-2026-440,complete,2
+layoff-2026-432,eToro,2026-11-15,2026-11-15,H2,H2,1,0,,,,,,,0,0,0,,partial,2
+layoff-2026-433,Athenahealth,2026-11-16,2026-11-16,H2,H2,1,1,,,0.04,0.04,ai_transition;demand_decline;organizational_consolidation,ai_transition;demand_decline;organizational_consolidation,1,1,1,,complete,0
+layoff-2026-434,Cardlytics,2026-11-16,2026-11-16,H2,H2,1,1,30,30,0.15,0.15,cost_cutting,cost_cutting,0,0,0,,partial,0
+layoff-2026-435,Cellebrite,2026-11-16,2026-11-16,H2,H2,1,1,85,85,0.07,0.07,ai_investment_reallocation;cost_cutting;organizational_realignment,ai_investment_reallocation;cost_cutting;organizational_realignment,1,1,1,,complete,1
+layoff-2026-436,F-Secure,2026-11-16,2026-10-01,H2,H2,1,1,108,145,0.18,,ai_work_redesign;cost_cutting;strategic_pivot,ai_market_disruption;ai_work_redesign;cost_cutting;strategic_priorities,1,1,1,,complete,6
+layoff-2026-437,GoHealth,2026-09-03,2026-09-03,H2,H2,1,1,103,103,,,financial_distress,financial_distress;unit_closure,0,0,0,,complete,2
+layoff-2026-438,Mem,2026-11-16,2026-11-16,H2,H2,1,1,,,1,1,shutdown,shutdown,0,0,0,,partial,0
+layoff-2026-439,Bubble,2026-11-17,2026-11-17,H2,H2,1,1,,,,,ai_work_redesign;cost_cutting;organizational_realignment,ai_work_redesign;cost_cutting;organizational_realignment;strategic_priorities,1,1,1,,partial,1
+layoff-2026-440,Intel,2026-11-17,2026-11-17,H2,H2,1,1,,,,,cost_cutting;operational_efficiency,cost_cutting;operational_efficiency;organizational_consolidation,0,0,0,,complete,2
+layoff-2026-441,Salesforce,2026-11-17,2026-11-17,H2,H2,1,1,,,,,,,0,0,0,,partial,1
+layoff-2026-442,Tipalti,2026-11-18,2026-11-18,H2,H2,1,1,,,,,ai_investment_reallocation;strategic_pivot,ai_investment_reallocation,1,1,1,,complete,1
+layoff-2026-443,Yelp,2026-11-18,2026-11-18,H2,H2,1,1,,,0.05,0.05,ai_investment_reallocation;cost_cutting,ai_investment_reallocation;cost_cutting;demand_decline,1,1,1,,complete,1
+layoff-2026-444,Cisco,2026-11-19,2026-11-19,H2,H2,1,1,,,,,ai_transition;strategic_priorities,ai_transition;strategic_priorities,1,1,1,,complete,1
+layoff-2026-445,Crunchbase,2026-11-19,2026-11-19,H2,H2,1,1,67,67,,,,,0,0,0,,partial,0
+layoff-2026-446,Kuda,2026-11-19,2026-11-19,H2,H2,1,1,40,40,0.07,0.07,cost_cutting;regulatory,cost_cutting;regulatory,0,0,0,,complete,1
+layoff-2026-447,Calendly,2026-11-20,2026-11-20,H2,H2,1,1,77,77,0.23,0.23,,,0,0,0,,insufficient,0
+layoff-2026-448,Enphase Energy,2026-11-20,2026-11-20,H2,H2,1,1,320,320,0.12,0.12,ai_productivity;cost_cutting;demand_decline;organizational_consolidation;regulatory;work_relocation,ai_productivity;cost_cutting;demand_decline;organizational_consolidation;regulatory;work_relocation,1,1,1,,complete,4
+layoff-2026-449,Google,2026-11-23,2026-11-23,H2,H2,1,1,30,30,,,strategic_priorities,strategic_priorities,0,0,0,,complete,0
+layoff-2026-450,Gopuff,2026-11-23,2026-11-23,H2,H2,1,1,,,,,cost_cutting,cost_cutting,0,0,0,,insufficient,1
+layoff-2026-451,Skyscanner,2026-11-23,2026-11-23,H2,H2,1,1,150,150,0.1,0.1,ai_market_disruption;organizational_realignment,ai_market_disruption;market_conditions;operational_efficiency;organizational_realignment,1,1,1,,complete,6
+layoff-2026-452,ECAM,2026-11-25,2026-11-25,H2,H2,1,1,89,89,,,unit_closure,unit_closure,0,0,0,,insufficient,2
+layoff-2026-453,74Software,2026-11-26,2026-11-26,H2,H2,1,1,350,350,,,cost_cutting;organizational_consolidation;strategic_pivot,cost_cutting;organizational_consolidation;strategic_pivot,0,0,0,,complete,0
+layoff-2026-454,SAP,2026-11-27,2026-11-27,H2,H2,0,0,,10000,,,ai_transition,ai_transition,1,1,1,,partial,3
+layoff-2026-455,Swiggy,2026-11-27,2026-11-27,H2,H2,1,1,340,340,,,ai_transition;cost_cutting;organizational_consolidation,ai_transition;cost_cutting;organizational_consolidation,1,1,1,,partial,2
+layoff-2026-456,Rocket,2026-11-29,2026-11-29,H2,H2,1,1,,,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,complete,0
+layoff-2026-457,Automattic,2026-11-30,2026-11-30,H2,H2,1,1,30,30,,,,cost_cutting,0,0,0,,partial,2
+layoff-2026-458,PortSwigger,2026-11-30,2026-11-30,H2,H2,1,1,45,45,0.25,0.25,performance_cull,ai_transition;performance_cull,0,1,1,,complete,2
+layoff-2026-459,Teads,2026-11-30,2026-12-04,H2,H2,1,1,,260,0.17,0.17,cost_cutting;organizational_consolidation,ai_market_disruption;cost_cutting;demand_decline;financial_distress;organizational_consolidation,0,1,1,,partial,5
+layoff-2026-460,Amazon,2026-12-01,2026-12-01,H2,H2,1,1,,,,,organizational_realignment,organizational_realignment;strategic_priorities,0,0,0,,complete,1
+layoff-2026-461,Cisco,2026-12-01,2026-11-17,H2,H2,0,0,182,182,,,ai_transition;strategic_priorities,ai_transition;strategic_priorities,1,1,1,layoff-2026-444,complete,2
+layoff-2026-462,LinkedIn,2026-12-01,2026-12-01,H2,H2,1,1,70,70,,,,,0,0,0,,partial,1
+layoff-2026-463,Proposify,2026-12-01,2026-12-01,H2,H2,1,1,19,19,0.33,0.33,ai_market_disruption;cost_cutting;demand_decline,ai_market_disruption;demand_decline;financial_distress;market_conditions,1,1,1,,partial,3
+layoff-2026-464,Business Insider,2026-12-02,2026-12-02,H2,H2,1,1,,,0.25,0.25,ai_market_disruption;strategic_pivot,ai_market_disruption;demand_decline;strategic_pivot,1,1,1,,complete,2
+layoff-2026-465,FiscalNote,2026-12-02,2026-12-02,H2,H2,1,1,,,0.17,0.17,cost_cutting;strategic_priorities,cost_cutting;strategic_priorities,0,0,0,,partial,2
+layoff-2026-466,Flock Safety,2026-12-02,2026-12-02,H2,H2,1,1,391,391,0.28,0.28,cost_cutting;demand_decline,cost_cutting;demand_decline,0,0,0,,complete,2
+layoff-2026-467,Knightscope,2026-12-02,2026-12-02,H2,H2,1,1,,,0.35,,cost_cutting;organizational_consolidation,cost_cutting;financial_distress;organizational_consolidation,0,0,0,,complete,2
+layoff-2026-468,Playtika,2026-12-02,2026-12-02,H2,H2,1,1,375,375,0.15,0.15,ai_work_redesign;cost_cutting,ai_work_redesign;cost_cutting,1,1,1,,complete,0
+layoff-2026-469,Spinny,2026-12-02,2026-12-02,H2,H2,1,1,50,50,,,ai_productivity;ai_substitution,ai_productivity;ai_substitution,1,1,1,,complete,0
+layoff-2026-470,ASML,2026-12-03,2026-12-03,H2,H2,0,0,441,441,,,organizational_consolidation,organizational_consolidation,0,0,0,layoff-2026-025,complete,1
+layoff-2026-471,TechCrunch,2026-12-03,2026-12-03,H2,H2,1,1,,,,,,,0,0,0,,partial,0
+layoff-2026-472,Scale AI,2026-12-04,2026-12-04,H2,H2,1,1,,,,,organizational_realignment,organizational_realignment,0,0,0,,complete,0
+layoff-2026-473,Vertex,2026-12-04,2026-12-04,H2,H2,1,1,140,140,0.08,0.08,,,0,0,0,,partial,0
+layoff-2026-474,Anything,2026-12-06,2026-12-06,H2,H2,0,0,,,,,strategic_pivot,strategic_pivot,0,0,0,,partial,1
+layoff-2026-475,Magic Leap,2026-12-07,2026-12-07,H2,H2,0,0,,,,,strategic_pivot,strategic_pivot,0,0,0,,partial,2
+layoff-2026-476,Miro,2026-12-07,2026-12-07,H2,H2,1,1,,,,,operational_efficiency,m_and_a;operational_efficiency;organizational_realignment,0,0,0,,partial,3
+layoff-2026-477,IBM,2026-12-08,2026-12-08,H2,H2,1,1,230,230,,,ai_substitution;strategic_priorities;work_relocation,ai_substitution;strategic_priorities;work_relocation,1,1,1,,partial,2
+layoff-2026-478,Moon Active,2026-12-09,2026-12-09,H2,H2,1,1,200,200,0.1,0.1,market_conditions;operational_efficiency;strategic_priorities,market_conditions;operational_efficiency;strategic_priorities,0,0,0,,complete,0
+layoff-2026-479,Spotify,2026-12-09,2026-12-09,H2,H2,1,1,400,400,0.05,0.05,ai_transition;organizational_consolidation;strategic_priorities;work_relocation,ai_transition;market_conditions;organizational_consolidation;organizational_realignment;strategic_priorities;work_relocation,1,1,1,,complete,5
+layoff-2026-480,PushPress,2026-12-01,2026-12-01,H2,H2,1,1,36,36,0.3,0.3,organizational_consolidation;strategic_pivot,organizational_consolidation;strategic_pivot,0,0,0,,partial,0
+layoff-2026-481,Radial,2026-12-14,2026-12-14,H2,H2,1,1,80,80,,,m_and_a;organizational_consolidation,m_and_a;organizational_consolidation,0,0,0,,complete,1
+layoff-2026-482,Vanta,2026-12-15,2026-12-15,H2,H2,1,1,,,0.16,0.16,ai_productivity;organizational_consolidation;overhiring_correction,ai_productivity;organizational_consolidation;overhiring_correction,1,1,1,,complete,5
+layoff-2026-483,PowerSchool,2026-12-16,2026-12-16,H2,H2,1,1,,,,,cost_cutting;organizational_consolidation,cost_cutting;market_conditions;organizational_consolidation,0,0,0,,complete,3
+layoff-2026-484,Sitch,2026-12-16,2026-12-16,H2,H2,1,1,,,1,1,shutdown,shutdown,0,0,0,,complete,0
+layoff-2026-485,Beyond Meat,2026-12-18,2026-12-18,H2,H2,1,1,38,38,0.07,0.07,cost_cutting,cost_cutting,0,0,0,,complete,0
+layoff-2026-486,Flash AI,2026-12-21,2026-12-21,H2,H2,1,1,,,1,1,financial_distress;shutdown,financial_distress;shutdown,0,0,0,,complete,1
+layoff-2026-487,Rail Vision,2026-12-21,2026-12-17,H2,H2,1,1,,,,,cost_cutting;strategic_pivot,cost_cutting;strategic_pivot,0,0,0,,complete,1
+layoff-2026-488,UniUni,2026-12-21,2026-12-21,H2,H2,0,0,,,,,financial_distress;unit_closure,financial_distress;unit_closure,0,0,0,,partial,1
+layoff-2026-489,Vertex,2026-04-28,2026-04-28,H1,H1,0,0,170,170,0.09,0.09,ai_transition;operational_efficiency;strategic_priorities,ai_investment_reallocation;cost_cutting;market_conditions;operational_efficiency,1,1,1,,partial,5
+layoff-2026-490,ChargePoint,2026-03-31,2026-03-31,H1,H1,0,0,146,146,0.1,0.1,cost_cutting,cost_cutting,0,0,0,,complete,0
+layoff-2026-491,Wonder,2026-09-16,2026-09-16,H2,H2,0,0,533,533,,,organizational_consolidation;unit_closure;work_relocation,organizational_consolidation;unit_closure;work_relocation,0,0,0,,complete,2

@@ -1,0 +1,1352 @@
+[
+ {
+  "key": "K7663",
+  "company": "Magic Leap",
+  "event": {
+   "event_date": "2026-12-07",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 350,
+    "pct": null
+   },
+   "starting_link": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters",
+   "other_events_same_company": [
+    {
+     "key": "K1951",
+     "date": "2026-07-20",
+     "laid_off": 193
+    }
+   ]
+  },
+  "links": [
+   "https://www.warntracker.com/layoff/magic-leap-2026-12-01",
+   "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters",
+   "https://www.whatjobs.com/news/magic-leap-has-cut-more-than-350-jobs-in-2026-filings-show/",
+   "https://startupfortune.com/magic-leap-layoffs-pass-350-as-saudi-arabias-ar-bet-loses-its-footing/",
+   "https://roadtovr.com/magic-leap-lay-off-2026-waveguide-pivot/"
+  ],
+  "items": [
+   {
+    "item": "attribution:strategic_pivot",
+    "A": {
+     "code": "strategic_pivot",
+     "summary": "WhatJobs reads the cuts as following the move from selling its own devices to selling components.",
+     "attribution": "reported_inference",
+     "source_url": "https://www.whatjobs.com/news/magic-leap-has-cut-more-than-350-jobs-in-2026-filings-show/"
+    },
+    "B": {
+     "code": "strategic_pivot",
+     "summary": "Road to VR reports the July mass layoff came amid the shift from first-party headsets to supplying waveguides; this accounts for the largest part of the year total.",
+     "attribution": "press_reported",
+     "source_url": "https://roadtovr.com/magic-leap-lay-off-2026-waveguide-pivot/"
+    }
+   },
+   {
+    "item": "laid_off",
+    "A": 350,
+    "B": null
+   }
+  ]
+ },
+ {
+  "key": "K7120",
+  "company": "Intel",
+  "event": {
+   "event_date": "2026-07-20",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://www.oregonlive.com/silicon-forest/2026/07/intel-plans-fresh-layoffs-this-time-in-its-data-center-group.html",
+   "other_events_same_company": [
+    {
+     "key": "K2295",
+     "date": "2026-09-23",
+     "laid_off": 52
+    },
+    {
+     "key": "K6262",
+     "date": "2026-11-15",
+     "laid_off": 57
+    },
+    {
+     "key": "K3953",
+     "date": "2026-11-17",
+     "laid_off": null
+    }
+   ]
+  },
+  "links": [
+   "https://www.trendforce.com/news/2026/07/30/news-intel-reportedly-to-cut-103-jobs-in-mid-august-after-dcai-layoff-news-emerges/",
+   "https://www.kjzz.org/business/2026-07-21/intel-announces-data-center-group-layoffs-ahead-of-earnings-call",
+   "https://www.datacenterknowledge.com/management/intel-layoffs-show-data-center-workers-aren-t-immune-to-corporate-job-cuts",
+   "https://news.bloomberglaw.com/daily-labor-report/intel-rallies-after-saying-itll-make-more-headcount-reductions",
+   "https://www.thehrdigest.com/2026-job-cuts-whats-driving-todays-intel-layoffs/",
+   "https://newsroom.intel.com/",
+   "https://www.oregonlive.com/silicon-forest/2026/07/intel-plans-fresh-layoffs-this-time-in-its-data-center-group.html",
+   "https://www.trendforce.com/news/2026/07/21/news-intel-reportedly-plans-data-center-and-ai-group-layoffs-despite-the-units-22-1q26-revenue-growth/"
+  ],
+  "items": [
+   {
+    "item": "reason:cost_cutting",
+    "A": "not recorded",
+    "B": {
+     "code": "cost_cutting",
+     "summary": "Bloomberg reports the cuts aim to reduce costs.",
+     "attribution": "press_reported",
+     "source_url": "https://news.bloomberglaw.com/daily-labor-report/intel-rallies-after-saying-itll-make-more-headcount-reductions"
+    }
+   },
+   {
+    "item": "reason:operational_efficiency",
+    "A": "not recorded",
+    "B": {
+     "code": "operational_efficiency",
+     "summary": "Intel cites becoming more focused and efficient.",
+     "attribution": "company_stated",
+     "source_url": "https://www.datacenterknowledge.com/management/intel-layoffs-show-data-center-workers-aren-t-immune-to-corporate-job-cuts"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K9244",
+  "company": "Teads",
+  "event": {
+   "event_date": "2026-11-30",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.17
+   },
+   "starting_link": "https://www.sec.gov/Archives/edgar/data/1454938/000145493826000081/tead-20261130.htm",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://business-news-today.com/teads-cuts-17-of-workforce-as-revenue-falls-26-can-60m-savings-prevent-a-deeper-crisis/",
+   "https://www.panabee.com/news/teads-plans-17-workforce-reduction-targets-more-than-60-million-in-annual-savings",
+   "https://www.calcalistech.com/ctechnews/article/skb9q0lgwl",
+   "https://www.nasdaq.com/articles/teads-holding-co-commences-cost-reduction-program-17-workforce-reduction",
+   "https://investors.teads.com/",
+   "https://www.calcalistech.com/ctechnews/article/qjhufnzjx",
+   "https://www.sec.gov/Archives/edgar/data/1454938/000145493826000081/tead-20261130.htm"
+  ],
+  "items": [
+   {
+    "item": "date",
+    "A": "2026-12-04",
+    "B": "2026-11-30"
+   },
+   {
+    "item": "reason:ai_market_disruption",
+    "A": {
+     "code": "ai_market_disruption",
+     "summary": "Business News Today ties the pressure behind the restructuring to AI-generated answers, which it says management identified in November filings.",
+     "attribution": "reported_inference",
+     "source_url": "https://business-news-today.com/teads-cuts-17-of-workforce-as-revenue-falls-26-can-60m-savings-prevent-a-deeper-crisis/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:demand_decline",
+    "A": {
+     "code": "demand_decline",
+     "summary": "Business News Today: falling open-web ad traffic adds urgency to the restructuring.",
+     "attribution": "reported_inference",
+     "source_url": "https://business-news-today.com/teads-cuts-17-of-workforce-as-revenue-falls-26-can-60m-savings-prevent-a-deeper-crisis/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "laid_off",
+    "A": 260,
+    "B": null
+   },
+   {
+    "item": "reason:financial_distress",
+    "A": {
+     "code": "financial_distress",
+     "summary": "CTech frames the cut as coming as debt and falling revenue deepen the crisis.",
+     "attribution": "reported_inference",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/qjhufnzjx"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K9065",
+  "company": "Gemini",
+  "event": {
+   "event_date": "2026-03-20",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.3
+   },
+   "starting_link": "https://www.bloomberg.com/news/articles/2026-03-19/winklevosses-says-jobs-cuts-at-gemini-exchange-reach-30?embedded-checkout=true",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://news.bitcoin.com/geminis-ai-pivot-can-100x-productivity-offset-a-585m-comprehensive-loss",
+   "https://beincrypto.com/gemini-cuts-30-of-staff-as-losses-widen-to-585m-in-2025",
+   "https://www.itiger.com/news/1111113004",
+   "https://last10k.com/sec-filings/gemi/0002055592-26-000023.htm",
+   "https://moneycheck.com/?p=143313",
+   "https://www.bloomberg.com/news/articles/2026-03-19/winklevosses-says-jobs-cuts-at-gemini-exchange-reach-30?embedded-checkout=true",
+   "https://www.gemini.com/blog/gemini-2-0",
+   "https://investors.gemini.com/news-releases",
+   "https://cryptopotato.com/another-exchange-slashes-30-workforce-as-ai-pivot-deepens-amid-mounting-losses/",
+   "https://cryptojobslist.com/crypto-layoffs/gemini-2026-03"
+  ],
+  "items": [
+   {
+    "item": "date",
+    "A": "2026-02-05",
+    "B": "2026-03-20"
+   },
+   {
+    "item": "laid_off",
+    "A": 200,
+    "B": null
+   },
+   {
+    "item": "attribution:market_exit",
+    "A": {
+     "code": "market_exit",
+     "summary": "Company is leaving the UK, EU and Australia alongside the cuts.",
+     "attribution": "press_reported",
+     "source_url": "https://www.itiger.com/news/1111113004"
+    },
+    "B": {
+     "code": "market_exit",
+     "summary": "Company exits international markets to focus resources on the US business.",
+     "attribution": "company_stated",
+     "source_url": "https://last10k.com/sec-filings/gemi/0002055592-26-000023.htm"
+    }
+   },
+   {
+    "item": "attribution:cost_cutting",
+    "A": {
+     "code": "cost_cutting",
+     "summary": "MoneyCheck reads the exits and changes as a push to lower costs.",
+     "attribution": "reported_inference",
+     "source_url": "https://moneycheck.com/?p=143313"
+    },
+    "B": {
+     "code": "cost_cutting",
+     "summary": "Company targets a lower operating cost base.",
+     "attribution": "company_stated",
+     "source_url": "https://last10k.com/sec-filings/gemi/0002055592-26-000023.htm"
+    }
+   },
+   {
+    "item": "pct",
+    "A": 0.25,
+    "B": 0.3
+   }
+  ]
+ },
+ {
+  "key": "K6245",
+  "company": "MessageBird",
+  "event": {
+   "event_date": "2026-05-11",
+   "country": "Netherlands",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.2
+   },
+   "starting_link": "https://www.linkedin.com/posts/robertvis_this-is-a-note-i-sent-earlier-today-to-all-share-7459557337901645826-VIus/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://dealroom.co/news/128744-bird-cuts-20-of-staff-and-shifts-away-from-europe-as-us-customers-take-o/",
+   "https://www.linkedin.com/posts/robertvis_this-is-a-note-i-sent-earlier-today-to-all-share-7459557337901645826-VIus/",
+   "https://brusselssignal.eu/2026/05/dutch-unicorn-bird-slashes-european-workforce-as-ceo-decries-burden-for-tech-companies-in-eu/",
+   "https://tech.eu/2026/09/23/bird-raises-450m-in-debt-headcount-cut-from-1000-to-120/"
+  ],
+  "items": [
+   {
+    "item": "reason:regulatory",
+    "A": {
+     "code": "regulatory",
+     "summary": "Brussels Signal reads the note as blaming European regulatory and structural burdens.",
+     "attribution": "reported_inference",
+     "source_url": "https://brusselssignal.eu/2026/05/dutch-unicorn-bird-slashes-european-workforce-as-ceo-decries-burden-for-tech-companies-in-eu/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "financial_distress",
+      "speaker": "company",
+      "summary": "CEO says the decision is not about business health.",
+      "source_url": "https://www.linkedin.com/posts/robertvis_this-is-a-note-i-sent-earlier-today-to-all-share-7459557337901645826-VIus/"
+     },
+     {
+      "target": "performance_cull",
+      "speaker": "company",
+      "summary": "CEO says it does not reflect performance.",
+      "source_url": "https://www.linkedin.com/posts/robertvis_this-is-a-note-i-sent-earlier-today-to-all-share-7459557337901645826-VIus/"
+     }
+    ],
+    "B": []
+   }
+  ]
+ },
+ {
+  "key": "K8791",
+  "company": "Patreon",
+  "event": {
+   "event_date": "2026-07-23",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 93,
+    "pct": 0.2
+   },
+   "starting_link": "https://techcrunch.com/2026/07/23/patreon-lays-off-off-20-of-its-workforce/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://news.patreon.com/articles/a-painful-update-about-our-team",
+   "https://www.musicbusinessworldwide.com/patreon-lays-off-20-of-its-staff-in-biggest-round-of-cuts-in-its-history/",
+   "https://techcrunch.com/2026/07/23/patreon-lays-off-off-20-of-its-workforce/",
+   "https://thenextweb.com/news/patreon-20-percent-layoffs-jack-conte-ai-creator-economy",
+   "https://404media.co/patreon-lays-off-20-percent-of-its-workforce"
+  ],
+  "items": [
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "ai_substitution",
+      "speaker": "company",
+      "summary": "CEO: not making the changes because AI replaces humans.",
+      "source_url": "https://techcrunch.com/2026/07/23/patreon-lays-off-off-20-of-its-workforce/"
+     }
+    ],
+    "B": [
+     {
+      "target": "replacement",
+      "speaker": "company",
+      "summary": "Conte: the changes are not made because Patreon believes AI replaces humans.",
+      "source_url": "https://techcrunch.com/2026/07/23/patreon-lays-off-off-20-of-its-workforce/"
+     }
+    ]
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": {
+     "code": "strategic_priorities",
+     "summary": "Memo: refocusing teams on top priorities.",
+     "attribution": "company_stated",
+     "source_url": "https://404media.co/patreon-lays-off-20-percent-of-its-workforce"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K3224",
+  "company": "SoundHound",
+  "event": {
+   "event_date": "2026-11-05",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.27
+   },
+   "starting_link": "https://cryptobriefing.com/soundhound-ai-cuts-27-percent-workforce/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.foreignpolicyjournal.com/2026/11/22/soundhound-ai-nasdaq-soun-has-120-million-in-cost-cuts-scheduled-to-hit-before-year-end-but-losses-are-still-widening",
+   "https://stockstory.org/us/stocks/nasdaq/soun/news/earnings-call/soun-q3-2026-deep-dive-cost-actions-and-revenue-quality-shift-amid-revenue-miss",
+   "https://www.panabee.com/news/soundhound-ai-targets-2h-2027-profitability-with-27-workforce-reduction",
+   "https://www.panabee.com/news/soundhound-ai-earnings-q3-2026",
+   "https://cryptobriefing.com/soundhound-ai-cuts-27-percent-workforce/",
+   "https://investors.soundhound.com/news-releases",
+   "https://fourweekmba.com/ai-soundhound-cuts-27-of-staff-guides-to-profit-in-2h-2027/",
+   "https://magica.com/news/soundhound-ai-workforce-cuts-profitability"
+  ],
+  "items": [
+   {
+    "item": "attribution:cost_cutting",
+    "A": {
+     "code": "cost_cutting",
+     "summary": "Company ties the programme to reaching positive adjusted EBITDA in the second half of 2027.",
+     "attribution": "company_stated",
+     "source_url": "https://www.panabee.com/news/soundhound-ai-earnings-q3-2026"
+    },
+    "B": {
+     "code": "cost_cutting",
+     "summary": "The 27% reduction and synergies are meant to reach positive adjusted EBITDA in the second half of 2027.",
+     "attribution": "press_reported",
+     "source_url": "https://www.panabee.com/news/soundhound-ai-targets-2h-2027-profitability-with-27-workforce-reduction"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K1185",
+  "company": "Convictional",
+  "event": {
+   "event_date": "2026-08-12",
+   "country": "Canada",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://betakit.com/convictional-to-shut-down-return-investor-money-after-ai-era-pivot-falls-short/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://convictional.com/blog",
+   "https://www.interviewpal.com/layoffs/convictional",
+   "https://betakit.com/convictional-to-shut-down-return-investor-money-after-ai-era-pivot-falls-short/"
+  ],
+  "items": [
+   {
+    "item": "reason:financial_distress",
+    "A": {
+     "code": "financial_distress",
+     "summary": "CEO says there were not enough paying customers to build a good business.",
+     "attribution": "company_stated",
+     "source_url": "https://betakit.com/convictional-to-shut-down-return-investor-money-after-ai-era-pivot-falls-short/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K4625",
+  "company": "GoCardless",
+  "event": {
+   "event_date": "2026-04-14",
+   "country": "United Kingdom",
+   "figure_to_verify": {
+    "laid_off": 90,
+    "pct": null
+   },
+   "starting_link": "https://www.cityam.com/gocardless-to-axe-90-jobs-as-uk-fintech-eyes-profitability/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.uktech.news/fintech/gocardless-cuts-20-of-staff-as-it-eyes-full-year-profitability-20250203",
+   "https://fstech.co.uk/fst/GoCardless_Cuts_90_Roles_As_Profitability_Target_Approaches.php",
+   "https://www.wisemonk.io/news/uk-fintech-layoffs-2026",
+   "https://www.cityam.com/gocardless-to-axe-90-jobs-as-uk-fintech-eyes-profitability/",
+   "https://gocardless.com/blog/",
+   "https://tech.eu/2026/04/13/gocardless-sees-revenue-boost-plans-to-cut-around-90-roles/"
+  ],
+  "items": [
+   {
+    "item": "laid_off",
+    "A": 90,
+    "B": null
+   },
+   {
+    "item": "date",
+    "A": "2025-06-30",
+    "B": "2026-04-14"
+   },
+   {
+    "item": "attribution:cost_cutting",
+    "A": {
+     "code": "cost_cutting",
+     "summary": "Restructuring aimed to cut costs en route to profitability.",
+     "attribution": "reported_inference",
+     "source_url": "https://tech.eu/2026/04/13/gocardless-sees-revenue-boost-plans-to-cut-around-90-roles/"
+    },
+    "B": {
+     "code": "cost_cutting",
+     "summary": "Corrected article says cuts occurred in 2025 and no new 2026 layoff plan was announced.",
+     "attribution": "company_stated",
+     "source_url": "https://tech.eu/2026/04/13/gocardless-sees-revenue-boost-plans-to-cut-around-90-roles/"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K7640",
+  "company": "Opendoor",
+  "event": {
+   "event_date": "2026-06-10",
+   "country": "India",
+   "figure_to_verify": {
+    "laid_off": 250,
+    "pct": null
+   },
+   "starting_link": "https://techcrunch.com/2026/06/10/opendoors-india-exit-is-fueling-a-bigger-conversation-about-ai-and-outsourcing/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://techcrunch.com/2026/06/10/opendoors-india-exit-is-fueling-a-bigger-conversation-about-ai-and-outsourcing/",
+   "https://www.ibtimes.co.uk/opendoor-technologies-shuts-down-india-operations-1802071"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_productivity",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_productivity",
+     "summary": "CEO cites a shift to smaller AI-native teams.",
+     "attribution": "company_stated",
+     "source_url": "https://techcrunch.com/2026/06/10/opendoors-india-exit-is-fueling-a-bigger-conversation-about-ai-and-outsourcing/"
+    }
+   },
+   {
+    "item": "laid_off",
+    "A": null,
+    "B": 250
+   },
+   {
+    "item": "reason:ai_work_redesign",
+    "A": {
+     "code": "ai_work_redesign",
+     "summary": "The CEO links the India closure to returning operational work to the US and reorganizing into smaller AI-native teams; AI contribution and affected headcount are not quantified.",
+     "attribution": "company_stated",
+     "source_url": "https://techcrunch.com/2026/06/10/opendoors-india-exit-is-fueling-a-bigger-conversation-about-ai-and-outsourcing/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K8608",
+  "company": "Flock Safety",
+  "event": {
+   "event_date": "2026-10-08",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 270,
+    "pct": 0.18
+   },
+   "starting_link": "https://www.reuters.com/business/ai-surveillance-startup-flock-safety-cut-several-hundred-jobs-amid-backlash-2026-10-09/",
+   "other_events_same_company": [
+    {
+     "key": "K3918",
+     "date": "2026-12-02",
+     "laid_off": 350
+    }
+   ]
+  },
+  "links": [
+   "https://futurism.com/artificial-intelligence/flock-crisis-employee-buyouts",
+   "https://techcrunch.com/2026/10/09/surveillance-company-flock-cuts-staff-as-privacy-backlash-grows/",
+   "https://www.reuters.com/business/ai-surveillance-startup-flock-safety-cut-several-hundred-jobs-amid-backlash-2026-10-09/",
+   "https://www.ibtimes.co.uk/flock-safety-workers-buyout-customer-exodus-1821986",
+   "https://www.flocksafety.com/articles/an-important-update-on-our-team",
+   "https://magica.com/news/flock-safety-cuts-18-of-staff-after-surveillance-backlash",
+   "https://www.techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+   "https://runtimewire.com/article/flock-safety-plans-270-job-cuts-backlash",
+   "https://www.devdiscourse.com/article/international/3989419-exclusive-ai-surveillance-startup-flock-safety-to-cut-several-hundred-jobs-amid-backlash-sources-say",
+   "https://thenextweb.com/news/flock-safety-layoffs-28-percent-axios"
+  ],
+  "items": [
+   {
+    "item": "reason:lost_contract",
+    "A": {
+     "code": "lost_contract",
+     "summary": "Futurism, citing WIRED sources, says cities and police are cancelling contracts, risking revenue goals.",
+     "attribution": "press_reported",
+     "source_url": "https://futurism.com/artificial-intelligence/flock-crisis-employee-buyouts"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:cost_cutting",
+    "A": {
+     "code": "cost_cutting",
+     "summary": "The company's December memo lists the program among measures taken while managing costs.",
+     "attribution": "reported_inference",
+     "source_url": "https://www.flocksafety.com/articles/an-important-update-on-our-team"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_priorities",
+     "summary": "A spokesperson described the voluntary separation programme behind the reduction as positioning the company for its next phase of growth.",
+     "attribution": "company_stated",
+     "source_url": "https://techcrunch.com/2026/10/09/surveillance-company-flock-cuts-staff-as-privacy-backlash-grows/"
+    }
+   },
+   {
+    "item": "date",
+    "A": "2026-09-18",
+    "B": "2026-10-08"
+   }
+  ]
+ },
+ {
+  "key": "K5530",
+  "company": "Trustly",
+  "event": {
+   "event_date": "2026-09-17",
+   "country": "Sweden",
+   "figure_to_verify": {
+    "laid_off": 200,
+    "pct": null
+   },
+   "starting_link": "https://tech.eu/2026/09/17/swedish-fintech-trustly-to-cut-around-200-jobs/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://tech.eu/2026/09/17/swedish-fintech-trustly-to-cut-around-200-jobs/",
+   "https://tech.eu/2026/10/02/swedish-fintech-receives-40m-equity-commitment-from-key-shareholders/",
+   "https://www.crowdfundinsider.com/2026/09/312551-swedish-open-banking-fintech-trustly-trims-25-of-staff/",
+   "https://www.dagensps.se/foretag/trustly-skar-bort-205-jobb-efter-forlust-pa-534-miljoner/",
+   "https://www.fintechfutures.com/job-cuts-new-hires/trustly-job-cuts",
+   "https://dealroom.co/news/175216-trustly-closes-60m-raise-from-shareholders-after-deep-job-cuts/",
+   "https://www.trustly.com/newsroom"
+  ],
+  "items": [
+   {
+    "item": "reason:market_conditions",
+    "A": {
+     "code": "market_conditions",
+     "summary": "Dagens PS reads the cut as driven by structure, price pressure and interest costs.",
+     "attribution": "reported_inference",
+     "source_url": "https://www.dagensps.se/foretag/trustly-skar-bort-205-jobb-efter-forlust-pa-534-miljoner/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K4727",
+  "company": "The Trade Desk",
+  "event": {
+   "event_date": "2026-09-03",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 585,
+    "pct": 0.15
+   },
+   "starting_link": "https://www.adweek.com/programmatic/the-trade-desk-sheds-15-of-staff-on-heels-of-lackluster-q2-showing/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.adweek.com/programmatic/the-trade-desk-sheds-15-of-staff-on-heels-of-lackluster-q2-showing/",
+   "https://ppc.land/trade-desk-cuts-15-of-its-global-workforce-effective-today/",
+   "https://www.cfodive.com/news/trade-desk-cuts-15-workforce/829838/",
+   "https://www.streamtvinsider.com/advertising/trade-desk-lays-more-500-employees-growth-grinds-halt",
+   "https://www.adexchanger.com/platforms/the-trade-desk-lays-off-staff-one-year-after-its-last-major-reorg/",
+   "https://www.webull.com/news/15898134929916928",
+   "https://www.emarketer.com/content/trade-desk-trims-staff-competition-ai-reshape-priorities",
+   "https://www.thecurrent.com/opinion/jeff-green-email-trade-desk-business-updates"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_investment_reallocation",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_investment_reallocation",
+     "summary": "The more efficient model is said to allow continued aggressive investment, including in AI.",
+     "attribution": "company_stated",
+     "source_url": "https://www.webull.com/news/15898134929916928"
+    }
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": {
+     "code": "strategic_priorities",
+     "summary": "CEO says the effort lets the company reinvest in client outcomes and its next growth phase.",
+     "attribution": "company_stated",
+     "source_url": "https://www.adweek.com/programmatic/the-trade-desk-sheds-15-of-staff-on-heels-of-lackluster-q2-showing/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:cost_cutting",
+    "A": "not recorded",
+    "B": {
+     "code": "cost_cutting",
+     "summary": "Management expects over $100M in 2027 gross savings from the workforce actions.",
+     "attribution": "company_stated",
+     "source_url": "https://www.webull.com/news/15898134929916928"
+    }
+   },
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "financial_distress",
+      "speaker": "company",
+      "summary": "CEO stresses the company is very healthy, with about $1.5 billion cash and no debt.",
+      "source_url": "https://ppc.land/trade-desk-cuts-15-of-its-global-workforce-effective-today/"
+     }
+    ],
+    "B": []
+   }
+  ]
+ },
+ {
+  "key": "K4531",
+  "company": "Snap",
+  "event": {
+   "event_date": "2026-04-15",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 1000,
+    "pct": 0.16
+   },
+   "starting_link": "https://www.cnbc.com/2026/04/15/snap-stock-layoffs-16-percent-workforce.html",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.cnbc.com/2026/04/15/snap-stock-layoffs-16-percent-workforce.html",
+   "https://techcrunch.com/2026/04/15/snap-is-cutting-1000-jobs-16-of-its-workforce/",
+   "https://thenextweb.com/news/snap-layoffs-1000-jobs-spiegel-ai-irenic-profitability",
+   "https://newsroom.snap.com/organizational-changes-at-snap"
+  ],
+  "items": [
+   {
+    "item": "functions",
+    "A": [],
+    "B": [
+     "product_design",
+     "sales"
+    ]
+   },
+   {
+    "item": "reason:ai_work_redesign",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_work_redesign",
+     "summary": "Investor presentation, per CNBC: work moves to smaller focused teams with more AI agents.",
+     "attribution": "company_stated",
+     "source_url": "https://www.cnbc.com/2026/04/15/snap-stock-layoffs-16-percent-workforce.html"
+    }
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_priorities",
+     "summary": "Memo: prioritizing the investments expected to create long-term value.",
+     "attribution": "company_stated",
+     "source_url": "https://newsroom.snap.com/organizational-changes-at-snap"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K3493",
+  "company": "WiseTech",
+  "event": {
+   "event_date": "2026-02-24",
+   "country": "Australia",
+   "figure_to_verify": {
+    "laid_off": 2000,
+    "pct": 0.3
+   },
+   "starting_link": "https://www.bloomberg.com/news/articles/2026-02-24/wisetech-to-cut-2-000-jobs-as-ai-ends-era-of-manual-coding",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.bloomberg.com/news/articles/2026-02-24/wisetech-to-cut-2-000-jobs-as-ai-ends-era-of-manual-coding",
+   "https://www.thestar.com.my/tech/tech-news/2026/02/25/wisetech-to-axe-a-third-of-global-workforce-in-twoyear-ai-pivot",
+   "https://wisetechglobal.com/media/bc1jtpfs/wisetech-1h26-results-briefing-combined-scripts.pdf",
+   "https://www.thedcn.com.au/news/wisetech-to-slash-2000-jobs-amid-ai-disruption",
+   "https://www.wsws.org/en/articles/2026/02/28/zell-f28.html",
+   "https://www.wisetechglobal.com/news/",
+   "https://thenightly.com.au/business/wisetech-global-to-cut-2000-jobs-as-ai-overhaul-reshapes-workforce-across-40-countries-c-21747101",
+   "https://www.morningstar.com/news/dow-jones/2026022413633/wisetech-to-cut-2000-jobs-as-it-asks-ai-to-boost-profitability",
+   "https://itbrief.com.au/story/wisetech-to-axe-2-000-jobs-as-ai-reshapes-workforce"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_work_redesign",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_work_redesign",
+     "summary": "CEO says manual code writing as the core of engineering is over; product, development and customer service teams shrink.",
+     "attribution": "company_stated",
+     "source_url": "https://thenightly.com.au/business/wisetech-global-to-cut-2000-jobs-as-ai-overhaul-reshapes-workforce-across-40-countries-c-21747101"
+    }
+   },
+   {
+    "item": "reason:ai_productivity",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_productivity",
+     "summary": "CEO says AI lets work that took months be done far faster.",
+     "attribution": "company_stated",
+     "source_url": "https://www.thestar.com.my/tech/tech-news/2026/02/25/wisetech-to-axe-a-third-of-global-workforce-in-twoyear-ai-pivot"
+    }
+   },
+   {
+    "item": "reason:operational_efficiency",
+    "A": "not recorded",
+    "B": {
+     "code": "operational_efficiency",
+     "summary": "Company frames the cuts as an efficiency program.",
+     "attribution": "company_stated",
+     "source_url": "https://www.morningstar.com/news/dow-jones/2026022413633/wisetech-to-cut-2000-jobs-as-it-asks-ai-to-boost-profitability"
+    }
+   },
+   {
+    "item": "reason:ai_substitution",
+    "A": {
+     "code": "ai_substitution",
+     "summary": "Company describes AI automating work formerly requiring larger operational teams.",
+     "attribution": "company_stated",
+     "source_url": "https://wisetechglobal.com/media/bc1jtpfs/wisetech-1h26-results-briefing-combined-scripts.pdf"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "pct",
+    "A": 0.3,
+    "B": 0.29
+   },
+   {
+    "item": "reason:cost_cutting",
+    "A": "not recorded",
+    "B": {
+     "code": "cost_cutting",
+     "summary": "Dow Jones says WiseTech leans into AI to boost profitability.",
+     "attribution": "press_reported",
+     "source_url": "https://www.morningstar.com/news/dow-jones/2026022413633/wisetech-to-cut-2000-jobs-as-it-asks-ai-to-boost-profitability"
+    }
+   },
+   {
+    "item": "reason:m_and_a",
+    "A": {
+     "code": "m_and_a",
+     "summary": "Company identifies integration of the acquired e2open business within its transformation.",
+     "attribution": "company_stated",
+     "source_url": "https://wisetechglobal.com/media/bc1jtpfs/wisetech-1h26-results-briefing-combined-scripts.pdf"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K7748",
+  "company": "Webflow",
+  "event": {
+   "event_date": "2026-05-27",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://webflow.com/blog/evolving-webflow-for-the-agentic-web",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://americanbazaaronline.com/2026/05/29/webflow-layoffs-employee-says-laptop-access-was-cut-481804/",
+   "https://webhosting.today/2026/06/01/wix-cut-1000-jobs-webflow-cut-140-the-website-builder-market-is-splitting/",
+   "https://www.ibtimes.co.uk/webflow-layoffs-ai-transition-1799370",
+   "https://webflow.com/blog/evolving-webflow-for-the-agentic-web"
+  ],
+  "items": [
+   {
+    "item": "laid_off",
+    "A": 140,
+    "B": null
+   }
+  ]
+ },
+ {
+  "key": "K8266",
+  "company": "Coinbase",
+  "event": {
+   "event_date": "2026-05-05",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 700,
+    "pct": 0.14
+   },
+   "starting_link": "https://techcrunch.com/2026/05/05/coinbase-to-lay-off-14-of-staff-as-part-of-broader-restructuring/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.coindesk.com/business/2026/05/05/coinbase-cuts-14-of-staff-as-ai-reshapes-how-crypto-companies-operate",
+   "https://www.cbsnews.com/news/coinbase-layoffs-ai-brian-armstrong/",
+   "https://www.theblock.co/post/400023/coinbase-cuts-staff",
+   "https://techcrunch.com/2026/05/05/coinbase-to-lay-off-14-of-staff-as-part-of-broader-restructuring/",
+   "https://www.coinbase.com/blog/building-a-leaner-and-faster-coinbase",
+   "https://www.coinbase.com/blog"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_work_redesign",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_work_redesign",
+     "summary": "Roles are redesigned around AI agents, including one-person teams.",
+     "attribution": "company_stated",
+     "source_url": "https://www.cbsnews.com/news/coinbase-layoffs-ai-brian-armstrong/"
+    }
+   },
+   {
+    "item": "reason:market_conditions",
+    "A": "not recorded",
+    "B": {
+     "code": "market_conditions",
+     "summary": "CEO cites crypto market volatility and a down market.",
+     "attribution": "company_stated",
+     "source_url": "https://techcrunch.com/2026/05/05/coinbase-to-lay-off-14-of-staff-as-part-of-broader-restructuring/"
+    }
+   },
+   {
+    "item": "attribution:cost_cutting",
+    "A": {
+     "code": "cost_cutting",
+     "summary": "Adjusting cost structure amid crypto market downturn while leveraging AI tools so smaller teams can do more.",
+     "attribution": "press_reported",
+     "source_url": "https://www.coinbase.com/blog/building-a-leaner-and-faster-coinbase"
+    },
+    "B": {
+     "code": "cost_cutting",
+     "summary": "CEO: down market requires adjusting the cost structure now.",
+     "attribution": "company_stated",
+     "source_url": "https://techcrunch.com/2026/05/05/coinbase-to-lay-off-14-of-staff-as-part-of-broader-restructuring/"
+    }
+   },
+   {
+    "item": "reason:demand_decline",
+    "A": {
+     "code": "demand_decline",
+     "summary": "Adjusting cost structure amid crypto market downturn while leveraging AI tools so smaller teams can do more.",
+     "attribution": "press_reported",
+     "source_url": "https://www.coinbase.com/blog/building-a-leaner-and-faster-coinbase"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K6435",
+  "company": "Algorand Foundation",
+  "event": {
+   "event_date": "2026-03-18",
+   "country": "Singapore",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.25
+   },
+   "starting_link": "https://x.com/AlgoFoundation/status/2034298850878652616",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://decrypt.co/361625/algorand-foundation-cuts-staff-crypto-industry-layoffs-grow",
+   "https://cryptonews.com.au/news/algorand-foundation-cuts-25-of-staff-amid-crypto-downturn-133313/",
+   "https://cointelegraph.com/news/algorand-foundation-staff-layoffs-crypto-market-uncertainty-macro",
+   "https://x.com/AlgoFoundation/status/2034298850878652616"
+  ],
+  "items": [
+   {
+    "item": "reason:strategic_priorities",
+    "A": {
+     "code": "strategic_priorities",
+     "summary": "Foundation: better alignment of resources with long-term protocol priorities.",
+     "attribution": "company_stated",
+     "source_url": "https://cointelegraph.com/news/algorand-foundation-staff-layoffs-crypto-market-uncertainty-macro"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K1478",
+  "company": "Cubic3",
+  "event": {
+   "event_date": "2026-08-28",
+   "country": "Ireland",
+   "figure_to_verify": {
+    "laid_off": 70,
+    "pct": null
+   },
+   "starting_link": "https://www.businesspost.ie/tech/softbank-backed-cubic3-to-axe-70-jobs-most-of-them-in-dublin/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.cubic3.com/news",
+   "https://www.businesspost.ie/tech/softbank-backed-cubic3-to-axe-70-jobs-most-of-them-in-dublin/",
+   "https://www.siliconrepublic.com/business/160-jobs-at-irish-connectivity-unicorn-cubic3-at-risk",
+   "https://www.thejournal.ie/cubic3-layoffs-ireland-7144462-Aug2026/",
+   "https://layoffhedge.com/company/cubic3"
+  ],
+  "items": [
+   {
+    "item": "attribution:market_conditions",
+    "A": {
+     "code": "market_conditions",
+     "summary": "Employees told TheJournal that management cited financial pressure, including being out-priced by competitors as clients want more work for a better price.",
+     "attribution": "worker_reported",
+     "source_url": "https://www.thejournal.ie/cubic3-layoffs-ireland-7144462-Aug2026/"
+    },
+    "B": {
+     "code": "market_conditions",
+     "summary": "Aggregator, citing TheJournal.ie and Silicon Republic: management blamed competitor pricing pressure.",
+     "attribution": "company_stated",
+     "source_url": "https://layoffhedge.com/company/cubic3"
+    }
+   },
+   {
+    "item": "reason:ai_investment_reallocation",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_investment_reallocation",
+     "summary": "Same summary: management named AI investment as a smaller factor.",
+     "attribution": "company_stated",
+     "source_url": "https://layoffhedge.com/company/cubic3"
+    }
+   },
+   {
+    "item": "reason:ai_transition",
+    "A": {
+     "code": "ai_transition",
+     "summary": "Staff were told the company's growing investment in and use of AI is a contributing, more minor, factor.",
+     "attribution": "worker_reported",
+     "source_url": "https://www.thejournal.ie/cubic3-layoffs-ireland-7144462-Aug2026/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K4927",
+  "company": "PokerStars",
+  "event": {
+   "event_date": "2026-07-07",
+   "country": "United Kingdom",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://sbcamericas.com/2026/07/07/pokerstars-layoffs-fanduel-restructure/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.manxradio.com/news/isle-of-man-news/pokerstars-hints-at-job-losses-in-reorganisation/",
+   "https://next.io/news/people/redundancies-coming-pokerstars-amid-restructuring/",
+   "https://affpapa.com/flutters-pokerstars-cuts-hundreds-of-jobs-globally/",
+   "https://www.iomtoday.co.im/news/business/pokerstars-job-losses-up-to-80-could-be-affected-230347",
+   "https://parameter.io/pokerstars-workforce-reduced-as-flutter-entertainment-pushes-fanduel-integration/",
+   "https://www.cardplayer.com/?p=1680565",
+   "https://www.igamingtoday.com/flutter-cuts-jobs-at-pokerstars-amid-fanduel-shift/",
+   "https://sbcamericas.com/2026/07/07/pokerstars-layoffs-fanduel-restructure/"
+  ],
+  "items": [
+   {
+    "item": "attribution:organizational_consolidation",
+    "A": {
+     "code": "organizational_consolidation",
+     "summary": "Trade press reports the cuts are part of Flutter's transformation programme bringing PokerStars closer to FanDuel and its other brands under a locally focused operating model.",
+     "attribution": "press_reported",
+     "source_url": "https://www.igamingtoday.com/flutter-cuts-jobs-at-pokerstars-amid-fanduel-shift/"
+    },
+    "B": {
+     "code": "organizational_consolidation",
+     "summary": "Company says changes include integrating its online poker offering with other Flutter brands.",
+     "attribution": "company_stated",
+     "source_url": "https://next.io/news/people/redundancies-coming-pokerstars-amid-restructuring/"
+    }
+   },
+   {
+    "item": "reason:regulatory",
+    "A": "not recorded",
+    "B": {
+     "code": "regulatory",
+     "summary": "Spokesperson says the move to a local operating model responds to an increasingly complex regulatory landscape.",
+     "attribution": "company_stated",
+     "source_url": "https://next.io/news/people/redundancies-coming-pokerstars-amid-restructuring/"
+    }
+   },
+   {
+    "item": "reason:market_conditions",
+    "A": "not recorded",
+    "B": {
+     "code": "market_conditions",
+     "summary": "Same statement cites the competitive landscape.",
+     "attribution": "company_stated",
+     "source_url": "https://www.igamingtoday.com/flutter-cuts-jobs-at-pokerstars-amid-fanduel-shift/"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K3471",
+  "company": "Zendesk",
+  "event": {
+   "event_date": "2026-03-24",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 100,
+    "pct": null
+   },
+   "starting_link": "Internal memo",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://6figr.com/layoffs/zendesk",
+   "https://startit.rs/usred-pojacanog-fokusa-na-ai-zendesk-krajem-nedelje-gasi-svoju-kancelariju-u-srbiji-gde-imaju-60-zaposlenih/",
+   "Internal memo",
+   "https://www.zendesk.com/newsroom/",
+   "https://www.kore1.com/zendesk-layoffs-2026/"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_investment_reallocation",
+    "A": {
+     "code": "ai_investment_reallocation",
+     "summary": "In its response about this reorganization and closure, the company links the changes to reallocating talent and resources toward priorities including AI-enabled services.",
+     "attribution": "company_stated",
+     "source_url": "https://startit.rs/usred-pojacanog-fokusa-na-ai-zendesk-krajem-nedelje-gasi-svoju-kancelariju-u-srbiji-gde-imaju-60-zaposlenih/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:unit_closure",
+    "A": {
+     "code": "unit_closure",
+     "summary": "Alternate report confirms Serbian office closure. Company discusses AI-enabled services but does not identify employee replacement.",
+     "attribution": "press_reported",
+     "source_url": "https://startit.rs/usred-pojacanog-fokusa-na-ai-zendesk-krajem-nedelje-gasi-svoju-kancelariju-u-srbiji-gde-imaju-60-zaposlenih/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K8575",
+  "company": "Cars.com",
+  "event": {
+   "event_date": "2026-04-09",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.11
+   },
+   "starting_link": "https://www.marketwatch.com/story/cars-com-to-lay-off-11-of-full-time-workforce-amid-ai-push-update-bb0c9f35",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.boardroomalpha.com/sec/cars-8-k-2026-04-09-0001193125-26-149752/cars-ex99_pressrelease.htm",
+   "https://stocktitan.net/news/CARS/cars-com-provides-update-on-business-initiatives-raises-share-gmt357sa3ayc.html",
+   "https://finviz.com/news/343689/carscom-provides-update-on-business-initiatives-raises-share-repurchase-target-and-reaffirms-guidance",
+   "https://www.boardroomalpha.com/sec/cars-8-k-2026-04-09-0001193125-26-149752",
+   "https://www.cbtnews.com/cars-com-cuts-11-of-workforce/",
+   "https://finance.yahoo.com/markets/stocks/articles/cars-com-q1-earnings-call-171241108.html",
+   "https://www.sec.gov/Archives/edgar/data/1683606/000119312526149752/cars-ex99_pressrelease.htm",
+   "https://www.autoremarketing.com/ar/technology/cars-com-confirms-11-reduction-in-full-time-workforce/",
+   "https://www.marketwatch.com/story/cars-com-to-lay-off-11-of-full-time-workforce-amid-ai-push-update-bb0c9f35"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_investment_reallocation",
+    "A": {
+     "code": "ai_investment_reallocation",
+     "summary": "CEO says simplifying frees bandwidth for key products including AI.",
+     "attribution": "company_stated",
+     "source_url": "https://www.boardroomalpha.com/sec/cars-8-k-2026-04-09-0001193125-26-149752/cars-ex99_pressrelease.htm"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:market_conditions",
+    "A": {
+     "code": "market_conditions",
+     "summary": "CBT News reads the cut as adapting to economic uncertainty and auto-retail conditions.",
+     "attribution": "reported_inference",
+     "source_url": "https://www.cbtnews.com/cars-com-cuts-11-of-workforce/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K2768",
+  "company": "Elementor",
+  "event": {
+   "event_date": "2026-06-29",
+   "country": "Israel",
+   "figure_to_verify": {
+    "laid_off": 100,
+    "pct": 0.3
+   },
+   "starting_link": "https://www.calcalistech.com/ctechnews/article/sycgn6yxze",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.calcalistech.com/ctechnews/article/sycgn6yxze",
+   "https://en.globes.co.il/en/article-1001547303",
+   "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-900842",
+   "https://elementor.com/blog/",
+   "https://americanbazaaronline.com/2026/06/30/elementor-lays-off-100-employees-blames-ai-for-job-cuts-483787/"
+  ],
+  "items": [
+   {
+    "item": "denials",
+    "A": [],
+    "B": [
+     {
+      "target": "financial_distress",
+      "speaker": "company",
+      "summary": "CEO says the company is healthy and profitable.",
+      "source_url": "https://www.calcalistech.com/ctechnews/article/sycgn6yxze"
+     }
+    ]
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_priorities",
+     "summary": "CEO: leaner organisation focused on core product and community.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/sycgn6yxze"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K6412",
+  "company": "Fi.Money",
+  "event": {
+   "event_date": "2026-02-10",
+   "country": "India",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.4
+   },
+   "starting_link": "https://www.moneycontrol.com/technology/neobanking-fintech-fimoney-pivots-to-b2b-lays-off-staff-in-consumer-business-article-13822324.html#goog_rewarded",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://inc42.com/buzz/cash-strapped-fi-money-pivots-to-ai-led-b2b-play/",
+   "https://www.moneycontrol.com/technology/neobanking-fintech-fimoney-pivots-to-b2b-lays-off-staff-in-consumer-business-article-13822324.html#goog_rewarded",
+   "https://www.moneycontrol.com/technology/neobanking-fintech-fimoney-pivots-to-b2b-lays-off-staff-in-consumer-business-article-13822324.html"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_investment_reallocation",
+    "A": {
+     "code": "ai_investment_reallocation",
+     "summary": "Inc42: Fi cuts roles and consumer products as it moves to building AI-led enterprise and startup solutions.",
+     "attribution": "press_reported",
+     "source_url": "https://inc42.com/buzz/cash-strapped-fi-money-pivots-to-ai-led-b2b-play/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:financial_distress",
+    "A": {
+     "code": "financial_distress",
+     "summary": "Inc42: the move comes as Fi is short on cash and rethinks where it can build a sustainable business.",
+     "attribution": "reported_inference",
+     "source_url": "https://inc42.com/buzz/cash-strapped-fi-money-pivots-to-ai-led-b2b-play/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K7179",
+  "company": "Manhattan Associates",
+  "event": {
+   "event_date": "2026-06-02",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.06
+   },
+   "starting_link": "https://www.marketwatch.com/story/manhattan-associates-to-cut-6-of-workforce-1ff43c4a",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://ad-hocnews.pages.dev/boerse/news/ueberblick/manhattan-associates-stock-us5627501092-workforce-cut-becomes-today-s/69468109",
+   "https://ir.manh.com/static-files/4bf34c5b-dd61-4cde-b972-aa5d2a0fd3a7",
+   "https://www.panabee.com/news/manhattan-associates-initiates-6-headcount-reduction-to-boost-operational-efficiency",
+   "https://ir.manh.com/static-files/f79d2c09-d99a-401a-a860-7a546cf788c0",
+   "https://www.marketwatch.com/story/manhattan-associates-to-cut-6-of-workforce-1ff43c4a",
+   "https://www.barchart.com/story/news/3509197/manhattan-associates-reports-second-quarter-results",
+   "https://finsee.ai/earnings/manh/2026/q2/en/",
+   "https://ir.manh.com/static-files/88023415-72b4-44d1-abb5-d995fcfd2fc0",
+   "https://ir.manh.com/static-files/789698e7-a434-4c83-ae2f-a3d6818b868a",
+   "https://layoffhedge.com/company/manhattan-associates",
+   "https://ir.manh.com/static-files/9c0987c5-88a8-43cc-866e-725c081b0099",
+   "https://www.businesswire.com/news/home/20260728470263/en/"
+  ],
+  "items": [
+   {
+    "item": "reason:strategic_priorities",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_priorities",
+     "summary": "Management says investment is refocused on strategic priorities.",
+     "attribution": "company_stated",
+     "source_url": "https://finsee.ai/earnings/manh/2026/q2/en/"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K7022",
+  "company": "Salesforce",
+  "event": {
+   "event_date": "2026-06-09",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 86,
+    "pct": null
+   },
+   "starting_link": "https://www.businessinsider.com/salesforce-cuts-jobs-agentforce-2026-6",
+   "other_events_same_company": [
+    {
+     "key": "K1876",
+     "date": "2026-02-09",
+     "laid_off": null
+    },
+    {
+     "key": "K3836",
+     "date": "2026-08-07",
+     "laid_off": 133
+    },
+    {
+     "key": "K3099",
+     "date": "2026-11-17",
+     "laid_off": null
+    }
+   ]
+  },
+  "links": [
+   "https://www.salesforce.com/news/",
+   "https://www.businesstoday.in/technology/news/story/salesforce-cuts-more-jobs-across-agentforce-and-mulesoft-teams-536102-2026-06-10",
+   "https://www.theregister.com/saas/2026/06/09/salesforce-layoffs-hit-amid-m3ter-acquisition-and-stock-buyback/5253162",
+   "https://www.businessinsider.com/salesforce-cuts-jobs-agentforce-2026-6",
+   "https://www.salesforceben.com/salesforce-cuts-more-roles-across-agentforce-marketing-cloud-and-mulesoft/",
+   "https://www.sfchronicle.com/tech/article/tech-layoffs-salesforce-22298052.php",
+   "https://americanbazaaronline.com/2026/06/10/salesforce-lays-off-more-employees-in-new-round-of-cuts-482543/",
+   "https://www.siliconvalley.com/2026/06/11/tech-servicenow-jobs-salesforce-layoff-ubisoft-santa-clara-work-ai/amp/"
+  ],
+  "items": [
+   {
+    "item": "functions",
+    "A": [
+     "corporate",
+     "engineering",
+     "product_design",
+     "sales"
+    ],
+    "B": [
+     "corporate",
+     "product_design",
+     "sales"
+    ]
+   }
+  ]
+ }
+]

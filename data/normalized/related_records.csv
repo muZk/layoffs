@@ -1,3 +1,91 @@
 record_id,related_record_id,relationship,source_id
 layoff-2026-155,layoff-2026-210,reported_parent_plan,src_3d54d761b791dbb9abc9
 layoff-2026-210,layoff-2026-155,reported_subset,src_3d54d761b791dbb9abc9
+layoff-2026-236,layoff-2026-448,"later separate 2026 round (about 320, November); not to be merged",src_1adec71a3817a1fe711b
+layoff-2026-237,layoff-2026-465,later separate ~17% reduction (December 2026),src_f67709bb5b40cef0237c
+layoff-2026-247,layoff-2026-417,later_separate_round_same_merger,src_1e2807b79b21945a1678
+layoff-2026-255,layoff-2026-078,"earlier March 2026 round, distinct",src_4ec957f6f8030793e076
+layoff-2026-260,layoff-2026-305,separate later 12% restructuring (August 2026),src_d13b8a6e15a7bbf75aed
+layoff-2026-262,layoff-2026-016,"earlier 2026 round (January, 60 staff) after the same acquisition; distinct event",src_a4fae76d579af3caee64
+layoff-2026-263,layoff-2026-264,same_announcement_new_jersey_739_do_not_double_count,src_0194a53ac9d4cfcd6043
+layoff-2026-264,layoff-2026-263,plano_part_of_same_reduction,src_0194a53ac9d4cfcd6043
+layoff-2026-265,layoff-2026-359,later Intel 2026 entry; check for overlap,src_e976b9de4dbeb1781a09
+layoff-2026-265,layoff-2026-431,later Intel 2026 entry; check for overlap,src_e976b9de4dbeb1781a09
+layoff-2026-265,layoff-2026-440,later Intel 2026 entry; check for overlap,src_e976b9de4dbeb1781a09
+layoff-2026-266,layoff-2026-475,overlap: December 7 report of more than 350 cumulative 2026 cuts includes these 193,src_7fee50f3231b4c719a53
+layoff-2026-272,layoff-2026-205,earlier June cut in the People division,src_44fad0a612231a459642
+layoff-2026-272,layoff-2026-339,later company-wide Uber restructuring (September); check whether it includes these roles,src_d265e13f405aa1dce460
+layoff-2026-282,layoff-2026-192,"June 2026 WARN-type cut of 54; BI says the low-single-digit figure covers cuts over several months, so it may include this",src_8564ecfcaba271945d1b
+layoff-2026-282,layoff-2026-415,later ServiceNow round (November),src_8564ecfcaba271945d1b
+layoff-2026-286,layoff-2026-374,"separate later round (October 2026, 250 roles including unfilled vacancies)",src_240890dbbbb64d985295
+layoff-2026-292,layoff-2026-032,separate_earlier_round_200_performance_related,src_a5b671f31e86e556b946
+layoff-2026-295,layoff-2026-204,earlier Google Cloud cuts (June); overlap not established,src_2dc6c29c214eeef1d448
+layoff-2026-301,layoff-2026-198,earlier June round (86),src_b3c4e102753dea77cc15
+layoff-2026-301,layoff-2026-441,later November round,src_b3c4e102753dea77cc15
+layoff-2026-305,layoff-2026-260,separate smaller July round (21 people),src_d5b9915b2484aa56ec68
+layoff-2026-307,layoff-2026-149,Separate earlier global LinkedIn round (May 2026); no source ties the two together.,src_6cd45fd292114f6fe727
+layoff-2026-311,layoff-2026-377,"company-wide 6% round announced in October; separate, earlier games-specific action",src_42864abc9d59455d0a8f
+layoff-2026-312,layoff-2026-120,separate_earlier_round_about_40_in_april,src_70cff04d4b51f6391a32
+layoff-2026-317,layoff-2026-300,Separate Nashville office closure announced two weeks earlier.,src_9844c54d792d1a8dcb8f
+layoff-2026-319,layoff-2026-356,"later Apple cuts (September 2026), separate item",src_e59339412c109011f3e3
+layoff-2026-327,layoff-2026-332,Separate Amazon notice reported the next day.,src_818d9543313603332fa3
+layoff-2026-329,layoff-2026-126,tranche of the global plan announced May 2026,src_d129e7835914927876ce
+layoff-2026-329,layoff-2026-338,India tranche of the same plan,src_d555485d840ba2d1a34d
+layoff-2026-329,layoff-2026-342,"US tranche, likely same plan",src_b1b6e176e458075be589
+layoff-2026-329,layoff-2026-345,likely same plan,src_f0bf16dae1b0be7da5f5
+layoff-2026-338,layoff-2026-126,"tranche of the May 2026 multi-year plan (4,760); do not sum",src_6c58f87429b21dd3e748
+layoff-2026-338,layoff-2026-329,other tranche of same plan (Ireland),src_6c58f87429b21dd3e748
+layoff-2026-338,layoff-2026-342,other tranche of same plan (US),src_6c58f87429b21dd3e748
+layoff-2026-339,layoff-2026-272,separate July customer service cut,src_d265e13f405aa1dce460
+layoff-2026-342,layoff-2026-126,subset_of_multi_year_plan_do_not_add,src_49dc304ac4559f45a721
+layoff-2026-342,layoff-2026-329,other_tranche_of_same_plan,src_e19a9f399864a5e1257f
+layoff-2026-342,layoff-2026-338,other_tranche_of_same_plan,src_e19a9f399864a5e1257f
+layoff-2026-342,layoff-2026-345,other_tranche_of_same_plan,src_e19a9f399864a5e1257f
+layoff-2026-345,layoff-2026-126,tranche of the May multi-year plan; do not add to plan total,src_f0bf16dae1b0be7da5f5
+layoff-2026-345,layoff-2026-329,sibling tranche (Ireland),src_f0bf16dae1b0be7da5f5
+layoff-2026-345,layoff-2026-338,sibling tranche (India),src_f0bf16dae1b0be7da5f5
+layoff-2026-345,layoff-2026-342,sibling tranche (San Jose),src_f0bf16dae1b0be7da5f5
+layoff-2026-351,layoff-2026-086,earlier_separate_round,src_5d6427ad26987a823088
+layoff-2026-357,layoff-2026-022,"earlier January 2026 Washington round, distinct",src_e471051f3f5cb7e173ac
+layoff-2026-358,layoff-2026-162,tranche_of_july_xbox_plan,src_5b5c8cf768da4a7dffec
+layoff-2026-359,layoff-2026-265,Intel July data-center group round,src_4c80f27a627c90330423
+layoff-2026-359,layoff-2026-431,later November California filing (57),src_4c80f27a627c90330423
+layoff-2026-359,layoff-2026-440,Intel November restructuring report,src_4c80f27a627c90330423
+layoff-2026-362,layoff-2026-036,"earlier February round, distinct",src_9503f9bd80a63dc8982b
+layoff-2026-362,layoff-2026-364,"Oct 1 Dublin cuts, likely part of this same reorganization",src_16acb47a119da048226c
+layoff-2026-364,layoff-2026-362,country_subset_of_global_round_do_not_sum,src_888fcac7a33a050be2b9
+layoff-2026-367,layoff-2026-460,later separate white-collar round (December 2026),src_24489fd801c592baef6e
+layoff-2026-369,layoff-2026-466,"second, involuntary round in December; do not merge or double count",src_8eace88ee404ff47135f
+layoff-2026-374,layoff-2026-286,earlier_separate_round,src_c52df01c625799451726
+layoff-2026-377,layoff-2026-311,"earlier game studio closures (August), separate",src_42864abc9d59455d0a8f
+layoff-2026-377,layoff-2026-399,"UK part of the same round, check double count",src_ae0c023a5a78e82bacdc
+layoff-2026-384,layoff-2026-424,india_leg_of_this_round,src_36aeb80a2cdc9dd93a18
+layoff-2026-385,layoff-2026-457,"Follow-on round of more than 30 in November, same staggered process.",src_e41beb780ceb73a3e454
+layoff-2026-388,layoff-2026-056,"Earlier separate 2026 round (February, ~800, 6%).",src_168a69dc4bdd54cf242a
+layoff-2026-399,layoff-2026-377,"subset of the global 1,000-job round",src_ae0c023a5a78e82bacdc
+layoff-2026-403,layoff-2026-002,separate January round of 350 (AI-attributed); not the same cut,src_c381f6ed0d6db091770e
+layoff-2026-407,layoff-2026-054,earlier February 2026 round,src_1be17cbd5eb40044f9e8
+layoff-2026-415,layoff-2026-192,Earlier June 2026 round.,src_b0d98017b9560bdc13a5
+layoff-2026-415,layoff-2026-282,"Earlier July 2026 round, same program.",src_8564ecfcaba271945d1b
+layoff-2026-416,layoff-2026-042,earlier separate February 2026 round,src_ce1d5a5afe2bc4e38eec
+layoff-2026-417,layoff-2026-247,earlier July 2026 integration round,src_f617fed4ec912967820a
+layoff-2026-424,layoff-2026-384,subset_of_global_round_do_not_sum,src_c495f6fe2e4432a12c2c
+layoff-2026-425,layoff-2026-214,May 2026 7% round is contained in this fiscal-year total.,src_b6af4515698daf631e19
+layoff-2026-430,layoff-2026-030,earlier_separate_round_200_in_january,src_dd01a855c1651fa6be5b
+layoff-2026-431,layoff-2026-440,likely same mid-November round (California subset),src_e9fcaecd98025475276a
+layoff-2026-432,layoff-2026-011,"earlier January 2026 round, distinct",src_f7a2ee0ccfefc0093249
+layoff-2026-440,layoff-2026-265,separate_data_center_group_round,src_8779dfd5e2a1ffccaf4c
+layoff-2026-440,layoff-2026-431,possible_overlap_california_warn_report,src_e9fcaecd98025475276a
+layoff-2026-441,layoff-2026-301,earlier 2026 Salesforce round (August),src_084455157a395e4f3947
+layoff-2026-442,layoff-2026-015,"earlier January 2026 round, distinct",src_cb3410eb8f49dc5e2fef
+layoff-2026-444,layoff-2026-461,possible_warn_overlap_not_verified,src_841ec396e7b42d7db82d
+layoff-2026-448,layoff-2026-236,Separate January 2026 round (~160); E001 appears to use this same November article as its source.,src_1adec71a3817a1fe711b
+layoff-2026-457,layoff-2026-385,October round at Automattic,src_454849b21b81ea80c0bd
+layoff-2026-461,layoff-2026-444,same November round; 182 is the California subset,src_841ec396e7b42d7db82d
+layoff-2026-462,layoff-2026-149,May 2026 round; unclear whether the 70 are additional or residual,src_01b77f4d43c5c0d326ba
+layoff-2026-465,layoff-2026-237,Separate March 2026 cut of 110 (25%).,src_6299e05bd9194300ad78
+layoff-2026-466,layoff-2026-369,earlier separate October voluntary separation (about 270),src_392c94e19eca870751ca
+layoff-2026-468,layoff-2026-013,"Separate January 2026 round (~500, 15%).",src_2c890d93828a38836d31
+layoff-2026-470,layoff-2026-025,revision_of_same_plan_do_not_add,src_36171da3c2e2b8cdbf13
+layoff-2026-475,layoff-2026-266,193 July layoffs included in the 350+ total.,src_8d8e5c41dbb2c14c9307
+layoff-2026-478,layoff-2026-023,"Separate January 2026 round (~110, 5%).",src_3413bd0fd5ef5c9b8d47

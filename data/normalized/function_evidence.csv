@@ -1,63 +1,213 @@
 evidence_id,record_id,attribution,summary,source_id,evidence_access
-layoff-2026-005_function_0,layoff-2026-005,company_stated,Company identifies go-to-market roles and customer segmentation/account coverage.,src_5dc19f42157b3dd423e5,full
-layoff-2026-006_function_0,layoff-2026-006,company_stated,"The existing event review identifies three of four engineering staff, not three quarters of all staff.",src_a1f9637478ae489e6a2d,prior_review
-layoff-2026-007_function_0,layoff-2026-007,company_stated,Manufacturing facilities and their workers are affected; some may be retained rather than laid off.,src_0192f963683e2dc43f9c,prior_review
-layoff-2026-008_function_0,layoff-2026-008,press_reported,The corrected report identifies UX writing/content roles being integrated with design.,src_65ec8191d5f8a27c21c1,prior_review
-layoff-2026-015_function_0,layoff-2026-015,company_stated,CEO identifies reductions in sales and development divisions.,src_bb15daf6933140109bf9,full
-layoff-2026-018_function_0,layoff-2026-018,company_stated,Employee message says most impact falls on customer-facing sales teams.,src_4828391f332e6f02a96d,full
-layoff-2026-019_function_0,layoff-2026-019,press_reported,Existing source review identifies partnership roles in the January event.,src_34ff43ba7842985f4104,prior_review
-layoff-2026-025_function_0,layoff-2026-025,company_stated,"Proposed changes affect Technology and IT/Data, especially leadership; new engineering roles are also planned.",src_36171da3c2e2b8cdbf13,full
-layoff-2026-029_function_0,layoff-2026-029,press_reported,Report identifies engineers on technology and enterprise efforts.,src_ac1213bc7efe6b81b75f,full
-layoff-2026-034_function_0,layoff-2026-034,company_stated,"Company closes the local R&D center, retaining sales/business roles.",src_921f15a1a841b788f477,full
-layoff-2026-036_function_0,layoff-2026-036,press_reported,Non-revenue-generating Global Customer Operations roles are identified. Do not assume all are support agents.,src_3e73a3a62029148bd200,full
-layoff-2026-037_function_0,layoff-2026-037,press_reported,"Report identifies marketing, product management and data analytics roles.",src_d21b69d2d71b0dfab628,full
-layoff-2026-042_function_0,layoff-2026-042,press_reported,Most affected employees are described as relatively senior marketing and sales staff.,src_41435b45d764e14ac2e1,full
-layoff-2026-043_function_0,layoff-2026-043,press_reported,Report describes the reduced development organization and only a small remaining developer team.,src_dd660c455e5eb4fbfc46,full
-layoff-2026-044_function_0,layoff-2026-044,press_reported,Cuts concern the cloud division of Huawei’s Israeli development center.,src_644bae172dd33ca77884,full
-layoff-2026-046_function_0,layoff-2026-046,worker_reported,Curriculum team producing interactive learning content was eliminated.,src_a8adb8d4c879bf194c33,full
-layoff-2026-047_function_0,layoff-2026-047,company_stated,"Company explicitly names sales, operations, design and marketing in the multi-month reduction.",src_742535d001dc0091b706,full
-layoff-2026-049_function_0,layoff-2026-049,worker_reported,Reporting cites employees in software engineering and recruitment who say they were laid off.,src_54164919725949b8ef86,full
-layoff-2026-051_function_0,layoff-2026-051,company_stated,"Company plan initially targets product/development and customer service, including e2open.",src_379d0a01b5956f8e2e41,full
-layoff-2026-057_function_0,layoff-2026-057,press_reported,"Design, operations, marketing and support are reported; CTO confirms design, operations and support. This is the February eight-person round.",src_c886730b84a3bd34b5f4,full
-layoff-2026-061_function_0,layoff-2026-061,press_reported,Original report explicitly identifies development employees.,src_0d6531b964054f702222,full
-layoff-2026-067_function_0,layoff-2026-067,company_stated,Company spokesperson identifies more than 900 software R&D positions.,src_f3bba61627d4b24d006b,full
-layoff-2026-074_function_0,layoff-2026-074,press_reported,Existing event review identifies technical-writing cuts without establishing AI replacement.,src_a80359751eea71d6a200,full
-layoff-2026-076_function_0,layoff-2026-076,press_reported,Variety identifies a staff writer and special-projects/editorial work among those eliminated.,src_6cf274223009e3fd1c3e,full
-layoff-2026-078_function_0,layoff-2026-078,worker_reported,Employee account says all support engineers for one product were terminated.,src_39e1db3f128e3c2a5ff0,full
-layoff-2026-089_function_0,layoff-2026-089,press_reported,The April report identifies Sonos marketing cuts; separate from the June product/design round.,src_5ab96e0322d7e436d131,full
-layoff-2026-094_function_0,layoff-2026-094,worker_reported,Employee account identifies product and development as the main affected teams.,src_33e46c7c9d3e6887de73,full
-layoff-2026-098_function_0,layoff-2026-098,company_stated,Filing describes the consolidation of corporate functions.,src_da4bda79776c12ff6fea,prior_review
-layoff-2026-102_function_0,layoff-2026-102,press_reported,Sources identify development roles as the main target.,src_b723ef0d1f4e2a7d6c81,full
-layoff-2026-112_function_0,layoff-2026-112,press_reported,Report identifies shared SG&A functions. Their broad label is not split into unsupported sales/finance occupations.,src_56c0b778351308d86dee,full
-layoff-2026-120_function_0,layoff-2026-120,press_reported,Original report identifies marketing and headquarters roles.,src_4ec39c36255e9760769a,full
-layoff-2026-121_function_0,layoff-2026-121,press_reported,"Accessible title identifies revenue operations; normalized to commercial/sales operations, with limited source access.",src_237fff67c60240c9353f,partial
-layoff-2026-123_function_0,layoff-2026-123,press_reported,Report explicitly identifies developers among the affected staff.,src_3fea76e3b2d9b4582dec,full
-layoff-2026-128_function_0,layoff-2026-128,press_reported,"Reporting names sales, product development and marketing, with affected systems and sales engineers.",src_e5e74306d1778e72ff99,full
-layoff-2026-131_function_0,layoff-2026-131,company_stated,"Company names marketing, technology, product/design, real-estate and mortgage functions; the latter are grouped as operating services.",src_0083f955493f078c45f3,full
-layoff-2026-135_function_0,layoff-2026-135,press_reported,"Reported cuts primarily affect engineering, product and design.",src_d346324db4d16699f565,full
-layoff-2026-140_function_0,layoff-2026-140,worker_reported,"Sources identify product, design, content, teaching and business operations; CUET/UPSC/judiciary are program areas.",src_b5686f5afca4bae25d18,full
-layoff-2026-143_function_0,layoff-2026-143,press_reported,Indexed original report explicitly identifies development and support moving to Budapest.,src_65450c84608c0fc540c1,partial
-layoff-2026-144_function_0,layoff-2026-144,press_reported,Reporting identifies R&D and downmarket sales/marketing cuts.,src_b1a19d370a12d44668e9,full
-layoff-2026-145_function_0,layoff-2026-145,company_stated,"Company confirms non-renewal of 58 contracts in engineering, product and data.",src_2bd54121c9b7e1e3953e,full
-layoff-2026-149_function_0,layoff-2026-149,press_reported,"Report relays Reuters identification of engineering, product and marketing staff.",src_10964fc555ea7a4fcb0f,full
-layoff-2026-169_function_0,layoff-2026-169,worker_reported,Affected employees identify a marketing reorganization.,src_3236a0dee522ea1ef6c8,prior_review
-layoff-2026-173_function_0,layoff-2026-173,press_reported,"The June report identifies user experience, product and design; includes leadership positions.",src_e26f62684c1eaf13ca99,full
-layoff-2026-183_function_0,layoff-2026-183,press_reported,Report connects this June reduction with ending a factory second shift; do not transfer exclusions from February.,src_f3654349be631abb06d7,full
-layoff-2026-189_function_0,layoff-2026-189,company_stated,"Filing identifies legacy service delivery, primarily in the Public Cloud unit.",src_7bdfca1cc0dcf738164b,full
-layoff-2026-191_function_0,layoff-2026-191,press_reported,"Reporting identifies Offering teams spanning product, technology, design and data; most affected held engineering/data roles.",src_59991296728e256cc344,full
-layoff-2026-193_function_0,layoff-2026-193,press_reported,Reporting identifies developer jobs.,src_e8d2380fa646607ebb1b,full
-layoff-2026-194_function_0,layoff-2026-194,company_stated,CEO identifies operating work being brought back to the United States.,src_f3e47acb4975baeb91bf,full
-layoff-2026-197_function_0,layoff-2026-197,press_reported,"June reporting identifies business data analytics, business management and software engineering among affected divisions.",src_a664f5a7a384cba5a3cf,full
-layoff-2026-198_function_0,layoff-2026-198,press_reported,"June reporting identifies technology/product, general administration and sales/distribution divisions. Product is coded at division level; this does not establish a count of engineers.",src_a664f5a7a384cba5a3cf,full
-layoff-2026-199_function_0,layoff-2026-199,company_stated,Company connects the reduction to lower need for internal customer support and deployment teams.,src_5e33a00d835bdb81a9ed,full
-layoff-2026-201_function_0,layoff-2026-201,press_reported,"Original reporting names development, product and professional services.",src_bb141036792f577bd771,full
-layoff-2026-202_function_0,layoff-2026-202,press_reported,"Sources identify software engineering, customer service and business development.",src_0cda71f0a2b5c176bd48,full
-layoff-2026-204_function_0,layoff-2026-204,press_reported,Original report title and corroborating reporting identify cybersecurity teams; complete original access remains limited.,src_88888ece26fb39472cf7,partial
-layoff-2026-205_function_0,layoff-2026-205,company_stated,"Reporting and company memo identify the People division, including HR and recruitment.",src_b344c4c6792b172edfe5,full
-layoff-2026-209_function_0,layoff-2026-209,press_reported,Most affected employees are described as working in core software and product development.,src_20ec1377074925cc83ff,full
-layoff-2026-210_function_0,layoff-2026-210,press_reported,"WARN-based reporting names engineering, product/design, legal/finance/procurement, marketing, security, talent acquisition, editorial and member success.",src_3d54d761b791dbb9abc9,full
-layoff-2026-217_function_0,layoff-2026-217,press_reported,"Report identifies software engineering, product management and sales.",src_243088ba6f62abcd317a,full
-layoff-2026-221_function_0,layoff-2026-221,press_reported,Report identifies all positions in the Sydney R&D/engineering team.,src_5333ae047537a0071339,full
-layoff-2026-225_function_0,layoff-2026-225,press_reported,"Updated article names IT, engineering, cybersecurity, marketing and customer service. Scope spans two April notices.",src_46c5757bb0ed92d2dd8c,full
-layoff-2026-229_function_0,layoff-2026-229,company_stated,"CEO describes departing staff as engineers and operators, among other builders.",src_6b908a863b572c9dda2d,full
-layoff-2026-233_function_0,layoff-2026-233,press_reported,"Accessible original caption names executives in HR, corporate development, product development, legal and procurement; full causal report remains restricted.",src_7f186b4a35766c1190a2,partial
+layoff-2026-005_function_0,layoff-2026-005,company_stated,Company identifies go-to-market roles and customer segmentation/account coverage.,src_5dc19f42157b3dd423e5,
+layoff-2026-006_function_0,layoff-2026-006,company_stated,Company says 75% of engineering team lost jobs.,src_c421888ef30925aa7506,
+layoff-2026-007_function_0,layoff-2026-007,official_notice,"Technicians, engineers, assemblers and others are among those expected to lose jobs, per the notices.",src_b88f06b42cd315645592,
+layoff-2026-008_function_0,layoff-2026-008,press_reported,UX writers and content staff were the most affected.,src_7bd1fbd2290a87ff68c9,
+layoff-2026-015_function_0,layoff-2026-015,press_reported,"Development, architects and product.",src_7f5c43cf263deb63d90b,
+layoff-2026-017_function_0,layoff-2026-017,worker_reported,A former engineer posted that almost everyone was laid off and there are engineers on the market.,src_168fad1acf475877f277,
+layoff-2026-017_function_1,layoff-2026-017,worker_reported,Former VP of Global Brand & Creative says they were laid off.,src_89f8a0cceca14b1c8ae0,
+layoff-2026-018_function_0,layoff-2026-018,company_stated,Most of the impact is in customer-facing sales teams.,src_fc48656fc023906c99e7,
+layoff-2026-022_function_0,layoff-2026-022,press_reported,"WARN roles include software development, infrastructure, data engineering, product management, UX and content design.",src_e830bb8a27ce4a40db9f,
+layoff-2026-025_function_0,layoff-2026-025,company_stated,"Proposed changes affect Technology and IT/Data, especially leadership; new engineering roles are also planned.",src_36171da3c2e2b8cdbf13,
+layoff-2026-026_function_0,layoff-2026-026,press_reported,"Human resources among areas expected to be affected, per Reuters.",src_f11ebbd327d6c3f14598,
+layoff-2026-029_function_0,layoff-2026-029,press_reported,"Bloomberg, via Reuters: mostly engineers on technology and enterprise efforts.",src_aba01169a55859f364c3,
+layoff-2026-030_function_0,layoff-2026-030,press_reported,Outlook Business: technology and customer support teams affected; Zupee Studio unaffected.,src_142fa5c2b6555d3e2800,
+layoff-2026-030_function_1,layoff-2026-030,press_reported,"People Matters: teams across product development, operations, customer support and marketing.",src_ee69b0ae5f1db375bd7e,
+layoff-2026-034_function_0,layoff-2026-034,press_reported,R&D hub closes; only sales and business roles stay.,src_921f15a1a841b788f477,
+layoff-2026-035_function_0,layoff-2026-035,worker_reported,"Engineers and marketing managers, among others, according to posts by affected workers.",src_b88e8a8181c50424e186,
+layoff-2026-036_function_0,layoff-2026-036,company_stated,Mostly non-revenue roles in Global Customer Operations.,src_3e73a3a62029148bd200,
+layoff-2026-037_function_0,layoff-2026-037,worker_reported,"Affected roles included marketing, product management and data analytics.",src_46036ab4f5f0b1d34bf6,
+layoff-2026-042_function_0,layoff-2026-042,press_reported,Calcalist: most affected are relatively senior marketing and sales staff.,src_41435b45d764e14ac2e1,
+layoff-2026-043_function_0,layoff-2026-043,press_reported,Calcalist: only a small team of developers remains in Israel and less engineering organization is needed.,src_dd660c455e5eb4fbfc46,
+layoff-2026-046_function_0,layoff-2026-046,worker_reported,The entire curriculum team was laid off.,src_a8adb8d4c879bf194c33,
+layoff-2026-047_function_0,layoff-2026-047,company_stated,"Integration of AI across sales, operations, design and marketing resulted in the cuts.",src_742535d001dc0091b706,
+layoff-2026-049_function_0,layoff-2026-049,worker_reported,Software engineering and recruiting staff reported affected.,src_54164919725949b8ef86,
+layoff-2026-051_function_0,layoff-2026-051,company_stated,Product and development and customer service teams first to be cut.,src_e9d8e6b7af0a4526d68c,
+layoff-2026-052_function_0,layoff-2026-052,company_stated,CEO says the sales organization was restructured and flattened.,src_e75695dbba0dd4d96b70,
+layoff-2026-053_function_0,layoff-2026-053,company_stated,Bengaluru engineering hub closure.,src_0c6fc806531f0821cac0,
+layoff-2026-056_function_0,layoff-2026-056,official_notice,California WARN letter: software engineers and payments/finance roles cut most heavily (271 roles).,src_9830f5d68528b0ca69cf,
+layoff-2026-057_function_0,layoff-2026-057,press_reported,"Roles across design, operations, marketing and support.",src_758957c94a82e26a6e71,
+layoff-2026-059_function_0,layoff-2026-059,press_reported,"GeekWire (repost) reports cuts concentrated in engineering and technical roles, including directors of supply chain, IT and operations.",src_066e118edc383e7f84ee,
+layoff-2026-061_function_0,layoff-2026-061,press_reported,25 development employees in Israel.,src_0d6531b964054f702222,
+layoff-2026-066_function_0,layoff-2026-066,press_reported,"Teams building financial planning, advisor and client experience software were hit.",src_aacdfd703c2e62e23af4,
+layoff-2026-066_function_1,layoff-2026-066,reported_inference,"Blog: .NET developers, QA analysts and European support cut in Italy.",src_f1a958258b408ceda05a,
+layoff-2026-070_function_0,layoff-2026-070,press_reported,Technology area mainly affected.,src_626a1a989a983e490ed3,
+layoff-2026-074_function_0,layoff-2026-074,worker_reported,"Technical writing and documentation team, per LinkedIn posts.",src_a80359751eea71d6a200,
+layoff-2026-076_function_0,layoff-2026-076,press_reported,Those let go include a special projects lead and a staff writer at The Ringer.,src_1c819682f54b68702e2f,
+layoff-2026-078_function_0,layoff-2026-078,worker_reported,"Engineers, and support engineers for one product, were among those cut.",src_39e1db3f128e3c2a5ff0,
+layoff-2026-080_function_0,layoff-2026-080,press_reported,Recruiting affected.,src_fad205e63fcbbb9ff4ab,
+layoff-2026-080_function_1,layoff-2026-080,press_reported,Sales affected.,src_fad205e63fcbbb9ff4ab,
+layoff-2026-080_function_2,layoff-2026-080,press_reported,Global operations affected.,src_fad205e63fcbbb9ff4ab,
+layoff-2026-083_function_0,layoff-2026-083,company_stated,Customer service department for photovoltaic systems dissolved.,src_4faa72f4b051b0e7ad94,
+layoff-2026-086_function_0,layoff-2026-086,official_notice,Washington WARN attachment lists many software developers and project managers.,src_0f060799f815ea04154b,
+layoff-2026-089_function_0,layoff-2026-089,press_reported,Marketing team roles eliminated.,src_e967477758b6f548c078,
+layoff-2026-091_function_0,layoff-2026-091,press_reported,Global sales and recruiting departments.,src_68ec82a07b390ad6f92b,
+layoff-2026-094_function_0,layoff-2026-094,worker_reported,Insider message: cuts mostly in product and development.,src_33e46c7c9d3e6887de73,
+layoff-2026-098_function_0,layoff-2026-098,company_stated,IAC corporate roles are eliminated.,src_697c0bc1f9bfdd2b4d42,
+layoff-2026-102_function_0,layoff-2026-102,press_reported,Sources say cuts mainly hit development roles.,src_b723ef0d1f4e2a7d6c81,
+layoff-2026-108_function_0,layoff-2026-108,press_reported,TheNextWeb: product and partnerships teams bore the brunt.,src_bfc68e512287ff9aff3b,
+layoff-2026-112_function_0,layoff-2026-112,press_reported,Report identifies shared SG&A functions. Their broad label is not split into unsupported sales/finance occupations.,src_56c0b778351308d86dee,
+layoff-2026-114_function_0,layoff-2026-114,company_stated,"Changes to technology teams, the Haifa development center.",src_1289f0f8c6b2b64e5feb,
+layoff-2026-117_function_0,layoff-2026-117,press_reported,"The Logic: engineering, data science, risk and fraud analysis, customer support.",src_71f6c5389fbace60bec7,
+layoff-2026-119_function_0,layoff-2026-119,press_reported,Cuts fell largely on an engineering team of nearly 100.,src_3739c72b0fe9f66345fa,
+layoff-2026-120_function_0,layoff-2026-120,press_reported,Calcalist: marketing teams and headquarters roles.,src_4ec39c36255e9760769a,
+layoff-2026-121_function_0,layoff-2026-121,press_reported,"Operations, customer support and revenue operations staff affected.",src_237fff67c60240c9353f,
+layoff-2026-123_function_0,layoff-2026-123,press_reported,Development teams reported affected.,src_656e9eccb5268319399c,
+layoff-2026-125_function_0,layoff-2026-125,company_stated,"Memo cites overlap across sales, marketing and support roles.",src_0132d5177a0e588c9123,
+layoff-2026-125_function_1,layoff-2026-125,company_stated,CEO says AI changes how many people are needed to build products; memo flattens product and engineering.,src_e4c4080f92ee1e09a647,
+layoff-2026-128_function_0,layoff-2026-128,press_reported,"Cuts appear across sales, product development and marketing.",src_e5e74306d1778e72ff99,
+layoff-2026-128_function_1,layoff-2026-128,worker_reported,A senior systems engineer and a sales engineer posted they were laid off.,src_e5e74306d1778e72ff99,
+layoff-2026-130_function_0,layoff-2026-130,press_reported,Outlook Business (citing Economic Times): cuts across content and product roles.,src_e800efccb8292f444876,
+layoff-2026-131_function_0,layoff-2026-131,company_stated,"Release: marketing, technology, product and design roles.",src_30347c8851c9bbe79f68,
+layoff-2026-135_function_0,layoff-2026-135,press_reported,"Cuts primarily in engineering, product and design.",src_a7447218f6800cfaccb3,
+layoff-2026-140_function_0,layoff-2026-140,press_reported,"Product, design, content, CUET and teaching staff affected.",src_738c982ae03508aeaa35,
+layoff-2026-143_function_0,layoff-2026-143,press_reported,Development and support of Identity Manager leave Dresden.,src_65450c84608c0fc540c1,
+layoff-2026-144_function_0,layoff-2026-144,company_stated,"CFO: about half R&D, most of the rest downmarket sales and marketing.",src_16d7341bed7646d25922,
+layoff-2026-144_function_1,layoff-2026-144,press_reported,TNW: the first 340 notified were mainly in go-to-market and general and administrative roles.,src_6cc4824876f80bb0b98f,
+layoff-2026-145_function_0,layoff-2026-145,company_stated,"Contracts not renewed across engineering, product and data.",src_2bd54121c9b7e1e3953e,
+layoff-2026-149_function_0,layoff-2026-149,company_stated,"Roles cut across marketing, engineering and product.",src_1635cb43821c598d770c,
+layoff-2026-155_function_0,layoff-2026-155,company_stated,Project managers and business operations roles are a focus of the cuts.,src_79a132c5e49157b3b915,
+layoff-2026-155_function_1,layoff-2026-155,company_stated,Parts of engineering and product organisations are streamlined.,src_8beba13a4e6ee471a4d6,
+layoff-2026-155_function_2,layoff-2026-155,press_reported,"The memo names engineering and product, the CEO coordination roles such as business operations, and the Credit Karma WARN roles add legal, finance, marketing, security, talent acquisition, editorial and member success.",src_3d54d761b791dbb9abc9,
+layoff-2026-156_function_0,layoff-2026-156,press_reported,"Layoffs hit Reality Labs, Facebook social, recruiting, sales and global operations.",src_69f677426657cb2c6b26,
+layoff-2026-156_function_1,layoff-2026-156,press_reported,"The May preview names recruiting, sales and operations, and Fortune names a laid-off senior software engineer.",src_69f677426657cb2c6b26,
+layoff-2026-163_function_0,layoff-2026-163,press_reported,TechCrunch says Xbox and commercial sales are hit hardest.,src_de4dd247df206d5ece06,
+layoff-2026-169_function_0,layoff-2026-169,worker_reported,Former staff posts: senior creative director and multimedia producer in marketing-wide reorg.,src_3236a0dee522ea1ef6c8,
+layoff-2026-173_function_0,layoff-2026-173,press_reported,"User experience, product and design teams, including UX research, were cut.",src_3d6becfd7cff987c498c,
+layoff-2026-179_function_0,layoff-2026-179,company_stated,Buterin said many departing employees are experienced engineers.,src_3502ffc85860b1498b79,
+layoff-2026-183_function_0,layoff-2026-183,company_stated,Hourly production workers are included and the second factory shift ended.,src_8975e21d2e819f5c5bdc,
+layoff-2026-186_function_0,layoff-2026-186,company_stated,"CEO said those affected included engineers, designers and operations people.",src_ba2f77fd9a5ea597f242,
+layoff-2026-189_function_0,layoff-2026-189,company_stated,"Filing identifies legacy service delivery, primarily in the Public Cloud unit.",src_7bdfca1cc0dcf738164b,
+layoff-2026-190_function_0,layoff-2026-190,company_stated,"Company: cuts hit service and customer teams, which include sales and marketing.",src_f4e4a8ce70d839625275,
+layoff-2026-191_function_0,layoff-2026-191,press_reported,Most affected held engineering and data roles.,src_59991296728e256cc344,
+layoff-2026-191_function_1,layoff-2026-191,press_reported,"Cuts across Offering teams spanning product, tech, design and data.",src_59991296728e256cc344,
+layoff-2026-192_function_0,layoff-2026-192,worker_reported,"HRKatha: solution consulting, sales, product marketing, learning and development, per employees.",src_1a0adcc847ca31afa73a,
+layoff-2026-193_function_0,layoff-2026-193,press_reported,Developer roles including quality assurance cut.,src_e8d2380fa646607ebb1b,
+layoff-2026-193_function_1,layoff-2026-193,worker_reported,"Singapore affected teams mainly product and engineering, per a source.",src_d37a566689ab498f0db6,
+layoff-2026-194_function_0,layoff-2026-194,company_stated,The India team handled manual operational workflows.,src_f3e47acb4975baeb91bf,
+layoff-2026-198_function_0,layoff-2026-198,press_reported,"WARN roles include sales, general administration, technology and product.",src_8039f6966d5361fd7da5,
+layoff-2026-199_function_0,layoff-2026-199,company_stated,TechTime: the company says partners let it reduce some customer support and sales functions.,src_e8166496d47d9f5c3c53,
+layoff-2026-201_function_0,layoff-2026-201,press_reported,"Affected roles are mostly in development, product and professional services.",src_bb141036792f577bd771,
+layoff-2026-201_function_1,layoff-2026-201,press_reported,"Original reporting names development, product and professional services.",src_bb141036792f577bd771,
+layoff-2026-202_function_0,layoff-2026-202,worker_reported,"Software engineering, customer service, business development, operations and social media staff reported affected.",src_26e9adbb01fd055158ba,
+layoff-2026-204_function_0,layoff-2026-204,press_reported,Threat intelligence and Mandiant cybersecurity staff affected.,src_88888ece26fb39472cf7,
+layoff-2026-205_function_0,layoff-2026-205,company_stated,HR and recruiting staff.,src_b344c4c6792b172edfe5,
+layoff-2026-209_function_0,layoff-2026-209,press_reported,Israeli cuts in core software and product development roles.,src_20ec1377074925cc83ff,
+layoff-2026-210_function_0,layoff-2026-210,press_reported,"WARN-based reporting names engineering, product/design, legal/finance/procurement, marketing, security, talent acquisition, editorial and member success.",src_3d54d761b791dbb9abc9,
+layoff-2026-211_function_0,layoff-2026-211,press_reported,Operations and support functions were most affected.,src_9f492205427844806603,
+layoff-2026-212_function_0,layoff-2026-212,company_stated,CEO says cuts tighten go-to-market coverage and barely affect technology groups.,src_ce421e12c52032310ba6,
+layoff-2026-217_function_0,layoff-2026-217,press_reported,"Report identifies software engineering, product management and sales.",src_243088ba6f62abcd317a,
+layoff-2026-217_function_1,layoff-2026-217,press_reported,"CRN lists engineers, sales or marketing, business analysis, customer success, project management and partner development.",src_8b82cbd601d9fa6e6504,
+layoff-2026-217_function_2,layoff-2026-217,press_reported,Product management.,src_243088ba6f62abcd317a,
+layoff-2026-219_function_0,layoff-2026-219,press_reported,"PeopleMatters: cuts across HR, customer service, software engineering and operational functions.",src_985949b2f0fce494a42d,
+layoff-2026-219_function_1,layoff-2026-219,press_reported,"Reports name sales, software engineering, customer service, HR and operational functions as reduced.",src_9074e7ba1409e0fc3061,
+layoff-2026-221_function_0,layoff-2026-221,press_reported,Whole Australian engineering R&D team.,src_5333ae047537a0071339,
+layoff-2026-229_function_0,layoff-2026-229,company_stated,"CEO describes those leaving as engineers, operators and builders.",src_8f7a81fc162fd3f2d582,
+layoff-2026-241_function_0,layoff-2026-241,worker_reported,Cuts across divisions including engineering and operations.,src_15ed93802971fe570b07,
+layoff-2026-243_function_0,layoff-2026-243,press_reported,AI data service and operations team restructured; quality assurance consolidated elsewhere (Trust and Safety).,src_9a95e782f5ac918755bb,
+layoff-2026-245_function_0,layoff-2026-245,press_reported,Medical coding staff at the Kochi and Kozhikode centres.,src_a341f6ecb84eaff8f4e2,
+layoff-2026-246_function_0,layoff-2026-246,official_notice,"Software engineers, product managers and creative marketing staff.",src_ab84feaf4cf09d8bee77,
+layoff-2026-251_function_0,layoff-2026-251,company_stated,Company statement: many affected roles are lawyers who served as legal analysts.,src_77c7b486def42a367aa5,
+layoff-2026-256_function_0,layoff-2026-256,press_reported,"Customer onboarding, implementation and tech teams hit hardest.",src_66232359019b052267c7,
+layoff-2026-259_function_0,layoff-2026-259,company_stated,"CEO says R&D, much of it in Israel, has the most significant impacts.",src_1a9a533fe47db46a34f2,
+layoff-2026-259_function_1,layoff-2026-259,company_stated,R&D has the most significant impacts; Product and Engineering move to smaller teams.,src_1a9a533fe47db46a34f2,
+layoff-2026-263_function_0,layoff-2026-263,worker_reported,LinkedIn posts reviewed by Reuters show senior sales and marketing staff in Texas and New Jersey let go or departed.,src_0194a53ac9d4cfcd6043,
+layoff-2026-264_function_0,layoff-2026-264,worker_reported,LinkedIn posts reviewed by Reuters show senior sales and marketing staff in Texas and New Jersey let go or departed.,src_0194a53ac9d4cfcd6043,
+layoff-2026-266_function_0,layoff-2026-266,official_notice,"WARN letter as reported lists software, hardware, UX/design, product management, manufacturing engineering, quality, program management and leadership roles.",src_8d8e5c41dbb2c14c9307,
+layoff-2026-270_function_0,layoff-2026-270,official_notice,Mostly fulfillment center associates.,src_3bb479d8079b6749d2b7,
+layoff-2026-272_function_0,layoff-2026-272,company_stated,10% of customer service jobs in community operations.,src_ec49e32bd13dfe276001,
+layoff-2026-276_function_0,layoff-2026-276,press_reported,"About 25 global marketing roles at risk (product marketing, social, creative, production, project management).",src_8111a9855d503cd96a62,
+layoff-2026-279_function_0,layoff-2026-279,press_reported,HuffPost's National desk was cut to three reporters; 10 HuffPost Union members laid off.,src_6b4cab9c9a975f5bef0a,
+layoff-2026-280_function_0,layoff-2026-280,press_reported,Cuts mainly in product and engineering teams.,src_05e42e38c68ae6ae973e,
+layoff-2026-286_function_0,layoff-2026-286,company_stated,CFO said 10% of jobs on product and tech teams were cut.,src_063b9bf7264b3f6095bf,
+layoff-2026-288_function_0,layoff-2026-288,company_stated,Engineers and data scientists let go.,src_1cf3f2aa602a727434aa,
+layoff-2026-289_function_0,layoff-2026-289,press_reported,"Sales and accounting employees in Singapore, including senior managers.",src_0c154abba54d1b5b9179,
+layoff-2026-290_function_0,layoff-2026-290,press_reported,"Produce packers, machine operators and sanitation workers at San Antonio.",src_1af28a85108ad15ef4b7,
+layoff-2026-290_function_1,layoff-2026-290,company_stated,Ohio notice lists accounting titles and a brand manager.,src_c8105700d48687f6c22f,
+layoff-2026-290_function_2,layoff-2026-290,press_reported,The Ohio WARN appendix lists eliminated job titles across these functions.,src_c8105700d48687f6c22f,
+layoff-2026-292_function_0,layoff-2026-292,press_reported,GeekWire says product and engineering are more than a third of Washington cuts.,src_08c1ce2a38da62124f93,
+layoff-2026-292_function_1,layoff-2026-292,press_reported,"The Washington WARN roles include engineering, product designers, business intelligence, legal, content and program managers.",src_64c25b4c73af7bdbcfd6,
+layoff-2026-294_function_0,layoff-2026-294,company_stated,Most cuts hit product and engineering teams.,src_77ee6eceb005d301712c,
+layoff-2026-295_function_0,layoff-2026-295,official_notice,"Software and mechatronics engineers, engineering and product managers, UX designers and recruiters.",src_2dc6c29c214eeef1d448,
+layoff-2026-298_function_0,layoff-2026-298,press_reported,Engineers and corporate staff targeted; sales excluded (June 2025).,src_96b915d9430e7c28eea9,
+layoff-2026-299_function_0,layoff-2026-299,company_stated,"Production, quality and facility management workers are affected.",src_43ee92929ee0d2fa79b8,
+layoff-2026-300_function_0,layoff-2026-300,press_reported,"Part of the content moderation team, among all Nashville site staff.",src_7c6c09c77ddce3de1db8,
+layoff-2026-301_function_0,layoff-2026-301,press_reported,"Filed roles include software and technical support engineers, product management directors and marketing leadership.",src_0ffe71c97f56e5917754,
+layoff-2026-301_function_1,layoff-2026-301,worker_reported,"Salesforce Ben reports Tableau tech support and community, content and events roles affected.",src_3b8c258aec3dcc00b27e,
+layoff-2026-302_function_0,layoff-2026-302,press_reported,"Cuts primarily affected product development and technology teams, including the CTO.",src_02ab7cc93022f7e5ee7e,
+layoff-2026-307_function_0,layoff-2026-307,press_reported,"The center focused on technology, engineering and product development, including ad measurement and analytics tools.",src_bb225b17f1913cdb2957,
+layoff-2026-312_function_0,layoff-2026-312,press_reported,Calcalist: all departments including R&D.,src_70cff04d4b51f6391a32,
+layoff-2026-317_function_0,layoff-2026-317,official_notice,"Filing lists product managers, data scientists, software engineers, content writer, anti-fraud operations, marketing and HR-related positions.",src_9844c54d792d1a8dcb8f,
+layoff-2026-319_function_0,layoff-2026-319,press_reported,Siri and software engineering roles cut.,src_51a3e19145d0dd7ab274,
+layoff-2026-319_function_1,layoff-2026-319,press_reported,Immersive Video production team scaled back.,src_51a3e19145d0dd7ab274,
+layoff-2026-322_function_0,layoff-2026-322,press_reported,Development workers across several departments.,src_8b6ba8dcb12d15ebc729,
+layoff-2026-324_function_0,layoff-2026-324,company_stated,Outlet: CEO said cuts concentrate in support functions being automated (may include internal support functions beyond customer support).,src_18ba077e4474f9c2e20a,
+layoff-2026-327_function_0,layoff-2026-327,official_notice,"Software development engineers, scientists, administrative support, service technicians and associates.",src_464467f1f830d8623067,
+layoff-2026-328_function_0,layoff-2026-328,press_reported,"Content, marketing, product and business-development teams affected.",src_1629d0079961a7cd521e,
+layoff-2026-329_function_0,layoff-2026-329,press_reported,"Initial group in business support reportedly includes 29 senior agents, team leaders and a manager.",src_fc1fd1d4409831afda91,
+layoff-2026-331_function_0,layoff-2026-331,press_reported,Customer support (Customer Delight) staff in Hyderabad.,src_43af397cb84cabe66593,
+layoff-2026-332_function_0,layoff-2026-332,official_notice,"Members of technical staff, software development, QA engineers, data and applied scientists, a UX design manager.",src_c0925d4568b3d7daa438,
+layoff-2026-333_function_0,layoff-2026-333,worker_reported,A former employee alleges affected overseas workers included engineers in Eastern Europe (unverified).,src_cce68589a9c005cf3701,
+layoff-2026-334_function_0,layoff-2026-334,official_notice,Cuts are concentrated in engineering and R&D positions.,src_86431f36fe31041ad52b,
+layoff-2026-338_function_0,layoff-2026-338,press_reported,"Sources say technology, engineering, operations, payments and finance teams were affected.",src_05f9882a9b4be177bfb0,
+layoff-2026-341_function_0,layoff-2026-341,press_reported,Aggregator lists all departments as affected.,src_665128ab202a4f2ea3f3,
+layoff-2026-342_function_0,layoff-2026-342,press_reported,KRON4 cites Silicon Valley Business Journal: cuts mostly among senior software engineers and engineering managers.,src_33364e73359c62ea5ded,
+layoff-2026-342_function_1,layoff-2026-342,press_reported,"Product directors, besides software engineers.",src_f8c8c71a6f09131dbb27,
+layoff-2026-345_function_0,layoff-2026-345,press_reported,"Jerusalem Post: data scientists, software engineers and product developers will be laid off.",src_f0bf16dae1b0be7da5f5,
+layoff-2026-346_function_0,layoff-2026-346,worker_reported,BetaKit cites posts by a former group product manager and senior product designer.,src_7e51fa6218484b0c400c,
+layoff-2026-349_function_0,layoff-2026-349,press_reported,Engineers in the Bay Area office.,src_7d0deb2e39194334fed9,
+layoff-2026-350_function_0,layoff-2026-350,company_stated,Software development and back-office/administrative functions.,src_77a874c124468c8db2e6,
+layoff-2026-351_function_0,layoff-2026-351,press_reported,"Software developers, managers and infrastructure engineers in cloud infrastructure.",src_f6a82392285a90739eec,
+layoff-2026-351_function_1,layoff-2026-351,press_reported,"Data center support services significantly affected, per search summary of reporting.",src_f6a82392285a90739eec,
+layoff-2026-354_function_0,layoff-2026-354,worker_reported,Entire Indian customer support team.,src_5d5cef462392777b41fd,
+layoff-2026-356_function_0,layoff-2026-356,press_reported,Staff on Fitness+ audio content cut.,src_2b116e84d4d661c4d247,
+layoff-2026-357_function_0,layoff-2026-357,company_stated,"WARN titles include finance managers, accountants, financial analysts, data scientists and software engineers.",src_42e6af94d2262c80db0a,
+layoff-2026-357_function_1,layoff-2026-357,press_reported,"Named cut roles include finance and accounting, data science, software development engineers and a VP of operations and services.",src_42e6af94d2262c80db0a,
+layoff-2026-359_function_0,layoff-2026-359,press_reported,Manufacturing and operations roles in Santa Clara.,src_01c03cfb487c8b2b7a8b,
+layoff-2026-361_function_0,layoff-2026-361,worker_reported,"Design, design leadership, product and brand strategy roles eliminated.",src_66972aedaac090fbe702,
+layoff-2026-362_function_0,layoff-2026-362,company_stated,Primarily the Product and Technology team.,src_9503f9bd80a63dc8982b,
+layoff-2026-367_function_0,layoff-2026-367,press_reported,Customer service and retail engineering teams.,src_63374c3c919684646cc9,
+layoff-2026-374_function_0,layoff-2026-374,worker_reported,Former employees in content and sales roles announced on LinkedIn that they were laid off.,src_c52df01c625799451726,
+layoff-2026-377_function_0,layoff-2026-377,company_stated,"Greatest impact on product, tech, legal and HR teams.",src_0fd30feedae25e0435fb,
+layoff-2026-385_function_0,layoff-2026-385,press_reported,"Communications, social media, and marketing and product staff at WordPress.com were cut.",src_454849b21b81ea80c0bd,
+layoff-2026-393_function_0,layoff-2026-393,press_reported,"Mostly software development roles, per Reuters.",src_9538d08b7fc245d738d1,
+layoff-2026-394_function_0,layoff-2026-394,company_stated,"Roles across Engineering, Product, Design and G&A.",src_e3cc194b6f7ac380b7a6,
+layoff-2026-395_function_0,layoff-2026-395,press_reported,"Data raters, quality staff, team leaders and operations managers were affected.",src_81e6501fbaa20c89abe8,
+layoff-2026-396_function_0,layoff-2026-396,press_reported,"ERR: analysts, designers and marketing specialists among those affected.",src_cdf493e60d59ef57ae7c,
+layoff-2026-401_function_0,layoff-2026-401,company_stated,The memo says most cuts affect product and engineering teams.,src_5b25b5bec02dcd687614,
+layoff-2026-406_function_0,layoff-2026-406,company_stated,CFO: cuts concentrated in product development; CEO cites R&D.,src_44f7d7d41a62984a60cb,
+layoff-2026-406_function_1,layoff-2026-406,company_stated,"CFO: go-to-market operations, customer support and services.",src_44f7d7d41a62984a60cb,
+layoff-2026-407_function_0,layoff-2026-407,company_stated,"Email says Customer Ops, Risk Ops and Learning & Content Operations teams are affected.",src_4762e65e1fa565b7b301,
+layoff-2026-407_function_1,layoff-2026-407,company_stated,"Customer Ops, Risk Ops, and Learning & Content Operations.",src_4762e65e1fa565b7b301,
+layoff-2026-412_function_0,layoff-2026-412,press_reported,Model-development and research team outside Israel cut.,src_ae481c7ab5929ae94b7d,
+layoff-2026-412_function_1,layoff-2026-412,company_stated,Person responsible for Salesforce and HubSpot let go.,src_ae481c7ab5929ae94b7d,
+layoff-2026-415_function_0,layoff-2026-415,press_reported,NowBen: teams including Marketing and CSM reportedly affected.,src_353bf19749e83f71acfb,
+layoff-2026-416_function_0,layoff-2026-416,company_stated,CEO says changes affect part of the global engineering organization.,src_ce1d5a5afe2bc4e38eec,
+layoff-2026-419_function_0,layoff-2026-419,press_reported,All but one Cruise Critic editorial staffer gone.,src_26cf507893a4deeaeb32,
+layoff-2026-422_function_0,layoff-2026-422,company_stated,The company says it will streamline R&D and operations.,src_fdcc16fc7ec8fcf9e696,
+layoff-2026-423_function_0,layoff-2026-423,press_reported,"A person familiar said cuts mainly affected marketing, customer experience and engineering.",src_dde433de625f5b8f9fcc,
+layoff-2026-424_function_0,layoff-2026-424,worker_reported,"Reports say senior and recent engineers, including ASIC verification, were cut.",src_7663e0894504cf869f21,
+layoff-2026-427_function_0,layoff-2026-427,company_stated,One engineering team in Israel.,src_d4a834a615f8e585994b,
+layoff-2026-428_function_0,layoff-2026-428,company_stated,Departures included staff working on communications.,src_46c436197c542b75d7f8,
+layoff-2026-431_function_0,layoff-2026-431,press_reported,"Infrastructure and DevOps engineers, developers, security researchers and hardware specialists.",src_4c80f27a627c90330423,
+layoff-2026-437_function_0,layoff-2026-437,official_notice,Customer support and executives including CEO and CFO are on the list.,src_7c34a7a7ac2e16352c7b,
+layoff-2026-440_function_0,layoff-2026-440,worker_reported,Employees reported layoffs in global IT.,src_e9fcaecd98025475276a,
+layoff-2026-441_function_0,layoff-2026-441,worker_reported,A senior manager in IT compliance and content strategy says she and teammates were cut.,src_084455157a395e4f3947,
+layoff-2026-444_function_0,layoff-2026-444,worker_reported,LinkedIn posts cited by SDxCentral: a business operations leader and a software engineering manager were cut.,src_841ec396e7b42d7db82d,
+layoff-2026-450_function_0,layoff-2026-450,press_reported,Cuts hit IT and people operations.,src_e49c69aea8b429cf90e7,
+layoff-2026-451_function_0,layoff-2026-451,press_reported,"Changes in software, marketing, commercial, strategy and workplace teams.",src_e097a01fe2eb3a9c2726,
+layoff-2026-452_function_0,layoff-2026-452,company_stated,"Majority are escalation specialists (surveillance monitoring), on-site and remote.",src_15c414f728ee6b22d5fe,
+layoff-2026-454_function_0,layoff-2026-454,press_reported,"Product, engineering and sales units expected to see the largest cuts.",src_0d6e1df8b891f6c4410d,
+layoff-2026-455_function_0,layoff-2026-455,press_reported,Mostly corporate and support teams.,src_4f6bdae9c43cce75532c,
+layoff-2026-460_function_0,layoff-2026-460,press_reported,Human resources among affected divisions.,src_9ec2815eca2d3ce8b38d,
+layoff-2026-461_function_0,layoff-2026-461,press_reported,"CRN, as summarised by Careery: directors of software engineering and product management, sales operations director, supply chain VP.",src_a8b038ed33f036fe7fe0,
+layoff-2026-463_function_0,layoff-2026-463,company_stated,"CEO asks employers hiring designers, developers, account executives, customer success pros or an accountant to contact him.",src_400b19190a9dda42ed50,
+layoff-2026-464_function_0,layoff-2026-464,company_stated,Newsroom restructuring affects many journalists.,src_ed8c18ef5acecdff8770,
+layoff-2026-469_function_0,layoff-2026-469,press_reported,Product and tech teams.,src_b53be2b7fbe199f50700,
+layoff-2026-470_function_0,layoff-2026-470,press_reported,Management roles in the technology and IT departments (January plan).,src_5912f50c642813298b9b,
+layoff-2026-471_function_0,layoff-2026-471,press_reported,Editor and reporters were among those laid off.,src_044e5d4e6bcfe3683d52,
+layoff-2026-477_function_0,layoff-2026-477,worker_reported,Global Administration and executive support roles; Workforce Management also affected.,src_2314a7d183a39466a1ea,
+layoff-2026-481_function_0,layoff-2026-481,press_reported,Majority in care navigation and practice leadership.,src_ccf1a54a80f49343df22,
+layoff-2026-491_function_0,layoff-2026-491,press_reported,Jobs at the two food production facilities being closed.,src_8d17f0172323f5c01a04,
+layoff-2026-492_function_0,layoff-2026-492,official_notice,Mostly fulfillment center associates.,src_bfaaadbe1bd92d26aa00,
+layoff-2026-492_function_1,layoff-2026-492,official_notice,HR staff and an IT support associate listed in the Port St. Lucie notice.,src_bfaaadbe1bd92d26aa00,

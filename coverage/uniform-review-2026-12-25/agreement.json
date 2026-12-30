@@ -1,0 +1,136 @@
+{
+ "sample": "72 records, 36 per half, seed 72",
+ "first_model": "Claude Sonnet 5.6",
+ "second_model": "Claude Opus 5.6",
+ "results": {
+  "H1": {
+   "n": 36,
+   "ai_any": {
+    "agreement": 0.917,
+    "kappa": 0.824,
+    "first_yes": 15,
+    "second_yes": 12
+   },
+   "ai_company": {
+    "agreement": 0.944,
+    "kappa": 0.824,
+    "first_yes": 8,
+    "second_yes": 6
+   },
+   "ai_substitution": {
+    "agreement": 0.944,
+    "kappa": 0.64,
+    "first_yes": 2,
+    "second_yes": 4
+   },
+   "included": {
+    "agreement": 0.972,
+    "kappa": 0.0,
+    "first_yes": 35,
+    "second_yes": 36
+   },
+   "any_reason": {
+    "agreement": 0.972,
+    "kappa": 0.654,
+    "first_yes": 35,
+    "second_yes": 34
+   },
+   "headcount_equal": {
+    "agreement": 0.944
+   },
+   "headcount_known": {
+    "agreement": 0.972,
+    "kappa": 0.942,
+    "first_yes": 22,
+    "second_yes": 21
+   },
+   "reason_set_jaccard": 0.608
+  },
+  "H2": {
+   "n": 36,
+   "ai_any": {
+    "agreement": 0.972,
+    "kappa": 0.936,
+    "first_yes": 11,
+    "second_yes": 12
+   },
+   "ai_company": {
+    "agreement": 0.972,
+    "kappa": 0.929,
+    "first_yes": 9,
+    "second_yes": 10
+   },
+   "ai_substitution": {
+    "agreement": 1.0,
+    "kappa": 1.0,
+    "first_yes": 1,
+    "second_yes": 1
+   },
+   "included": {
+    "agreement": 1.0,
+    "kappa": null,
+    "first_yes": 36,
+    "second_yes": 36
+   },
+   "any_reason": {
+    "agreement": 1.0,
+    "kappa": 1.0,
+    "first_yes": 34,
+    "second_yes": 34
+   },
+   "headcount_equal": {
+    "agreement": 1.0
+   },
+   "headcount_known": {
+    "agreement": 1.0,
+    "kappa": 1.0,
+    "first_yes": 24,
+    "second_yes": 24
+   },
+   "reason_set_jaccard": 0.771
+  },
+  "all": {
+   "n": 72,
+   "ai_any": {
+    "agreement": 0.944,
+    "kappa": 0.878,
+    "first_yes": 26,
+    "second_yes": 24
+   },
+   "ai_company": {
+    "agreement": 0.958,
+    "kappa": 0.882,
+    "first_yes": 17,
+    "second_yes": 16
+   },
+   "ai_substitution": {
+    "agreement": 0.972,
+    "kappa": 0.736,
+    "first_yes": 3,
+    "second_yes": 5
+   },
+   "included": {
+    "agreement": 0.986,
+    "kappa": 0.0,
+    "first_yes": 71,
+    "second_yes": 72
+   },
+   "any_reason": {
+    "agreement": 0.986,
+    "kappa": 0.85,
+    "first_yes": 69,
+    "second_yes": 68
+   },
+   "headcount_equal": {
+    "agreement": 0.972
+   },
+   "headcount_known": {
+    "agreement": 0.986,
+    "kappa": 0.97,
+    "first_yes": 46,
+    "second_yes": 45
+   },
+   "reason_set_jaccard": 0.69
+  }
+ }
+}

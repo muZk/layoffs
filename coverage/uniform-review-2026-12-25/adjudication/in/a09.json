@@ -1,0 +1,1345 @@
+[
+ {
+  "key": "K9840",
+  "company": "Samsung",
+  "event": {
+   "event_date": "2026-07-19",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 739,
+    "pct": null
+   },
+   "starting_link": "https://www.cnbc.com/2026/07/19/samsung-cuts-us-jobs-offers-relocations-ahead-of-hq-move-reuters.html",
+   "other_events_same_company": [
+    {
+     "key": "K4956",
+     "date": "2026-07-19",
+     "laid_off": 100
+    },
+    {
+     "key": "K7922",
+     "date": "2026-09-08",
+     "laid_off": 80
+    }
+   ]
+  },
+  "links": [
+   "https://www.tomshardware.com/tech-industry/samsung-cuts-hundreds-of-us-consumer-electronics-jobs-ahead-of-texas-hq-move",
+   "https://www.cnbc.com/2026/07/19/samsung-cuts-us-jobs-offers-relocations-ahead-of-hq-move-reuters.html",
+   "https://thenextweb.com/news/samsung-739-new-jersey-jobs-texas-move",
+   "https://news.samsung.com/us/",
+   "https://www.peoplematters.in/news/strategic-hr/samsung-cuts-739-new-jersey-jobs-as-us-headquarters-moves-to-texas-50918",
+   "https://www.digitalcitizen.life/samsung-us-headquarters-move-affects-739-positions-as-company-clarifies-layoff-figures/"
+  ],
+  "items": [
+   {
+    "item": "reason:strategic_priorities",
+    "A": {
+     "code": "strategic_priorities",
+     "summary": "Samsung says certain functions may be optimized to align with business priorities.",
+     "attribution": "company_stated",
+     "source_url": "https://www.cnbc.com/2026/07/19/samsung-cuts-us-jobs-offers-relocations-ahead-of-hq-move-reuters.html"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K6253",
+  "company": "Instacart",
+  "event": {
+   "event_date": "2026-10-26",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://www.bloomberg.com/news/articles/2026-10-26/instacart-to-wind-down-smart-cart-business-amid-sale-talks",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.instacart.com/company/pressreleases/",
+   "https://investors.instacart.com/",
+   "https://www.supermarketnews.com/grocery-technology/instacart-s-caper-carts-to-be-phased-out",
+   "https://www.instacart.com/company/blog/",
+   "https://www.panabee.com/news/maplebear-to-incur-up-to-80-million-in-charges-as-it-exits-caper-cart-business",
+   "https://www.supermarketnews.com/technology/instacart-winding-down-store-shopping-pickup-orders-some-grocery-chains",
+   "https://www.grocerydive.com/news/instacart-stops-smart-carts-business/872824/",
+   "https://www.bloomberg.com/news/articles/2026-10-26/instacart-to-wind-down-smart-cart-business-amid-sale-talks"
+  ],
+  "items": [
+   {
+    "item": "reason:strategic_priorities",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_priorities",
+     "summary": "Company: exit re-aligns resources to core priorities.",
+     "attribution": "company_stated",
+     "source_url": "https://www.panabee.com/news/maplebear-to-incur-up-to-80-million-in-charges-as-it-exits-caper-cart-business"
+    }
+   },
+   {
+    "item": "reason:strategic_pivot",
+    "A": {
+     "code": "strategic_pivot",
+     "summary": "The company says its in-store strategy moves from smart carts to software, data and AI tools.",
+     "attribution": "company_stated",
+     "source_url": "https://www.supermarketnews.com/grocery-technology/instacart-s-caper-carts-to-be-phased-out"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K9221",
+  "company": "Lightricks",
+  "event": {
+   "event_date": "2026-06-01",
+   "country": "Israel",
+   "figure_to_verify": {
+    "laid_off": 75,
+    "pct": 0.17
+   },
+   "starting_link": "https://www.calcalistech.com/ctechnews/article/r1dgjt5gmg",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://en.globes.co.il/en/article-1001544185",
+   "https://www.globes.co.il/news/article.aspx?did=1001417016",
+   "https://completeaitraining.com/news/lightricks-splits-facetune-from-its-ai-video-unit-and-cuts/",
+   "https://startupfortune.com/?p=13093",
+   "https://www.calcalistech.com/ctechnews/article/r1dgjt5gmg"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_work_redesign",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_work_redesign",
+     "summary": "AI-model activity requires specialists who have built models rather than the previous role mix.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/r1dgjt5gmg"
+    }
+   },
+   {
+    "item": "attribution:strategic_pivot",
+    "A": {
+     "code": "strategic_pivot",
+     "summary": "The layoffs accompany splitting the company and pushing into video models.",
+     "attribution": "press_reported",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/r1dgjt5gmg"
+    },
+    "B": {
+     "code": "strategic_pivot",
+     "summary": "Company shifts toward AI-model licensing and enterprise customers.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/r1dgjt5gmg"
+    }
+   },
+   {
+    "item": "reason:ai_investment_reallocation",
+    "A": {
+     "code": "ai_investment_reallocation",
+     "summary": "The CEO says AI modelling work needs different talent, so headcount is reduced while hiring continues.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/r1dgjt5gmg"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K8886",
+  "company": "Bitvavo",
+  "event": {
+   "event_date": "2026-09-02",
+   "country": "Netherlands",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://bitvavo.com/en/news/bitvavo-restructures",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.btc-echo.de/news/bitvavo-wenn-der-eigene-ceo-zum-reputationsrisiko-wird-211816/",
+   "https://simplify.jobs/c/Bitvavo",
+   "https://bitvavo.com/en/news/bitvavo-restructures"
+  ],
+  "items": [
+   {
+    "item": "reason:operational_efficiency",
+    "A": {
+     "code": "operational_efficiency",
+     "summary": "Company says a leaner setup with focus on innovation and efficiency (search snippet).",
+     "attribution": "company_stated",
+     "source_url": "https://bitvavo.com/en/news/bitvavo-restructures"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:organizational_realignment",
+    "A": "not recorded",
+    "B": {
+     "code": "organizational_realignment",
+     "summary": "Bitvavo's own announcement frames the reorganisation as readying the organisation for its next phase of growth.",
+     "attribution": "company_stated",
+     "source_url": "https://bitvavo.com/en/news/bitvavo-restructures"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K3414",
+  "company": "Lastminute",
+  "event": {
+   "event_date": "2026-06-17",
+   "country": "Netherlands",
+   "figure_to_verify": {
+    "laid_off": 400,
+    "pct": 0.25
+   },
+   "starting_link": "https://res.cloudinary.com/lastminute-contenthub/image/upload/v1781669340/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://res.cloudinary.com/lastminute-contenthub/image/upload/v1781669340/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+   "https://www.netzwoche.ch/news/2026-06-18/lastminute-streicht-wegen-ki-rund-400-stellen",
+   "https://www.boursorama.com/bourse/actualites/lastminute-com-va-supprimer-25-de-ses-emplois-dans-le-cadre-de-sa-transition-vers-l-ia-f7bacc8ec2a5faafd59d21e7a96432d1",
+   "https://www.hosteltur.com/176997_la-ia-ya-entra-en-los-ere-lastminute-recorta-un-tercio-de-su-plantilla-en-madrid.html",
+   "https://www.bluewin.ch/en/news/travel-provider-lastminute-is-turning-to-ai-and-cutting-hundreds-of-jobs-li.3284628",
+   "https://corporate.lastminute.com/press-releases/",
+   "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_substitution",
+    "A": {
+     "code": "ai_substitution",
+     "summary": "Hosteltur on the Madrid dismissal filing: automation and AI reduce labour needs in some processes.",
+     "attribution": "press_reported",
+     "source_url": "https://www.hosteltur.com/176997_la-ia-ya-entra-en-los-ere-lastminute-recorta-un-tercio-de-su-plantilla-en-madrid.html"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K1369",
+  "company": "Groupon",
+  "event": {
+   "event_date": "2026-05-26",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 400,
+    "pct": 0.25
+   },
+   "starting_link": "https://www.wsj.com/business/groupon-to-cut-nearly-a-quarter-of-workforce-in-restructuring-a286bcd5",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.ibtimes.co.uk/groupon-ai-restructuring-job-cuts-1799091",
+   "https://www.sec.gov/Archives/edgar/data/1490281/000149028126000013/grpn-20260521.htm",
+   "https://investor.groupon.com/press-releases/default.aspx",
+   "https://www.newstribune.com/news/2026/may/29/groupon-laying-off-nearly-25-percent-of-its/",
+   "https://finance.yahoo.com/markets/stocks/articles/groupon-layoffs-today-hundreds-jobs-123300849.html",
+   "https://www.wsj.com/business/groupon-to-cut-nearly-a-quarter-of-workforce-in-restructuring-a286bcd5",
+   "https://www.peoplematters.in/amp/news/strategic-hr/groupon-layoffs-hit-hr-customer-service-and-tech-teams-amid-ai-restructuring-49965",
+   "https://www.pymnts.com/business/2026/groupon-cuts-400-jobs-to-fund-ai-pivot/"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_work_redesign",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_work_redesign",
+     "summary": "The filing ties the restructuring to rebuilding as an AI-native company; Project Foundry embeds AI agents into every function.",
+     "attribution": "company_stated",
+     "source_url": "https://www.pymnts.com/business/2026/groupon-cuts-400-jobs-to-fund-ai-pivot/"
+    }
+   },
+   {
+    "item": "functions",
+    "A": [],
+    "B": [
+     "engineering",
+     "operations",
+     "people",
+     "support"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "K3836",
+  "company": "Salesforce",
+  "event": {
+   "event_date": "2026-08-07",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 133,
+    "pct": null
+   },
+   "starting_link": "https://thenextweb.com/news/salesforce-133-layoffs-washington-california-ai-restructuring",
+   "other_events_same_company": [
+    {
+     "key": "K1876",
+     "date": "2026-02-09",
+     "laid_off": null
+    },
+    {
+     "key": "K7022",
+     "date": "2026-06-09",
+     "laid_off": 86
+    },
+    {
+     "key": "K3099",
+     "date": "2026-11-17",
+     "laid_off": null
+    }
+   ]
+  },
+  "links": [
+   "https://www.ibtimes.co.uk/salesforce-announces-133-job-cuts-california-washington-1813239",
+   "https://thenextweb.com/news/salesforce-133-layoffs-washington-california-ai-restructuring",
+   "https://www.salesforceben.com/exclusive-salesforce-cuts-jobs-across-tableau-trailhead-community-and-events/",
+   "https://www.salesforce.com/news/",
+   "https://www.warntracker.com/layoff/salesforce-2026-08-07"
+  ],
+  "items": [
+   {
+    "item": "denials",
+    "A": [],
+    "B": [
+     {
+      "target": "work_relocation",
+      "speaker": "company",
+      "summary": "Washington notice says the cuts do not stem from relocation or contracting out.",
+      "source_url": "https://www.ibtimes.co.uk/salesforce-announces-133-job-cuts-california-washington-1813239"
+     }
+    ]
+   },
+   {
+    "item": "functions",
+    "A": [
+     "engineering",
+     "product_design",
+     "support"
+    ],
+    "B": [
+     "content",
+     "engineering",
+     "marketing",
+     "product_design",
+     "support"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "K1344",
+  "company": "Vertex",
+  "event": {
+   "event_date": "2026-04-28",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 170,
+    "pct": 0.09
+   },
+   "starting_link": "https://www.boardroomalpha.com/sec/verx-8-k-2026-04-28-0001104659-26-050407",
+   "other_events_same_company": [
+    {
+     "key": "K6248",
+     "date": "2026-12-04",
+     "laid_off": 140
+    }
+   ]
+  },
+  "links": [
+   "https://www.inquirer.com/business/vertex-prussia-tax-buyout-worker-cut-20261214.html",
+   "https://www.barchart.com/story/news/1834766/vertex-q1-earnings-call-highlights",
+   "https://montco.today/2026/05/vertex-ai-shift/",
+   "https://www.boardroomalpha.com/sec/verx-8-k-2026-04-28-0001104659-26-050407",
+   "https://www.vertexinc.com/resources/blog/message-ceo-chris-young",
+   "https://www.nasdaq.com/articles/vertex-q1-earnings-call-highlights",
+   "https://finviz.com/news/351827/vertex-announces-first-quarter-2026-financial-results",
+   "https://vista.today/2026/05/vertex-ai-shift/"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_investment_reallocation",
+    "A": {
+     "code": "ai_investment_reallocation",
+     "summary": "CEO memo: restructuring lets investment focus on a product roadmap built around human expertise and intelligent systems.",
+     "attribution": "company_stated",
+     "source_url": "https://www.vertexinc.com/resources/blog/message-ceo-chris-young"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:market_conditions",
+    "A": {
+     "code": "market_conditions",
+     "summary": "CEO memo: industry reshaped by technology, regulation and competition.",
+     "attribution": "company_stated",
+     "source_url": "https://www.vertexinc.com/resources/blog/message-ceo-chris-young"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:ai_transition",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_transition",
+     "summary": "Filing describes a plan intended to become a more AI-enabled company, without a specific mechanism.",
+     "attribution": "company_stated",
+     "source_url": "https://www.boardroomalpha.com/sec/verx-8-k-2026-04-28-0001104659-26-050407"
+    }
+   },
+   {
+    "item": "reason:cost_cutting",
+    "A": {
+     "code": "cost_cutting",
+     "summary": "Q1 release: the plan is expected to accelerate profitability and free cash flow, with $60-70m annual cash savings.",
+     "attribution": "company_stated",
+     "source_url": "https://finviz.com/news/351827/vertex-announces-first-quarter-2026-financial-results"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_priorities",
+     "summary": "CEO cites prioritizing investments and focusing efforts.",
+     "attribution": "company_stated",
+     "source_url": "https://www.vertexinc.com/resources/blog/message-ceo-chris-young"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K2934",
+  "company": "DeepL",
+  "event": {
+   "event_date": "2026-05-07",
+   "country": "Germany",
+   "figure_to_verify": {
+    "laid_off": 250,
+    "pct": 0.21
+   },
+   "starting_link": "https://www.linkedin.com/pulse/important-update-deepl-jarek-kutylowski-66yxe/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.linkedin.com/pulse/important-update-deepl-jarek-kutylowski-66yxe/",
+   "https://apps.eurofound.europa.eu/restructuring-events/detail/300344",
+   "https://tech.eu/2026/05/07/german-ai-translation-startup-deepl-to-axe-250-staff/",
+   "https://heise.de/-11286250",
+   "https://the-decoder.com/ai-translation-company-deepl-cuts-around-250-jobs-to-rebuild-as-an-ai-native-organization/"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_investment_reallocation",
+    "A": {
+     "code": "ai_investment_reallocation",
+     "summary": "CEO says the shift clears the way to invest more in its largest ambitions, including AI voice translation.",
+     "attribution": "company_stated",
+     "source_url": "https://www.linkedin.com/pulse/important-update-deepl-jarek-kutylowski-66yxe/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "pct",
+    "A": 0.25,
+    "B": 0.21
+   },
+   {
+    "item": "reason:ai_work_redesign",
+    "A": {
+     "code": "ai_work_redesign",
+     "summary": "Company is moving to smaller teams with AI handling routine work in every layer.",
+     "attribution": "company_stated",
+     "source_url": "https://www.linkedin.com/pulse/important-update-deepl-jarek-kutylowski-66yxe/"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K9414",
+  "company": "Front",
+  "event": {
+   "event_date": "2026-10-27",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://www.linkedin.com/posts/droconnell_today-is-an-incredibly-painful-day-at-front-share-7520895373083869184-mLEd/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.kron4.com/news/technology-ai/ceo-of-san-francisco-ai-company-announces-job-cuts-on-linkedin/amp/",
+   "https://www.thecooldown.com/green-business/front-san-francisco-ai-job-cuts/",
+   "https://www.warntracker.com/layoff/frontapp-2026-10-27",
+   "https://political.org/2026/10/30/dropbox-and-front-cut-110-san-francisco-jobs-as-bay-area-tech-layoffs-mount/",
+   "https://www.linkedin.com/posts/droconnell_today-is-an-incredibly-painful-day-at-front-share-7520895373083869184-mLEd/"
+  ],
+  "items": [
+   {
+    "item": "reason:cost_cutting",
+    "A": {
+     "code": "cost_cutting",
+     "summary": "CEO: decision made to build a more sustainable business.",
+     "attribution": "company_stated",
+     "source_url": "https://www.linkedin.com/posts/droconnell_today-is-an-incredibly-painful-day-at-front-share-7520895373083869184-mLEd/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "laid_off",
+    "A": 53,
+    "B": null
+   }
+  ]
+ },
+ {
+  "key": "K6200",
+  "company": "MyHeritage",
+  "event": {
+   "event_date": "2026-07-08",
+   "country": "Israel",
+   "figure_to_verify": {
+    "laid_off": 75,
+    "pct": 0.15
+   },
+   "starting_link": "https://en.globes.co.il/en/article-myheritage-to-lay-off-15-of-workforce-1001548761",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://en.globes.co.il/en/article-myheritage-to-lay-off-15-of-workforce-1001548761",
+   "https://www.ice.co.il/finance/news/article/1120176",
+   "https://blog.myheritage.com/",
+   "https://thedeadpixelssociety.com/myheritage-to-lay-off-15-of-workforce/"
+  ],
+  "items": [
+   {
+    "item": "laid_off",
+    "A": null,
+    "B": 75
+   },
+   {
+    "item": "attribution:operational_efficiency",
+    "A": {
+     "code": "operational_efficiency",
+     "summary": "ice.co.il describes the layoffs as a broad efficiency move.",
+     "attribution": "reported_inference",
+     "source_url": "https://www.ice.co.il/finance/news/article/1120176"
+    },
+    "B": {
+     "code": "operational_efficiency",
+     "summary": "ICE, citing Globes' first report, describes the layoffs as a broad efficiency move.",
+     "attribution": "press_reported",
+     "source_url": "https://www.ice.co.il/finance/news/article/1120176"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K1832",
+  "company": "Zomato",
+  "event": {
+   "event_date": "2026-08-31",
+   "country": "India",
+   "figure_to_verify": {
+    "laid_off": 250,
+    "pct": null
+   },
+   "starting_link": "https://timesofindia.indiatimes.com/technology/tech-news/zomato-layoffs-250-jobs-cut-as-company-shuts-customer-support-centre-in-hyderabad/articleshow/133644813.cms",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.outlookbusiness.com/corporate/zomato-to-cut-around-250-jobs-as-hyderabad-support-centre-shuts",
+   "https://www.peoplematters.in/news/strategic-hr/zomato-shuts-hyderabad-customer-support-centre-lays-off-250-employees-51793",
+   "https://www.freepressjournal.in/business/zomato-lays-off-250-employees-amid-restructuring-of-customer-support-operations",
+   "https://inc42.com/buzz/zomato-lays-off-240-employees-shuts-hyderabad-customer-support-operations/",
+   "https://www.eternal.com/",
+   "https://timesofindia.indiatimes.com/technology/tech-news/zomato-layoffs-250-jobs-cut-as-company-shuts-customer-support-centre-in-hyderabad/articleshow/133644813.cms",
+   "https://officechai.com/stories/zomato-to-shut-hyderabad-customer-support-center-with-250-employees-18-months-after-launching-ai-support-agent-nugget/"
+  ],
+  "items": [
+   {
+    "item": "denials",
+    "A": [],
+    "B": [
+     {
+      "target": "performance_cull",
+      "speaker": "company",
+      "summary": "The company said the decision was linked to the operating model, not employee performance.",
+      "source_url": "https://www.freepressjournal.in/business/zomato-lays-off-250-employees-amid-restructuring-of-customer-support-operations"
+     }
+    ]
+   },
+   {
+    "item": "reason:organizational_realignment",
+    "A": "not recorded",
+    "B": {
+     "code": "organizational_realignment",
+     "summary": "The company says it reorganised operations and rationalised team size.",
+     "attribution": "company_stated",
+     "source_url": "https://www.freepressjournal.in/business/zomato-lays-off-250-employees-amid-restructuring-of-customer-support-operations"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K5806",
+  "company": "Optimove",
+  "event": {
+   "event_date": "2026-06-17",
+   "country": "Israel",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.1
+   },
+   "starting_link": "https://www.intergameonline.com/igaming/news/optimove-cut-jobs-artificial-intelligence-ai",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://next.io/?p=165514",
+   "https://www.optimove.com/blog",
+   "https://www.intergameonline.com/igaming/news/optimove-cut-jobs-artificial-intelligence-ai",
+   "https://www.gamblingnews.com/news/optimove-embraces-ai-slashes-workforce-by-10/",
+   "https://www.calcalistech.com/ctechnews/article/fgffufeb3"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_transition",
+    "A": {
+     "code": "ai_transition",
+     "summary": "CEO presents the cuts as part of an AI push and plans AI training for remaining staff; displaced work is not identified.",
+     "attribution": "company_stated",
+     "source_url": "https://www.intergameonline.com/igaming/news/optimove-cut-jobs-artificial-intelligence-ai"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:ai_work_redesign",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_work_redesign",
+     "summary": "The CEO says the AI era requires restructuring how the company works and teams are built.",
+     "attribution": "company_stated",
+     "source_url": "https://next.io/?p=165514"
+    }
+   },
+   {
+    "item": "denials",
+    "A": [],
+    "B": [
+     {
+      "target": "financial_distress",
+      "speaker": "company",
+      "summary": "The CEO says the company is financially healthy and growing.",
+      "source_url": "https://next.io/?p=165514"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "K7187",
+  "company": "Coursera",
+  "event": {
+   "event_date": "2026-07-06",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://www.reuters.com/sustainability/coursera-cut-jobs-post-udemy-merger-restructuring-2026-07-06/",
+   "other_events_same_company": [
+    {
+     "key": "K8555",
+     "date": "2026-11-09",
+     "laid_off": null
+    }
+   ]
+  },
+  "links": [
+   "https://www.reuters.com/sustainability/coursera-cut-jobs-post-udemy-merger-restructuring-2026-07-06/",
+   "https://mezha.net/eng/?p=2965338",
+   "https://www.itiger.com/news/2682315123",
+   "https://investor.coursera.com/news/default.aspx",
+   "https://www.warntracker.com/layoff/coursera-2026-09-11",
+   "https://www.hrkatha.com/news/coursera-cuts-jobs-after-udemy-merger/",
+   "https://www.peoplematters.in/news/strategic-hr/coursera-begins-job-cuts-after-acquiring-udemy-expects-up-to-dollar11-million-in-charges-50720",
+   "https://www.autobound.ai/companies/coursera/8-k/coursera-to-spend-8-11m-on-workforce-reduction-plan-a7578640"
+  ],
+  "items": [
+   {
+    "item": "laid_off",
+    "A": null,
+    "B": 31
+   }
+  ]
+ },
+ {
+  "key": "K7151",
+  "company": "Shutterfly",
+  "event": {
+   "event_date": "2026-04-16",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 80,
+    "pct": null
+   },
+   "starting_link": "https://www.calcalistech.com/ctechnews/article/rkx2avanzg",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://interviewpal.com/layoffs/shutterfly",
+   "https://www.calcalistech.com/ctechnews/article/rkx2avanzg"
+  ],
+  "items": [
+   {
+    "item": "reason:work_relocation",
+    "A": {
+     "code": "work_relocation",
+     "summary": "The team work moves to the US.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/rkx2avanzg"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "functions",
+    "A": [
+     "engineering"
+    ],
+    "B": []
+   },
+   {
+    "item": "attribution:unit_closure",
+    "A": {
+     "code": "unit_closure",
+     "summary": "The company says its Haifa office will close.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/rkx2avanzg"
+    },
+    "B": {
+     "code": "unit_closure",
+     "summary": "Israeli development center closes; the source does not identify work transferred to a destination.",
+     "attribution": "press_reported",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/rkx2avanzg"
+    }
+   },
+   {
+    "item": "reason:operational_efficiency",
+    "A": {
+     "code": "operational_efficiency",
+     "summary": "The company cites streamlining and delivery speed.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/rkx2avanzg"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:organizational_consolidation",
+    "A": {
+     "code": "organizational_consolidation",
+     "summary": "The company is consolidating web and app teams.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/rkx2avanzg"
+    },
+    "B": "not recorded"
+   }
+  ]
+ },
+ {
+  "key": "K2906",
+  "company": "Axonius",
+  "event": {
+   "event_date": "2026-02-15",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 40,
+    "pct": 0.04
+   },
+   "starting_link": "https://www.calcalistech.com/ctechnews/article/s1xchi1oze",
+   "other_events_same_company": [
+    {
+     "key": "K7840",
+     "date": "2026-11-09",
+     "laid_off": 66
+    }
+   ]
+  },
+  "links": [
+   "https://www.ice.co.il/finance/news/article/1098523",
+   "https://www.calcalistech.com/ctechnews/article/s1xchi1oze",
+   "https://www.securityweek.com/in-other-news-ransomware-shuts-us-clinics-ics-vulnerability-surge-european-parliament-bans-ai/",
+   "https://www.axonius.com/newsroom",
+   "https://www.calcalistech.com/ctechnews/article/sj0syry1wg"
+  ],
+  "items": [
+   {
+    "item": "reason:operational_efficiency",
+    "A": {
+     "code": "operational_efficiency",
+     "summary": "Company: to ensure operational discipline and efficiency.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/s1xchi1oze"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:ipo_prep",
+    "A": {
+     "code": "ipo_prep",
+     "summary": "Company: the change is part of maturing and preparing for an IPO.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/s1xchi1oze"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:organizational_realignment",
+    "A": {
+     "code": "organizational_realignment",
+     "summary": "Company: part of an effort to refine organizational structure.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/s1xchi1oze"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "m_and_a (sale talks)",
+      "speaker": "company",
+      "summary": "Axonius denies holding talks with Cisco or anyone about a sale.",
+      "source_url": "https://www.calcalistech.com/ctechnews/article/s1xchi1oze"
+     }
+    ],
+    "B": []
+   }
+  ]
+ },
+ {
+  "key": "K2563",
+  "company": "Cisco",
+  "event": {
+   "event_date": "2026-05-13",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 4000,
+    "pct": 0.05
+   },
+   "starting_link": "https://blogs.cisco.com/news/our-path-forward",
+   "other_events_same_company": [
+    {
+     "key": "K6015",
+     "date": "2026-11-19",
+     "laid_off": null
+    },
+    {
+     "key": "K5362",
+     "date": "2026-12-01",
+     "laid_off": 182
+    }
+   ]
+  },
+  "links": [
+   "https://www.theregister.com/networks/2026/05/14/cisco-to-fire-4000-staff-and-generously-give-them-free-training-on-cisco/5240125",
+   "https://techcrunch.com/2026/05/14/cisco-cuts-nearly-4000-jobs-to-spend-more-on-ai-reports-record-quarterly-revenue/",
+   "https://finance.yahoo.com/sectors/technology/articles/cisco-cut-nearly-4-000-154635115.html",
+   "https://blogs.cisco.com/news/our-path-forward"
+  ],
+  "items": [
+   {
+    "item": "reason:strategic_priorities",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_priorities",
+     "summary": "CFO says resources are realigned to those areas.",
+     "attribution": "company_stated",
+     "source_url": "https://finance.yahoo.com/sectors/technology/articles/cisco-cut-nearly-4-000-154635115.html"
+    }
+   },
+   {
+    "item": "denials",
+    "A": [],
+    "B": [
+     {
+      "target": "cost_cutting",
+      "speaker": "company",
+      "summary": "CFO said the restructure was not driven by savings.",
+      "source_url": "https://finance.yahoo.com/sectors/technology/articles/cisco-cut-nearly-4-000-154635115.html"
+     }
+    ]
+   },
+   {
+    "item": "laid_off",
+    "A": 4000,
+    "B": null
+   },
+   {
+    "item": "pct",
+    "A": 0.05,
+    "B": null
+   }
+  ]
+ },
+ {
+  "key": "K1943",
+  "company": "Sonos",
+  "event": {
+   "event_date": "2026-06-25",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.03
+   },
+   "starting_link": "https://www.bloomberg.com/news/articles/2026-06-25/sonos-cuts-3-of-staff-across-user-experience-product-teams",
+   "other_events_same_company": [
+    {
+     "key": "K1937",
+     "date": "2026-04-01",
+     "laid_off": null
+    }
+   ]
+  },
+  "links": [
+   "https://www.bloomberg.com/news/articles/2026-06-25/sonos-cuts-3-of-staff-across-user-experience-product-teams",
+   "https://www.iphoneincanada.ca/2026/06/25/sonos-lays-off-workforce-across-its-user-experience-and-design-teams/",
+   "https://www.soundguys.com/sonos-layoffs-159906",
+   "https://www.digit.in/news/audio-video/sonos-cuts-3-of-its-workforce-says-the-move-is-not-about-ai.html",
+   "https://stocktwits.com/news-articles/markets/equity/sonos-to-cut-3-jobs-affecting-user-experience-product-teams-as-it-looks-to-streamline-its-business-report/cZ1GYenR7XS",
+   "https://thenextweb.com/news/sonos-design-product-executive-layoffs",
+   "https://newsroom.sonos.com/256515-team-update-changes-to-the-way-we-operate",
+   "https://finance.yahoo.com/markets/stocks/articles/market-chatter-sonos-cuts-3-195105247.html"
+  ],
+  "items": [
+   {
+    "item": "reason:cost_cutting",
+    "A": {
+     "code": "cost_cutting",
+     "summary": "SoundGuys: staff see the cuts as cost saving.",
+     "attribution": "worker_reported",
+     "source_url": "https://www.soundguys.com/sonos-layoffs-159906"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "ai",
+      "speaker": "company",
+      "summary": "Spokesperson says the structural change is not a result of AI.",
+      "source_url": "https://www.digit.in/news/audio-video/sonos-cuts-3-of-its-workforce-says-the-move-is-not-about-ai.html"
+     }
+    ],
+    "B": []
+   }
+  ]
+ },
+ {
+  "key": "K9042",
+  "company": "Polygon",
+  "event": {
+   "event_date": "2026-07-16",
+   "country": "Cayman Islands",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://www.thestreet.com/crypto/markets/polygon-cuts-jobs-for-second-time-this-year-in-a-bold-pivot",
+   "other_events_same_company": [
+    {
+     "key": "K4217",
+     "date": "2026-01-16",
+     "laid_off": 60
+    }
+   ]
+  },
+  "links": [
+   "https://www.theblock.co/news/ecosystems/2026-07-16-polygon-labs-second-round-of-layoffs-2026-finalize-coinme-acquisition-408625",
+   "https://www.thestreet.com/crypto/markets/polygon-cuts-jobs-for-second-time-this-year-in-a-bold-pivot",
+   "https://cointelegraph.com/news/polygon-ceo-job-cuts-coinme-transition",
+   "https://www.theblock.co/post/408625"
+  ],
+  "items": [
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "performance_cull",
+      "speaker": "company",
+      "summary": "CEO says the changes are not about the quality of those leaving.",
+      "source_url": "https://cointelegraph.com/news/polygon-ceo-job-cuts-coinme-transition"
+     }
+    ],
+    "B": []
+   }
+  ]
+ },
+ {
+  "key": "K4131",
+  "company": "Squarespace",
+  "event": {
+   "event_date": "2026-11-02",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": 300,
+    "pct": 0.19
+   },
+   "starting_link": "https://www.theverge.com/tech/1024447/squarespace-layoffs-19-percent",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://thenextweb.com/news/squarespace-layoffs-19-percent-300-jobs",
+   "https://www.theverge.com/tech/1024447/squarespace-layoffs-19-percent",
+   "https://sea.peoplemattersglobal.com/news/strategic-hr/squarespace-lays-off-300-employees-with-product-and-engineering-teams-hit-hardest-53142",
+   "https://techcrunch.com/2026/11/02/web-host-squarespace-lays-off-19-of-its-employees/",
+   "https://dnyuz.com/2026/11/02/read-the-memo-from-squarespaces-ceo-about-laying-off-19-of-staff/",
+   "https://www.sqspthemes.com/blog/squarespace-cut-300-jobs-why-now",
+   "https://www.tekedia.com/squarespace-cuts-19-of-workforce-as-ceo-cites-ai-driven-changes-in-technology-and-work/"
+  ],
+  "items": [
+   {
+    "item": "denials",
+    "A": [
+     {
+      "target": "ai_investment_reallocation",
+      "speaker": "company",
+      "summary": "Company would not characterise the restructuring as linked to plans to increase AI infrastructure investment.",
+      "source_url": "https://sea.peoplemattersglobal.com/news/strategic-hr/squarespace-lays-off-300-employees-with-product-and-engineering-teams-hit-hardest-53142"
+     }
+    ],
+    "B": []
+   },
+   {
+    "item": "reason:organizational_consolidation",
+    "A": {
+     "code": "organizational_consolidation",
+     "summary": "CEO memo calls for smaller teams, more player coaches and a simplified structure.",
+     "attribution": "company_stated",
+     "source_url": "https://dnyuz.com/2026/11/02/read-the-memo-from-squarespaces-ceo-about-laying-off-19-of-staff/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:strategic_priorities",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_priorities",
+     "summary": "Spokesperson says the changes simplify operations, sharpen priorities and let the company move faster.",
+     "attribution": "company_stated",
+     "source_url": "https://www.theverge.com/tech/1024447/squarespace-layoffs-19-percent"
+    }
+   },
+   {
+    "item": "reason:organizational_realignment",
+    "A": "not recorded",
+    "B": {
+     "code": "organizational_realignment",
+     "summary": "CEO memo says the operating model must change to smaller teams and a simpler structure.",
+     "attribution": "company_stated",
+     "source_url": "https://dnyuz.com/2026/11/02/read-the-memo-from-squarespaces-ceo-about-laying-off-19-of-staff/"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K3794",
+  "company": "Hailo",
+  "event": {
+   "event_date": "2026-01-08",
+   "country": "Israel",
+   "figure_to_verify": {
+    "laid_off": 30,
+    "pct": 0.1
+   },
+   "starting_link": "https://www.calcalistech.com/ctechnews/article/hyzk11etvwx",
+   "other_events_same_company": [
+    {
+     "key": "K7371",
+     "date": "2026-06-08",
+     "laid_off": 110
+    }
+   ]
+  },
+  "links": [
+   "https://en.globes.co.il/en/article-1001531530",
+   "https://www.bizportal.co.il/general/news/article/20026084",
+   "https://www.calcalistech.com/ctechnews/article/hyzk11etvwx"
+  ],
+  "items": [
+   {
+    "item": "denials",
+    "A": [],
+    "B": [
+     {
+      "target": "financial_distress",
+      "speaker": "company",
+      "summary": "Calcalist reports the company said this was a deliberate reallocation, not a retrenchment driven by distress.",
+      "source_url": "https://www.calcalistech.com/ctechnews/article/hyzk11etvwx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "K5326",
+  "company": "Qt Company",
+  "event": {
+   "event_date": "2026-04-20",
+   "country": "Norway",
+   "figure_to_verify": {
+    "laid_off": 200,
+    "pct": null
+   },
+   "starting_link": "https://www.qt.io/releases/release?slug=insider-information-qt-group-launches-operational-reorganization-to-improve-efficiency",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://apps.eurofound.europa.eu/restructuring-events/detail/300234",
+   "https://www.finanznachrichten.de/nachrichten-2026-04/68239178-qt-group-oyj-insider-information-qt-group-launches-operational-reorganization-to-improve-efficiency-399.htm",
+   "https://view.news.eu.nasdaq.com/view?id=b3a0b3291dabad356568650e5787e33ff&lang=en&src=micro",
+   "https://www.inderes.fi/analyst-comments/qt-tavoittelee-20-meurn-saastoja-merkittavalla-uudelleenjarjestelyohjelmalla",
+   "https://www.inderes.fi/en/releases/insider-information-qt-group-launches-operational-reorganization-to-improve-efficiency",
+   "https://www.qt.io/releases/release?slug=insider-information-qt-group-launches-operational-reorganization-to-improve-efficiency",
+   "https://www.inderes.fi/en/releases/qt-group-has-completeted-operational-reorganization"
+  ],
+  "items": [
+   {
+    "item": "reason:market_conditions",
+    "A": "not recorded",
+    "B": {
+     "code": "market_conditions",
+     "summary": "Respond to a changed market environment.",
+     "attribution": "company_stated",
+     "source_url": "https://www.finanznachrichten.de/nachrichten-2026-04/68239178-qt-group-oyj-insider-information-qt-group-launches-operational-reorganization-to-improve-efficiency-399.htm"
+    }
+   },
+   {
+    "item": "reason:demand_decline",
+    "A": "not recorded",
+    "B": {
+     "code": "demand_decline",
+     "summary": "The analyst links cost-conscious customers to weaker developer license sales.",
+     "attribution": "reported_inference",
+     "source_url": "https://www.inderes.fi/analyst-comments/qt-tavoittelee-20-meurn-saastoja-merkittavalla-uudelleenjarjestelyohjelmalla"
+    }
+   },
+   {
+    "item": "reason:operational_efficiency",
+    "A": "not recorded",
+    "B": {
+     "code": "operational_efficiency",
+     "summary": "Stated objective is to improve efficiency.",
+     "attribution": "company_stated",
+     "source_url": "https://www.finanznachrichten.de/nachrichten-2026-04/68239178-qt-group-oyj-insider-information-qt-group-launches-operational-reorganization-to-improve-efficiency-399.htm"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K1945",
+  "company": "Tipalti",
+  "event": {
+   "event_date": "2026-11-18",
+   "country": "United States",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": null
+   },
+   "starting_link": "https://www.calcalistech.com/ctechnews/article/3ou5lg6e7",
+   "other_events_same_company": [
+    {
+     "key": "K4969",
+     "date": "2026-01-15",
+     "laid_off": 100
+    }
+   ]
+  },
+  "links": [
+   "https://tipalti.com/company/newsroom/",
+   "https://www.calcalistech.com/ctechnews/article/3ou5lg6e7",
+   "https://www.mako.co.il/nexter-news/Article-53b29d366e77991026.htm"
+  ],
+  "items": [
+   {
+    "item": "reason:strategic_pivot",
+    "A": "not recorded",
+    "B": {
+     "code": "strategic_pivot",
+     "summary": "Company: changes reinforce an Agentic AI platform for finance in the mid-market.",
+     "attribution": "company_stated",
+     "source_url": "https://www.calcalistech.com/ctechnews/article/3ou5lg6e7"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K1565",
+  "company": "UniUni",
+  "event": {
+   "event_date": "2026-12-21",
+   "country": "Canada",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 1
+   },
+   "starting_link": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.uniuni.com/news",
+   "https://betakit.com/uniuni-go-public-deal-falls-through-as-spac-terminates-agreement/",
+   "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded"
+  ],
+  "items": [
+   {
+    "item": "reason:unit_closure",
+    "A": "not recorded",
+    "B": {
+     "code": "unit_closure",
+     "summary": "FreightWaves: US operations are on the verge of shutting down after UniUni stopped accepting new volume.",
+     "attribution": "press_reported",
+     "source_url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded"
+    }
+   }
+  ]
+ },
+ {
+  "key": "K5693",
+  "company": "Kiwi.com",
+  "event": {
+   "event_date": "2026-01-29",
+   "country": "Czech Republic",
+   "figure_to_verify": {
+    "laid_off": 250,
+    "pct": 0.36
+   },
+   "starting_link": "https://forbes.cz/kiwi-pokracuje-v-propousteni-odchazi-tretina-zamestnancu/",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://forbes.cz/kiwi-pokracuje-v-propousteni-odchazi-tretina-zamestnancu/",
+   "https://skift.com/2026/01/29/online-travel-agency-kiwi-lays-off-staff-in-latest-round-of-cuts/",
+   "https://www.echo24.cz/a/HCb2R/zpravy-svet-prodejce-letenek-kiwicom-oznamil-ze-propusti-250-ze-700-zamestnancu",
+   "https://www.lupa.cz/aktuality/kiwi-com-chysta-propousteni-dotknout-se-ma-zhruba-250-lidi/",
+   "https://media.kiwi.com/",
+   "https://cc.cz/brnenske-kiwi-com-opet-propousti-po-odchodu-tretiny-lidi-chce-zakladatel-oliver-dlouhy-pruznejsi-firmu/",
+   "https://media.kiwi.com/company-news/kiwi-com-update/"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_productivity",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_productivity",
+     "summary": "CzechCrunch, citing the official statement, says the company plans to simplify and use more AI to give top service at lower support and operations cost.",
+     "attribution": "company_stated",
+     "source_url": "https://cc.cz/brnenske-kiwi-com-opet-propousti-po-odchodu-tretiny-lidi-chce-zakladatel-oliver-dlouhy-pruznejsi-firmu/"
+    }
+   },
+   {
+    "item": "reason:cost_cutting",
+    "A": "not recorded",
+    "B": {
+     "code": "cost_cutting",
+     "summary": "CzechCrunch describes the aim as faster innovation and a return to profit.",
+     "attribution": "reported_inference",
+     "source_url": "https://cc.cz/brnenske-kiwi-com-opet-propousti-po-odchodu-tretiny-lidi-chce-zakladatel-oliver-dlouhy-pruznejsi-firmu/"
+    }
+   },
+   {
+    "item": "reason:market_conditions",
+    "A": "not recorded",
+    "B": {
+     "code": "market_conditions",
+     "summary": "The company's statement says the change answers a highly competitive and dynamic market.",
+     "attribution": "company_stated",
+     "source_url": "https://www.lupa.cz/aktuality/kiwi-com-chysta-propousteni-dotknout-se-ma-zhruba-250-lidi/"
+    }
+   },
+   {
+    "item": "reason:operational_efficiency",
+    "A": {
+     "code": "operational_efficiency",
+     "summary": "Company attributes the changes to greater agility, simpler work and faster decisions.",
+     "attribution": "company_stated",
+     "source_url": "https://media.kiwi.com/company-news/kiwi-com-update/"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "reason:organizational_realignment",
+    "A": "not recorded",
+    "B": {
+     "code": "organizational_realignment",
+     "summary": "The company says it is changing its structure to become a more agile organisation that decides and innovates faster.",
+     "attribution": "company_stated",
+     "source_url": "https://www.echo24.cz/a/HCb2R/zpravy-svet-prodejce-letenek-kiwicom-oznamil-ze-propusti-250-ze-700-zamestnancu"
+    }
+   },
+   {
+    "item": "pct",
+    "A": 0.36,
+    "B": null
+   }
+  ]
+ },
+ {
+  "key": "K6110",
+  "company": "Crypto.com",
+  "event": {
+   "event_date": "2026-03-19",
+   "country": "Singapore",
+   "figure_to_verify": {
+    "laid_off": null,
+    "pct": 0.12
+   },
+   "starting_link": "https://www.cnbc.com/2026/03/19/crypto-com-layoffs-12percent-ai-job-loss.html",
+   "other_events_same_company": []
+  },
+  "links": [
+   "https://www.theblock.co/news/markets/2026-03-19-crypto-com-cuts-around-12-of-staff-as-ceo-pushes-ai-integration-394318",
+   "https://news.bgov.com/crypto/crypto-com-cuts-12-of-staff-and-pins-job-losses-on-ai-push-1",
+   "https://www.cnbc.com/2026/03/19/crypto-com-layoffs-12percent-ai-job-loss.html"
+  ],
+  "items": [
+   {
+    "item": "reason:ai_productivity",
+    "A": "not recorded",
+    "B": {
+     "code": "ai_productivity",
+     "summary": "The CEO links the cut to enterprise-wide AI giving more scale with top performers.",
+     "attribution": "company_stated",
+     "source_url": "https://www.theblock.co/news/markets/2026-03-19-crypto-com-cuts-around-12-of-staff-as-ceo-pushes-ai-integration-394318"
+    }
+   },
+   {
+    "item": "reason:ai_work_redesign",
+    "A": {
+     "code": "ai_work_redesign",
+     "summary": "The CEO says enterprise-wide AI integration changes role requirements and that the reduction targets roles that do not adapt.",
+     "attribution": "company_stated",
+     "source_url": "https://www.theblock.co/news/markets/2026-03-19-crypto-com-cuts-around-12-of-staff-as-ceo-pushes-ai-integration-394318"
+    },
+    "B": "not recorded"
+   },
+   {
+    "item": "laid_off",
+    "A": null,
+    "B": 180
+   }
+  ]
+ }
+]

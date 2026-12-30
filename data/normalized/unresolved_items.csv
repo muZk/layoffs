@@ -1,0 +1,10 @@
+record_id,item,recorded_in,note
+layoff-2026-020,reason:unit_closure,previous,The Yenicag article that would support it returns 403; the other readable pages say nothing about closing units.
+layoff-2026-035,reason:strategic_priorities,previous,"The GeekWire article and tag page returned 403; the other links (layoffcheck, Smartsheet news, Blind) do not support or contradict it."
+layoff-2026-037,reason:ai_substitution,previous,The cio.com article with the analyst reading returned 403; other links mention only earlier support reductions.
+layoff-2026-044,reason:unit_closure,blind,"Calcalist reports cuts inside the cloud division without saying it closes; Globes, cited for the closure, returned 403 as did Bizportal."
+layoff-2026-135,reason:ai_transition,previous,Hoodline and Music Business Worldwide return 403; Pollstar mentions an earlier AI keynote but does not link AI to the cut.
+layoff-2026-147,reason:ai_transition,previous,"Geektime returns 403; the Guesty newsroom, LinkedIn page, Calcalist pages and TrueUp give no readable statement about this cut."
+layoff-2026-188,reason:organizational_realignment,blind,"The only source for the June event (Citywire) is blocked by Incapsula; fnz.com/news is 404, Crowdfund Insider 403, and the City AM and Scottish Financial News pages cover a November announcement."
+layoff-2026-336,reason:operational_efficiency,blind,The company page returned 403; btc-echo (2025) and simplify.jobs carry no text of the announcement.
+layoff-2026-336,reason:organizational_realignment,previous,The company page returned 403; btc-echo (2025) and simplify.jobs carry no text of the announcement.
