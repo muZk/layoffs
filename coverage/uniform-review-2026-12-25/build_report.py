@@ -3,7 +3,7 @@ import json,csv,glob,collections,datetime,re
 from pathlib import Path
 D=Path(__file__).resolve().parent;ROOT=D.parents[1]
 V1={r['record_id']:r for r in json.loads((ROOT/'data/editions/v1-2026-12-23/2026-categorized.json').read_text())}
-V2={r['record_id']:r for r in json.loads((ROOT/'2026-categorized.json').read_text())}
+V2={r['record_id']:r for r in json.loads((ROOT/'data/editions/v2-2026-12-25/2026-categorized.json').read_text())}
 KEY=json.loads((D/'blind/key_to_record_source.json').read_text());BL={}
 for f in glob.glob(str(D/'blind/first/*.jsonl')):
  for l in open(f):x=json.loads(l);BL[x['key']]=x

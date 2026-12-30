@@ -8,6 +8,8 @@ ALLOWED = {'ai_substitution','ai_productivity','ai_work_redesign','ai_investment
 ALLOWED |= {'organizational_realignment','strategic_priorities','operational_efficiency','market_conditions','ai_transition'}
 ATTRIBUTIONS = {'company_stated','press_reported','reported_inference','worker_reported','company_and_worker_reported','official_notice','tracker_only'}
 UNIFORM='coverage/uniform-review-2026-12-25/audit.json'
+V2='data/editions/v2-2026-12-25/2026-categorized.json'
+UPDATES=['coverage/update-2026-12-30.json']
 V1='data/editions/v1-2026-12-23/2026-categorized.json'
 def read(name): return json.loads((ROOT/name).read_text())
 def h1_records(data): return [r for r in data if '2026-01-01' <= r['date'] < '2026-07-01']
@@ -87,6 +89,14 @@ def validate():
    check(r.get(field)==change['before'],f"{r['record_id']}: uniform review before mismatch in {field}")
    if change.get('removed'):r.pop(field,None)
    else:r[field]=change['after']
+ check(expected_records==read(V2),'Version 2 differs from its audit chain')
+ updated={}
+ for name in UPDATES:
+  update=read(name)
+  for event in update['events']:
+   index=next(i for i,r in enumerate(expected_records) if r['record_id']==event['record_id'])
+   check(expected_records[index]==event['before'],f"{event['record_id']}: update before mismatch")
+   expected_records[index]=event['after'];updated[event['record_id']]=update['date']
  check(data==expected_records,'Reviewed records differ from audit chain')
  check(len(data)==163+len(extension['added'])+len(year_extension['added'])+len(label_review['added']),'Coverage changed')
  check(len({r['record_id'] for r in data})==len(data),'Duplicate IDs')
@@ -104,7 +114,7 @@ def validate():
    check((c in read('research/explanations/taxonomy.json'))==(detail.get('specificity')=='generic'),f'{key}/{c}: taxonomy/detail mismatch')
    check(detail['attribution'] in ATTRIBUTIONS,f'{key}/{c}: attribution');check(bool(detail['summary']) and bool(detail['scope']),f'{key}/{c}: missing evidence');check(detail['source_url'] in r['review']['sources'],f'{key}/{c}: missing source')
   for denial in r['denials']:check(denial['target'] and denial['speaker'] in {'company','anonymous_source','unidentified'},f'{key}: denial scope/speaker')
-  review=r['review'];check(review.get('protocol')=='uniform 1.2' and review['date']=='2026-12-25',f'{key}: uniform review missing')
+  review=r['review'];check(review.get('protocol')=='uniform 1.2' and review['date']=='2026-12-25',f'{key}: uniform review missing');check(review.get('updated')==updated.get(key),f'{key}: update date')
   check({'S1','S2','S3'}<={x['id'] for x in review['searches']},f'{key}: fixed searches missing');check(bool(review['sources_consulted']),f'{key}: no source logged')
   check(review['closure'] in {'complete','partial','insufficient'},f'{key}: closure')
   check('tracker_label' in r and r['headcount']['attribution'] in {'company_stated','official_notice','press_reported','worker_reported','tracker_only','unknown'},f'{key}: headcount or tracker label')

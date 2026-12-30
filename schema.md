@@ -221,3 +221,5 @@ Present in all 491 records.
 - `headcount_scope` is now derived from `headcount.type` for announcements. `headcount_accounts` and `related_records` come from version 1 and were not collected uniformly.
 
 `explanation_review`, `generic_review`, `tracker_review`, `consistency_review` and `evidence_followup` exist only in version 1.
+
+`review.updated` and `review.update_reason` appear only in records changed after the uniform review. `review.date` keeps the date of that review. Searches repeated in an update carry its date in their `id`.

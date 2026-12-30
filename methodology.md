@@ -59,3 +59,9 @@ On December 25, 2026 all 491 records were reviewed again under one written proto
 Version 2 counts 455 announcements: 189 with an AI reason, 240 with only other reasons and 26 without a classifiable explanation.
 
 The procedure was the same for all records. The evidence available was not: recent events have had less time to be reported, and `days_from_event_to_review` and the publication date of each source allow sensitivity checks. All readers were AI models; there was no human recoding. Results, agreement, limits and every change are in `coverage/uniform-review-2026-12-25/REPORT.md`.
+
+## Update of December 30, 2026
+
+One record changed after the uniform review. UniUni had been excluded because no layoffs were confirmed on December 21. The court-appointed receiver later declared about 164 layoffs in the United States on December 24. It now counts, with financial reasons and no AI reason, although the layoffs are later than the general cutoff of December 21. The Layoffs.fyi public view had the same 2026 events as on December 23. The current totals are 456 announcements: 189 with an AI reason, 241 with only other reasons and 26 without a classifiable explanation.
+
+The change is in `coverage/update-2026-12-30.json`. Version 2 without the update is in `data/editions/v2-2026-12-25`, and the files of the uniform review describe that version.

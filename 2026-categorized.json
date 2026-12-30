@@ -95786,8 +95786,8 @@
   {
     "record_id": "layoff-2026-488",
     "company": "UniUni",
-    "date": "2026-12-21",
-    "laid_off": null,
+    "date": "2026-12-24",
+    "laid_off": 164,
     "pct": null,
     "industry": "Logistics",
     "stage": "Unknown",
@@ -95798,73 +95798,80 @@
     ],
     "raised_mm": 290,
     "source_url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
-    "source_used": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
+    "source_used": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
     "record_type": "announcement",
-    "headcount_scope": "uncertain",
+    "headcount_scope": "announced_reduction",
     "causes": [
       "financial_distress",
-      "unit_closure"
+      "shutdown"
     ],
     "cause_details": {
       "financial_distress": {
-        "summary": "FreightWaves reports UniUni is seeking working-capital financing from creditors and may close US operations if talks fail.",
+        "summary": "UniUni failed to repay a Royal Bank of Canada loan, lacked liquidity and was placed in receivership on December 18.",
         "attribution": "press_reported",
-        "source_url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
-        "quote": "UniUni is trying to line up financing from creditors for working capital",
+        "source_url": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
+        "quote": "failed to pay back a loan provided by Royal Bank of Canada and lacked the liquidity to fulfill its debts",
         "evidence_basis": "page_read",
         "scope": "event",
         "specificity": "concrete",
         "evidence_access": "full",
-        "published": "2026-12-21"
+        "published": "2026-12-29"
       },
-      "unit_closure": {
-        "summary": "FreightWaves: US operations are on the verge of shutting down after UniUni stopped accepting new volume.",
+      "shutdown": {
+        "summary": "The court-appointed receiver is winding down the businesses, according to its filing in US bankruptcy court.",
         "attribution": "press_reported",
-        "source_url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
-        "quote": "on the verge of shutting down its U.S. operations",
+        "source_url": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
+        "quote": "is effectuating an orderly winddown of [UniUni's] businesses and an orderly disposition of their assets",
         "evidence_basis": "page_read",
         "scope": "event",
         "specificity": "concrete",
         "evidence_access": "full",
-        "published": "2026-12-21"
+        "published": "2026-12-29"
       }
     },
     "context": [
-      {
-        "kind": "canada_normal",
-        "summary": "Operations in Canada are functioning normally, so a 100% company shutdown is not supported.",
-        "source_url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded"
-      },
       {
         "kind": "losses",
         "summary": "$118 million net loss in fiscal 2025.",
         "source_url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded"
       },
       {
-        "kind": "job_risk",
-        "summary": "A failure would cost sortation workers and drivers their jobs (gig and subcontracted).",
-        "source_url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded"
+        "kind": "canada_cuts",
+        "summary": "Employees in Canada also reported being let go, from December 23; no figure is given.",
+        "source_url": "https://freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse"
+      },
+      {
+        "kind": "workforce",
+        "summary": "The bank's petition put the legal entity Uni Express Inc. at about 547 employees, down from 827 in October. It is not clear which countries that covers.",
+        "source_url": "https://freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse"
+      },
+      {
+        "kind": "demand",
+        "summary": "FreightWaves describes shrinking demand and competition from Gofo before the collapse.",
+        "source_url": "https://freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse"
       }
     ],
     "denials": [],
     "review": {
       "date": "2026-12-25",
-      "status": "partial",
+      "status": "source_reviewed",
       "protocol": "uniform 1.2",
-      "closure": "partial",
+      "closure": "complete",
       "closure_reported_by_coder": "partial",
-      "primary_source": "not_found",
+      "primary_source": "quoted_by_press",
       "independent_source": "found_read",
       "sought": {
-        "headcount": "not_found",
+        "headcount": "found",
         "reasons": "found",
         "denials": "not_found",
         "functions": "not_found"
       },
-      "note": "FreightWaves reports UniUni is seeking working-capital financing from creditors and may close US operations if talks fail. FreightWaves: US operations are on the verge of shutting down after UniUni stopped accepting new volume.",
-      "limits": "No company statement; events after December 21 coverage not established.",
+      "note": "The receiver declared about 164 US layoffs on December 24 as part of the wind-down. An independent report describes the closure and exits in Canada.",
+      "limits": "The court declaration was read only as quoted by the press. The figure covers the United States; cuts in Canada have no figure. The company did not comment.",
       "issues": [],
       "sources": [
+        "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
+        "https://freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
         "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
         "https://www.uniuni.com/news",
         "https://betakit.com/uniuni-go-public-deal-falls-through-as-spac-terminates-agreement/"
@@ -95885,6 +95892,38 @@
           "accessed": "2026-12-25",
           "access": "irrelevant",
           "independent": false
+        },
+        {
+          "url": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
+          "type": "press",
+          "published": "2026-12-29",
+          "accessed": "2026-12-30",
+          "access": "full",
+          "independent": true
+        },
+        {
+          "url": "https://freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+          "type": "press",
+          "published": "2026-12-26",
+          "accessed": "2026-12-30",
+          "access": "full",
+          "independent": true
+        },
+        {
+          "url": "https://www.supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/",
+          "type": "press",
+          "published": "2026-12-22",
+          "accessed": "2026-12-30",
+          "access": "full",
+          "independent": true
+        },
+        {
+          "url": "https://betakit.com/last-mile-delivery-company-uniuni-placed-into-receivership-after-stranding-packages-over-holidays/",
+          "type": "press",
+          "published": "2026-12-26",
+          "accessed": "2026-12-30",
+          "access": "full",
+          "independent": true
         }
       ],
       "searches": [
@@ -95907,13 +95946,30 @@
           "id": "S4",
           "query": "UniUni December 2026 layoffs number of employees WARN notice",
           "date": "2026-12-25"
+        },
+        {
+          "id": "S1-2026-12-30",
+          "query": "UniUni layoffs December 2026",
+          "date": "2026-12-30"
+        },
+        {
+          "id": "S2-2026-12-30",
+          "query": "UniUni CEO memo statement filing workforce reduction December 2026",
+          "date": "2026-12-30"
+        },
+        {
+          "id": "S3-2026-12-30",
+          "query": "UniUni job cuts December 2026 reasons employees analysis",
+          "date": "2026-12-30"
         }
       ],
       "adjudicated": true,
-      "days_from_event_to_review": 4
+      "days_from_event_to_review": 6,
+      "updated": "2026-12-30",
+      "update_reason": "Layoffs confirmed after the uniform review; the record was excluded as no_layoff_reported."
     },
     "cause_status": "specified",
-    "reason": "FreightWaves reports UniUni is seeking working-capital financing from creditors and may close US operations if talks fail. FreightWaves: US operations are on the verge of shutting down after UniUni stopped accepting new volume.",
+    "reason": "UniUni failed to repay a Royal Bank of Canada loan, lacked liquidity and was placed in receivership on December 18. The court-appointed receiver is winding down the businesses, according to its filing in US bankruptcy court.",
     "schema_version": 2,
     "coverage_source": {
       "tracker": "layoffs.fyi",
@@ -95927,23 +95983,19 @@
       "units": [],
       "levels": [],
       "review": {
-        "date": "2026-12-25",
+        "date": "2026-12-30",
         "method": "uniform_review_protocol_1.2",
-        "note": "Searched; no source read names the occupations.",
+        "note": "Individual job titles are mentioned, but no source says which functions were cut.",
         "sources": []
       }
     },
-    "exclusion": {
-      "reason": "no_layoff_reported",
-      "note": "US shutdown under consideration on December 21; no cuts confirmed. Recheck."
-    },
     "headcount": {
-      "type": "unknown",
+      "type": "gross_reduction",
       "coverage": "country_or_region",
-      "precision": "unknown",
-      "attribution": "unknown",
-      "source_url": null,
-      "quote": null,
+      "precision": "approximate",
+      "attribution": "official_notice",
+      "source_url": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
+      "quote": "UniUni laid off about 164 U.S.-based employees on Dec. 24, according to FTI's Powell",
       "alternatives": []
     },
     "tracker_label": {

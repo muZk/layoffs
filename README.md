@@ -1,14 +1,15 @@
 # Despidos tecnológicos de 2026
 
-Datos curados y análisis exploratorio de **455 anuncios de despidos de 2026**, publicados hasta el 21 de diciembre y recopilados a partir de Layoffs.fyi y ampliados con fuentes empresariales y periodísticas. Se clasifican explicaciones atribuidas, no causas demostradas ni puestos sustituidos por IA.
+Datos curados y análisis exploratorio de **456 anuncios de despidos de 2026**, con cobertura hasta el 21 de diciembre, recopilados a partir de Layoffs.fyi y ampliados con fuentes empresariales y periodísticas. Se clasifican explicaciones atribuidas, no causas demostradas ni puestos sustituidos por IA.
 
 ## Por dónde empezar
 
 | Etapa | Qué contiene | Archivo |
 |---|---|---|
 | Datos curados | 491 registros con fuentes, clasificaciones y decisiones de revisión | [2026-categorized.json](2026-categorized.json) |
-| Datos para analizar | Vistas del año completo (455 anuncios), en CSV y SQLite | [data/normalized](data/normalized/README.md) |
+| Datos para analizar | Vistas del año completo (456 anuncios), en CSV y SQLite | [data/normalized](data/normalized/README.md) |
 | Versión anterior | Copia sin cambios de la versión 1, con las etiquetas de la edición enero-junio publicada | [data/editions/v1-2026-12-23](data/editions/v1-2026-12-23) |
+| Versión 2 | Copia de la base tal como quedó en la revisión uniforme, sin actualizaciones posteriores | [data/editions/v2-2026-12-25](data/editions/v2-2026-12-25) |
 | Revisión uniforme | Protocolo, codificación ciega, adjudicación, puente entre versiones, cobertura y métricas | [REPORT.md](coverage/uniform-review-2026-12-25/REPORT.md) |
 | Insumos complementarios | Historiales de plantilla, clasificación de industrias, snapshot del tracker y taxonomías | [research](research/README.md) |
 | Año completo | Anuncios, razones, vínculos con IA y calidad de la evidencia en 2026 | [despidos_2026.ipynb](notebooks/despidos_2026.ipynb) |
@@ -20,9 +21,11 @@ Datos curados y análisis exploratorio de **455 anuncios de despidos de 2026**, 
 
 ## Alcance
 
-**Año completo.** De 491 registros se cuentan 455 anuncios: **189 con al menos una razón vinculada con IA, 240 solo con otras razones y 26 sin explicación clasificable**. Catorce de los 189 vínculos con IA aparecen solo en Layoffs.fyi (`tracker_only`). Los otros 36 registros se conservan con su motivo de exclusión. Cobertura: Layoffs.fyi, consultado el 23 de diciembre, con eventos hasta el 21. Diciembre está incompleto.
+**Año completo.** De 491 registros se cuentan 456 anuncios: **189 con al menos una razón vinculada con IA, 241 solo con otras razones y 26 sin explicación clasificable**. Catorce de los 189 vínculos con IA aparecen solo en Layoffs.fyi (`tracker_only`). Los otros 35 registros se conservan con su motivo de exclusión. Cobertura: Layoffs.fyi, consultado el 23 de diciembre, con eventos hasta el 21. Diciembre está incompleto.
 
-El 25 de diciembre se revisaron los 491 registros con el mismo procedimiento, sin mostrar las etiquetas anteriores. La versión 1 contaba 459 anuncios y 175 con IA. [Qué cambió y por qué](coverage/uniform-review-2026-12-25/REPORT.md).
+El 25 de diciembre se revisaron los 491 registros con el mismo procedimiento, sin mostrar las etiquetas anteriores. Esa revisión, la versión 2, dejó 455 anuncios y 189 con IA. La versión 1 contaba 459 y 175. [Qué cambió y por qué](coverage/uniform-review-2026-12-25/REPORT.md).
+
+El 30 de diciembre se incorporó UniUni, que estaba excluida porque sus despidos no estaban confirmados. El administrador judicial los fecha el 24 de diciembre, después del corte general. Layoffs.fyi mantenía los mismos eventos de 2026 que el día 23. [Registro del cambio](coverage/update-2026-12-30.json).
 
 **Edición enero-junio.** Conserva sus 228 anuncios: **108 con razones vinculadas con IA, 98 solo con otras razones y 22 sin explicación clasificable**. Su cobertura se concilió el 17 de septiembre y su evidencia se revisó hasta el 29. Estas cifras se reproducen con la copia de la versión 1, que usan los dos notebooks de enero-junio. Las tablas actuales marcan esos 228 registros con `in_report`, pero con las etiquetas nuevas.
 
