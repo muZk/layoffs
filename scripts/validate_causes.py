@@ -9,7 +9,7 @@ ALLOWED |= {'organizational_realignment','strategic_priorities','operational_eff
 ATTRIBUTIONS = {'company_stated','press_reported','reported_inference','worker_reported','company_and_worker_reported','official_notice','tracker_only'}
 UNIFORM='coverage/uniform-review-2026-12-25/audit.json'
 V2='data/editions/v2-2026-12-25/2026-categorized.json'
-UPDATES=['coverage/update-2026-12-30.json']
+UPDATES=['coverage/update-2026-12-30.json','coverage/update-2026-12-30-second-reading.json']
 V1='data/editions/v1-2026-12-23/2026-categorized.json'
 def read(name): return json.loads((ROOT/name).read_text())
 def h1_records(data): return [r for r in data if '2026-01-01' <= r['date'] < '2026-07-01']
@@ -90,15 +90,17 @@ def validate():
    if change.get('removed'):r.pop(field,None)
    else:r[field]=change['after']
  check(expected_records==read(V2),'Version 2 differs from its audit chain')
- updated={}
+ updated={};added_later=0
  for name in UPDATES:
   update=read(name)
   for event in update['events']:
    index=next(i for i,r in enumerate(expected_records) if r['record_id']==event['record_id'])
    check(expected_records[index]==event['before'],f"{event['record_id']}: update before mismatch")
    expected_records[index]=event['after'];updated[event['record_id']]=update['date']
+  for record in update.get('added',[]):
+   expected_records.append(record);updated[record['record_id']]=update['date'];added_later+=1
  check(data==expected_records,'Reviewed records differ from audit chain')
- check(len(data)==163+len(extension['added'])+len(year_extension['added'])+len(label_review['added']),'Coverage changed')
+ check(len(data)==163+len(extension['added'])+len(year_extension['added'])+len(label_review['added'])+added_later,'Coverage changed')
  check(len({r['record_id'] for r in data})==len(data),'Duplicate IDs')
  for a,old,first in zip(audit,legacy,original):
   key=a['after']['record_id'];check(a['before']==old,f'{key}: full audit mismatch');f=follow.get((old['company'],old['date']));check(not f or f['after']==old,f'{key}: earlier review mismatch');initial=f['before'] if f else old

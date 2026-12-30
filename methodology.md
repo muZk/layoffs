@@ -62,6 +62,22 @@ The procedure was the same for all records. The evidence available was not: rece
 
 ## Update of December 30, 2026
 
-One record changed after the uniform review. UniUni had been excluded because no layoffs were confirmed on December 21. The court-appointed receiver later declared about 164 layoffs in the United States on December 24. It now counts, with financial reasons and no AI reason, although the layoffs are later than the general cutoff of December 21. The Layoffs.fyi public view had the same 2026 events as on December 23. The current totals are 456 announcements: 189 with an AI reason, 241 with only other reasons and 26 without a classifiable explanation.
+One record changed after the uniform review. UniUni had been excluded because no layoffs were confirmed on December 21. The court-appointed receiver later declared about 164 layoffs in the United States on December 24. It now counts, with financial reasons and no AI reason, although the layoffs are later than the general cutoff of December 21. The Layoffs.fyi public view had the same 2026 events as on December 23. After this change there were 456 announcements: 189 with an AI reason, 241 with only other reasons and 26 without a classifiable explanation.
 
 The change is in `coverage/update-2026-12-30.json`. Version 2 without the update is in `data/editions/v2-2026-12-25`, and the files of the uniform review describe that version.
+
+## Second reading of blocked pages and corrections, December 30, 2026
+
+The uniform review had left 155 pages unread, because the sites refused the reader, in 93 records without complete closure (65 pages in the first half of the year, 90 in the second). They were tried once more with an external page reader. The original protocol did not allow this, so the rule was amended before reading them: `coverage/blocked-pages-2026-12-30/AMENDMENT.md`. No login, paid access or evasion mode was used. The models that read the pages were not shown the current labels, and every quote used was checked against the returned text. Outcome: 78 pages read in full, 16 in part, 28 with nothing on the event, 31 still blocked or dead and 2 entries that were not usable links. Blocked pages of records already closed as complete were not retried in either half.
+
+Records with complete closure went from 358 of 491 to 385 of 493, including the two records added below. Three AI links that rested only on the Layoffs.fyi label now have another source: LSports and Guesty (company) and Clari (press, from the public description of an article for subscribers).
+
+Corrections from a review of the findings, made the same day:
+- Intuit: its AI reason was wrongly attributed to the company. It is the reading of SiliconANGLE; the CEO denied that AI had to do with the cut.
+- Krutrim: AI reason removed. The report mentions automation beside the cut, not as its cause.
+- TikTok (July) and Tripadvisor: no headcount, because 300 and 275 are net figures.
+- Amazon in Florida: one record mixed two closures. Homestead (616) and Port St. Lucie (494) are now separate, which adds one announcement. Both are figures from legal notices; transfers made the final layoffs lower.
+- FNZ: the November plan is a separate record outside the total, because Layoffs.fyi does not list it.
+- LinkedIn (November 19) and NetApp (May 26): dates corrected.
+
+The current totals are 457 announcements: 188 with an AI reason, 247 with only other reasons and 22 without a classifiable explanation. Every change is in `coverage/update-2026-12-30-second-reading.json`.

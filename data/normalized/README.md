@@ -6,16 +6,16 @@ Exportación derivada de `../../2026-categorized.json`. No se edita a mano ni su
 
 ## Empezar
 
-- **`announcements_2026.csv`**, **`announcement_causes_2026.csv`** y **`announcement_functions_2026.csv`**: el año completo, con 456 anuncios y su trimestre en `quarter`.
+- **`announcements_2026.csv`**, **`announcement_causes_2026.csv`** y **`announcement_functions_2026.csv`**: el año completo, con 457 anuncios y su trimestre en `quarter`.
 - **`announcements.csv`**: 228 filas, una por anuncio de la edición enero-junio publicada, **con las etiquetas de la versión 2**. Para reproducir las cifras publicadas (108 anuncios con IA) se usa la copia de la [versión 1](../editions/v1-2026-12-23). Contiene dimensiones, cifras, estado de revisión, número de razones, indicador de IA y número de funciones identificadas. No hay listas ni objetos JSON en las celdas.
 - **`layoffs.sqlite`**: todas las tablas, tipos, claves, relaciones y vistas, lista para SQL, pandas, R o herramientas BI.
-- **`announcement_causes.csv`**: 543 filas anuncio–razón, con atribución, alcance, resumen y fuente. Unir por `record_id`.
-- **`announcement_functions.csv`**: 188 filas anuncio–función. Unir por `record_id`.
+- **`announcement_causes.csv`**: 552 filas anuncio–razón, con atribución, alcance, resumen y fuente. Unir por `record_id`.
+- **`announcement_functions.csv`**: 194 filas anuncio–función. Unir por `record_id`.
 - **`manifest.json`**: origen, hash de la fuente canónica, alcance, columnas, filas y comprobaciones.
 - **`schema.sql`**: definición ejecutable de las tablas y vistas.
 - **`examples.sql`**: consultas de ejemplo; con las etiquetas actuales no devuelven las cifras publicadas de enero-junio.
 
-La base conserva 491 registros. `excluded_records_2026.csv` lista los 35 que no cuentan en el año, con su motivo y, si corresponde, el anuncio que los contiene (`counted_in`). La vista `announcements` selecciona los mismos 228 registros de la edición enero-junio. `excluded_records.csv` contiene las siete exclusiones de esa edición, con su motivo. Los siete no se mezclan con los anuncios al usar las vistas `announcement_*`.
+La base conserva 493 registros. `excluded_records_2026.csv` lista los 36 que no cuentan en el año, con su motivo y, si corresponde, el anuncio que los contiene (`counted_in`). La vista `announcements` selecciona los mismos 228 registros de la edición enero-junio. `excluded_records.csv` contiene las siete exclusiones de esa edición, con su motivo. Los siete no se mezclan con los anuncios al usar las vistas `announcement_*`.
 
 ```python
 import sqlite3

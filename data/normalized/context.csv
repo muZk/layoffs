@@ -167,6 +167,7 @@ layoff-2026-123_context_1,layoff-2026-123,speculation_regional,Some attribute th
 layoff-2026-124_context_0,layoff-2026-124,severance_cost,Expected $50-60 million restructuring cost.,src_085bf00781ee0a896ed4
 layoff-2026-126_context_0,layoff-2026-126,business_context,"Profit down, branded checkout slowing and competition; reporters mention these around the plan.",src_20fbc15458c18133fd5f
 layoff-2026-126_context_1,layoff-2026-126,reorganization,Company reorganized into three business units.,src_50a44d608ccdba3ee30c
+layoff-2026-129_context_0,layoff-2026-129,ai_not_sole_reason,"The CEO says cuts would have been needed without AI too, with slower growth.",src_fb7d7506306767173a05
 layoff-2026-130_context_0,layoff-2026-130,efficiency_guess,Entrackr says the move appears to be an effort to improve revenue per employee.,src_2818a4b2506cfd7c6028
 layoff-2026-130_context_1,layoff-2026-130,contractor_transfer,"Over 2,000 contract workers moved to Quess Corp payroll; not counted as layoffs.",src_2818a4b2506cfd7c6028
 layoff-2026-130_context_2,layoff-2026-130,ai_link_not_established,Outlook Business mentions AI-driven expansion alongside the cut without linking them.,src_e800efccb8292f444876
@@ -341,6 +342,7 @@ layoff-2026-279_context_1,layoff-2026-279,ai_link_not_established,A new BuzzFeed
 layoff-2026-279_context_2,layoff-2026-279,business_context,Advertising revenue down nearly 20% and wider net loss.,src_42661b42676977be4b24
 layoff-2026-280_context_0,layoff-2026-280,ai_link_not_established,"The startup is said to be automating internal operations with AI, not stated as the reason for the cut.",src_05e42e38c68ae6ae973e
 layoff-2026-280_context_1,layoff-2026-280,earlier_round,Earlier rounds in 2025 and earlier in 2026.,src_c676553fd926c4770d1f
+layoff-2026-280_context_2,layoff-2026-280,ai_link_not_established,"CIOL says some teams are down to one person as the company automates internal operations with AI, but gives business priorities as the reason. The company statement does not mention AI.",src_5de2c67beb361f55da75
 layoff-2026-281_context_0,layoff-2026-281,ai_link_not_established,Luno cites automation and tools changing its resource model; not described as AI.,src_eebf2a43784b7748e919
 layoff-2026-281_context_1,layoff-2026-281,earlier_round,35% cut in January 2023.,src_eebf2a43784b7748e919
 layoff-2026-282_context_0,layoff-2026-282,flat_headcount_target,CEO said early 2026 the company would end the year with the same headcount.,src_8564ecfcaba271945d1b
@@ -607,3 +609,7 @@ layoff-2026-488_context_1,layoff-2026-488,canada_cuts,"Employees in Canada also 
 layoff-2026-488_context_2,layoff-2026-488,workforce,"The bank's petition put the legal entity Uni Express Inc. at about 547 employees, down from 827 in October. It is not clear which countries that covers.",src_fa3ad65d05a57b1f3c81
 layoff-2026-488_context_3,layoff-2026-488,demand,FreightWaves describes shrinking demand and competition from Gofo before the collapse.,src_fa3ad65d05a57b1f3c81
 layoff-2026-491_context_0,layoff-2026-491,transfer_option,"Affected staff may apply for other roles, including at the new Swedesboro plant.",src_8d17f0172323f5c01a04
+layoff-2026-492_context_0,layoff-2026-492,renovation,Both sites are expected to reopen after upgrades; notices give no reason for choosing them.,src_831c62afdd983f3d6b70
+layoff-2026-492_context_1,layoff-2026-492,transfers,About 300 people were laid off in the end; more than 200 moved to other sites.,src_bfaaadbe1bd92d26aa00
+layoff-2026-493_context_0,layoff-2026-493,loss,2025 pre-tax loss nearly doubled to $1.4bn.,src_61fe47d9ae449e0fc74a
+layoff-2026-493_context_1,layoff-2026-493,earlier_announcement,Citywire reported another cut in June (layoff-2026-188); that article could not be read.,src_2de6a045f27f4d9780e1

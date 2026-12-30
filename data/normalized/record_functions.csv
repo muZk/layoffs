@@ -4,7 +4,10 @@ layoff-2026-006,engineering
 layoff-2026-007,engineering
 layoff-2026-007,manufacturing
 layoff-2026-008,content
+layoff-2026-015,engineering
+layoff-2026-015,product_design
 layoff-2026-017,engineering
+layoff-2026-017,marketing
 layoff-2026-018,sales
 layoff-2026-022,data
 layoff-2026-022,engineering
@@ -19,6 +22,8 @@ layoff-2026-030,operations
 layoff-2026-030,product_design
 layoff-2026-030,support
 layoff-2026-034,engineering
+layoff-2026-035,engineering
+layoff-2026-035,marketing
 layoff-2026-036,support
 layoff-2026-037,data
 layoff-2026-037,marketing
@@ -178,6 +183,7 @@ layoff-2026-212,sales
 layoff-2026-217,engineering
 layoff-2026-217,marketing
 layoff-2026-217,operations
+layoff-2026-217,product_design
 layoff-2026-217,sales
 layoff-2026-217,support
 layoff-2026-219,engineering
@@ -192,6 +198,9 @@ layoff-2026-241,engineering
 layoff-2026-241,operations
 layoff-2026-243,operations
 layoff-2026-245,operations
+layoff-2026-246,engineering
+layoff-2026-246,marketing
+layoff-2026-246,product_design
 layoff-2026-251,corporate
 layoff-2026-256,engineering
 layoff-2026-256,support
@@ -203,9 +212,7 @@ layoff-2026-264,marketing
 layoff-2026-264,sales
 layoff-2026-266,engineering
 layoff-2026-266,product_design
-layoff-2026-270,it_security
 layoff-2026-270,operations
-layoff-2026-270,people
 layoff-2026-272,support
 layoff-2026-276,marketing
 layoff-2026-279,content
@@ -284,6 +291,7 @@ layoff-2026-338,engineering
 layoff-2026-338,operations
 layoff-2026-341,support
 layoff-2026-342,engineering
+layoff-2026-342,product_design
 layoff-2026-345,data
 layoff-2026-345,engineering
 layoff-2026-346,product_design
@@ -386,3 +394,6 @@ layoff-2026-477,corporate
 layoff-2026-481,operations
 layoff-2026-481,support
 layoff-2026-491,manufacturing
+layoff-2026-492,it_security
+layoff-2026-492,operations
+layoff-2026-492,people

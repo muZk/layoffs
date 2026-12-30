@@ -1,13 +1,13 @@
 # Despidos tecnológicos de 2026
 
-Datos curados y análisis exploratorio de **456 anuncios de despidos de 2026**, con cobertura hasta el 21 de diciembre, recopilados a partir de Layoffs.fyi y ampliados con fuentes empresariales y periodísticas. Se clasifican explicaciones atribuidas, no causas demostradas ni puestos sustituidos por IA.
+Datos curados y análisis exploratorio de **457 anuncios de despidos de 2026**, con cobertura hasta el 21 de diciembre, recopilados a partir de Layoffs.fyi y ampliados con fuentes empresariales y periodísticas. Se clasifican explicaciones atribuidas, no causas demostradas ni puestos sustituidos por IA.
 
 ## Por dónde empezar
 
 | Etapa | Qué contiene | Archivo |
 |---|---|---|
 | Datos curados | 491 registros con fuentes, clasificaciones y decisiones de revisión | [2026-categorized.json](2026-categorized.json) |
-| Datos para analizar | Vistas del año completo (456 anuncios), en CSV y SQLite | [data/normalized](data/normalized/README.md) |
+| Datos para analizar | Vistas del año completo (457 anuncios), en CSV y SQLite | [data/normalized](data/normalized/README.md) |
 | Versión anterior | Copia sin cambios de la versión 1, con las etiquetas de la edición enero-junio publicada | [data/editions/v1-2026-12-23](data/editions/v1-2026-12-23) |
 | Versión 2 | Copia de la base tal como quedó en la revisión uniforme, sin actualizaciones posteriores | [data/editions/v2-2026-12-25](data/editions/v2-2026-12-25) |
 | Revisión uniforme | Protocolo, codificación ciega, adjudicación, puente entre versiones, cobertura y métricas | [REPORT.md](coverage/uniform-review-2026-12-25/REPORT.md) |
@@ -21,11 +21,13 @@ Datos curados y análisis exploratorio de **456 anuncios de despidos de 2026**, 
 
 ## Alcance
 
-**Año completo.** De 491 registros se cuentan 456 anuncios: **189 con al menos una razón vinculada con IA, 241 solo con otras razones y 26 sin explicación clasificable**. Catorce de los 189 vínculos con IA aparecen solo en Layoffs.fyi (`tracker_only`). Los otros 35 registros se conservan con su motivo de exclusión. Cobertura: Layoffs.fyi, consultado el 23 de diciembre, con eventos hasta el 21. Diciembre está incompleto.
+**Año completo.** De 493 registros se cuentan 457 anuncios: **188 con al menos una razón vinculada con IA, 247 solo con otras razones y 22 sin explicación clasificable**. Once de los 188 vínculos con IA aparecen solo en Layoffs.fyi (`tracker_only`). Los otros 36 registros se conservan con su motivo de exclusión. Cobertura: Layoffs.fyi, consultado el 23 de diciembre, con eventos hasta el 21. Diciembre está incompleto.
 
 El 25 de diciembre se revisaron los 491 registros con el mismo procedimiento, sin mostrar las etiquetas anteriores. Esa revisión, la versión 2, dejó 455 anuncios y 189 con IA. La versión 1 contaba 459 y 175. [Qué cambió y por qué](coverage/uniform-review-2026-12-25/REPORT.md).
 
 El 30 de diciembre se incorporó UniUni, que estaba excluida porque sus despidos no estaban confirmados. El administrador judicial los fecha el 24 de diciembre, después del corte general. Layoffs.fyi mantenía los mismos eventos de 2026 que el día 23. [Registro del cambio](coverage/update-2026-12-30.json).
+
+Ese mismo día se intentó leer por segunda vez las páginas que habían quedado bloqueadas en registros sin cierre completo, con la misma regla para los dos semestres, y se corrigieron errores detectados al revisar los hallazgos. [Regla y resultados](coverage/blocked-pages-2026-12-30/AMENDMENT.md) · [Registro de los cambios](coverage/update-2026-12-30-second-reading.json).
 
 **Edición enero-junio.** Conserva sus 228 anuncios: **108 con razones vinculadas con IA, 98 solo con otras razones y 22 sin explicación clasificable**. Su cobertura se concilió el 17 de septiembre y su evidencia se revisó hasta el 29. Estas cifras se reproducen con la copia de la versión 1, que usan los dos notebooks de enero-junio. Las tablas actuales marcan esos 228 registros con `in_report`, pero con las etiquetas nuevas.
 

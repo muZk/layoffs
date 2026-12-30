@@ -19,11 +19,7 @@ layoff-2026-263_headcount_accounts_0,layoff-2026-263,100.0,,press_reported,Singl
 layoff-2026-264_headcount_accounts_0,layoff-2026-264,739.0,,company_stated,Affected roles in Englewood Cliffs including relocation offers (about 62% of the site).,src_0c09336eedbda24f202c
 layoff-2026-264_headcount_accounts_1,layoff-2026-264,739.0,,company_stated,"Roles affected in New Jersey; a majority received relocation offers, so this is not a layoff count.",src_0194a53ac9d4cfcd6043
 layoff-2026-264_headcount_accounts_2,layoff-2026-264,100.0,,worker_reported,"Plano, Texas: one laid-off employee, via Reuters. Not confirmed by Samsung.",src_0194a53ac9d4cfcd6043
-layoff-2026-270_headcount_accounts_0,layoff-2026-270,494.0,,press_reported,Port St. Lucie WARN notice,src_9d8ef37c485419ca9c5d
-layoff-2026-270_headcount_accounts_1,layoff-2026-270,616.0,,press_reported,Homestead WARN notice,src_9d8ef37c485419ca9c5d
-layoff-2026-270_headcount_accounts_2,layoff-2026-270,1110.0,,press_reported,combined two sites,src_10169565ef5c11f18f4b
-layoff-2026-270_headcount_accounts_3,layoff-2026-270,300.0,,press_reported,expected to take severance at Port St. Lucie,src_ff4b979de998844cb3a8
-layoff-2026-270_headcount_accounts_4,layoff-2026-270,1110.0,,company_stated,"Two WARN notices: Homestead 616 and Port St. Lucie 494. More than 200 Port St. Lucie workers transferred, so actual layoffs are lower.",src_ff4b979de998844cb3a8
+layoff-2026-270_headcount_accounts_0,layoff-2026-270,616.0,,press_reported,Homestead WARN notice,src_9d8ef37c485419ca9c5d
 layoff-2026-271_headcount_accounts_0,layoff-2026-271,630.0,0.2,company_stated,TechCrunch gives about 630.,src_c7dd43a3f8944fcd73f3
 layoff-2026-271_headcount_accounts_1,layoff-2026-271,620.0,0.2,company_stated,Founders' letter as quoted by CTech and TNW says about 620.,src_59565e2a70ac973f7483
 layoff-2026-280_headcount_accounts_0,layoff-2026-280,20.0,0.5,press_reported,reported range 20-25 of about 40-50 staff,src_05e42e38c68ae6ae973e
@@ -116,3 +112,5 @@ layoff-2026-477_headcount_accounts_0,layoff-2026-477,230.0,,worker_reported,150 
 layoff-2026-477_headcount_accounts_1,layoff-2026-477,200.0,,worker_reported,about 200 per CRHoy,src_2314a7d183a39466a1ea
 layoff-2026-479_headcount_accounts_0,layoff-2026-479,250.0,,company_stated,"Additional proposed 2027 roles, not included in 400",src_936fdfc7ab8d18fa423f
 layoff-2026-481_headcount_accounts_0,layoff-2026-481,80.0,,press_reported,Multiple sources; disputed by spokesperson.,src_ccf1a54a80f49343df22
+layoff-2026-492_headcount_accounts_0,layoff-2026-492,494.0,,press_reported,Port St. Lucie WARN notice,src_9d8ef37c485419ca9c5d
+layoff-2026-492_headcount_accounts_1,layoff-2026-492,300.0,,press_reported,expected to take severance at Port St. Lucie,src_ff4b979de998844cb3a8

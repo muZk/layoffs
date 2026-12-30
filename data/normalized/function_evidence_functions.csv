@@ -4,7 +4,10 @@ layoff-2026-006_function_0,engineering
 layoff-2026-007_function_0,engineering
 layoff-2026-007_function_0,manufacturing
 layoff-2026-008_function_0,content
+layoff-2026-015_function_0,engineering
+layoff-2026-015_function_0,product_design
 layoff-2026-017_function_0,engineering
+layoff-2026-017_function_1,marketing
 layoff-2026-018_function_0,sales
 layoff-2026-022_function_0,data
 layoff-2026-022_function_0,engineering
@@ -20,6 +23,8 @@ layoff-2026-030_function_1,operations
 layoff-2026-030_function_1,product_design
 layoff-2026-030_function_1,support
 layoff-2026-034_function_0,engineering
+layoff-2026-035_function_0,engineering
+layoff-2026-035_function_0,marketing
 layoff-2026-036_function_0,support
 layoff-2026-037_function_0,data
 layoff-2026-037_function_0,marketing
@@ -182,6 +187,7 @@ layoff-2026-217_function_0,sales
 layoff-2026-217_function_1,marketing
 layoff-2026-217_function_1,operations
 layoff-2026-217_function_1,support
+layoff-2026-217_function_2,product_design
 layoff-2026-219_function_0,engineering
 layoff-2026-219_function_0,operations
 layoff-2026-219_function_0,people
@@ -194,6 +200,9 @@ layoff-2026-241_function_0,engineering
 layoff-2026-241_function_0,operations
 layoff-2026-243_function_0,operations
 layoff-2026-245_function_0,operations
+layoff-2026-246_function_0,engineering
+layoff-2026-246_function_0,marketing
+layoff-2026-246_function_0,product_design
 layoff-2026-251_function_0,corporate
 layoff-2026-256_function_0,engineering
 layoff-2026-256_function_0,support
@@ -206,8 +215,6 @@ layoff-2026-264_function_0,sales
 layoff-2026-266_function_0,engineering
 layoff-2026-266_function_0,product_design
 layoff-2026-270_function_0,operations
-layoff-2026-270_function_1,it_security
-layoff-2026-270_function_1,people
 layoff-2026-272_function_0,support
 layoff-2026-276_function_0,marketing
 layoff-2026-279_function_0,content
@@ -286,6 +293,7 @@ layoff-2026-338_function_0,engineering
 layoff-2026-338_function_0,operations
 layoff-2026-341_function_0,support
 layoff-2026-342_function_0,engineering
+layoff-2026-342_function_1,product_design
 layoff-2026-345_function_0,data
 layoff-2026-345_function_0,engineering
 layoff-2026-346_function_0,product_design
@@ -388,3 +396,6 @@ layoff-2026-477_function_0,corporate
 layoff-2026-481_function_0,operations
 layoff-2026-481_function_0,support
 layoff-2026-491_function_0,manufacturing
+layoff-2026-492_function_0,operations
+layoff-2026-492_function_1,it_security
+layoff-2026-492_function_1,people
