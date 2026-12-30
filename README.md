@@ -6,7 +6,7 @@ Datos curados y análisis exploratorio de **457 anuncios de despidos de 2026**, 
 
 | Etapa | Qué contiene | Archivo |
 |---|---|---|
-| Datos curados | 491 registros con fuentes, clasificaciones y decisiones de revisión | [2026-categorized.json](2026-categorized.json) |
+| Datos curados | 493 registros con fuentes, clasificaciones y decisiones de revisión | [2026-categorized.json](2026-categorized.json) |
 | Datos para analizar | Vistas del año completo (457 anuncios), en CSV y SQLite | [data/normalized](data/normalized/README.md) |
 | Versión anterior | Copia sin cambios de la versión 1, con las etiquetas de la edición enero-junio publicada | [data/editions/v1-2026-12-23](data/editions/v1-2026-12-23) |
 | Versión 2 | Copia de la base tal como quedó en la revisión uniforme, sin actualizaciones posteriores | [data/editions/v2-2026-12-25](data/editions/v2-2026-12-25) |
