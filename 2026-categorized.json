@@ -23779,21 +23779,21 @@
         "published": "2026-05-04"
       },
       "ai_transition": {
-        "summary": "Layoffs.fyi lists this event as AI-related. No other source read links AI to this cut. This is the tracker's classification, not a company statement or evidence of replaced tasks.",
-        "attribution": "tracker_only",
-        "source_url": "https://layoffs.fyi/ai-layoffs/",
-        "quote": null,
-        "evidence_basis": "tracker_label",
+        "summary": "Shopifreaks' headline reads AI as a partial cause of this cut. The company does not say so, and the article only recalls its earlier AI-usage directive.",
+        "attribution": "reported_inference",
+        "source_url": "https://www.shopifreaks.com/shopify-lays-off-30-in-operations-and-customer-support-reorganization-with-ai-cited-as-partial-cause/",
+        "quote": "with AI cited as partial cause",
+        "evidence_basis": "page_read",
         "scope": "event",
         "specificity": "generic",
-        "evidence_access": "partial",
-        "published": null
+        "evidence_access": "full",
+        "published": "2026-05-04"
       }
     },
     "context": [
       {
-        "kind": "ai_link_not_established",
-        "summary": "A former staffer says 'technological advancements' were partly to blame; outlets note the AI-usage mandate, but no source says AI caused this cut in so many words.",
+        "kind": "worker_account",
+        "summary": "A former staffer told The Logic that 'technological advancements' were partly to blame, without naming AI.",
         "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/"
       },
       {
@@ -23817,7 +23817,7 @@
         "denials": "not_found",
         "functions": "found"
       },
-      "note": "Revenue and support teams now fall under one leader, per COO post. Spokesperson says the changes sharpen focus on highest priorities. Layoffs.fyi lists this event as AI-related. No other source read links AI to this cut. This is the tracker's classification, not a company statement or evidence of replaced tasks.",
+      "note": "Revenue and support teams now fall under one leader, per COO post. Spokesperson says the changes sharpen focus on highest priorities. Shopifreaks' headline reads AI as a partial cause of this cut. The company does not say so, and the article only recalls its earlier AI-usage directive.",
       "limits": "Company did not confirm numbers; COO and president posts seen only as quoted.",
       "issues": [],
       "sources": [
@@ -23870,10 +23870,12 @@
         }
       ],
       "adjudicated": true,
-      "days_from_event_to_review": 235
+      "days_from_event_to_review": 235,
+      "updated": "2026-12-30",
+      "update_reason": "ai_transition: tracker_only to reported_inference; the outlet headline links AI to this cut"
     },
     "cause_status": "specified",
-    "reason": "Revenue and support teams now fall under one leader, per COO post. Spokesperson says the changes sharpen focus on highest priorities. Layoffs.fyi lists this event as AI-related. No other source read links AI to this cut. This is the tracker's classification, not a company statement or evidence of replaced tasks.",
+    "reason": "Revenue and support teams now fall under one leader, per COO post. Spokesperson says the changes sharpen focus on highest priorities. Shopifreaks' headline reads AI as a partial cause of this cut. The company does not say so, and the article only recalls its earlier AI-usage directive.",
     "schema_version": 2,
     "affected_work": {
       "status": "identified",
@@ -24573,10 +24575,10 @@
         "published": "2026-05-06"
       },
       "ai_substitution": {
-        "summary": "CEO memo says systems and AI now handle manual tasks that needed multiple teams.",
+        "summary": "CEO memo says technology, systems and AI now handle manual tasks that needed multiple teams.",
         "attribution": "company_stated",
         "source_url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
-        "quote": "Our systems can now handle many of the manual tasks and fragmented handoffs that once required multiple teams to manage",
+        "quote": "We’ve invested heavily in technology, systems, and AI to work more efficiently. Our systems can now handle many of the manual tasks and fragmented handoffs that once required multiple teams to manage.",
         "evidence_basis": "page_read",
         "scope": "event",
         "specificity": "concrete",
@@ -24622,7 +24624,7 @@
         "denials": "not_found",
         "functions": "found"
       },
-      "note": "CEO says AI-originated code changes how fast products are built and how many people are needed. CEO memo says systems and AI now handle manual tasks that needed multiple teams. Memo says layers removed, functions centralized and overlap from merged sales, success and support organization. Company realigns toward growth drivers, especially Employee Experience.",
+      "note": "CEO says AI-originated code changes how fast products are built and how many people are needed. CEO memo says technology, systems and AI now handle manual tasks that needed multiple teams. Memo says layers removed, functions centralized and overlap from merged sales, success and support organization. Company realigns toward growth drivers, especially Employee Experience.",
       "limits": "Reuters starting link blocked; earnings filing not read.",
       "issues": [],
       "sources": [
@@ -24682,10 +24684,12 @@
         }
       ],
       "adjudicated": true,
-      "days_from_event_to_review": 234
+      "days_from_event_to_review": 234,
+      "updated": "2026-12-30",
+      "update_reason": "ai_substitution: quote extended to the preceding sentence, which names AI"
     },
     "cause_status": "specified",
-    "reason": "CEO says AI-originated code changes how fast products are built and how many people are needed. CEO memo says systems and AI now handle manual tasks that needed multiple teams. Memo says layers removed, functions centralized and overlap from merged sales, success and support organization. Company realigns toward growth drivers, especially Employee Experience.",
+    "reason": "CEO says AI-originated code changes how fast products are built and how many people are needed. CEO memo says technology, systems and AI now handle manual tasks that needed multiple teams. Memo says layers removed, functions centralized and overlap from merged sales, success and support organization. Company realigns toward growth drivers, especially Employee Experience.",
     "schema_version": 2,
     "affected_work": {
       "status": "identified",
@@ -36548,8 +36552,8 @@
         "published": "2026-06-17"
       },
       "ai_substitution": {
-        "summary": "Hosteltur on the Madrid dismissal filing: automation and AI reduce labour needs in some processes.",
-        "attribution": "press_reported",
+        "summary": "Hosteltur's own wording on the Madrid dismissal filing: automation and AI reduce labour needs in some processes. The company cites organisational and technical grounds.",
+        "attribution": "reported_inference",
         "source_url": "https://www.hosteltur.com/176997_la-ia-ya-entra-en-los-ere-lastminute-recorta-un-tercio-de-su-plantilla-en-madrid.html",
         "quote": "en un contexto en el que la automatización y la IA reducen la necesidad de mano de obra en determinados procesos.",
         "evidence_basis": "page_read",
@@ -36597,7 +36601,7 @@
         "denials": "not_found",
         "functions": "not_found"
       },
-      "note": "Release: capital reallocated to embedding AI in applications, data infrastructure and expertise. Hosteltur on the Madrid dismissal filing: automation and AI reduce labour needs in some processes. Release: AI tools across core workflows and organisation redesigned. Release: about EUR 16m annualised savings in 2027.",
+      "note": "Release: capital reallocated to embedding AI in applications, data infrastructure and expertise. Hosteltur's own wording on the Madrid dismissal filing: automation and AI reduce labour needs in some processes. The company cites organisational and technical grounds. Release: AI tools across core workflows and organisation redesigned. Release: about EUR 16m annualised savings in 2027.",
       "limits": "400 is the press calculation from 25% of about 1,600 staff; company gave no number. Pages accessed 2026-12-25.",
       "issues": [],
       "sources": [
@@ -36684,10 +36688,12 @@
         }
       ],
       "adjudicated": true,
-      "days_from_event_to_review": 191
+      "days_from_event_to_review": 191,
+      "updated": "2026-12-30",
+      "update_reason": "ai_substitution: press_reported to reported_inference; the sentence is not attributed to the filing"
     },
     "cause_status": "specified",
-    "reason": "Release: capital reallocated to embedding AI in applications, data infrastructure and expertise. Hosteltur on the Madrid dismissal filing: automation and AI reduce labour needs in some processes. Release: AI tools across core workflows and organisation redesigned. Release: about EUR 16m annualised savings in 2027.",
+    "reason": "Release: capital reallocated to embedding AI in applications, data infrastructure and expertise. Hosteltur's own wording on the Madrid dismissal filing: automation and AI reduce labour needs in some processes. The company cites organisational and technical grounds. Release: AI tools across core workflows and organisation redesigned. Release: about EUR 16m annualised savings in 2027.",
     "schema_version": 2,
     "coverage_source": {
       "tracker": "layoffs.fyi",

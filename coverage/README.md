@@ -8,4 +8,4 @@ El primer snapshot general es del 17 de septiembre de 2026, con revisiones hasta
 
 `update-2026-12-30.json` registra la incorporación de UniUni al total después de esa revisión, con el registro antes y después. El informe de la revisión uniforme describe la versión 2, sin este cambio.
 
-`blocked-pages-2026-12-30` contiene la regla y el resultado de la segunda lectura de 155 páginas bloqueadas. `update-2026-12-30-second-reading.json` registra los cambios que produjo, junto con las correcciones de la revisión de hallazgos y dos registros nuevos.
+`blocked-pages-2026-12-30` contiene la regla y el resultado de la segunda lectura de 155 páginas bloqueadas. `update-2026-12-30-second-reading.json` registra los cambios que produjo, junto con las correcciones de la revisión de hallazgos y dos registros nuevos. `update-2026-12-30-arguable-cases.json` guarda la relectura de cuatro casos discutibles, incluidos los dos registros que quedaron igual.

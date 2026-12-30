@@ -9,7 +9,7 @@ ALLOWED |= {'organizational_realignment','strategic_priorities','operational_eff
 ATTRIBUTIONS = {'company_stated','press_reported','reported_inference','worker_reported','company_and_worker_reported','official_notice','tracker_only'}
 UNIFORM='coverage/uniform-review-2026-12-25/audit.json'
 V2='data/editions/v2-2026-12-25/2026-categorized.json'
-UPDATES=['coverage/update-2026-12-30.json','coverage/update-2026-12-30-second-reading.json']
+UPDATES=['coverage/update-2026-12-30.json','coverage/update-2026-12-30-second-reading.json','coverage/update-2026-12-30-arguable-cases.json']
 V1='data/editions/v1-2026-12-23/2026-categorized.json'
 def read(name): return json.loads((ROOT/name).read_text())
 def h1_records(data): return [r for r in data if '2026-01-01' <= r['date'] < '2026-07-01']

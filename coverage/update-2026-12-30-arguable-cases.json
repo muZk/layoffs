@@ -1,0 +1,1285 @@
+{
+  "date": "2026-12-30",
+  "previous_file": "2026-categorized.json at commit 2286590",
+  "previous_commit": "2286590",
+  "note": "Rereading of four arguable cases raised in the review of findings, applied after coverage/update-2026-12-30-second-reading.json. Read again and left unchanged: layoff-2026-019 (Shopify, January; the BetaKit deck ties the cut to a stronger focus on agentic commerce, same treatment as layoff-2026-041) and layoff-2026-439 (Bubble; the CEO post presents building AI into every team as part of the change that led to the cut).",
+  "events": [
+    {
+      "record_id": "layoff-2026-121",
+      "reason": "ai_transition: tracker_only to reported_inference; the outlet headline links AI to this cut",
+      "before": {
+        "record_id": "layoff-2026-121",
+        "company": "Shopify",
+        "date": "2026-05-04",
+        "laid_off": 30,
+        "pct": null,
+        "industry": "Retail",
+        "stage": "Post-IPO",
+        "country": "Canada",
+        "location_hq": [
+          "Ottawa",
+          "Non-U.S."
+        ],
+        "raised_mm": 122,
+        "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+        "source_used": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+        "record_type": "announcement",
+        "headcount_scope": "announced_reduction",
+        "causes": [
+          "organizational_consolidation",
+          "strategic_priorities",
+          "ai_transition"
+        ],
+        "cause_details": {
+          "organizational_consolidation": {
+            "summary": "Revenue and support teams now fall under one leader, per COO post.",
+            "attribution": "company_stated",
+            "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+            "quote": "the revenue and support teams would now fall under the purview of one leader",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-05-04"
+          },
+          "strategic_priorities": {
+            "summary": "Spokesperson says the changes sharpen focus on highest priorities.",
+            "attribution": "company_stated",
+            "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+            "quote": "sharpen focus on our highest priorities",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "generic",
+            "evidence_access": "full",
+            "published": "2026-05-04"
+          },
+          "ai_transition": {
+            "summary": "Layoffs.fyi lists this event as AI-related. No other source read links AI to this cut. This is the tracker's classification, not a company statement or evidence of replaced tasks.",
+            "attribution": "tracker_only",
+            "source_url": "https://layoffs.fyi/ai-layoffs/",
+            "quote": null,
+            "evidence_basis": "tracker_label",
+            "scope": "event",
+            "specificity": "generic",
+            "evidence_access": "partial",
+            "published": null
+          }
+        },
+        "context": [
+          {
+            "kind": "ai_link_not_established",
+            "summary": "A former staffer says 'technological advancements' were partly to blame; outlets note the AI-usage mandate, but no source says AI caused this cut in so many words.",
+            "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/"
+          },
+          {
+            "kind": "earlier_rounds",
+            "summary": "Cuts follow early April and late January rounds.",
+            "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/"
+          }
+        ],
+        "denials": [],
+        "review": {
+          "date": "2026-12-25",
+          "status": "source_reviewed",
+          "protocol": "uniform 1.2",
+          "closure": "complete",
+          "closure_reported_by_coder": "complete",
+          "primary_source": "quoted_by_press",
+          "independent_source": "found_read",
+          "sought": {
+            "headcount": "found",
+            "reasons": "found",
+            "denials": "not_found",
+            "functions": "found"
+          },
+          "note": "Revenue and support teams now fall under one leader, per COO post. Spokesperson says the changes sharpen focus on highest priorities. Layoffs.fyi lists this event as AI-related. No other source read links AI to this cut. This is the tracker's classification, not a company statement or evidence of replaced tasks.",
+          "limits": "Company did not confirm numbers; COO and president posts seen only as quoted.",
+          "issues": [],
+          "sources": [
+            "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+            "https://www.shopifreaks.com/shopify-lays-off-30-in-operations-and-customer-support-reorganization-with-ai-cited-as-partial-cause/",
+            "https://layoffs.fyi/ai-layoffs/",
+            "https://www.shopify.com/news"
+          ],
+          "sources_consulted": [
+            {
+              "url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+              "type": "press",
+              "published": "2026-05-04",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            },
+            {
+              "url": "https://www.shopifreaks.com/shopify-lays-off-30-in-operations-and-customer-support-reorganization-with-ai-cited-as-partial-cause/",
+              "type": "press",
+              "published": "2026-05-04",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            },
+            {
+              "url": "https://www.shopify.com/news",
+              "type": "company",
+              "published": null,
+              "accessed": "2026-12-25",
+              "access": "irrelevant",
+              "independent": false
+            }
+          ],
+          "searches": [
+            {
+              "id": "S1",
+              "query": "Shopify layoffs May 2026",
+              "date": "2026-12-25"
+            },
+            {
+              "id": "S2",
+              "query": "Shopify CEO memo statement filing workforce reduction May 2026",
+              "date": "2026-12-25"
+            },
+            {
+              "id": "S3",
+              "query": "Shopify job cuts May 2026 reasons employees analysis",
+              "date": "2026-12-25"
+            }
+          ],
+          "adjudicated": true,
+          "days_from_event_to_review": 235
+        },
+        "cause_status": "specified",
+        "reason": "Revenue and support teams now fall under one leader, per COO post. Spokesperson says the changes sharpen focus on highest priorities. Layoffs.fyi lists this event as AI-related. No other source read links AI to this cut. This is the tracker's classification, not a company statement or evidence of replaced tasks.",
+        "schema_version": 2,
+        "affected_work": {
+          "status": "identified",
+          "functions": [
+            "operations",
+            "sales",
+            "support"
+          ],
+          "details": [
+            {
+              "functions": [
+                "operations",
+                "support",
+                "sales"
+              ],
+              "summary": "Operations, customer support and revenue operations staff affected.",
+              "attribution": "press_reported",
+              "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/"
+            }
+          ],
+          "units": [
+            {
+              "name": "Operations",
+              "summary": "Operations team reorganized.",
+              "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/"
+            }
+          ],
+          "levels": [],
+          "review": {
+            "date": "2026-12-25",
+            "method": "uniform_review_protocol_1.2",
+            "note": "Occupations named by a source.",
+            "sources": [
+              "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/"
+            ]
+          }
+        },
+        "headcount": {
+          "type": "gross_reduction",
+          "coverage": "unknown",
+          "precision": "approximate",
+          "attribution": "press_reported",
+          "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+          "quote": "Shopify has laid off at least 30 people as part of a significant reorganization of its operations team",
+          "alternatives": []
+        },
+        "tracker_label": {
+          "label": "Yes",
+          "snapshot": "2026-12-23"
+        },
+        "coverage_source": {
+          "tracker": "layoffs.fyi",
+          "retrieved": "2026-09-17",
+          "tracker_date": "2026-05-04"
+        }
+      },
+      "after": {
+        "record_id": "layoff-2026-121",
+        "company": "Shopify",
+        "date": "2026-05-04",
+        "laid_off": 30,
+        "pct": null,
+        "industry": "Retail",
+        "stage": "Post-IPO",
+        "country": "Canada",
+        "location_hq": [
+          "Ottawa",
+          "Non-U.S."
+        ],
+        "raised_mm": 122,
+        "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+        "source_used": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+        "record_type": "announcement",
+        "headcount_scope": "announced_reduction",
+        "causes": [
+          "organizational_consolidation",
+          "strategic_priorities",
+          "ai_transition"
+        ],
+        "cause_details": {
+          "organizational_consolidation": {
+            "summary": "Revenue and support teams now fall under one leader, per COO post.",
+            "attribution": "company_stated",
+            "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+            "quote": "the revenue and support teams would now fall under the purview of one leader",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-05-04"
+          },
+          "strategic_priorities": {
+            "summary": "Spokesperson says the changes sharpen focus on highest priorities.",
+            "attribution": "company_stated",
+            "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+            "quote": "sharpen focus on our highest priorities",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "generic",
+            "evidence_access": "full",
+            "published": "2026-05-04"
+          },
+          "ai_transition": {
+            "summary": "Shopifreaks' headline reads AI as a partial cause of this cut. The company does not say so, and the article only recalls its earlier AI-usage directive.",
+            "attribution": "reported_inference",
+            "source_url": "https://www.shopifreaks.com/shopify-lays-off-30-in-operations-and-customer-support-reorganization-with-ai-cited-as-partial-cause/",
+            "quote": "with AI cited as partial cause",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "generic",
+            "evidence_access": "full",
+            "published": "2026-05-04"
+          }
+        },
+        "context": [
+          {
+            "kind": "worker_account",
+            "summary": "A former staffer told The Logic that 'technological advancements' were partly to blame, without naming AI.",
+            "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/"
+          },
+          {
+            "kind": "earlier_rounds",
+            "summary": "Cuts follow early April and late January rounds.",
+            "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/"
+          }
+        ],
+        "denials": [],
+        "review": {
+          "date": "2026-12-25",
+          "status": "source_reviewed",
+          "protocol": "uniform 1.2",
+          "closure": "complete",
+          "closure_reported_by_coder": "complete",
+          "primary_source": "quoted_by_press",
+          "independent_source": "found_read",
+          "sought": {
+            "headcount": "found",
+            "reasons": "found",
+            "denials": "not_found",
+            "functions": "found"
+          },
+          "note": "Revenue and support teams now fall under one leader, per COO post. Spokesperson says the changes sharpen focus on highest priorities. Shopifreaks' headline reads AI as a partial cause of this cut. The company does not say so, and the article only recalls its earlier AI-usage directive.",
+          "limits": "Company did not confirm numbers; COO and president posts seen only as quoted.",
+          "issues": [],
+          "sources": [
+            "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+            "https://www.shopifreaks.com/shopify-lays-off-30-in-operations-and-customer-support-reorganization-with-ai-cited-as-partial-cause/",
+            "https://layoffs.fyi/ai-layoffs/",
+            "https://www.shopify.com/news"
+          ],
+          "sources_consulted": [
+            {
+              "url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+              "type": "press",
+              "published": "2026-05-04",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            },
+            {
+              "url": "https://www.shopifreaks.com/shopify-lays-off-30-in-operations-and-customer-support-reorganization-with-ai-cited-as-partial-cause/",
+              "type": "press",
+              "published": "2026-05-04",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            },
+            {
+              "url": "https://www.shopify.com/news",
+              "type": "company",
+              "published": null,
+              "accessed": "2026-12-25",
+              "access": "irrelevant",
+              "independent": false
+            }
+          ],
+          "searches": [
+            {
+              "id": "S1",
+              "query": "Shopify layoffs May 2026",
+              "date": "2026-12-25"
+            },
+            {
+              "id": "S2",
+              "query": "Shopify CEO memo statement filing workforce reduction May 2026",
+              "date": "2026-12-25"
+            },
+            {
+              "id": "S3",
+              "query": "Shopify job cuts May 2026 reasons employees analysis",
+              "date": "2026-12-25"
+            }
+          ],
+          "adjudicated": true,
+          "days_from_event_to_review": 235,
+          "updated": "2026-12-30",
+          "update_reason": "ai_transition: tracker_only to reported_inference; the outlet headline links AI to this cut"
+        },
+        "cause_status": "specified",
+        "reason": "Revenue and support teams now fall under one leader, per COO post. Spokesperson says the changes sharpen focus on highest priorities. Shopifreaks' headline reads AI as a partial cause of this cut. The company does not say so, and the article only recalls its earlier AI-usage directive.",
+        "schema_version": 2,
+        "affected_work": {
+          "status": "identified",
+          "functions": [
+            "operations",
+            "sales",
+            "support"
+          ],
+          "details": [
+            {
+              "functions": [
+                "operations",
+                "support",
+                "sales"
+              ],
+              "summary": "Operations, customer support and revenue operations staff affected.",
+              "attribution": "press_reported",
+              "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/"
+            }
+          ],
+          "units": [
+            {
+              "name": "Operations",
+              "summary": "Operations team reorganized.",
+              "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/"
+            }
+          ],
+          "levels": [],
+          "review": {
+            "date": "2026-12-25",
+            "method": "uniform_review_protocol_1.2",
+            "note": "Occupations named by a source.",
+            "sources": [
+              "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/"
+            ]
+          }
+        },
+        "headcount": {
+          "type": "gross_reduction",
+          "coverage": "unknown",
+          "precision": "approximate",
+          "attribution": "press_reported",
+          "source_url": "https://thelogic.co/news/exclusive/shopify-layoffs-revenue-operations-restructure/",
+          "quote": "Shopify has laid off at least 30 people as part of a significant reorganization of its operations team",
+          "alternatives": []
+        },
+        "tracker_label": {
+          "label": "Yes",
+          "snapshot": "2026-12-23"
+        },
+        "coverage_source": {
+          "tracker": "layoffs.fyi",
+          "retrieved": "2026-09-17",
+          "tracker_date": "2026-05-04"
+        }
+      }
+    },
+    {
+      "record_id": "layoff-2026-125",
+      "reason": "ai_substitution: quote extended to the preceding sentence, which names AI",
+      "before": {
+        "record_id": "layoff-2026-125",
+        "company": "Freshworks",
+        "date": "2026-05-05",
+        "laid_off": 500,
+        "pct": 0.11,
+        "industry": "Support",
+        "stage": "Post-IPO",
+        "country": "United States",
+        "location_hq": [
+          "SF Bay Area"
+        ],
+        "raised_mm": 484,
+        "source_url": "https://www.reuters.com/business/freshworks-cut-11-jobs-ai-reshapes-software-sector-2026-05-05/",
+        "source_used": "https://diginomica.com/why-freshworks-laying-11-its-workforce-ai-takes-over-majority-coding-work",
+        "record_type": "announcement",
+        "headcount_scope": "announced_reduction",
+        "causes": [
+          "ai_productivity",
+          "ai_substitution",
+          "organizational_consolidation",
+          "strategic_priorities"
+        ],
+        "cause_details": {
+          "ai_productivity": {
+            "summary": "CEO says AI-originated code changes how fast products are built and how many people are needed.",
+            "attribution": "company_stated",
+            "source_url": "https://diginomica.com/why-freshworks-laying-11-its-workforce-ai-takes-over-majority-coding-work",
+            "quote": "the amount of people",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-05-06"
+          },
+          "ai_substitution": {
+            "summary": "CEO memo says systems and AI now handle manual tasks that needed multiple teams.",
+            "attribution": "company_stated",
+            "source_url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
+            "quote": "Our systems can now handle many of the manual tasks and fragmented handoffs that once required multiple teams to manage",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-05-05"
+          },
+          "organizational_consolidation": {
+            "summary": "Memo says layers removed, functions centralized and overlap from merged sales, success and support organization.",
+            "attribution": "company_stated",
+            "source_url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
+            "quote": "we are removing management layers, centralizing functions, and rebalancing teams",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-05-05"
+          },
+          "strategic_priorities": {
+            "summary": "Company realigns toward growth drivers, especially Employee Experience.",
+            "attribution": "company_stated",
+            "source_url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
+            "quote": "To accelerate our biggest growth drivers and move faster in the AI era, we are realigning our global workforce.",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "generic",
+            "evidence_access": "full",
+            "published": "2026-05-05"
+          }
+        },
+        "context": [],
+        "denials": [],
+        "review": {
+          "date": "2026-12-25",
+          "status": "source_reviewed",
+          "protocol": "uniform 1.2",
+          "closure": "complete",
+          "closure_reported_by_coder": "complete",
+          "primary_source": "read",
+          "independent_source": "found_read",
+          "sought": {
+            "headcount": "found",
+            "reasons": "found",
+            "denials": "not_found",
+            "functions": "found"
+          },
+          "note": "CEO says AI-originated code changes how fast products are built and how many people are needed. CEO memo says systems and AI now handle manual tasks that needed multiple teams. Memo says layers removed, functions centralized and overlap from merged sales, success and support organization. Company realigns toward growth drivers, especially Employee Experience.",
+          "limits": "Reuters starting link blocked; earnings filing not read.",
+          "issues": [],
+          "sources": [
+            "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
+            "https://diginomica.com/why-freshworks-laying-11-its-workforce-ai-takes-over-majority-coding-work",
+            "https://www.thestar.com.my/tech/tech-news/2026/05/06/freshworks-to-cut-11-jobs-as-ai-reshapes-software-sector"
+          ],
+          "sources_consulted": [
+            {
+              "url": "https://www.reuters.com/business/freshworks-cut-11-jobs-ai-reshapes-software-sector-2026-05-05/",
+              "type": "press",
+              "published": "2026-05-05",
+              "accessed": "2026-12-25",
+              "access": "blocked",
+              "independent": true
+            },
+            {
+              "url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
+              "type": "company",
+              "published": "2026-05-05",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": false
+            },
+            {
+              "url": "https://diginomica.com/why-freshworks-laying-11-its-workforce-ai-takes-over-majority-coding-work",
+              "type": "press",
+              "published": "2026-05-06",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            },
+            {
+              "url": "https://www.thestar.com.my/tech/tech-news/2026/05/06/freshworks-to-cut-11-jobs-as-ai-reshapes-software-sector",
+              "type": "press",
+              "published": "2026-05-06",
+              "accessed": "2026-12-25",
+              "access": "partial",
+              "independent": true
+            }
+          ],
+          "searches": [
+            {
+              "id": "S1",
+              "query": "Freshworks layoffs May 2026",
+              "date": "2026-12-25"
+            },
+            {
+              "id": "S2",
+              "query": "Freshworks CEO memo statement filing workforce reduction May 2026",
+              "date": "2026-12-25"
+            },
+            {
+              "id": "S3",
+              "query": "Freshworks job cuts May 2026 reasons employees analysis",
+              "date": "2026-12-25"
+            }
+          ],
+          "adjudicated": true,
+          "days_from_event_to_review": 234
+        },
+        "cause_status": "specified",
+        "reason": "CEO says AI-originated code changes how fast products are built and how many people are needed. CEO memo says systems and AI now handle manual tasks that needed multiple teams. Memo says layers removed, functions centralized and overlap from merged sales, success and support organization. Company realigns toward growth drivers, especially Employee Experience.",
+        "schema_version": 2,
+        "affected_work": {
+          "status": "identified",
+          "functions": [
+            "engineering",
+            "marketing",
+            "sales",
+            "support"
+          ],
+          "details": [
+            {
+              "functions": [
+                "sales",
+                "marketing",
+                "support"
+              ],
+              "summary": "Memo cites overlap across sales, marketing and support roles.",
+              "attribution": "company_stated",
+              "source_url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/"
+            },
+            {
+              "functions": [
+                "engineering"
+              ],
+              "summary": "CEO says AI changes how many people are needed to build products; memo flattens product and engineering.",
+              "attribution": "company_stated",
+              "source_url": "https://diginomica.com/why-freshworks-laying-11-its-workforce-ai-takes-over-majority-coding-work"
+            }
+          ],
+          "units": [],
+          "levels": [],
+          "review": {
+            "date": "2026-12-25",
+            "method": "uniform_review_protocol_1.2",
+            "note": "Occupations named by a source.",
+            "sources": [
+              "https://diginomica.com/why-freshworks-laying-11-its-workforce-ai-takes-over-majority-coding-work",
+              "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/"
+            ]
+          }
+        },
+        "headcount": {
+          "type": "gross_reduction",
+          "coverage": "company_wide",
+          "precision": "approximate",
+          "attribution": "company_stated",
+          "source_url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
+          "quote": "reducing our global workforce by approximately 11% (~500 employees)",
+          "alternatives": []
+        },
+        "tracker_label": {
+          "label": "Yes",
+          "snapshot": "2026-12-23"
+        },
+        "coverage_source": {
+          "tracker": "layoffs.fyi",
+          "retrieved": "2026-09-17",
+          "tracker_date": "2026-05-05"
+        }
+      },
+      "after": {
+        "record_id": "layoff-2026-125",
+        "company": "Freshworks",
+        "date": "2026-05-05",
+        "laid_off": 500,
+        "pct": 0.11,
+        "industry": "Support",
+        "stage": "Post-IPO",
+        "country": "United States",
+        "location_hq": [
+          "SF Bay Area"
+        ],
+        "raised_mm": 484,
+        "source_url": "https://www.reuters.com/business/freshworks-cut-11-jobs-ai-reshapes-software-sector-2026-05-05/",
+        "source_used": "https://diginomica.com/why-freshworks-laying-11-its-workforce-ai-takes-over-majority-coding-work",
+        "record_type": "announcement",
+        "headcount_scope": "announced_reduction",
+        "causes": [
+          "ai_productivity",
+          "ai_substitution",
+          "organizational_consolidation",
+          "strategic_priorities"
+        ],
+        "cause_details": {
+          "ai_productivity": {
+            "summary": "CEO says AI-originated code changes how fast products are built and how many people are needed.",
+            "attribution": "company_stated",
+            "source_url": "https://diginomica.com/why-freshworks-laying-11-its-workforce-ai-takes-over-majority-coding-work",
+            "quote": "the amount of people",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-05-06"
+          },
+          "ai_substitution": {
+            "summary": "CEO memo says technology, systems and AI now handle manual tasks that needed multiple teams.",
+            "attribution": "company_stated",
+            "source_url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
+            "quote": "We’ve invested heavily in technology, systems, and AI to work more efficiently. Our systems can now handle many of the manual tasks and fragmented handoffs that once required multiple teams to manage.",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-05-05"
+          },
+          "organizational_consolidation": {
+            "summary": "Memo says layers removed, functions centralized and overlap from merged sales, success and support organization.",
+            "attribution": "company_stated",
+            "source_url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
+            "quote": "we are removing management layers, centralizing functions, and rebalancing teams",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-05-05"
+          },
+          "strategic_priorities": {
+            "summary": "Company realigns toward growth drivers, especially Employee Experience.",
+            "attribution": "company_stated",
+            "source_url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
+            "quote": "To accelerate our biggest growth drivers and move faster in the AI era, we are realigning our global workforce.",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "generic",
+            "evidence_access": "full",
+            "published": "2026-05-05"
+          }
+        },
+        "context": [],
+        "denials": [],
+        "review": {
+          "date": "2026-12-25",
+          "status": "source_reviewed",
+          "protocol": "uniform 1.2",
+          "closure": "complete",
+          "closure_reported_by_coder": "complete",
+          "primary_source": "read",
+          "independent_source": "found_read",
+          "sought": {
+            "headcount": "found",
+            "reasons": "found",
+            "denials": "not_found",
+            "functions": "found"
+          },
+          "note": "CEO says AI-originated code changes how fast products are built and how many people are needed. CEO memo says technology, systems and AI now handle manual tasks that needed multiple teams. Memo says layers removed, functions centralized and overlap from merged sales, success and support organization. Company realigns toward growth drivers, especially Employee Experience.",
+          "limits": "Reuters starting link blocked; earnings filing not read.",
+          "issues": [],
+          "sources": [
+            "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
+            "https://diginomica.com/why-freshworks-laying-11-its-workforce-ai-takes-over-majority-coding-work",
+            "https://www.thestar.com.my/tech/tech-news/2026/05/06/freshworks-to-cut-11-jobs-as-ai-reshapes-software-sector"
+          ],
+          "sources_consulted": [
+            {
+              "url": "https://www.reuters.com/business/freshworks-cut-11-jobs-ai-reshapes-software-sector-2026-05-05/",
+              "type": "press",
+              "published": "2026-05-05",
+              "accessed": "2026-12-25",
+              "access": "blocked",
+              "independent": true
+            },
+            {
+              "url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
+              "type": "company",
+              "published": "2026-05-05",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": false
+            },
+            {
+              "url": "https://diginomica.com/why-freshworks-laying-11-its-workforce-ai-takes-over-majority-coding-work",
+              "type": "press",
+              "published": "2026-05-06",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            },
+            {
+              "url": "https://www.thestar.com.my/tech/tech-news/2026/05/06/freshworks-to-cut-11-jobs-as-ai-reshapes-software-sector",
+              "type": "press",
+              "published": "2026-05-06",
+              "accessed": "2026-12-25",
+              "access": "partial",
+              "independent": true
+            }
+          ],
+          "searches": [
+            {
+              "id": "S1",
+              "query": "Freshworks layoffs May 2026",
+              "date": "2026-12-25"
+            },
+            {
+              "id": "S2",
+              "query": "Freshworks CEO memo statement filing workforce reduction May 2026",
+              "date": "2026-12-25"
+            },
+            {
+              "id": "S3",
+              "query": "Freshworks job cuts May 2026 reasons employees analysis",
+              "date": "2026-12-25"
+            }
+          ],
+          "adjudicated": true,
+          "days_from_event_to_review": 234,
+          "updated": "2026-12-30",
+          "update_reason": "ai_substitution: quote extended to the preceding sentence, which names AI"
+        },
+        "cause_status": "specified",
+        "reason": "CEO says AI-originated code changes how fast products are built and how many people are needed. CEO memo says technology, systems and AI now handle manual tasks that needed multiple teams. Memo says layers removed, functions centralized and overlap from merged sales, success and support organization. Company realigns toward growth drivers, especially Employee Experience.",
+        "schema_version": 2,
+        "affected_work": {
+          "status": "identified",
+          "functions": [
+            "engineering",
+            "marketing",
+            "sales",
+            "support"
+          ],
+          "details": [
+            {
+              "functions": [
+                "sales",
+                "marketing",
+                "support"
+              ],
+              "summary": "Memo cites overlap across sales, marketing and support roles.",
+              "attribution": "company_stated",
+              "source_url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/"
+            },
+            {
+              "functions": [
+                "engineering"
+              ],
+              "summary": "CEO says AI changes how many people are needed to build products; memo flattens product and engineering.",
+              "attribution": "company_stated",
+              "source_url": "https://diginomica.com/why-freshworks-laying-11-its-workforce-ai-takes-over-majority-coding-work"
+            }
+          ],
+          "units": [],
+          "levels": [],
+          "review": {
+            "date": "2026-12-25",
+            "method": "uniform_review_protocol_1.2",
+            "note": "Occupations named by a source.",
+            "sources": [
+              "https://diginomica.com/why-freshworks-laying-11-its-workforce-ai-takes-over-majority-coding-work",
+              "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/"
+            ]
+          }
+        },
+        "headcount": {
+          "type": "gross_reduction",
+          "coverage": "company_wide",
+          "precision": "approximate",
+          "attribution": "company_stated",
+          "source_url": "https://www.freshworks.com/theworks/company-news/message-from-ceo-may-2026/",
+          "quote": "reducing our global workforce by approximately 11% (~500 employees)",
+          "alternatives": []
+        },
+        "tracker_label": {
+          "label": "Yes",
+          "snapshot": "2026-12-23"
+        },
+        "coverage_source": {
+          "tracker": "layoffs.fyi",
+          "retrieved": "2026-09-17",
+          "tracker_date": "2026-05-05"
+        }
+      }
+    },
+    {
+      "record_id": "layoff-2026-185",
+      "reason": "ai_substitution: press_reported to reported_inference; the sentence is not attributed to the filing",
+      "before": {
+        "record_id": "layoff-2026-185",
+        "company": "Lastminute",
+        "date": "2026-06-17",
+        "laid_off": 400,
+        "pct": 0.25,
+        "industry": "Travel",
+        "stage": "Post-IPO",
+        "country": "Netherlands",
+        "location_hq": [],
+        "raised_mm": null,
+        "source_url": "https://res.cloudinary.com/lastminute-contenthub/image/upload/v1781669340/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+        "source_used": "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+        "record_type": "announcement",
+        "headcount_scope": "announced_reduction",
+        "causes": [
+          "ai_investment_reallocation",
+          "ai_substitution",
+          "ai_work_redesign",
+          "cost_cutting"
+        ],
+        "cause_details": {
+          "ai_investment_reallocation": {
+            "summary": "Release: capital reallocated to embedding AI in applications, data infrastructure and expertise.",
+            "attribution": "company_stated",
+            "source_url": "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+            "quote": "Capital reallocation will focus on embedding AI",
+            "evidence_basis": "page_read",
+            "scope": "announced_plan",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-06-17"
+          },
+          "ai_substitution": {
+            "summary": "Hosteltur on the Madrid dismissal filing: automation and AI reduce labour needs in some processes.",
+            "attribution": "press_reported",
+            "source_url": "https://www.hosteltur.com/176997_la-ia-ya-entra-en-los-ere-lastminute-recorta-un-tercio-de-su-plantilla-en-madrid.html",
+            "quote": "en un contexto en el que la automatización y la IA reducen la necesidad de mano de obra en determinados procesos.",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-06-18"
+          },
+          "ai_work_redesign": {
+            "summary": "Release: AI tools across core workflows and organisation redesigned.",
+            "attribution": "company_stated",
+            "source_url": "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+            "quote": "accelerating the adoption of AI tools across core",
+            "evidence_basis": "page_read",
+            "scope": "announced_plan",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-06-17"
+          },
+          "cost_cutting": {
+            "summary": "Release: about EUR 16m annualised savings in 2027.",
+            "attribution": "company_stated",
+            "source_url": "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+            "quote": "savings of approximately EUR 16 million in 2027",
+            "evidence_basis": "page_read",
+            "scope": "announced_plan",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-06-17"
+          }
+        },
+        "context": [],
+        "denials": [],
+        "review": {
+          "date": "2026-12-25",
+          "status": "source_reviewed",
+          "protocol": "uniform 1.2",
+          "closure": "complete",
+          "closure_reported_by_coder": "complete",
+          "primary_source": "read",
+          "independent_source": "found_read",
+          "sought": {
+            "headcount": "found",
+            "reasons": "found",
+            "denials": "not_found",
+            "functions": "not_found"
+          },
+          "note": "Release: capital reallocated to embedding AI in applications, data infrastructure and expertise. Hosteltur on the Madrid dismissal filing: automation and AI reduce labour needs in some processes. Release: AI tools across core workflows and organisation redesigned. Release: about EUR 16m annualised savings in 2027.",
+          "limits": "400 is the press calculation from 25% of about 1,600 staff; company gave no number. Pages accessed 2026-12-25.",
+          "issues": [],
+          "sources": [
+            "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+            "https://corporate.lastminute.com/press-releases/",
+            "https://www.bluewin.ch/en/news/travel-provider-lastminute-is-turning-to-ai-and-cutting-hundreds-of-jobs-li.3284628",
+            "https://www.hosteltur.com/176997_la-ia-ya-entra-en-los-ere-lastminute-recorta-un-tercio-de-su-plantilla-en-madrid.html",
+            "https://www.netzwoche.ch/news/2026-06-18/lastminute-streicht-wegen-ki-rund-400-stellen",
+            "https://www.boursorama.com/bourse/actualites/lastminute-com-va-supprimer-25-de-ses-emplois-dans-le-cadre-de-sa-transition-vers-l-ia-f7bacc8ec2a5faafd59d21e7a96432d1"
+          ],
+          "sources_consulted": [
+            {
+              "url": "https://res.cloudinary.com/lastminute-contenthub/image/upload/v1781669340/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+              "type": "company",
+              "published": "2026-06-17",
+              "accessed": "2026-12-25",
+              "access": "dead",
+              "independent": false
+            },
+            {
+              "url": "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+              "type": "company",
+              "published": "2026-06-17",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": false
+            },
+            {
+              "url": "https://corporate.lastminute.com/press-releases/",
+              "type": "company",
+              "published": null,
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": false
+            },
+            {
+              "url": "https://www.bluewin.ch/en/news/travel-provider-lastminute-is-turning-to-ai-and-cutting-hundreds-of-jobs-li.3284628",
+              "type": "press",
+              "published": "2026-06-17",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            },
+            {
+              "url": "https://www.hosteltur.com/176997_la-ia-ya-entra-en-los-ere-lastminute-recorta-un-tercio-de-su-plantilla-en-madrid.html",
+              "type": "press",
+              "published": "2026-06-18",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            },
+            {
+              "url": "https://www.netzwoche.ch/news/2026-06-18/lastminute-streicht-wegen-ki-rund-400-stellen",
+              "type": "press",
+              "published": "2026-06-18",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            },
+            {
+              "url": "https://www.boursorama.com/bourse/actualites/lastminute-com-va-supprimer-25-de-ses-emplois-dans-le-cadre-de-sa-transition-vers-l-ia-f7bacc8ec2a5faafd59d21e7a96432d1",
+              "type": "press",
+              "published": "2026-06-17",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            }
+          ],
+          "searches": [
+            {
+              "id": "S1",
+              "query": "Lastminute layoffs June 2026",
+              "date": "2026-12-25"
+            },
+            {
+              "id": "S2",
+              "query": "Lastminute CEO memo statement filing workforce reduction June 2026",
+              "date": "2026-12-25"
+            },
+            {
+              "id": "S3",
+              "query": "Lastminute job cuts June 2026 reasons employees analysis",
+              "date": "2026-12-25"
+            }
+          ],
+          "adjudicated": true,
+          "days_from_event_to_review": 191
+        },
+        "cause_status": "specified",
+        "reason": "Release: capital reallocated to embedding AI in applications, data infrastructure and expertise. Hosteltur on the Madrid dismissal filing: automation and AI reduce labour needs in some processes. Release: AI tools across core workflows and organisation redesigned. Release: about EUR 16m annualised savings in 2027.",
+        "schema_version": 2,
+        "coverage_source": {
+          "tracker": "layoffs.fyi",
+          "retrieved": "2026-09-17",
+          "tracker_date": "2026-06-17"
+        },
+        "affected_work": {
+          "status": "not_identified",
+          "functions": [],
+          "details": [],
+          "units": [],
+          "levels": [],
+          "review": {
+            "date": "2026-12-25",
+            "method": "uniform_review_protocol_1.2",
+            "note": "Searched; no source read names the occupations.",
+            "sources": []
+          }
+        },
+        "headcount": {
+          "type": "planned_reduction",
+          "coverage": "company_wide",
+          "precision": "approximate",
+          "attribution": "press_reported",
+          "source_url": "https://www.bluewin.ch/en/news/travel-provider-lastminute-is-turning-to-ai-and-cutting-hundreds-of-jobs-li.3284628",
+          "quote": "expected to cut about 400 jobs",
+          "alternatives": [
+            {
+              "value": null,
+              "pct": 0.25,
+              "attribution": "company_stated",
+              "note": "Release gives only about 25% across countries.",
+              "source_url": "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf"
+            },
+            {
+              "value": 163,
+              "pct": null,
+              "attribution": "press_reported",
+              "note": "Collective dismissal proposed in Madrid, 34% of Spanish staff.",
+              "source_url": "https://www.hosteltur.com/176997_la-ia-ya-entra-en-los-ere-lastminute-recorta-un-tercio-de-su-plantilla-en-madrid.html"
+            }
+          ]
+        },
+        "tracker_label": {
+          "label": "Yes",
+          "snapshot": "2026-12-23"
+        }
+      },
+      "after": {
+        "record_id": "layoff-2026-185",
+        "company": "Lastminute",
+        "date": "2026-06-17",
+        "laid_off": 400,
+        "pct": 0.25,
+        "industry": "Travel",
+        "stage": "Post-IPO",
+        "country": "Netherlands",
+        "location_hq": [],
+        "raised_mm": null,
+        "source_url": "https://res.cloudinary.com/lastminute-contenthub/image/upload/v1781669340/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+        "source_used": "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+        "record_type": "announcement",
+        "headcount_scope": "announced_reduction",
+        "causes": [
+          "ai_investment_reallocation",
+          "ai_substitution",
+          "ai_work_redesign",
+          "cost_cutting"
+        ],
+        "cause_details": {
+          "ai_investment_reallocation": {
+            "summary": "Release: capital reallocated to embedding AI in applications, data infrastructure and expertise.",
+            "attribution": "company_stated",
+            "source_url": "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+            "quote": "Capital reallocation will focus on embedding AI",
+            "evidence_basis": "page_read",
+            "scope": "announced_plan",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-06-17"
+          },
+          "ai_substitution": {
+            "summary": "Hosteltur's own wording on the Madrid dismissal filing: automation and AI reduce labour needs in some processes. The company cites organisational and technical grounds.",
+            "attribution": "reported_inference",
+            "source_url": "https://www.hosteltur.com/176997_la-ia-ya-entra-en-los-ere-lastminute-recorta-un-tercio-de-su-plantilla-en-madrid.html",
+            "quote": "en un contexto en el que la automatización y la IA reducen la necesidad de mano de obra en determinados procesos.",
+            "evidence_basis": "page_read",
+            "scope": "event",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-06-18"
+          },
+          "ai_work_redesign": {
+            "summary": "Release: AI tools across core workflows and organisation redesigned.",
+            "attribution": "company_stated",
+            "source_url": "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+            "quote": "accelerating the adoption of AI tools across core",
+            "evidence_basis": "page_read",
+            "scope": "announced_plan",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-06-17"
+          },
+          "cost_cutting": {
+            "summary": "Release: about EUR 16m annualised savings in 2027.",
+            "attribution": "company_stated",
+            "source_url": "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+            "quote": "savings of approximately EUR 16 million in 2027",
+            "evidence_basis": "page_read",
+            "scope": "announced_plan",
+            "specificity": "concrete",
+            "evidence_access": "full",
+            "published": "2026-06-17"
+          }
+        },
+        "context": [],
+        "denials": [],
+        "review": {
+          "date": "2026-12-25",
+          "status": "source_reviewed",
+          "protocol": "uniform 1.2",
+          "closure": "complete",
+          "closure_reported_by_coder": "complete",
+          "primary_source": "read",
+          "independent_source": "found_read",
+          "sought": {
+            "headcount": "found",
+            "reasons": "found",
+            "denials": "not_found",
+            "functions": "not_found"
+          },
+          "note": "Release: capital reallocated to embedding AI in applications, data infrastructure and expertise. Hosteltur's own wording on the Madrid dismissal filing: automation and AI reduce labour needs in some processes. The company cites organisational and technical grounds. Release: AI tools across core workflows and organisation redesigned. Release: about EUR 16m annualised savings in 2027.",
+          "limits": "400 is the press calculation from 25% of about 1,600 staff; company gave no number. Pages accessed 2026-12-25.",
+          "issues": [],
+          "sources": [
+            "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+            "https://corporate.lastminute.com/press-releases/",
+            "https://www.bluewin.ch/en/news/travel-provider-lastminute-is-turning-to-ai-and-cutting-hundreds-of-jobs-li.3284628",
+            "https://www.hosteltur.com/176997_la-ia-ya-entra-en-los-ere-lastminute-recorta-un-tercio-de-su-plantilla-en-madrid.html",
+            "https://www.netzwoche.ch/news/2026-06-18/lastminute-streicht-wegen-ki-rund-400-stellen",
+            "https://www.boursorama.com/bourse/actualites/lastminute-com-va-supprimer-25-de-ses-emplois-dans-le-cadre-de-sa-transition-vers-l-ia-f7bacc8ec2a5faafd59d21e7a96432d1"
+          ],
+          "sources_consulted": [
+            {
+              "url": "https://res.cloudinary.com/lastminute-contenthub/image/upload/v1781669340/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+              "type": "company",
+              "published": "2026-06-17",
+              "accessed": "2026-12-25",
+              "access": "dead",
+              "independent": false
+            },
+            {
+              "url": "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf",
+              "type": "company",
+              "published": "2026-06-17",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": false
+            },
+            {
+              "url": "https://corporate.lastminute.com/press-releases/",
+              "type": "company",
+              "published": null,
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": false
+            },
+            {
+              "url": "https://www.bluewin.ch/en/news/travel-provider-lastminute-is-turning-to-ai-and-cutting-hundreds-of-jobs-li.3284628",
+              "type": "press",
+              "published": "2026-06-17",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            },
+            {
+              "url": "https://www.hosteltur.com/176997_la-ia-ya-entra-en-los-ere-lastminute-recorta-un-tercio-de-su-plantilla-en-madrid.html",
+              "type": "press",
+              "published": "2026-06-18",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            },
+            {
+              "url": "https://www.netzwoche.ch/news/2026-06-18/lastminute-streicht-wegen-ki-rund-400-stellen",
+              "type": "press",
+              "published": "2026-06-18",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            },
+            {
+              "url": "https://www.boursorama.com/bourse/actualites/lastminute-com-va-supprimer-25-de-ses-emplois-dans-le-cadre-de-sa-transition-vers-l-ia-f7bacc8ec2a5faafd59d21e7a96432d1",
+              "type": "press",
+              "published": "2026-06-17",
+              "accessed": "2026-12-25",
+              "access": "full",
+              "independent": true
+            }
+          ],
+          "searches": [
+            {
+              "id": "S1",
+              "query": "Lastminute layoffs June 2026",
+              "date": "2026-12-25"
+            },
+            {
+              "id": "S2",
+              "query": "Lastminute CEO memo statement filing workforce reduction June 2026",
+              "date": "2026-12-25"
+            },
+            {
+              "id": "S3",
+              "query": "Lastminute job cuts June 2026 reasons employees analysis",
+              "date": "2026-12-25"
+            }
+          ],
+          "adjudicated": true,
+          "days_from_event_to_review": 191,
+          "updated": "2026-12-30",
+          "update_reason": "ai_substitution: press_reported to reported_inference; the sentence is not attributed to the filing"
+        },
+        "cause_status": "specified",
+        "reason": "Release: capital reallocated to embedding AI in applications, data infrastructure and expertise. Hosteltur's own wording on the Madrid dismissal filing: automation and AI reduce labour needs in some processes. The company cites organisational and technical grounds. Release: AI tools across core workflows and organisation redesigned. Release: about EUR 16m annualised savings in 2027.",
+        "schema_version": 2,
+        "coverage_source": {
+          "tracker": "layoffs.fyi",
+          "retrieved": "2026-09-17",
+          "tracker_date": "2026-06-17"
+        },
+        "affected_work": {
+          "status": "not_identified",
+          "functions": [],
+          "details": [],
+          "units": [],
+          "levels": [],
+          "review": {
+            "date": "2026-12-25",
+            "method": "uniform_review_protocol_1.2",
+            "note": "Searched; no source read names the occupations.",
+            "sources": []
+          }
+        },
+        "headcount": {
+          "type": "planned_reduction",
+          "coverage": "company_wide",
+          "precision": "approximate",
+          "attribution": "press_reported",
+          "source_url": "https://www.bluewin.ch/en/news/travel-provider-lastminute-is-turning-to-ai-and-cutting-hundreds-of-jobs-li.3284628",
+          "quote": "expected to cut about 400 jobs",
+          "alternatives": [
+            {
+              "value": null,
+              "pct": 0.25,
+              "attribution": "company_stated",
+              "note": "Release gives only about 25% across countries.",
+              "source_url": "https://media.staticroot.com/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf"
+            },
+            {
+              "value": 163,
+              "pct": null,
+              "attribution": "press_reported",
+              "note": "Collective dismissal proposed in Madrid, 34% of Spanish staff.",
+              "source_url": "https://www.hosteltur.com/176997_la-ia-ya-entra-en-los-ere-lastminute-recorta-un-tercio-de-su-plantilla-en-madrid.html"
+            }
+          ]
+        },
+        "tracker_label": {
+          "label": "Yes",
+          "snapshot": "2026-12-23"
+        }
+      }
+    }
+  ],
+  "added": []
+}

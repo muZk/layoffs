@@ -80,4 +80,4 @@ Corrections from a review of the findings, made the same day:
 - FNZ: the November plan is a separate record outside the total, because Layoffs.fyi does not list it.
 - LinkedIn (November 19) and NetApp (May 26): dates corrected.
 
-The current totals are 457 announcements: 188 with an AI reason, 247 with only other reasons and 22 without a classifiable explanation. Every change is in `coverage/update-2026-12-30-second-reading.json`.
+The current totals are 457 announcements: 188 with an AI reason, 247 with only other reasons and 22 without a classifiable explanation. Every change is in `coverage/update-2026-12-30-second-reading.json`. A later rereading of four arguable cases (Shopify, Freshworks, Lastminute and Bubble) changed the attribution of the AI reason in two records and extended one quote. Totals did not move. See `coverage/update-2026-12-30-arguable-cases.json`.
